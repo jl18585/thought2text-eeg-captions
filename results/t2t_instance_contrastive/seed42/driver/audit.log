@@ -1,0 +1,108 @@
+{
+ "splits": {
+  "train": {
+   "trials": 7959,
+   "dropped_by_length": 11,
+   "unique_pictures": 1330,
+   "duplicate_record_indices": 0,
+   "repeated_subject_picture_pairs": 0,
+   "trials_per_picture": {
+    "4": 2,
+    "5": 17,
+    "6": 1311
+   },
+   "trials_per_subject": {
+    "1": 1318,
+    "2": 1327,
+    "3": 1328,
+    "4": 1330,
+    "5": 1328,
+    "6": 1328
+   },
+   "classes": 40,
+   "pictures_per_class": {
+    "min": 27,
+    "max": 40,
+    "mean": 33.25
+   },
+   "classes_with_one_picture": 0
+  },
+  "val": {
+   "trials": 1994,
+   "dropped_by_length": 4,
+   "unique_pictures": 333,
+   "duplicate_record_indices": 0,
+   "repeated_subject_picture_pairs": 0,
+   "trials_per_picture": {
+    "5": 4,
+    "6": 329
+   },
+   "trials_per_subject": {
+    "1": 332,
+    "2": 333,
+    "3": 332,
+    "4": 331,
+    "5": 333,
+    "6": 333
+   },
+   "classes": 40,
+   "pictures_per_class": {
+    "min": 4,
+    "max": 14,
+    "mean": 8.325
+   },
+   "classes_with_one_picture": 0
+  },
+  "test": {
+   "trials": 1987,
+   "dropped_by_length": 10,
+   "unique_pictures": 333,
+   "duplicate_record_indices": 0,
+   "repeated_subject_picture_pairs": 0,
+   "trials_per_picture": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 328
+   },
+   "trials_per_subject": {
+    "1": 330,
+    "2": 332,
+    "3": 332,
+    "4": 333,
+    "5": 330,
+    "6": 330
+   },
+   "classes": 40,
+   "pictures_per_class": {
+    "min": 3,
+    "max": 14,
+    "mean": 8.325
+   },
+   "classes_with_one_picture": 0
+  }
+ },
+ "picture_overlap": {
+  "train&val": 0,
+  "train&test": 0,
+  "val&test": 0
+ },
+ "clip_cache": {
+  "clip_model": "openai/clip-vit-base-patch32",
+  "image_variant": "sketch",
+  "rows": 1996,
+  "dim": 512,
+  "names_match_eeg_file": true,
+  "all_finite": true,
+  "l2_normalised": false
+ },
+ "train_bank": {
+  "pictures": 1330,
+  "sha256": "2b3dc6d475d9ecd08feffd064fd248557bef8a9a7bdc470708621b6a83c2815b",
+  "pictures_outside_train": 0
+ },
+ "problems": [],
+ "notes": []
+}
+wrote /scratch/NETID/b2l/results/t2t/ic_seed42/audit/audit.json

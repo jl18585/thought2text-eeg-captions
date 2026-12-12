@@ -1,0 +1,32 @@
+{
+  "split": "val",
+  "pair_seed": 2023,
+  "candidates": 1994,
+  "eligible": 1994,
+  "selected": 1994,
+  "excluded": {
+    "class has one validation picture": 0,
+    "subject saw one picture of the class": 0,
+    "the only possible donor is the scoring foil": 0
+  },
+  "arm": "R1",
+  "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "student": "f7336031994c17594a5b81fc0299e0da87987eab74ca21baec5b29a9b784e825",
+  "fixed_classifier": "dfbee67c3840ec1b1f29d5f11ebaf1b175664b8acb82095e5cf4eae3cb5b58d3",
+  "fixed_classifier_arm": "R0",
+  "stage3_projector": "969c795d66346e6fc14410a488e303c7de583cf7e5405592f708d96fb3a47283",
+  "pairing_file": "/scratch/NETID/b2l/results/t2t/ic_seed42/generation/pairing_val_seed2023.json",
+  "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+  "decoding": {
+    "max_new_tokens": 100,
+    "repetition_penalty": 1.1,
+    "do_sample": false
+  },
+  "git": {
+    "commit": "7f51b328c513c876e7f8b37a91c55fdb690fd9d9",
+    "branch": "feat/t2t-instance-contrastive",
+    "dirty": false
+  },
+  "created": "2026-12-01 09:47:16"
+}

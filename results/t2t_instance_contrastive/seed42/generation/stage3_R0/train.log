@@ -1,0 +1,10 @@
+08:22:28 | INFO | Loaded LLM=mistralai/Mistral-7B-Instruct-v0.3 (torch.bfloat16 on cuda:0) | protocol=clean | scope=all | mode=all | trainable projector params=2,101,248
+08:22:28 | INFO | Reusing cached Stage-2 projector from /scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt
+08:22:50 | INFO | Stage-3 filter stats: train={'n_total': 7959, 'n_correct': 7924, 'cls_accuracy': 0.9956024626209323, 'filter_correct_only': False, 'encoder_eval_mode': True, 'n_kept': 7959, 'kept_ratio': 1.0} | val={'n_total': 1994, 'n_correct': 1091, 'cls_accuracy': 0.5471414242728184, 'filter_correct_only': False, 'encoder_eval_mode': True, 'n_kept': 1994, 'kept_ratio': 1.0}
+08:22:54 | INFO | Stage-3 tokenization audit: train={'n_examples': 7959, 'total_truncated_prefix_tokens': 0, 'total_truncated_suffix_tokens': 0} | val={'n_examples': 1994, 'total_truncated_prefix_tokens': 0, 'total_truncated_suffix_tokens': 0}
+08:23:15 | INFO | [Stage3-EEG(all)] epoch 0 (init) | val_loss=1.7775
+08:27:15 | INFO | [Stage3-EEG(all)] epoch 1/5 | train_loss=1.5721 | val_loss=1.5328 | lr=1.35e-05
+08:31:10 | INFO | [Stage3-EEG(all)] epoch 2/5 | train_loss=1.3487 | val_loss=1.4366 | lr=2.00e-05
+08:35:10 | INFO | [Stage3-EEG(all)] epoch 3/5 | train_loss=1.2507 | val_loss=1.4031 | lr=2.00e-05
+08:38:47 | INFO | [Stage3-EEG(all)] epoch 4/5 | train_loss=1.1883 | val_loss=1.3855 | lr=2.00e-05
+08:42:48 | INFO | [Stage3-EEG(all)] epoch 5/5 | train_loss=1.1398 | val_loss=1.3794 | lr=2.00e-05

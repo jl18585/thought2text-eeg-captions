@@ -9,6 +9,7 @@ from __future__ import annotations
 import csv
 import math
 from pathlib import Path
+import shutil
 import time
 from typing import Any
 
@@ -20,7 +21,7 @@ from torch.utils.data import DataLoader
 
 from ..config import dump_config
 from ..hf_utils import pick_device
-from ..utils import get_logger, git_info, now_str, save_json, set_seed
+from ..utils import get_logger, git_info, now_str, save_json, set_seed, sha256_file
 from .channelnet import ChannelNetConfig, ChannelNetEncoder
 from .dataset import (
     CVPR2017TrialDataset,
@@ -218,6 +219,35 @@ def run_t2t_stage1(
         with torch.random.fork_rng(devices=[dev] if dev.type == "cuda" else []):
             objective = TokenObjective(kd_cfg, proto, dev, split_datasets["train"])
 
+    # Optional: continue from an existing Stage-1 checkpoint (weights, classifier and BatchNorm statistics).
+    # The model above is still built first, so the random-number stream is the same with and without it.
+    init_ckpt = tr_cfg.get("init_checkpoint")
+    if init_ckpt:
+        init_sha = sha256_file(init_ckpt)
+        if tr_cfg.get("init_checkpoint_sha256") and init_sha != tr_cfg["init_checkpoint_sha256"]:
+            raise ValueError(f"init_checkpoint sha256 {init_sha} differs from the configured one")
+        init_blob = torch.load(init_ckpt, map_location="cpu", weights_only=False)
+        if init_blob.get("protocol") != proto["name"] or init_blob["model_config"] != model_cfg.to_dict():
+            raise ValueError("init_checkpoint was trained with another protocol or model configuration")
+        model.load_state_dict(init_blob["model"])
+        log.info(f"init: loaded {init_ckpt} (epoch {init_blob.get('epoch')}, sha256 {init_sha})")
+
+    # Optional picture-level contrastive term (instance_contrastive.py). mode "none" only logs both values.
+    ic_cfg = tr_cfg.get("instance_contrastive")
+    contrast = None
+    val_bank = None
+    if ic_cfg:
+        from .instance_contrastive import (ContrastiveTerm, ImageBank, cosine_matrix, embed_split, image_means,
+                                           retrieval_per_trial)
+
+        contrast = ContrastiveTerm(ic_cfg, ImageBank.from_dataset(split_datasets["train"]).to(dev))
+        val_bank = ImageBank.from_dataset(split_datasets["val"])       # evaluation candidates only
+        log.info(f"instance_contrastive: mode={contrast.mode} weight={contrast.weight:.6g} "
+                 f"tau={contrast.temperature} train bank={len(contrast.bank)} pictures, "
+                 f"val candidates={len(val_bank)} pictures")
+    save_epochs = bool(tr_cfg.get("save_epoch_checkpoints", False))
+    skip_test = bool(tr_cfg.get("skip_test_eval", False))
+
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
     total_steps = max(1, epochs * len(train_loader))
     scheduler = torch.optim.lr_scheduler.LambdaLR(
@@ -284,6 +314,8 @@ def run_t2t_stage1(
         tr_ce = 0.0
         tr_correct = 0
         tr_n = 0
+        tr_nce = {"global": 0.0, "same_class": 0.0}
+        tr_norm = 0.0
 
         for batch in train_loader:
             eeg = batch["eeg"].to(dev)
@@ -296,6 +328,10 @@ def run_t2t_stage1(
             ce = F.cross_entropy(logits, labels)
             align = objective.alignment(emb, clip_emb, batch) if objective else mse_weight * mse
             loss = align + ce_weight * ce
+            if contrast is not None:
+                added, nce_values = contrast(emb, batch["image_id"])
+                if added is not None:
+                    loss = loss + added
             loss.backward()
             if max_grad_norm > 0:
                 torch.nn.utils.clip_grad_norm_(model.parameters(), max_grad_norm)
@@ -308,6 +344,10 @@ def run_t2t_stage1(
             tr_ce += float(ce.item()) * bsz
             tr_correct += int((logits.argmax(dim=1) == labels).sum().item())
             tr_n += bsz
+            if contrast is not None:
+                for k, val in nce_values.items():
+                    tr_nce[k] += val * bsz
+                tr_norm += float(emb.detach().norm(dim=-1).sum())
 
         val_m = evaluate_stage1(model, val_loader, dev, mse_weight, ce_weight)
         row = {
@@ -323,6 +363,22 @@ def run_t2t_stage1(
             "val_acc": val_m["acc"],
             "val_cos_sim": val_m["cos_sim"],
         }
+        if contrast is not None:
+            # validation retrieval with the encoder in eval mode; repeated trials of a picture are averaged first
+            rep_val = embed_split(model, split_datasets["val"], dev)
+            col = np.asarray([val_bank.row_of[int(i)] for i in rep_val["image_id"]])
+            per_trial = retrieval_per_trial(cosine_matrix(rep_val["z"], val_bank.raw.numpy()), col,
+                                            val_bank.labels.numpy())
+            keys = ("global_top1", "global_top5", "global_mrr", "class_top1", "class_mrr", "class_pairwise",
+                    "class_cos_margin")
+            _, table = image_means(per_trial, rep_val["image_id"], keys)
+            row.update({
+                "train_infonce_global": tr_nce["global"] / max(1, tr_n),
+                "train_infonce_same_class": tr_nce["same_class"] / max(1, tr_n),
+                "train_z_norm": tr_norm / max(1, tr_n),
+                "val_z_norm": float(np.linalg.norm(rep_val["z"], axis=1).mean()),
+                **{f"val_{k}": float(x) for k, x in zip(keys, np.nanmean(table, axis=0))},
+            })
         metrics_rows.append(row)
 
         if val_m["acc"] > best_val_acc:
@@ -330,6 +386,14 @@ def run_t2t_stage1(
             best_epoch = epoch
             best_val_metrics = val_m
             _save_ckpt(ckpt_dir / "best.pt", epoch, val_m)
+        if contrast is not None:
+            log.info(f"epoch {epoch:3d}/{epochs} | train mse={row['train_mse']:.4f} ce={row['train_ce']:.4f} "
+                     f"infonce global={row['train_infonce_global']:.4f} same_class={row['train_infonce_same_class']:.4f} "
+                     f"|z|={row['train_z_norm']:.2f} | val acc={val_m['acc']:.4f} mse={val_m['mse']:.4f} "
+                     f"class_pairwise={row['val_class_pairwise']:.4f} class_mrr={row['val_class_mrr']:.4f} "
+                     f"global_top5={row['val_global_top5']:.4f}")
+        if save_epochs:
+            _save_ckpt(ckpt_dir / f"epoch_{epoch:02d}.pt", epoch, {**val_m, **{k: v for k, v in row.items() if k.startswith("val_")}})
 
         if epoch == 1 or epoch % max(1, epochs // 10) == 0 or epoch == epochs:
             log.info(
@@ -350,17 +414,23 @@ def run_t2t_stage1(
                 "best_epoch": best_epoch,
                 "best_val_metrics": best_val_metrics,
             })
+            if save_epochs:      # keep the full restart state of every epoch (optimizer, schedule, data order, RNG)
+                shutil.copyfile(state_path, ckpt_dir / f"resume_state_epoch_{epoch:02d}.pt")
 
     _save_ckpt(ckpt_dir / "last.pt", epochs, metrics_rows[-1])
 
     # Load best checkpoint (selected strictly on validation) and evaluate once on test split.
     best_blob = torch.load(ckpt_dir / "best.pt", map_location=dev, weights_only=False)
     model.load_state_dict(best_blob["model"])
-    test_m = evaluate_stage1(model, test_loader, dev, mse_weight, ce_weight)
-    log.info(
-        f"BEST (epoch {best_epoch}) test: acc={test_m['acc']:.4f} mse={test_m['mse']:.4f} "
-        f"ce={test_m['ce']:.4f} cos={test_m['cos_sim']:.4f} | per_subject={test_m['per_subject_acc']}"
-    )
+    if skip_test:      # pilots that select on validation only never look at the test split
+        test_m = None
+        log.info(f"BEST (epoch {best_epoch}) val acc={best_val_acc:.4f}; test split not evaluated (skip_test_eval)")
+    else:
+        test_m = evaluate_stage1(model, test_loader, dev, mse_weight, ce_weight)
+        log.info(
+            f"BEST (epoch {best_epoch}) test: acc={test_m['acc']:.4f} mse={test_m['mse']:.4f} "
+            f"ce={test_m['ce']:.4f} cos={test_m['cos_sim']:.4f} | per_subject={test_m['per_subject_acc']}"
+        )
 
     with open(res_dir / "metrics.csv", "w", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=list(metrics_rows[0].keys()))
@@ -383,6 +453,8 @@ def run_t2t_stage1(
         "test": test_m,
         "checkpoint_best": str(ckpt_dir / "best.pt"),
         "checkpoint_last": str(ckpt_dir / "last.pt"),
+        "init_checkpoint": str(init_ckpt) if init_ckpt else None,
+        "init_checkpoint_sha256": init_sha if init_ckpt else None,
         "seconds": round(time.time() - t0, 1),
         "git": git_info(),
         "created": now_str(),

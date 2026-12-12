@@ -1,0 +1,141 @@
+{
+  "model": "openai/clip-vit-large-patch14",
+  "revision": "main",
+  "model_commit": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "files": [
+    {
+      "path": "/scratch/NETID/b2l/results/t2t/ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/ic_controls_val_pairs2023_full_stage3.jsonl",
+      "sha256": "3dacb8ce32f4e03643fd108c70de3b3f8ff79b6e20695eed07eb87b69081d5c5"
+    },
+    {
+      "path": "/scratch/NETID/b2l/results/t2t/ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/ic_controls_val_pairs2023_full_stage3.jsonl",
+      "sha256": "b424c28b24892c996fde5de07916557afd527a45111a2eaf5954543f38d0f7a5"
+    }
+  ],
+  "metrics": [
+    {
+      "trials": 1994,
+      "images": 333,
+      "standard_score": {
+        "mean": 0.5069069069069069,
+        "ci95": [
+          0.4710710710710711,
+          0.5435435435435435
+        ]
+      },
+      "matched_score": {
+        "mean": 0.5069069069069069,
+        "ci95": [
+          0.4710710710710711,
+          0.5435435435435435
+        ]
+      },
+      "swapped_score": {
+        "mean": 0.5048048048048048,
+        "ci95": [
+          0.4703703703703703,
+          0.5402402402402403
+        ]
+      },
+      "gap": {
+        "mean": 0.002102102102102102,
+        "ci95": [
+          -0.019419419419419416,
+          0.02362362362362362
+        ]
+      },
+      "versus_first": {
+        "standard_score": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "matched_score": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "swapped_score": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "gap": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "trials": 1994,
+      "images": 333,
+      "standard_score": {
+        "mean": 0.496996996996997,
+        "ci95": [
+          0.45965965965965966,
+          0.5348373373373373
+        ]
+      },
+      "matched_score": {
+        "mean": 0.509009009009009,
+        "ci95": [
+          0.4721721721721722,
+          0.5457482482482482
+        ]
+      },
+      "swapped_score": {
+        "mean": 0.4924924924924925,
+        "ci95": [
+          0.45795795795795796,
+          0.528028028028028
+        ]
+      },
+      "gap": {
+        "mean": 0.016516516516516516,
+        "ci95": [
+          -0.006206206206206207,
+          0.03944194194194191
+        ]
+      },
+      "versus_first": {
+        "standard_score": {
+          "mean": -0.009909909909909908,
+          "ci95": [
+            -0.030530530530530533,
+            0.010610610610610614
+          ]
+        },
+        "matched_score": {
+          "mean": 0.0021021021021021013,
+          "ci95": [
+            -0.016516516516516516,
+            0.020620620620620617
+          ]
+        },
+        "swapped_score": {
+          "mean": -0.012312312312312314,
+          "ci95": [
+            -0.029929929929929936,
+            0.005205205205205207
+          ]
+        },
+        "gap": {
+          "mean": 0.014414414414414415,
+          "ci95": [
+            -0.01151151151151151,
+            0.04034034034034034
+          ]
+        }
+      }
+    }
+  ]
+}

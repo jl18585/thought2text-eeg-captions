@@ -1,0 +1,495 @@
+{
+  "aggregation": "trials of a target picture averaged first; 10000 resamples of target pictures (seed 2023), shared by both arms; intervals describe validation-picture sampling for this training seed only",
+  "arms": [
+    "R0",
+    "R1"
+  ],
+  "captions": {
+    "R0": {
+      "distinct_matched_captions": 1098,
+      "distinct_standard_captions": 1098,
+      "matched_equals_swapped_share": 0.08625877632898696,
+      "standard_equals_other_arm_share": 0.2477432296890672
+    },
+    "R1": {
+      "distinct_matched_captions": 1129,
+      "distinct_standard_captions": 1099,
+      "matched_equals_swapped_share": 0.08475426278836509,
+      "standard_equals_other_arm_share": 0.2477432296890672
+    }
+  },
+  "created": "2026-12-01 09:48:27",
+  "files": [
+    {
+      "arm": "R0",
+      "path": "/scratch/NETID/b2l/results/t2t/ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/ic_controls_val_pairs2023_full_stage3.jsonl",
+      "sha256": "3dacb8ce32f4e03643fd108c70de3b3f8ff79b6e20695eed07eb87b69081d5c5"
+    },
+    {
+      "arm": "R1",
+      "path": "/scratch/NETID/b2l/results/t2t/ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/ic_controls_val_pairs2023_full_stage3.jsonl",
+      "sha256": "b424c28b24892c996fde5de07916557afd527a45111a2eaf5954543f38d0f7a5"
+    }
+  ],
+  "general": {
+    "R0": {
+      "bertscore_f1_standard": {
+        "ci95": [
+          0.9055467305589726,
+          0.9092592533689
+        ],
+        "mean": 0.9073857020627749
+      },
+      "bleu1_standard": {
+        "ci95": [
+          0.2687016209081053,
+          0.29219519660921417
+        ],
+        "mean": 0.2804350450106659
+      },
+      "bleu4_standard": {
+        "ci95": [
+          0.06639813196417421,
+          0.08067403255642937
+        ],
+        "mean": 0.07337542970571301
+      },
+      "cross_class_choice_matched": {
+        "ci95": [
+          0.744444444444445,
+          0.7924949949949959
+        ],
+        "mean": 0.7687687687687688
+      },
+      "cross_class_choice_standard": {
+        "ci95": [
+          0.744444444444445,
+          0.7924949949949959
+        ],
+        "mean": 0.7687687687687688
+      },
+      "cross_class_choice_swapped": {
+        "ci95": [
+          0.7366366366366368,
+          0.7855880880880888
+        ],
+        "mean": 0.7613613613613612
+      },
+      "meteor_standard": {
+        "ci95": [
+          0.27228965762248514,
+          0.29819793756788954
+        ],
+        "mean": 0.28513089672877623
+      },
+      "own_label_right": {
+        "ci95": [
+          0.521921921921922,
+          0.5735735735735737
+        ],
+        "mean": 0.5475475475475475
+      },
+      "prompt_leak_standard": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "refuse_standard": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "rougeL_standard": {
+        "ci95": [
+          0.3112897304997795,
+          0.3351800780769402
+        ],
+        "mean": 0.32309360039024054
+      },
+      "true_class_named_matched": {
+        "ci95": [
+          0.38298048048048033,
+          0.44774774774774767
+        ],
+        "mean": 0.4150150150150151
+      },
+      "true_class_named_standard": {
+        "ci95": [
+          0.38298048048048033,
+          0.44774774774774767
+        ],
+        "mean": 0.4150150150150151
+      },
+      "true_class_named_swapped": {
+        "ci95": [
+          0.39009009009009044,
+          0.4535560560560564
+        ],
+        "mean": 0.42142142142142136
+      },
+      "words_standard": {
+        "ci95": [
+          10.964161661661658,
+          11.326929429429429
+        ],
+        "mean": 11.146746746746746
+      }
+    },
+    "R1": {
+      "bertscore_f1_standard": {
+        "ci95": [
+          0.9053837716889694,
+          0.9091014761785728
+        ],
+        "mean": 0.9072438516774335
+      },
+      "bleu1_standard": {
+        "ci95": [
+          0.2695272533171193,
+          0.29196014583825836
+        ],
+        "mean": 0.2808488911350314
+      },
+      "bleu4_standard": {
+        "ci95": [
+          0.06671036969061135,
+          0.07954691686893721
+        ],
+        "mean": 0.0729771082810033
+      },
+      "cross_class_choice_matched": {
+        "ci95": [
+          0.743043043043043,
+          0.7900900900900905
+        ],
+        "mean": 0.7667667667667668
+      },
+      "cross_class_choice_standard": {
+        "ci95": [
+          0.7445445445445448,
+          0.7916916916916916
+        ],
+        "mean": 0.7682682682682682
+      },
+      "cross_class_choice_swapped": {
+        "ci95": [
+          0.7432432432432433,
+          0.790890890890891
+        ],
+        "mean": 0.7673673673673673
+      },
+      "meteor_standard": {
+        "ci95": [
+          0.2752969844709099,
+          0.30066814658472774
+        ],
+        "mean": 0.2880530989845581
+      },
+      "own_label_right": {
+        "ci95": [
+          0.5188188188188191,
+          0.5684684684684687
+        ],
+        "mean": 0.544044044044044
+      },
+      "prompt_leak_standard": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "refuse_standard": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "rougeL_standard": {
+        "ci95": [
+          0.31116556325318107,
+          0.3343581672693745
+        ],
+        "mean": 0.32278994022921015
+      },
+      "true_class_named_matched": {
+        "ci95": [
+          0.3869869869869872,
+          0.45155155155155174
+        ],
+        "mean": 0.4191191191191191
+      },
+      "true_class_named_standard": {
+        "ci95": [
+          0.3858858858858859,
+          0.4479504504504505
+        ],
+        "mean": 0.4166166166166166
+      },
+      "true_class_named_swapped": {
+        "ci95": [
+          0.39168918918918927,
+          0.45375375375375354
+        ],
+        "mean": 0.4222222222222222
+      },
+      "words_standard": {
+        "ci95": [
+          11.132022022022019,
+          11.478480980980983
+        ],
+        "mean": 11.304104104104104
+      }
+    },
+    "R1-R0": {
+      "bertscore_f1_standard": {
+        "ci95": [
+          -0.0010416685443026346,
+          0.0007382446791493105
+        ],
+        "mean": -0.00014185038534131968
+      },
+      "bleu1_standard": {
+        "ci95": [
+          -0.005534514001880122,
+          0.00638108974616079
+        ],
+        "mean": 0.00041384612436557724
+      },
+      "bleu4_standard": {
+        "ci95": [
+          -0.005034610941964521,
+          0.003866360010226154
+        ],
+        "mean": -0.0003983214247096993
+      },
+      "cross_class_choice_matched": {
+        "ci95": [
+          -0.01351351351351382,
+          0.009509509509509243
+        ],
+        "mean": -0.0020020020020020002
+      },
+      "cross_class_choice_standard": {
+        "ci95": [
+          -0.01651651651651676,
+          0.016016016016016432
+        ],
+        "mean": -0.0005005005005005014
+      },
+      "cross_class_choice_swapped": {
+        "ci95": [
+          -0.005005005005005003,
+          0.017029529529529932
+        ],
+        "mean": 0.006006006006006005
+      },
+      "meteor_standard": {
+        "ci95": [
+          -0.0032494728353139823,
+          0.009223425653471732
+        ],
+        "mean": 0.0029222022557818077
+      },
+      "own_label_right": {
+        "ci95": [
+          -0.02102102102102122,
+          0.014014014014013476
+        ],
+        "mean": -0.0035035035035035004
+      },
+      "prompt_leak_standard": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "refuse_standard": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0
+      },
+      "rougeL_standard": {
+        "ci95": [
+          -0.005996174189424966,
+          0.005264859541488968
+        ],
+        "mean": -0.0003036601610303711
+      },
+      "true_class_named_matched": {
+        "ci95": [
+          -0.0038038038038038526,
+          0.01211211211211205
+        ],
+        "mean": 0.004104104104104104
+      },
+      "true_class_named_standard": {
+        "ci95": [
+          -0.01651651651651676,
+          0.018921421421421405
+        ],
+        "mean": 0.0016016016016016
+      },
+      "true_class_named_swapped": {
+        "ci95": [
+          -0.007507507507507616,
+          0.009309309309309123
+        ],
+        "mean": 0.0008008008008007996
+      },
+      "words_standard": {
+        "ci95": [
+          0.011311311311315375,
+          0.3057082082082022
+        ],
+        "mean": 0.15735735735735729
+      }
+    },
+    "bertscore": [
+      {
+        "device": "cpu",
+        "direct_implementation_max_abs_diff": 0.038704097270965576,
+        "earlier_errors": [
+          "roberta-large (lang='en') on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+          "FacebookAI/roberta-large, layer 17 on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl."
+        ],
+        "implementation": "bert_score 0.3.12",
+        "model": "roberta-large (lang='en')",
+        "rescale_with_baseline": false
+      },
+      {
+        "device": "cpu",
+        "direct_implementation_max_abs_diff": 0.03255152702331543,
+        "earlier_errors": [
+          "roberta-large (lang='en') on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+          "FacebookAI/roberta-large, layer 17 on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl."
+        ],
+        "implementation": "bert_score 0.3.12",
+        "model": "roberta-large (lang='en')",
+        "rescale_with_baseline": false
+      }
+    ],
+    "cross_class_choice": "target RGB against one fixed RGB picture of another class (seed 2023), scorer openai/clip-vit-large-patch14; chance 50%",
+    "text_overlap": "standard captions against the reference caption of the target picture"
+  },
+  "human_review": {
+    "blind_key": "/scratch/NETID/b2l/results/t2t/ic_seed42/generation/kd_score/blind_key.csv",
+    "blind_key_sha256": "0759955fb762f8c592234cabd2c94a670e5eb5a85cd573ee9b87da610bedba54",
+    "pictures": 100,
+    "rows": 200,
+    "status": "NOT SCORED"
+  },
+  "instance_specificity": {
+    "R0": {
+      "gap": {
+        "ci95": [
+          -0.019419419419419413,
+          0.023623623623623625
+        ],
+        "mean": 0.002102102102102102
+      },
+      "matched_score": {
+        "ci95": [
+          0.471071071071071,
+          0.5435435435435436
+        ],
+        "mean": 0.5069069069069069
+      },
+      "standard_score": {
+        "ci95": [
+          0.471071071071071,
+          0.5435435435435436
+        ],
+        "mean": 0.5069069069069069
+      },
+      "swapped_score": {
+        "ci95": [
+          0.47037037037037044,
+          0.5402402402402401
+        ],
+        "mean": 0.5048048048048048
+      }
+    },
+    "R1": {
+      "gap": {
+        "ci95": [
+          -0.006206206206206207,
+          0.0394419419419419
+        ],
+        "mean": 0.016516516516516516
+      },
+      "matched_score": {
+        "ci95": [
+          0.4721721721721725,
+          0.5457482482482484
+        ],
+        "mean": 0.509009009009009
+      },
+      "standard_score": {
+        "ci95": [
+          0.4596596596596599,
+          0.5348373373373373
+        ],
+        "mean": 0.496996996996997
+      },
+      "swapped_score": {
+        "ci95": [
+          0.4579579579579583,
+          0.5280280280280278
+        ],
+        "mean": 0.4924924924924925
+      }
+    },
+    "R1-R0": {
+      "gap": {
+        "ci95": [
+          -0.011511511511511514,
+          0.04034034034034034
+        ],
+        "mean": 0.014414414414414415
+      },
+      "matched_score": {
+        "ci95": [
+          -0.016516516516516533,
+          0.0206206206206201
+        ],
+        "mean": 0.0021021021021021013
+      },
+      "standard_score": {
+        "ci95": [
+          -0.030530530530530786,
+          0.01061061061061086
+        ],
+        "mean": -0.009909909909909908
+      },
+      "swapped_score": {
+        "ci95": [
+          -0.029929929929930266,
+          0.005205205205205789
+        ],
+        "mean": -0.012312312312312314
+      }
+    },
+    "fixed_label_right_share": 0.5471414242728184,
+    "own_label_right_share": {
+      "R0": 0.5471414242728184,
+      "R1": 0.5436308926780341
+    }
+  },
+  "scorer": {
+    "model": "openai/clip-vit-large-patch14",
+    "model_commit": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "revision": "main"
+  },
+  "target_donor_foil_all_different": true,
+  "target_pictures": 333,
+  "trials": 1994
+}

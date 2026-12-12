@@ -1,0 +1,22 @@
+# HPC artifacts of the instance-contrastive pilot, sizes on 2026-12-01, paths relative to /scratch/NETID/b2l
+840M	checkpoints/t2t/stage1/ic_R0_s42_e488193c0dfd91a8
+840M	checkpoints/t2t/stage1/ic_R1_s42_eef3061746028c08
+840M	checkpoints/t2t/stage1/ic_R2_s42_8fe980e85d86a407
+840M	checkpoints/t2t/stage1/ic_R2x10_s42_ffd60ac8719b511c
+840M	checkpoints/t2t/stage1/ic_R2x100_s42_de252883531cfafa
+28K	results/t2t/stage1/ic_R0_s42_e488193c0dfd91a8
+28K	results/t2t/stage1/ic_R1_s42_eef3061746028c08
+28K	results/t2t/stage1/ic_R2_s42_8fe980e85d86a407
+28K	results/t2t/stage1/ic_R2x10_s42_ffd60ac8719b511c
+28K	results/t2t/stage1/ic_R2x100_s42_de252883531cfafa
+14M	results/t2t/ic_seed42
+121M	checkpoints/t2t/stage1/ic_R2_s42_b04e3bdb9bbd444a
+24K	results/t2t/stage1/ic_R2_s42_b04e3bdb9bbd444a
+17M	checkpoints/t2t/ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c
+17M	checkpoints/t2t/ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c
+1.4M	results/t2t/ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c
+1.4M	results/t2t/ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c
+# formal arms: ic_R0_s42_e488193c0dfd91a8, ic_R1_s42_eef3061746028c08, ic_R2_s42_8fe980e85d86a407
+# exploratory arms (outside the decision rule): ic_R2x10_s42_ffd60ac8719b511c, ic_R2x100_s42_de252883531cfafa
+# other ic_*_s<seed>_* Stage-1 directories are 1-epoch smoke runs; ic_*_kd_teacher_* hold Stage 3 and captions
+# step logs: /home/NETID/b2l_logs/ic/seed42 (24 files)

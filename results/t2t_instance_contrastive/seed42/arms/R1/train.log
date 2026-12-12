@@ -1,0 +1,27 @@
+07:57:00 | INFO | split=train: kept=7959 (dropped_by_len=11)
+07:57:00 | INFO | split=val: kept=1994 (dropped_by_len=4)
+07:57:00 | INFO | split=test: kept=1987 (dropped_by_len=10)
+07:57:00 | INFO | init: loaded /scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt (epoch 54, sha256 2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19)
+07:57:00 | INFO | instance_contrastive: mode=global weight=0.00637687 tau=0.07 train bank=1330 pictures, val candidates=333 pictures
+07:57:03 | INFO | Stage 1 (clean) | device=cuda | params=5,226,970 | epochs=10 bs=16 lr=0.0001 mse_w=0.5 ce_w=0.5
+07:57:50 | INFO | epoch   1/10 | train mse=0.2222 ce=0.2164 infonce global=6.7535 same_class=3.6202 |z|=12.66 | val acc=0.5617 mse=0.2301 class_pairwise=0.4976 class_mrr=0.3213 global_top5=0.1183
+07:57:51 | INFO | epoch   1/10 | train loss=0.2624 acc=0.9481 | val mse=0.2301 ce=1.4287 acc=0.5617 cos=0.5949 (best=0.5617 @ ep 1)
+07:58:38 | INFO | epoch   2/10 | train mse=0.2161 ce=0.2105 infonce global=6.7293 same_class=3.6218 |z|=12.49 | val acc=0.5471 mse=0.2251 class_pairwise=0.4991 class_mrr=0.3211 global_top5=0.1202
+07:58:39 | INFO | epoch   2/10 | train loss=0.2562 acc=0.9520 | val mse=0.2251 ce=1.4908 acc=0.5471 cos=0.6002 (best=0.5617 @ ep 1)
+07:59:26 | INFO | epoch   3/10 | train mse=0.2142 ce=0.2436 infonce global=6.7070 same_class=3.6219 |z|=12.43 | val acc=0.5441 mse=0.2237 class_pairwise=0.5011 class_mrr=0.3269 global_top5=0.1293
+07:59:27 | INFO | epoch   3/10 | train loss=0.2717 acc=0.9320 | val mse=0.2237 ce=1.5435 acc=0.5441 cos=0.5993 (best=0.5617 @ ep 1)
+08:00:15 | INFO | epoch   4/10 | train mse=0.2134 ce=0.2764 infonce global=6.6839 same_class=3.6178 |z|=12.44 | val acc=0.5446 mse=0.2245 class_pairwise=0.4998 class_mrr=0.3260 global_top5=0.1403
+08:00:15 | INFO | epoch   4/10 | train loss=0.2875 acc=0.9201 | val mse=0.2245 ce=1.5967 acc=0.5446 cos=0.5874 (best=0.5617 @ ep 1)
+08:01:03 | INFO | epoch   5/10 | train mse=0.2106 ce=0.2690 infonce global=6.6745 same_class=3.6233 |z|=12.32 | val acc=0.5311 mse=0.2222 class_pairwise=0.4984 class_mrr=0.3254 global_top5=0.1287
+08:01:04 | INFO | epoch   5/10 | train loss=0.2824 acc=0.9233 | val mse=0.2222 ce=1.6308 acc=0.5311 cos=0.5949 (best=0.5617 @ ep 1)
+08:01:52 | INFO | epoch   6/10 | train mse=0.2085 ce=0.2582 infonce global=6.6655 same_class=3.6221 |z|=12.34 | val acc=0.5346 mse=0.2180 class_pairwise=0.4984 class_mrr=0.3242 global_top5=0.1383
+08:01:52 | INFO | epoch   6/10 | train loss=0.2759 acc=0.9259 | val mse=0.2180 ce=1.6255 acc=0.5346 cos=0.5930 (best=0.5617 @ ep 1)
+08:02:40 | INFO | epoch   7/10 | train mse=0.2060 ce=0.2418 infonce global=6.6405 same_class=3.6160 |z|=12.28 | val acc=0.5321 mse=0.2140 class_pairwise=0.5016 class_mrr=0.3244 global_top5=0.1387
+08:02:40 | INFO | epoch   7/10 | train loss=0.2663 acc=0.9318 | val mse=0.2140 ce=1.6521 acc=0.5321 cos=0.5995 (best=0.5617 @ ep 1)
+08:03:28 | INFO | epoch   8/10 | train mse=0.2025 ce=0.2347 infonce global=6.6274 same_class=3.6167 |z|=12.24 | val acc=0.5476 mse=0.2135 class_pairwise=0.4989 class_mrr=0.3238 global_top5=0.1406
+08:03:29 | INFO | epoch   8/10 | train loss=0.2608 acc=0.9346 | val mse=0.2135 ce=1.6179 acc=0.5476 cos=0.6078 (best=0.5617 @ ep 1)
+08:04:16 | INFO | epoch   9/10 | train mse=0.2004 ce=0.2294 infonce global=6.6201 same_class=3.6152 |z|=12.20 | val acc=0.5411 mse=0.2122 class_pairwise=0.5031 class_mrr=0.3285 global_top5=0.1423
+08:04:17 | INFO | epoch   9/10 | train loss=0.2571 acc=0.9386 | val mse=0.2122 ce=1.7048 acc=0.5411 cos=0.6013 (best=0.5617 @ ep 1)
+08:05:05 | INFO | epoch  10/10 | train mse=0.1978 ce=0.2114 infonce global=6.6166 same_class=3.6214 |z|=12.15 | val acc=0.5436 mse=0.2051 class_pairwise=0.5050 class_mrr=0.3271 global_top5=0.1463
+08:05:05 | INFO | epoch  10/10 | train loss=0.2468 acc=0.9428 | val mse=0.2051 ce=1.6860 acc=0.5436 cos=0.6133 (best=0.5617 @ ep 1)
+08:05:07 | INFO | BEST (epoch 1) val acc=0.5617; test split not evaluated (skip_test_eval)

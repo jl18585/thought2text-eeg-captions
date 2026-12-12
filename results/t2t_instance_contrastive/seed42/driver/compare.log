@@ -1,0 +1,5 @@
+A_init: acc 0.5552  class_pairwise 0.5010 [0.4705995775092996, 0.5319046687102246]  class_top1 0.1138 (chance 0.1201)  global_top5 0.1082
+R0: acc 0.5471  class_pairwise 0.4971 [0.4663218980232871, 0.5280214876742656]  class_top1 0.1179 (chance 0.1201)  global_top5 0.1258
+R1: acc 0.5436  class_pairwise 0.5050 [0.4751783796575462, 0.5352105860786411]  class_top1 0.1193 (chance 0.1201)  global_top5 0.1463
+R2: acc 0.5507  class_pairwise 0.5013 [0.4706960433349325, 0.5320864138225253]  class_top1 0.1229 (chance 0.1201)  global_top5 0.1303
+wrote /scratch/NETID/b2l/results/t2t/ic_seed42/diagnosis_pilot_epoch10

@@ -1,0 +1,42 @@
+{
+  "stage": "t2t_stage1",
+  "name": "ic_R2_s42_8fe980e85d86a407",
+  "protocol": "clean",
+  "subject": 0,
+  "seed": 42,
+  "n_params": 5226970,
+  "split_counts": {
+    "train": 7959,
+    "val": 1994,
+    "test": 1987
+  },
+  "best_epoch": 1,
+  "best_val": {
+    "n": 1994,
+    "loss": 0.828484666562726,
+    "mse": 0.22921743404602216,
+    "ce": 1.427751901515628,
+    "acc": 0.5621865596790371,
+    "cos_sim": 0.5979630117311162,
+    "per_subject_acc": {
+      "subject-1": 0.4096,
+      "subject-2": 0.6366,
+      "subject-3": 0.5392,
+      "subject-4": 0.6918,
+      "subject-5": 0.5435,
+      "subject-6": 0.5526
+    }
+  },
+  "test": null,
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2_s42_8fe980e85d86a407/best.pt",
+  "checkpoint_last": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2_s42_8fe980e85d86a407/last.pt",
+  "init_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+  "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+  "seconds": 486.3,
+  "git": {
+    "commit": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+    "branch": "feat/t2t-instance-contrastive",
+    "dirty": false
+  },
+  "created": "2026-12-01 08:13:23"
+}

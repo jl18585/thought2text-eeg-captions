@@ -27,6 +27,11 @@ Other pre-specified contrasts: D − B = −0.9 [−3.4, +1.7], D − E = −2.3
 - The image teacher that C and D distil from scores 56.8 [51.4, 62.2] when it reads the true picture vector and
   42.6 [37.2, 48.0] with another picture of the class, so the ceiling for its students on this metric is low.
 
+Correction (2026-12-01): the teacher probe above used the **true class** as the prompt, and "the ceiling for its
+students is low" is an over-reading. 56.8% is what the teacher reached under this one condition (one soft token,
+sketch vector, true-class prompt, greedy decoding, ViT-L/14 RGB scorer); no experiment here bounds the students.
+The forced choice measures instance specificity only, not overall caption quality.
+
 Disclosure: the Stage-1 test classification accuracy of all five groups had been looked at before this decision.
 It was not used here; the decision uses validation generation results only, and no test-split captions exist.
 

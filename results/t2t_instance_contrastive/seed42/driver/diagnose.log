@@ -1,0 +1,9 @@
+A: acc 0.5552  class_pairwise 0.5010 [0.4705995775092996, 0.5319046687102246]  class_top1 0.1138 (chance 0.1201)  global_top5 0.1082
+B: acc 0.5597  class_pairwise 0.5001 [0.47336667878334554, 0.5271057343279566]  class_top1 0.1283 (chance 0.1201)  global_top5 0.0667
+C: acc 0.5431  class_pairwise 0.4992 [0.4656983119135897, 0.5319903748028749]  class_top1 0.1171 (chance 0.1201)  global_top5 0.0335
+D: acc 0.5547  class_pairwise 0.5030 [0.4714141071432741, 0.534474169995003]  class_top1 0.1131 (chance 0.1201)  global_top5 0.0601
+E: acc 0.5747  class_pairwise 0.4985 [0.46779290397345946, 0.5295471245471244]  class_top1 0.1198 (chance 0.1201)  global_top5 0.0718
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 20474.07it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (87 > 77). Running this sequence through the model will result in indexing errors
+wrote /scratch/NETID/b2l/results/t2t/ic_seed42/diagnosis_baseline_groups

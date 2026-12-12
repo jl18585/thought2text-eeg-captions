@@ -1,0 +1,399 @@
+{
+  "arms": {
+    "R0": {
+      "best_epoch_by_val_acc": 1,
+      "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R0_s42_e488193c0dfd91a8",
+      "epochs_run": 10,
+      "final_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R0_s42_e488193c0dfd91a8/epoch_10.pt",
+      "final_checkpoint_sha256": "dfbee67c3840ec1b1f29d5f11ebaf1b175664b8acb82095e5cf4eae3cb5b58d3",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+        "dirty": false
+      },
+      "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "instance_contrastive": {
+        "calibration_target_ratio": 0.2,
+        "chunk": 0,
+        "mode": "none",
+        "temperature": 0.07,
+        "weight": 0.0
+      },
+      "name": "ic_R0_s42_e488193c0dfd91a8",
+      "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/ic_R0_s42_e488193c0dfd91a8",
+      "seconds_last_session": 484.6,
+      "seed": 42,
+      "test_evaluated": false,
+      "train": {
+        "batch_size": 16,
+        "ce_weight": 0.5,
+        "device": "auto",
+        "epochs": 10,
+        "init_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+        "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "lr": 0.0001,
+        "lr_scheduler_type": "constant",
+        "max_grad_norm": 0.3,
+        "mse_weight": 0.5,
+        "save_epoch_checkpoints": true,
+        "skip_test_eval": true,
+        "val_drop_last": false,
+        "val_shuffle": false,
+        "warmup_ratio": 0.3,
+        "weight_decay": 0.001
+      }
+    },
+    "R1": {
+      "best_epoch_by_val_acc": 1,
+      "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R1_s42_eef3061746028c08",
+      "epochs_run": 10,
+      "final_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R1_s42_eef3061746028c08/epoch_10.pt",
+      "final_checkpoint_sha256": "f7336031994c17594a5b81fc0299e0da87987eab74ca21baec5b29a9b784e825",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+        "dirty": false
+      },
+      "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "instance_contrastive": {
+        "calibration_target_ratio": 0.2,
+        "chunk": 0,
+        "mode": "global",
+        "temperature": 0.07,
+        "weight": 0.0063768703598131365
+      },
+      "name": "ic_R1_s42_eef3061746028c08",
+      "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/ic_R1_s42_eef3061746028c08",
+      "seconds_last_session": 484.3,
+      "seed": 42,
+      "test_evaluated": false,
+      "train": {
+        "batch_size": 16,
+        "ce_weight": 0.5,
+        "device": "auto",
+        "epochs": 10,
+        "init_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+        "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "lr": 0.0001,
+        "lr_scheduler_type": "constant",
+        "max_grad_norm": 0.3,
+        "mse_weight": 0.5,
+        "save_epoch_checkpoints": true,
+        "skip_test_eval": true,
+        "val_drop_last": false,
+        "val_shuffle": false,
+        "warmup_ratio": 0.3,
+        "weight_decay": 0.001
+      }
+    },
+    "R2": {
+      "best_epoch_by_val_acc": 1,
+      "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2_s42_8fe980e85d86a407",
+      "epochs_run": 10,
+      "final_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2_s42_8fe980e85d86a407/epoch_10.pt",
+      "final_checkpoint_sha256": "30dc193d79e18523a913bd04b9be73d49603d7afcc219cda09ad7cd94e0cdd82",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+        "dirty": false
+      },
+      "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "instance_contrastive": {
+        "calibration_target_ratio": 0.2,
+        "chunk": 0,
+        "mode": "same_class",
+        "temperature": 0.07,
+        "weight": 0.007803732687174251
+      },
+      "name": "ic_R2_s42_8fe980e85d86a407",
+      "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/ic_R2_s42_8fe980e85d86a407",
+      "seconds_last_session": 486.3,
+      "seed": 42,
+      "test_evaluated": false,
+      "train": {
+        "batch_size": 16,
+        "ce_weight": 0.5,
+        "device": "auto",
+        "epochs": 10,
+        "init_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+        "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "lr": 0.0001,
+        "lr_scheduler_type": "constant",
+        "max_grad_norm": 0.3,
+        "mse_weight": 0.5,
+        "save_epoch_checkpoints": true,
+        "skip_test_eval": true,
+        "val_drop_last": false,
+        "val_shuffle": false,
+        "warmup_ratio": 0.3,
+        "weight_decay": 0.001
+      }
+    },
+    "R2x10": {
+      "best_epoch_by_val_acc": 1,
+      "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2x10_s42_ffd60ac8719b511c",
+      "epochs_run": 10,
+      "final_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2x10_s42_ffd60ac8719b511c/epoch_10.pt",
+      "final_checkpoint_sha256": "c6b6532e5afc3a2de5b10c327de5a4b5689c6fb7d57098620e2c2e457944ca89",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "441dfeb4314ca6b1a11453b15d9a63e565a1df62",
+        "dirty": false
+      },
+      "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "instance_contrastive": {
+        "calibration_target_ratio": 0.2,
+        "chunk": 0,
+        "mode": "same_class",
+        "temperature": 0.07,
+        "weight": 0.07803732687174252,
+        "weight_scale": 10.0
+      },
+      "name": "ic_R2x10_s42_ffd60ac8719b511c",
+      "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/ic_R2x10_s42_ffd60ac8719b511c",
+      "seconds_last_session": 938.6,
+      "seed": 42,
+      "test_evaluated": false,
+      "train": {
+        "batch_size": 16,
+        "ce_weight": 0.5,
+        "device": "auto",
+        "epochs": 10,
+        "init_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+        "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "lr": 0.0001,
+        "lr_scheduler_type": "constant",
+        "max_grad_norm": 0.3,
+        "mse_weight": 0.5,
+        "save_epoch_checkpoints": true,
+        "skip_test_eval": true,
+        "val_drop_last": false,
+        "val_shuffle": false,
+        "warmup_ratio": 0.3,
+        "weight_decay": 0.001
+      }
+    },
+    "R2x100": {
+      "best_epoch_by_val_acc": 1,
+      "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2x100_s42_de252883531cfafa",
+      "epochs_run": 10,
+      "final_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R2x100_s42_de252883531cfafa/epoch_10.pt",
+      "final_checkpoint_sha256": "1ed1610bda5074c7dbe6806e7381f75ead4a4a8dbccc19268f35f3b3a76a3349",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "441dfeb4314ca6b1a11453b15d9a63e565a1df62",
+        "dirty": false
+      },
+      "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "instance_contrastive": {
+        "calibration_target_ratio": 0.2,
+        "chunk": 0,
+        "mode": "same_class",
+        "temperature": 0.07,
+        "weight": 0.7803732687174252,
+        "weight_scale": 100.0
+      },
+      "name": "ic_R2x100_s42_de252883531cfafa",
+      "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/ic_R2x100_s42_de252883531cfafa",
+      "seconds_last_session": 907.7,
+      "seed": 42,
+      "test_evaluated": false,
+      "train": {
+        "batch_size": 16,
+        "ce_weight": 0.5,
+        "device": "auto",
+        "epochs": 10,
+        "init_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+        "init_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "lr": 0.0001,
+        "lr_scheduler_type": "constant",
+        "max_grad_norm": 0.3,
+        "mse_weight": 0.5,
+        "save_epoch_checkpoints": true,
+        "skip_test_eval": true,
+        "val_drop_last": false,
+        "val_shuffle": false,
+        "warmup_ratio": 0.3,
+        "weight_decay": 0.001
+      }
+    }
+  },
+  "arms_share_all_other_train_settings": true,
+  "b2l_root": "/scratch/NETID/b2l",
+  "calibration": {
+    "n_batches": 8,
+    "target_ratio": 0.2,
+    "temperature": 0.07,
+    "train_bank_sha256": "2b3dc6d475d9ecd08feffd064fd248557bef8a9a7bdc470708621b6a83c2815b",
+    "weights": {
+      "global": {
+        "achieved_ratio_max": 0.21019493276304144,
+        "achieved_ratio_median": 0.2,
+        "achieved_ratio_min": 0.1821897033973447,
+        "lambda": 0.0063768703598131365,
+        "median_unweighted_ratio": 31.36334733420246
+      },
+      "same_class": {
+        "achieved_ratio_max": 0.2092092889592159,
+        "achieved_ratio_median": 0.19999999999999998,
+        "achieved_ratio_min": 0.17635817088179395,
+        "lambda": 0.007803732687174251,
+        "median_unweighted_ratio": 25.628761006730542
+      }
+    }
+  },
+  "clip_cache": {
+    "all_finite": true,
+    "clip_model": "openai/clip-vit-base-patch32",
+    "dim": 512,
+    "image_variant": "sketch",
+    "l2_normalised": false,
+    "names_match_eeg_file": true,
+    "rows": 1996
+  },
+  "code_commits": {
+    "R0": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+    "R1": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+    "R2": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+    "R2x10": "441dfeb4314ca6b1a11453b15d9a63e565a1df62",
+    "R2x100": "441dfeb4314ca6b1a11453b15d9a63e565a1df62"
+  },
+  "created": "2026-12-01 09:53:03",
+  "data_sha256": {
+    "clip_cache_path": "8d56c6abe12347b0064a581c3e1a9b7108e8f42aff6612569f62ab324b47c634",
+    "eeg_dataset": "6aa5815b907f9a0d2054d848b5e71b838e6162969390d6069a6bf9898c1fac7d",
+    "splits_all_path": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8"
+  },
+  "exploratory_arms": [
+    "R2x10",
+    "R2x100"
+  ],
+  "exploratory_note": "arms named <arm>x<k> use k times the calibrated weight; they were added after the three formal arms had been compared and are not part of the decision rule",
+  "formal_arms_share_code_commit": true,
+  "freeze_git": {
+    "branch": "feat/t2t-instance-contrastive",
+    "commit": "7f51b328c513c876e7f8b37a91c55fdb690fd9d9",
+    "dirty": true
+  },
+  "init_checkpoint": {
+    "path": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+    "sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+    "sha256_on_disk": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19"
+  },
+  "problems": [],
+  "seed": 42,
+  "stage3": {
+    "R0": {
+      "checkpoint_selected": "/scratch/NETID/b2l/checkpoints/t2t/ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "441dfeb4314ca6b1a11453b15d9a63e565a1df62",
+        "dirty": false
+      },
+      "history": [
+        {
+          "epoch": "0",
+          "lr": "2e-05",
+          "train_loss": "nan",
+          "val_loss": "1.7774837669900572"
+        },
+        {
+          "epoch": "1",
+          "lr": "1.3475935828877008e-05",
+          "train_loss": "1.5721441723211431",
+          "val_loss": "1.5328467920527176"
+        },
+        {
+          "epoch": "2",
+          "lr": "2e-05",
+          "train_loss": "1.3486644159140482",
+          "val_loss": "1.4366324917602922"
+        },
+        {
+          "epoch": "3",
+          "lr": "2e-05",
+          "train_loss": "1.2506587355429497",
+          "val_loss": "1.4031383630146115"
+        },
+        {
+          "epoch": "4",
+          "lr": "2e-05",
+          "train_loss": "1.1883398527110847",
+          "val_loss": "1.3855471275036888"
+        },
+        {
+          "epoch": "5",
+          "lr": "2e-05",
+          "train_loss": "1.139810995556699",
+          "val_loss": "1.3794298964732867"
+        }
+      ],
+      "results_dir": "/scratch/NETID/b2l/results/t2t/ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+      "seed": null,
+      "select_checkpoint": "best",
+      "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R0_s42_e488193c0dfd91a8/epoch_10.pt",
+      "stage1_checkpoint_is_final_epoch": true,
+      "stage1_checkpoint_sha256": "dfbee67c3840ec1b1f29d5f11ebaf1b175664b8acb82095e5cf4eae3cb5b58d3",
+      "tag": "ic_R0_s42_e488193c0dfd91a8_kd_teacher_467f842d24f3668c"
+    },
+    "R1": {
+      "checkpoint_selected": "/scratch/NETID/b2l/checkpoints/t2t/ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "git": {
+        "branch": "feat/t2t-instance-contrastive",
+        "commit": "441dfeb4314ca6b1a11453b15d9a63e565a1df62",
+        "dirty": false
+      },
+      "history": [
+        {
+          "epoch": "0",
+          "lr": "2e-05",
+          "train_loss": "nan",
+          "val_loss": "1.7906319484069808"
+        },
+        {
+          "epoch": "1",
+          "lr": "1.3475935828877008e-05",
+          "train_loss": "1.5749274789687373",
+          "val_loss": "1.5369517157524974"
+        },
+        {
+          "epoch": "2",
+          "lr": "2e-05",
+          "train_loss": "1.3477762153211015",
+          "val_loss": "1.4396861507038894"
+        },
+        {
+          "epoch": "3",
+          "lr": "2e-05",
+          "train_loss": "1.2498074658439913",
+          "val_loss": "1.407197357539308"
+        },
+        {
+          "epoch": "4",
+          "lr": "2e-05",
+          "train_loss": "1.1878679405515582",
+          "val_loss": "1.389779013162152"
+        },
+        {
+          "epoch": "5",
+          "lr": "2e-05",
+          "train_loss": "1.1392789087305126",
+          "val_loss": "1.3839921832921631"
+        }
+      ],
+      "results_dir": "/scratch/NETID/b2l/results/t2t/ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+      "seed": null,
+      "select_checkpoint": "best",
+      "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/ic_R1_s42_eef3061746028c08/epoch_10.pt",
+      "stage1_checkpoint_is_final_epoch": true,
+      "stage1_checkpoint_sha256": "f7336031994c17594a5b81fc0299e0da87987eab74ca21baec5b29a9b784e825",
+      "tag": "ic_R1_s42_eef3061746028c08_kd_teacher_467f842d24f3668c"
+    }
+  },
+  "train_bank": {
+    "pictures": 1330,
+    "pictures_outside_train": 0,
+    "sha256": "2b3dc6d475d9ecd08feffd064fd248557bef8a9a7bdc470708621b6a83c2815b"
+  },
+  "what": "10-epoch fine-tuning of three arms from the selected Stage-1 checkpoint of group A (fresh optimizer and schedule); the test split is not evaluated"
+}

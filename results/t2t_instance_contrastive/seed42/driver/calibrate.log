@@ -1,0 +1,17 @@
+{
+ "global": {
+  "lambda": 0.0063768703598131365,
+  "median_unweighted_ratio": 31.36334733420246,
+  "achieved_ratio_median": 0.2,
+  "achieved_ratio_min": 0.1821897033973447,
+  "achieved_ratio_max": 0.21019493276304144
+ },
+ "same_class": {
+  "lambda": 0.007803732687174251,
+  "median_unweighted_ratio": 25.628761006730542,
+  "achieved_ratio_median": 0.19999999999999998,
+  "achieved_ratio_min": 0.17635817088179395,
+  "achieved_ratio_max": 0.2092092889592159
+ }
+}
+wrote /scratch/NETID/b2l/results/t2t/ic_seed42/calibration/calibration.json

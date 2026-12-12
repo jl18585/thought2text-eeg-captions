@@ -1,0 +1,262 @@
+{
+  "created": "2026-12-01 07:44:58",
+  "git": {
+    "commit": "5cd717c6fdc31bc76297687683dddfaea2e3c69a",
+    "branch": "feat/t2t-instance-contrastive",
+    "dirty": false
+  },
+  "data": {
+    "root": "/scratch/NETID/b2l/data/raw/thought2text",
+    "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+    "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+    "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+    "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+    "clip_model": "openai/clip-vit-base-patch32",
+    "image_variant": "sketch",
+    "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+    "clip_batch_size": 64,
+    "split_num": 0,
+    "subject": 0,
+    "time_low": 20,
+    "time_high": 460,
+    "len_min": 450,
+    "len_max": 600
+  },
+  "splits": {
+    "train": {
+      "trials": 7959,
+      "dropped_by_length": 11,
+      "unique_pictures": 1330,
+      "duplicate_record_indices": 0,
+      "repeated_subject_picture_pairs": 0,
+      "trials_per_picture": {
+        "4": 2,
+        "5": 17,
+        "6": 1311
+      },
+      "trials_per_subject": {
+        "1": 1318,
+        "2": 1327,
+        "3": 1328,
+        "4": 1330,
+        "5": 1328,
+        "6": 1328
+      },
+      "classes": 40,
+      "pictures_per_class": {
+        "min": 27,
+        "max": 40,
+        "mean": 33.25
+      },
+      "classes_with_one_picture": 0
+    },
+    "val": {
+      "trials": 1994,
+      "dropped_by_length": 4,
+      "unique_pictures": 333,
+      "duplicate_record_indices": 0,
+      "repeated_subject_picture_pairs": 0,
+      "trials_per_picture": {
+        "5": 4,
+        "6": 329
+      },
+      "trials_per_subject": {
+        "1": 332,
+        "2": 333,
+        "3": 332,
+        "4": 331,
+        "5": 333,
+        "6": 333
+      },
+      "classes": 40,
+      "pictures_per_class": {
+        "min": 4,
+        "max": 14,
+        "mean": 8.325
+      },
+      "classes_with_one_picture": 0
+    },
+    "test": {
+      "trials": 1987,
+      "dropped_by_length": 10,
+      "unique_pictures": 333,
+      "duplicate_record_indices": 0,
+      "repeated_subject_picture_pairs": 0,
+      "trials_per_picture": {
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 2,
+        "6": 328
+      },
+      "trials_per_subject": {
+        "1": 330,
+        "2": 332,
+        "3": 332,
+        "4": 333,
+        "5": 330,
+        "6": 330
+      },
+      "classes": 40,
+      "pictures_per_class": {
+        "min": 3,
+        "max": 14,
+        "mean": 8.325
+      },
+      "classes_with_one_picture": 0
+    }
+  },
+  "sha256": {
+    "eeg_dataset": "6aa5815b907f9a0d2054d848b5e71b838e6162969390d6069a6bf9898c1fac7d",
+    "splits_all_path": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+    "clip_cache_path": "8d56c6abe12347b0064a581c3e1a9b7108e8f42aff6612569f62ab324b47c634"
+  },
+  "picture_overlap": {
+    "train&val": 0,
+    "train&test": 0,
+    "val&test": 0
+  },
+  "pictures_in_file": 1996,
+  "pictures_in_no_split": 0,
+  "missing_sketch_files": 0,
+  "clip_cache": {
+    "clip_model": "openai/clip-vit-base-patch32",
+    "image_variant": "sketch",
+    "rows": 1996,
+    "dim": 512,
+    "names_match_eeg_file": true,
+    "all_finite": true,
+    "l2_normalised": false
+  },
+  "train_bank": {
+    "pictures": 1330,
+    "sha256": "2b3dc6d475d9ecd08feffd064fd248557bef8a9a7bdc470708621b6a83c2815b",
+    "pictures_outside_train": 0
+  },
+  "checkpoints": {
+    "A/stage1/best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+      "expected_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "exists": true,
+      "sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+      "match": true,
+      "epoch": 54,
+      "protocol": "clean",
+      "git": {
+        "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+        "branch": "feat/t2t-stage2-token-kd",
+        "dirty": false
+      },
+      "model_config_matches": true,
+      "data_matches": true
+    },
+    "A/stage3/projector_best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "expected_sha256": "454bfdd5e85608205f28fe77b0ca17f8f847dd1a55a52ca8394c85b01cad5453",
+      "exists": true,
+      "sha256": "454bfdd5e85608205f28fe77b0ca17f8f847dd1a55a52ca8394c85b01cad5453",
+      "match": true
+    },
+    "B/stage1/best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_B_s42_d3d5ca1007b1db23/best.pt",
+      "expected_sha256": "3732f4e873aaf5182804f572167ac3a894048a1b02974dac6916d5db6a608337",
+      "exists": true,
+      "sha256": "3732f4e873aaf5182804f572167ac3a894048a1b02974dac6916d5db6a608337",
+      "match": true,
+      "epoch": 49,
+      "protocol": "clean",
+      "git": {
+        "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+        "branch": "feat/t2t-stage2-token-kd",
+        "dirty": false
+      },
+      "model_config_matches": true,
+      "data_matches": true
+    },
+    "B/stage3/projector_best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "expected_sha256": "fb6867e73ede11c377de8cea6156cf2449192adc0f3f0fcc290f57d42f8f8b7f",
+      "exists": true,
+      "sha256": "fb6867e73ede11c377de8cea6156cf2449192adc0f3f0fcc290f57d42f8f8b7f",
+      "match": true
+    },
+    "C/stage1/best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_C_s42_cc55008c80028398/best.pt",
+      "expected_sha256": "425b176b4fdc5ec10e975f91ac6561e6153e5b0e685b3111d8614f699fd6a88c",
+      "exists": true,
+      "sha256": "425b176b4fdc5ec10e975f91ac6561e6153e5b0e685b3111d8614f699fd6a88c",
+      "match": true,
+      "epoch": 66,
+      "protocol": "clean",
+      "git": {
+        "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+        "branch": "feat/t2t-stage2-token-kd",
+        "dirty": false
+      },
+      "model_config_matches": true,
+      "data_matches": true
+    },
+    "C/stage3/projector_best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "expected_sha256": "9c5c56cdc09471ed25fe54f76053b8f4a768ed68a6e1695bc7e439146323528a",
+      "exists": true,
+      "sha256": "9c5c56cdc09471ed25fe54f76053b8f4a768ed68a6e1695bc7e439146323528a",
+      "match": true
+    },
+    "D/stage1/best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_D_s42_2380410c64ae3edd/best.pt",
+      "expected_sha256": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+      "exists": true,
+      "sha256": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+      "match": true,
+      "epoch": 57,
+      "protocol": "clean",
+      "git": {
+        "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+        "branch": "feat/t2t-stage2-token-kd",
+        "dirty": false
+      },
+      "model_config_matches": true,
+      "data_matches": true
+    },
+    "D/stage3/projector_best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "expected_sha256": "911c27376b5cdfefea48d290fee9c34bcb666a1c70079293a6af7225b86a72dc",
+      "exists": true,
+      "sha256": "911c27376b5cdfefea48d290fee9c34bcb666a1c70079293a6af7225b86a72dc",
+      "match": true
+    },
+    "E/stage1/best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_E_s42_afa3534d9887c2c3/best.pt",
+      "expected_sha256": "854ee77d73e81b4a0f029bfa11447609f5c4128c409e093d702bd001c3e72ced",
+      "exists": true,
+      "sha256": "854ee77d73e81b4a0f029bfa11447609f5c4128c409e093d702bd001c3e72ced",
+      "match": true,
+      "epoch": 47,
+      "protocol": "clean",
+      "git": {
+        "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+        "branch": "feat/t2t-stage2-token-kd",
+        "dirty": false
+      },
+      "model_config_matches": true,
+      "data_matches": true
+    },
+    "E/stage3/projector_best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/projector_best.pt",
+      "expected_sha256": "6b4731b42ec624f7325de8e67bcc713e6db7f1d4713e6d439cdb719535787161",
+      "exists": true,
+      "sha256": "6b4731b42ec624f7325de8e67bcc713e6db7f1d4713e6d439cdb719535787161",
+      "match": true
+    },
+    "teacher/stage2_shared/projector_best.pt": {
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+      "expected_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+      "exists": true,
+      "sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+      "match": true
+    }
+  },
+  "problems": [],
+  "notes": []
+}
