@@ -1,0 +1,14 @@
+22:59:34 | INFO | [Gate2] early_to_mid             | true pair_cos=0.476 mean_cos=0.688 | flow_m4: cos=0.697, pair_cos=0.579, Top5=16.49%, MRR=0.1272, resL2=0.769
+23:01:44 | INFO | [Gate2] late_to_high_nvol        | true pair_cos=0.636 mean_cos=0.796 | flow_m4: cos=0.773, pair_cos=0.738, Top5=12.57%, MRR=0.0959, resL2=0.665
+23:03:50 | INFO | [Gate2] early_to_high_nvol_swap  | true pair_cos=0.636 mean_cos=0.796 | flow_m4: cos=0.771, pair_cos=0.733, Top5=14.46%, MRR=0.1012, resL2=0.667
+23:05:54 | INFO | [Gate2] late_to_mid_swap         | true pair_cos=0.476 mean_cos=0.688 | flow_m4: cos=0.695, pair_cos=0.579, Top5=18.11%, MRR=0.1316, resL2=0.770
+23:07:56 | INFO | [Gate2] full_to_mid              | true pair_cos=0.476 mean_cos=0.688 | flow_m4: cos=0.692, pair_cos=0.574, Top5=17.57%, MRR=0.1322, resL2=0.775
+23:09:59 | INFO | [Gate2] full_to_high_nvol        | true pair_cos=0.636 mean_cos=0.796 | flow_m4: cos=0.774, pair_cos=0.736, Top5=13.78%, MRR=0.1030, resL2=0.663
+23:11:59 | INFO | [Gate2] full_to_final            | true pair_cos=0.529 mean_cos=0.725 | flow_m4: cos=0.670, pair_cos=0.741, Top5=6.49%, MRR=0.0500, resL2=0.807
+23:12:13 | INFO | [Gate2/NVOLBridge] single_l14_to_final_768 | ep 30 | clean oracle: cos=0.768 Top5=88.24% | noisy(s=0.75): cos=0.743 Top5=82.70%
+23:12:14 | INFO | [Gate2/2Stage] late_to_high             | true pair_cos=0.529 | flow_m4: cos=0.580, pair_cos=0.500, Top5=9.32%, CSLS5=9.73%, MRR=0.0653
+23:12:16 | INFO | [Gate2/2Stage] early_to_high_swap       | true pair_cos=0.529 | flow_m4: cos=0.576, pair_cos=0.497, Top5=9.59%, CSLS5=9.73%, MRR=0.0642
+23:12:17 | INFO | [Gate2/2Stage] full_to_high             | true pair_cos=0.529 | flow_m4: cos=0.581, pair_cos=0.499, Top5=9.73%, CSLS5=9.86%, MRR=0.0661
+23:12:32 | INFO | [Gate2/NVOLBridge] dual_l10_l14_to_final_768 | ep 35 | clean oracle: cos=0.769 Top5=89.46% | noisy(s=0.75): cos=0.746 Top5=84.86%
+23:12:33 | INFO | [Gate2/2Stage] full_to_final_nvol_dual  | true pair_cos=0.529 | flow_m4: cos=0.618, pair_cos=0.574, Top5=10.00%, CSLS5=11.08%, MRR=0.0720
+23:12:33 | INFO | Gate 2 complete -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v2_soft_nvol/gate2/gate2_report.md

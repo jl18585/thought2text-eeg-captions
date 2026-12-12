@@ -1,0 +1,7 @@
+_base_: base.yaml
+# 只在 k16 组运行（工程比较基线之上的改进）。
+# 改进 A（无标签路径），阶段 3：对齐到中间层的 EEG 向量 → 中间层空间的 Adapter。
+b2t:
+  experiment: eeg_mid
+  vectors: {cache: nice_mid, input: eeg}
+  adapter: {init_from: img_mid}

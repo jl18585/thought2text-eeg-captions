@@ -1,0 +1,12 @@
+_base_: stage3_captions.yaml
+
+# 第二套参考描述：简短写法。只写图片里最主要的几样东西和它们之间的关系，不罗列颜色和细节，例如
+#   "Several alpacas standing in the grassland."   "A glass ashtray on the table."
+# 提示词在 src/b2l/caption_utils.py（CAPTION_PROMPT_SIMPLE）。输出不覆盖第一套：data/captions/qwen25vl7b_simple_{train,test}.csv
+captions:
+  name: qwen25vl7b_simple
+  style: simple
+  max_new_tokens: 24
+  retry:                 # 第一次写出来超过 over_words 个词或带逗号的，用更严格的提示词再问一次，只有变短了才采用
+    over_words: 10
+    style: simple_retry

@@ -1,0 +1,75 @@
+_base_: stage2_prepare.yaml
+
+# Gate 1: Temporal-Hierarchical Neural Visibility Matrix (EEG time windows x CLIP ViT-L/14 layers)
+# Strictly uses concept-level zero-shot validation split (74 unseen concepts = 740 val images); NEVER reads test split.
+experiment:
+  tag: nvol_v1
+  seed: 2023
+  output_root: ${B2L_ROOT}
+
+split:
+  seed: 2023
+  n_val: 740
+  mode: concept
+  split_file: splits/train_val_seed2023_concept.json
+
+gate1:
+  tag: nvol_v1
+  use_raw_trials: true          # dynamically average random subset of m in [1..4] trials per training sample
+  channel_zscore: true          # channel-wise z-scoring using training split statistics ONLY
+  channel_names: null           # null = all 63 channels; or pass 17 occipital-parietal channel names for ablation
+  csls_k: 10
+  n_boot: 5000
+  final_target_key: final_768
+
+  # 250 Hz -> 4 ms/sample; 0..249 covers 0..996 ms post-stimulus
+  windows:
+    early: [12, 55]             # 48..220 ms (P100 / N170 early visual attributes)
+    late:  [50, 140]            # 200..560 ms (P200 / N250 / P300 / N400 semantics & relations)
+    full:  [0, 150]             # 0..600 ms (full visual evoked window)
+
+  # target alias -> feature prefix in $B2L_ROOT/data/features/<prefix>_train.npy
+  targets:
+    l4:        clip_vitl14_l4
+    l8:        clip_vitl14_l8
+    l10:       clip_vitl14_l10
+    l12:       clip_vitl14_l12
+    l14:       clip_vitl14_l14
+    l18:       clip_vitl14_l18
+    final_768: clip_vitl14
+    clip_text: clip_vitl14_text
+
+  model:
+    emb_size: 40
+    adaptive_pool_len: 16       # matched 40x16=640 feature dim across Early / Late / Full windows
+    dropout: 0.5
+    drop_proj: 0.5
+    learnable_temp: true
+
+  loss:
+    kind: soft_clip             # soft_clip | infonce
+    temperature: 0.07
+    beta: 0.3                   # soft target interpolation with intra-modal visual similarity P_II
+    soft_temp: 0.07
+    rel_weight: 0.1             # relation-aware regularization on off-diagonal negatives
+
+  train:
+    epochs: 30
+    batch_size: 128
+    lr: 3.0e-4
+    betas: [0.9, 0.999]
+    weight_decay: 1.0e-3
+    lr_schedule: cosine
+    warmup_epochs: 2
+    min_lr_ratio: 0.01
+    drop_last: true
+    min_trial_reps: 1
+    eeg_noise_std: 0.05
+    select_by: mrr
+    train_eval_size: 740
+    early_stop:
+      patience: 8
+      min_epochs: 12
+      min_delta: 0.0
+    deterministic: true
+    device: auto

@@ -1,0 +1,6 @@
+_base_: base.yaml
+# NO_STAGE2（对应完整系统 all_final）：不做图片预训练，Adapter 从随机初始化直接在 EEG 特征上训练；其余条件与 all_final 相同。
+b2t:
+  experiment: all_final_nostage2
+  vectors: {cache: nice_final, input: eeg}
+  labels: {enabled: true, cache: nice_final}

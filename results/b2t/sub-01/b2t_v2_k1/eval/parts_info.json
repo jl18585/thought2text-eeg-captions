@@ -1,0 +1,43 @@
+{
+  "retrieval": {
+    "caches": [
+      "nice_final",
+      "nice_final_mse"
+    ],
+    "note": "raw cosine and CSLS reported side by side; CSLS neighbourhoods are computed from the test queries and test candidates themselves (transductive)"
+  },
+  "metrics": {
+    "nltk_data": "/scratch/NETID/b2l/cache/nltk_data",
+    "source": "https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)",
+    "bertscore": {
+      "implementation": "bert_score 0.3.12",
+      "model": "roberta-large (lang='en')",
+      "device": "cpu",
+      "rescale_with_baseline": false,
+      "earlier_errors": [
+        "roberta-large (lang='en') on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+        "FacebookAI/roberta-large, layer 17 on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl."
+      ],
+      "direct_implementation_max_abs_diff": 0.05654633045196533
+    }
+  },
+  "clip": {
+    "model": "openai/clip-vit-large-patch14",
+    "weight": 2.5,
+    "image_features": "clip_vitl14",
+    "candidates": "200 test pictures",
+    "csls_k": 10
+  },
+  "judge": {
+    "model": "microsoft/phi-4",
+    "dtype": "torch.bfloat16",
+    "decoding": "greedy, max_new_tokens 24",
+    "prompt": "You are a helpful language evaluator. Evaluate input sentence 2 and rate its fluency on a Likert scale of 1-5, where 5 is highly fluent. Then compare the two sentences and rate how adequate input sentence 2 is with respect to input sentence 1, again on a Likert scale of 1-5, where 5 is highly adequate.\nInput sentence 1: {s1}\nInput sentence 2: {s2}\nAnswer with JSON only, in this form: {{\"fluency\": <integer 1-5>, \"adequacy\": <integer 1-5>}}",
+    "sentence_1": "reference caption",
+    "sentence_2": "caption being rated",
+    "n_pairs": 5656,
+    "n_rows_unparsed": 0,
+    "seconds": 545.2,
+    "note": "Thought2Text used GPT-4o with the same task; the judge model was replaced by a local one"
+  }
+}

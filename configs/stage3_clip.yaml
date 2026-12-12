@@ -1,0 +1,10 @@
+_base_: data.yaml
+
+# 阶段③（本次只做“768 维 CLIP 图像特征”，图片描述由 Qiheng 后续补充）
+clip:
+  model_name: openai/clip-vit-large-patch14   # 投影后的 image embedding = 768 维
+  feature_name: clip_vitl14
+  batch_size: 64
+  num_workers: 4
+  device: auto            # auto | cuda | cpu
+  dtype: float16          # GPU 上用 float16 推理，保存为 float32

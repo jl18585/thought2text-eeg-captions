@@ -1,0 +1,10 @@
+_base_: exp_gate3_dual_llm.yaml
+
+# Step 2 (Method 2 + Method 3) Gate 3 config:
+# Strictly keeps the exact same CapDec adapter architecture & noise range as nvol_v1_fix (no Method 4 yet!)
+# so performance gains isolate Soft Temporal Gating + Two-Stage NVOL->Final Bridge cleanly.
+gate3:
+  tag: nvol_v2_soft_nvol
+  gate2_tag: nvol_v2_soft_nvol
+  bridge_vector_key: flow_m4
+  extra_bridge_keys: [map_rescaled]

@@ -1,0 +1,173 @@
+{
+  "protocol": "b2t_v2",
+  "tag": "b2t_v2_k1",
+  "experiment": "eeg_final",
+  "split": "test",
+  "n": 200,
+  "systems": [
+    {
+      "system": "eeg:real",
+      "soft": "real",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "eeg:shuffled_vec",
+      "soft": "shuffled",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "eeg:constant_mean",
+      "soft": "mean",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ref:image_feature",
+      "soft": "image",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": true
+    }
+  ],
+  "decoding": {
+    "method": "greedy, key/value cache",
+    "max_new_tokens": 24,
+    "repetition_penalty": 1.1,
+    "sampling": false,
+    "same_for_every_system": true,
+    "cache_check": {
+      "n": 8,
+      "dtype": "bfloat16",
+      "explicit_positions": true,
+      "prompt_tokens_min_max": [
+        26,
+        26
+      ],
+      "identical_captions": 7,
+      "max_abs_logprob_diff_on_identical": 0.16392230987548828,
+      "different": [
+        {
+          "row": 2,
+          "first_different_step": 6,
+          "logprob_of_own_choice": [
+            -1.7572,
+            -1.6521
+          ],
+          "max_abs_logprob_diff_before": 0.0866
+        }
+      ]
+    }
+  },
+  "prompt": {
+    "rendered": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n",
+    "n_left": 14,
+    "n_right": 12,
+    "left_tokens": [
+      "<|im_start|>",
+      "system",
+      "Ċ",
+      "You",
+      "Ġare",
+      "Ġa",
+      "Ġhelpful",
+      "Ġassistant",
+      ".",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "user",
+      "Ċ"
+    ],
+    "right_tokens": [
+      "Describe",
+      "Ġthis",
+      "Ġimage",
+      "Ġin",
+      "Ġone",
+      "Ġsentence",
+      ":",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "assistant",
+      "Ċ"
+    ]
+  },
+  "inputs": {
+    "cache": "nice_final",
+    "input": "eeg",
+    "transform": "none",
+    "features": "clip_vitl14",
+    "dim": 768,
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+    "arrays_read": [
+      "concept_test",
+      "concept_train",
+      "concept_val",
+      "cond_test",
+      "cond_train",
+      "cond_val",
+      "img_test",
+      "z_test",
+      "z_train",
+      "z_val"
+    ]
+  },
+  "adapter_sha256": "acad4d6fef091f6e3a74eb5b12e1dbe56d3275c54e9eaab6d71b5d0e28e83e81",
+  "adapter_step": 2000,
+  "labels": null,
+  "text_stats": {
+    "eeg:real": {
+      "n": 200,
+      "n_distinct": 118,
+      "object_named": 0,
+      "ended_by_end_token": 200,
+      "most_common": "A pair of scissors on a table.",
+      "most_common_count": 10
+    },
+    "eeg:shuffled_vec": {
+      "n": 200,
+      "n_distinct": 118,
+      "object_named": 0,
+      "ended_by_end_token": 200,
+      "most_common": "A pair of scissors on a table.",
+      "most_common_count": 10
+    },
+    "eeg:constant_mean": {
+      "n": 200,
+      "n_distinct": 1,
+      "object_named": 1,
+      "ended_by_end_token": 200,
+      "most_common": "A pair of scissors on a table.",
+      "most_common_count": 200
+    },
+    "ref:image_feature": {
+      "n": 200,
+      "n_distinct": 126,
+      "object_named": 1,
+      "ended_by_end_token": 189,
+      "most_common": "A wooden table with a glass top.",
+      "most_common_count": 9
+    }
+  },
+  "seconds": 12.1,
+  "test_references_read": false,
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "git": {
+    "commit": "ab068ee263be61e45e0050b39992d08acc472408",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-27 00:20:55"
+}

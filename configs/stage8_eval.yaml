@@ -1,0 +1,28 @@
+_base_: stage7_generate.yaml
+
+# 阶段⑧：评估阶段⑦在测试集上生成的描述，指标和算法按 Thought2Text 公开的评估代码
+# （https://github.com/abhijitmishra/Thought2Text 的 eval/*.ipynb）：
+#   BLEU-1/4、ROUGE-1/2/L、METEOR、BERTScore：逐句与参考描述比较后取平均；
+#   流畅度、充分性：1–5 分。Thought2Text 用 GPT-4o 打分，这里换成本地模型。
+# 另外保留中期计划里的 CLIPScore（描述对图片本身）和打乱 EEG 对照。
+# 这一阶段不生成、不训练，只给阶段⑦已经固定下来的描述打分。
+eval8:
+  tag: null                 # null = adapter.tag
+  parts: [metrics, clipscore, judge, report]
+  seed: 2023                # bootstrap 和“别的图片的参考描述”锚点的配对
+  n_boot: 10000
+  device: auto
+  bertscore:
+    enabled: true           # bert_score 包，lang=en（roberta-large）
+  clipscore:
+    enabled: true
+    model_name: openai/clip-vit-large-patch14   # 与阶段③的图片特征同一个 CLIP
+    weight: 2.5             # CLIPScore = 2.5 × max(cos, 0)
+    batch_size: 128
+  judge:
+    enabled: true
+    model_name: microsoft/phi-4     # MIT，公开下载；和生成描述、写参考描述的 Qwen 不是同一家模型
+    dtype: bfloat16
+    device: auto
+    batch_size: 16
+    max_new_tokens: 24

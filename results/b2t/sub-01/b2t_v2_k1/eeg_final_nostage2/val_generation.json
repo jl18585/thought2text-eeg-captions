@@ -1,0 +1,52 @@
+{
+  "systems": {
+    "eeg:real": {
+      "n": 222,
+      "n_distinct": 155,
+      "object_named": 0,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden ruler on a table.",
+      "most_common_count": 10
+    },
+    "eeg:shuffled_vec": {
+      "n": 222,
+      "n_distinct": 158,
+      "object_named": 0,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden ruler on a table.",
+      "most_common_count": 10
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 444,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    6,
+    8.49,
+    14
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      26,
+      26
+    ],
+    "identical_captions": 8,
+    "max_abs_logprob_diff_on_identical": 0.13138329982757568,
+    "different": []
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 5.5,
+  "captions_per_second": 80.38,
+  "peak_gpu_mem_gb": 22.84,
+  "unigram_f1": {
+    "eeg:real": 0.267099453399763,
+    "eeg:shuffled_vec": 0.2331605486791245
+  },
+  "created": "2026-11-27 00:32:29"
+}

@@ -1,0 +1,7 @@
+_base_: base.yaml
+# 独立无标签工程基线：图片预训练 → EEG 适配，训练和推理都不带标签。
+# 这不是原论文的 ONLY_EEG（那是 all_final 在推理时去掉标签）；报告里称为“无标签系统 eeg_final”。
+b2t:
+  experiment: eeg_final
+  vectors: {cache: nice_final, input: eeg}
+  adapter: {init_from: img_final}

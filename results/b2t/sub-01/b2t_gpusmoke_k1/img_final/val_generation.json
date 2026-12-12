@@ -1,0 +1,49 @@
+{
+  "systems": {
+    "ref:image_feature": {
+      "n": 100,
+      "n_distinct": 27,
+      "object_named": 0,
+      "ended_by_end_token": 99,
+      "most_common": "A group of people standing in front of a building.",
+      "most_common_count": 30
+    },
+    "ref:image_shuffled": {
+      "n": 100,
+      "n_distinct": 27,
+      "object_named": 0,
+      "ended_by_end_token": 99,
+      "most_common": "A group of people standing in front of a building.",
+      "most_common_count": 30
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 100,
+  "stop_reasons": {
+    "end_token": 198,
+    "length_limit": 2
+  },
+  "tokens_generated_min_mean_max": [
+    7,
+    10.95,
+    24
+  ],
+  "cache_check": {
+    "n": 8,
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.11221462488174438,
+    "prompt_tokens_min_max": [
+      26,
+      26
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 3.8,
+  "captions_per_second": 53.32,
+  "peak_gpu_mem_gb": 21.45,
+  "unigram_f1": {
+    "ref:image_feature": 0.1700237995934829,
+    "ref:image_shuffled": 0.14453281593993667
+  },
+  "created": "2026-11-26 22:58:00"
+}

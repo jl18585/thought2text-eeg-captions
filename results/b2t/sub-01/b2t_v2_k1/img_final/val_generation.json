@@ -1,0 +1,71 @@
+{
+  "systems": {
+    "ref:image_feature": {
+      "n": 222,
+      "n_distinct": 213,
+      "object_named": 56,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden fence with a gate in the background.",
+      "most_common_count": 2
+    },
+    "ref:image_shuffled": {
+      "n": 222,
+      "n_distinct": 213,
+      "object_named": 0,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden fence with a gate in the background.",
+      "most_common_count": 2
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 444,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    6,
+    8.66,
+    15
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      26,
+      26
+    ],
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.11793041229248047,
+    "different": [
+      {
+        "row": 2,
+        "first_different_step": 2,
+        "logprob_of_own_choice": [
+          -1.8014,
+          -1.781
+        ],
+        "max_abs_logprob_diff_before": 0.0347
+      },
+      {
+        "row": 6,
+        "first_different_step": 9,
+        "logprob_of_own_choice": [
+          -1.5077,
+          -1.7144
+        ],
+        "max_abs_logprob_diff_before": 0.1076
+      }
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 5.6,
+  "captions_per_second": 79.5,
+  "peak_gpu_mem_gb": 22.84,
+  "unigram_f1": {
+    "ref:image_feature": 0.4042176458972124,
+    "ref:image_shuffled": 0.21977321431655794
+  },
+  "created": "2026-11-27 00:08:59"
+}

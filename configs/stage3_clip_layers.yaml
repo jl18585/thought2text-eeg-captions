@@ -1,0 +1,18 @@
+_base_: stage3_clip.yaml
+
+# Stage 3 extension: multi-layer CLIP ViT-L/14 visual representations (NVOL intermediate layers + optional 2x2 spatial grid)
+# and CLIP Text embeddings of reference captions. Reuses the already-cached openai/clip-vit-large-patch14 model.
+clip_layers:
+  model_name: openai/clip-vit-large-patch14
+  prefix: clip_vitl14
+  # 1-based Transformer block indices (CLIP ViT-L/14 has 24 blocks; hidden_states[l] = output after block l)
+  layers: [4, 8, 10, 12, 14, 18, 22, 24]
+  # Optional 2x2 spatial quadrant pooling on mid layers (4 x 1024 = 4096-d) to retain coarse spatial layout
+  grid2x2_layers: [10, 12]
+  extract_final_768: false     # set true if clip_vitl14_{train,test}.npy does not already exist
+  extract_text: true           # encode captions with CLIP Text Encoder -> clip_vitl14_text_{train,test}.npy (768-d)
+  captions_name: qwen25vl7b_simple
+  batch_size: 64
+  num_workers: 4
+  device: auto
+  dtype: float16

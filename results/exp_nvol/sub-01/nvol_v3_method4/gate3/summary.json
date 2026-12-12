@@ -1,0 +1,630 @@
+{
+  "tag": "nvol_v3_method4",
+  "subject": "sub-01",
+  "gate2_tag": "nvol_v2_soft_nvol",
+  "adapters": {
+    "dual": {
+      "name": "dual",
+      "kind": "dual_stream",
+      "n_params": 51437568,
+      "best": {
+        "eval": 10,
+        "step": 2500,
+        "val_loss_clean": 1.3261236674331103,
+        "val_loss_noisy": 1.5499303668478261,
+        "val_tok_acc_clean": 0.676923076923077,
+        "select_loss": 1.5499303668478261,
+        "is_best": 1,
+        "elapsed_s": 1013.4
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v3_method4/gate3/adapter_dual_best.pt"
+    },
+    "single_final": {
+      "name": "single_final",
+      "kind": "linear",
+      "n_params": 44097536,
+      "best": {
+        "eval": 9,
+        "step": 2250,
+        "val_loss_clean": 1.3642802832357859,
+        "val_loss_noisy": 1.6306046195652173,
+        "val_tok_acc_clean": 0.6675585284280936,
+        "select_loss": 1.6306046195652173,
+        "is_best": 1,
+        "elapsed_s": 907.8
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v3_method4/gate3/adapter_single_final_best.pt"
+    },
+    "single_mid": {
+      "name": "single_mid",
+      "kind": "linear",
+      "n_params": 58777600,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.8189054661371238,
+        "val_loss_noisy": 1.9261603783444816,
+        "val_tok_acc_clean": 0.6147157190635452,
+        "select_loss": 1.9261603783444816,
+        "is_best": 1,
+        "elapsed_s": 512.9
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v3_method4/gate3/adapter_single_mid_best.pt"
+    }
+  },
+  "clip_ref_oracle": {
+    "clip_cos": 0.27248889207839966,
+    "cap2img_top1": 0.408108115196228,
+    "cap2img_top5": 0.8256756663322449,
+    "cap2img_mrr": 0.5821718573570251,
+    "cap2img_csls_top5": 0.883783757686615
+  },
+  "groups": [
+    {
+      "group": "G3-0_upper_image",
+      "val_loss": 1.3261236674331103,
+      "val_tok_acc": 0.676923076923077,
+      "object_named": 327,
+      "object_rate": 0.4418918918918919,
+      "unigram_f1": 0.5086710047657012,
+      "n_distinct": 661,
+      "example": "Three pillows on the floor.",
+      "clip_cos": 0.2363719642162323,
+      "cap2img_top1": 0.3216216266155243,
+      "cap2img_top5": 0.75,
+      "cap2img_mrr": 0.49984249472618103,
+      "cap2img_csls_top5": 0.795945942401886
+    },
+    {
+      "group": "G3-1_single_final",
+      "val_loss": 3.465442098662207,
+      "val_tok_acc": 0.49150501672240804,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.25672711159553263,
+      "n_distinct": 723,
+      "example": "A clear plastic canister on a wooden surface.",
+      "clip_cos": 0.10689660906791687,
+      "cap2img_top1": 0.012162161991000175,
+      "cap2img_top5": 0.036486487835645676,
+      "cap2img_mrr": 0.03373793140053749,
+      "cap2img_csls_top5": 0.04189189150929451
+    },
+    {
+      "group": "G3-1_final_via_nvol",
+      "val_loss": 3.531672502090301,
+      "val_tok_acc": 0.48107023411371236,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.24754749452488045,
+      "n_distinct": 731,
+      "example": "A round biscuit on a white plate.",
+      "clip_cos": 0.10920724272727966,
+      "cap2img_top1": 0.020270269364118576,
+      "cap2img_top5": 0.055405404418706894,
+      "cap2img_mrr": 0.04605678841471672,
+      "cap2img_csls_top5": 0.06351350992918015
+    },
+    {
+      "group": "G3-1_final_via_nvol_dual",
+      "val_loss": 3.4060229410535117,
+      "val_tok_acc": 0.4877591973244147,
+      "object_named": 6,
+      "object_rate": 0.008108108108108109,
+      "unigram_f1": 0.25791676122945467,
+      "n_distinct": 732,
+      "example": "A white paper towel on a wooden surface.",
+      "clip_cos": 0.11366542428731918,
+      "cap2img_top1": 0.014864864759147167,
+      "cap2img_top5": 0.04729729890823364,
+      "cap2img_mrr": 0.040105532854795456,
+      "cap2img_csls_top5": 0.0486486479640007
+    },
+    {
+      "group": "G3-2_single_mid",
+      "val_loss": 2.4845539820234115,
+      "val_tok_acc": 0.5404682274247492,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.2642057471972332,
+      "n_distinct": 637,
+      "example": "A white plastic garbage can on the floor.",
+      "clip_cos": 0.10449279844760895,
+      "cap2img_top1": 0.010810811072587967,
+      "cap2img_top5": 0.028378378599882126,
+      "cap2img_mrr": 0.030051540583372116,
+      "cap2img_csls_top5": 0.036486487835645676
+    },
+    {
+      "group": "G3-3_entangled_dual",
+      "val_loss": 3.2841158026755854,
+      "val_tok_acc": 0.4951170568561873,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.2569278885726254,
+      "n_distinct": 731,
+      "example": "A pie plate with a slice of pie.",
+      "clip_cos": 0.10912097990512848,
+      "cap2img_top1": 0.012162161991000175,
+      "cap2img_top5": 0.03918918967247009,
+      "cap2img_mrr": 0.0372367799282074,
+      "cap2img_csls_top5": 0.037837836891412735
+    },
+    {
+      "group": "G3-4_disentangled_dual",
+      "val_loss": 3.275584239130435,
+      "val_tok_acc": 0.4988628762541806,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.2596243125500092,
+      "n_distinct": 733,
+      "example": "A cast on a table.",
+      "clip_cos": 0.11013739556074142,
+      "cap2img_top1": 0.014864864759147167,
+      "cap2img_top5": 0.04459459334611893,
+      "cap2img_mrr": 0.040091730654239655,
+      "cap2img_csls_top5": 0.04459459334611893
+    },
+    {
+      "group": "G3-5_swapped_control",
+      "val_loss": 3.330291858277592,
+      "val_tok_acc": 0.4973913043478261,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.25950399410925723,
+      "n_distinct": 734,
+      "example": "A white urinal on a tiled floor.",
+      "clip_cos": 0.1082809641957283,
+      "cap2img_top1": 0.008108108304440975,
+      "cap2img_top5": 0.04054053872823715,
+      "cap2img_mrr": 0.032860349863767624,
+      "cap2img_csls_top5": 0.04729729890823364
+    },
+    {
+      "group": "G3-6_shuffled_control",
+      "val_loss": 3.996009615384615,
+      "val_tok_acc": 0.43745819397993313,
+      "object_named": 0,
+      "object_rate": 0.0,
+      "unigram_f1": 0.2161804542000287,
+      "n_distinct": 733,
+      "example": "A metal shredder cuts through a stack of documents.",
+      "clip_cos": 0.08664609491825104,
+      "cap2img_top1": 0.0,
+      "cap2img_top5": 0.0054054055362939835,
+      "cap2img_mrr": 0.008062141947448254,
+      "cap2img_csls_top5": 0.004054054152220488
+    },
+    {
+      "group": "G3-4_map_rescaled",
+      "val_loss": 3.2793216973244146,
+      "val_tok_acc": 0.4975250836120401,
+      "object_named": 2,
+      "object_rate": 0.002702702702702703,
+      "unigram_f1": 0.2585348549473936,
+      "n_distinct": 726,
+      "example": "Two white paper towels on a table.",
+      "clip_cos": 0.1123792827129364,
+      "cap2img_top1": 0.012162161991000175,
+      "cap2img_top5": 0.04729729890823364,
+      "cap2img_mrr": 0.041598185896873474,
+      "cap2img_csls_top5": 0.05810810625553131
+    },
+    {
+      "group": "G3-2_mid_map_rescaled",
+      "val_loss": 2.4292271112040136,
+      "val_tok_acc": 0.5436789297658863,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.2704351651797472,
+      "n_distinct": 625,
+      "example": "A white paper towel on a table.",
+      "clip_cos": 0.10734695941209793,
+      "cap2img_top1": 0.006756756920367479,
+      "cap2img_top5": 0.031081080436706543,
+      "cap2img_mrr": 0.030959779396653175,
+      "cap2img_csls_top5": 0.036486487835645676
+    },
+    {
+      "group": "G3-1_final_nvol_map_rescaled",
+      "val_loss": 3.3887434678093644,
+      "val_tok_acc": 0.49872909698996654,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.2516146360805803,
+      "n_distinct": 719,
+      "example": "A white bedsheet lies flat on a surface.",
+      "clip_cos": 0.11074474453926086,
+      "cap2img_top1": 0.012162161991000175,
+      "cap2img_top5": 0.04459459334611893,
+      "cap2img_mrr": 0.040327418595552444,
+      "cap2img_csls_top5": 0.04729729890823364
+    },
+    {
+      "group": "G3-4_recentered",
+      "val_loss": 3.1965635451505015,
+      "val_tok_acc": 0.49471571906354517,
+      "object_named": 7,
+      "object_rate": 0.00945945945945946,
+      "unigram_f1": 0.24901363524815534,
+      "n_distinct": 728,
+      "example": "Three surgical gloves on a white surface.",
+      "clip_cos": 0.11208969354629517,
+      "cap2img_top1": 0.009459459222853184,
+      "cap2img_top5": 0.0486486479640007,
+      "cap2img_mrr": 0.03675788268446922,
+      "cap2img_csls_top5": 0.045945946127176285
+    },
+    {
+      "group": "G3-2_mid_recentered",
+      "val_loss": 2.4643433841973246,
+      "val_tok_acc": 0.5373913043478261,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.2611011470028498,
+      "n_distinct": 645,
+      "example": "Several diapers in a laundry basket.",
+      "clip_cos": 0.10739509016275406,
+      "cap2img_top1": 0.004054054152220488,
+      "cap2img_top5": 0.0324324332177639,
+      "cap2img_mrr": 0.02730533294379711,
+      "cap2img_csls_top5": 0.04324324429035187
+    },
+    {
+      "group": "G3-1_final_nvol_recentered",
+      "val_loss": 3.314744983277592,
+      "val_tok_acc": 0.48722408026755853,
+      "object_named": 4,
+      "object_rate": 0.005405405405405406,
+      "unigram_f1": 0.25015211260954295,
+      "n_distinct": 728,
+      "example": "Three gauze pads on a white surface.",
+      "clip_cos": 0.11232999712228775,
+      "cap2img_top1": 0.020270269364118576,
+      "cap2img_top5": 0.0486486479640007,
+      "cap2img_mrr": 0.04570697247982025,
+      "cap2img_csls_top5": 0.06756756454706192
+    }
+  ],
+  "paired_bootstrap": {
+    "G3-4_vs_G3-1_single_final": {
+      "nll_per_tok": {
+        "mean_diff": -0.18479748754887967,
+        "ci95": [
+          -0.255632605206322,
+          -0.11423924227018624
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0,
+        "ci95": [
+          -0.006756756756756757,
+          0.006756756756756757
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.002897200954476495,
+        "ci95": [
+          -0.007957735174937189,
+          0.013759780440217738
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": 0.003240785526892019,
+        "ci95": [
+          -0.0006631026152565422,
+          0.006952788817375344
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": 0.008108108108108109,
+        "ci95": [
+          -0.012162162162162163,
+          0.02702702702702703
+        ]
+      }
+    },
+    "G3-4_vs_G3-1_final_via_nvol": {
+      "nll_per_tok": {
+        "mean_diff": -0.26178653892633075,
+        "ci95": [
+          -0.3203234426334903,
+          -0.20217431899260832
+        ]
+      },
+      "object_hit": {
+        "mean_diff": -0.002702702702702703,
+        "ci95": [
+          -0.00945945945945946,
+          0.004054054054054054
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.012076818025128699,
+        "ci95": [
+          0.0020501100976139663,
+          0.022335484351712967
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": 0.0009301532953474167,
+        "ci95": [
+          -0.0026942572796031378,
+          0.004439177188260882
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": -0.010810810810810811,
+        "ci95": [
+          -0.029763513513513504,
+          0.008108108108108109
+        ]
+      }
+    },
+    "G3-4_vs_G3-1_final_via_nvol_dual": {
+      "nll_per_tok": {
+        "mean_diff": -0.1275091085885022,
+        "ci95": [
+          -0.1819381753657315,
+          -0.07123875847338021
+        ]
+      },
+      "object_hit": {
+        "mean_diff": -0.004054054054054054,
+        "ci95": [
+          -0.010810810810810811,
+          0.002702702702702703
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.0017075513205544169,
+        "ci95": [
+          -0.00905988417269377,
+          0.012046176339326493
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": -0.003528025057292669,
+        "ci95": [
+          -0.007223694346580855,
+          2.7943220889395066e-05
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": -0.002702702702702703,
+        "ci95": [
+          -0.020304054054054044,
+          0.016216216216216217
+        ]
+      }
+    },
+    "G3-4_vs_G3-2_single_mid": {
+      "nll_per_tok": {
+        "mean_diff": 0.8047069720319799,
+        "ci95": [
+          0.7517597144177637,
+          0.8566042258590459
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0,
+        "ci95": [
+          -0.005405405405405406,
+          0.005405405405405406
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.004581434647224119,
+        "ci95": [
+          -0.015534580288934001,
+          0.006847604538587501
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": 0.005644601604246811,
+        "ci95": [
+          0.0021300101994908087,
+          0.009048299927207815
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": 0.016216216216216217,
+        "ci95": [
+          -0.0013513513513513514,
+          0.033783783783783786
+        ]
+      }
+    },
+    "G3-4_vs_G3-3_entangled_dual": {
+      "nll_per_tok": {
+        "mean_diff": -0.008354152940415048,
+        "ci95": [
+          -0.05975253560857193,
+          0.04366610341176792
+        ]
+      },
+      "object_hit": {
+        "mean_diff": -0.002702702702702703,
+        "ci95": [
+          -0.010810810810810811,
+          0.004054054054054054
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.0026964239773837294,
+        "ci95": [
+          -0.008468797725763668,
+          0.013379122971518479
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": 0.001016410144448683,
+        "ci95": [
+          -0.002594320860084121,
+          0.004520098475685871
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": 0.005405405405405406,
+        "ci95": [
+          -0.012162162162162163,
+          0.021621621621621623
+        ]
+      }
+    },
+    "G3-4_vs_G3-5_swapped_control": {
+      "nll_per_tok": {
+        "mean_diff": -0.055534023610321254,
+        "ci95": [
+          -0.10698704550596508,
+          -0.0037862385165047616
+        ]
+      },
+      "object_hit": {
+        "mean_diff": -0.002702702702702703,
+        "ci95": [
+          -0.010810810810810811,
+          0.004054054054054054
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.00012031844075187408,
+        "ci95": [
+          -0.010624785550288644,
+          0.01075567608085023
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": 0.001856426863987754,
+        "ci95": [
+          -0.001765701271659644,
+          0.00541240839210946
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": 0.004054054054054054,
+        "ci95": [
+          -0.016216216216216217,
+          0.022972972972972974
+        ]
+      }
+    },
+    "G3-4_vs_G3-6_shuffled_control": {
+      "nll_per_tok": {
+        "mean_diff": -0.7373714455881635,
+        "ci95": [
+          -0.821884742071097,
+          -0.655511747147586
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.004054054054054054,
+        "ci95": [
+          0.0,
+          0.00945945945945946
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.04344385834998039,
+        "ci95": [
+          0.03093013025481441,
+          0.056011030479483984
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": 0.023491296260869383,
+        "ci95": [
+          0.019446297234216883,
+          0.027578466225830787
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": 0.03918918918918919,
+        "ci95": [
+          0.024324324324324326,
+          0.05540540540540541
+        ]
+      }
+    },
+    "G3-4_vs_G3-4_map_rescaled": {
+      "nll_per_tok": {
+        "mean_diff": -0.0042387221310589765,
+        "ci95": [
+          -0.060030287113544106,
+          0.05117995859602009
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0013513513513513514,
+        "ci95": [
+          -0.004054054054054054,
+          0.006756756756756757
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.0010894576026154977,
+        "ci95": [
+          -0.009586897859343678,
+          0.011687247266871878
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": -0.0022418826038168894,
+        "ci95": [
+          -0.005814780447352048,
+          0.00129293389612104
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": -0.002702702702702703,
+        "ci95": [
+          -0.022972972972972974,
+          0.01756756756756757
+        ]
+      }
+    },
+    "G3-4_vs_G3-4_recentered": {
+      "nll_per_tok": {
+        "mean_diff": 0.06869476783919978,
+        "ci95": [
+          0.011121537214195407,
+          0.12774393766514353
+        ]
+      },
+      "object_hit": {
+        "mean_diff": -0.005405405405405406,
+        "ci95": [
+          -0.013513513513513514,
+          0.002702702702702703
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.010610677301853772,
+        "ci95": [
+          -0.000715351916977303,
+          0.02159697872884791
+        ]
+      },
+      "clip_cos": {
+        "mean_diff": -0.0019522963551099639,
+        "ci95": [
+          -0.005909608523770412,
+          0.0018368496855318112
+        ]
+      },
+      "cap2img_top5_hit": {
+        "mean_diff": -0.004054054054054054,
+        "ci95": [
+          -0.024324324324324326,
+          0.016216216216216217
+        ]
+      }
+    }
+  },
+  "git": {
+    "commit": "51d6f6011ed527c1b9bd92f8d138205c362cb618",
+    "branch": "feat/temporal-nvol-flow",
+    "dirty": false
+  },
+  "finished": "2026-11-25 01:53:58"
+}

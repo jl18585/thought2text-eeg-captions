@@ -1,0 +1,7 @@
+_base_: base.yaml
+# 忠实度敏感性（可选，只在 k1 组）：损失覆盖软提示之后的全部文本（标签、指令和描述），与 Thought2Text 的代码一致。阶段 2。
+b2t:
+  experiment: img_final_label_t2tloss
+  vectors: {cache: nice_final, input: image}
+  labels: {enabled: true, cache: nice_final}
+  train: {loss_scope: prompt_and_caption}

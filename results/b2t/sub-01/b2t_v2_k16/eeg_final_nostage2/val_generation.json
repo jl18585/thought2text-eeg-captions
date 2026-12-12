@@ -1,0 +1,71 @@
+{
+  "systems": {
+    "eeg:real": {
+      "n": 222,
+      "n_distinct": 163,
+      "object_named": 2,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden door with a lock.",
+      "most_common_count": 8
+    },
+    "eeg:shuffled_vec": {
+      "n": 222,
+      "n_distinct": 163,
+      "object_named": 0,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden door with a lock.",
+      "most_common_count": 8
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 444,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    5,
+    8.87,
+    16
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      26,
+      26
+    ],
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.07906782627105713,
+    "different": [
+      {
+        "row": 0,
+        "first_different_step": 3,
+        "logprob_of_own_choice": [
+          -2.8028,
+          -2.8427
+        ],
+        "max_abs_logprob_diff_before": 0.0202
+      },
+      {
+        "row": 3,
+        "first_different_step": 1,
+        "logprob_of_own_choice": [
+          -3.5559,
+          -3.5396
+        ],
+        "max_abs_logprob_diff_before": 0.0
+      }
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 6.5,
+  "captions_per_second": 68.56,
+  "peak_gpu_mem_gb": 25.75,
+  "unigram_f1": {
+    "eeg:real": 0.26489852511356077,
+    "eeg:shuffled_vec": 0.23004692184258746
+  },
+  "created": "2026-11-27 02:08:02"
+}

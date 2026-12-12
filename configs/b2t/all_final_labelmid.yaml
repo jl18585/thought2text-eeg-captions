@@ -1,0 +1,8 @@
+_base_: base.yaml
+# 只在 k16 组运行（工程比较基线之上的改进）。
+# 改进 A（带标签路径）：all_final 的 Adapter 原样不动，只把推理标签的来源换成中间层编码器的检索。
+b2t:
+  experiment: all_final_labelmid
+  vectors: {cache: nice_final, input: eeg}
+  labels: {enabled: true, cache: nice_mid}
+  adapter: {init_from: all_final, train_enabled: false}

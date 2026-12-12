@@ -1,0 +1,40 @@
+_base_: exp_gate2_flow.yaml
+
+# Step 2 (Method 2 + Method 3): Two-Stage NVOL->Final Bridge + Soft Temporal Gating.
+# Stage 1: Fixed ConditionalFlowPrior decodes high-NVOL layers l10 (Early/Mid) and l14 (Late/High-NVOL)
+#          with 80 epochs (was still climbing at ep=50 in nvol_v1_fix).
+# Stage 2: Vision-side VisualNVOLBridge (trained strictly on training images with spherical noise) upgrades
+#          EEG-decoded l14 -> final_768 (and [l10, l14] -> final_768), directly benchmarked against direct full->final_768.
+gate2:
+  tag: nvol_v2_soft_nvol
+  gate1_tag: nvol_v2_soft_nvol
+  mid_target: l10
+  high_nvol_target: l14
+  high_target: final_768
+  final_target: final_768
+
+  flow:
+    epochs: 80
+    lr: 5.0e-4
+    ctr_weight: 0.10
+    final_ctr_weight: 0.05      # gentler repulsion on low-SNR direct final_768 baseline
+    cond_noise_std: 0.05
+    sample_steps: 12
+    n_samples: 4
+
+  nvol_bridge:
+    enabled: true
+    hidden_dim: 1024
+    depth: 2
+    dropout: 0.2
+    lr: 5.0e-4
+    weight_decay: 1.0e-3
+    batch_size: 256
+    epochs: 40
+    warmup_epochs: 2
+    noise_prob: 0.85
+    sigma_min: 0.15
+    sigma_max: 1.05
+    eval_noise_sigma: 0.75
+    geo_weight: 0.5
+    ctr_weight: 0.15

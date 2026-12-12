@@ -1,0 +1,156 @@
+{
+  "protocol": "b2t_v2",
+  "tag": "b2t_v2_k1",
+  "experiment": "img_final",
+  "split": "test",
+  "n": 200,
+  "systems": [
+    {
+      "system": "ref:image_feature",
+      "soft": "real",
+      "label": "none",
+      "uses_ground_truth": false,
+      "uses_test_image": true,
+      "paper_ablation": false
+    },
+    {
+      "system": "ref:image_shuffled",
+      "soft": "shuffled",
+      "label": "none",
+      "uses_ground_truth": false,
+      "uses_test_image": true,
+      "paper_ablation": false
+    },
+    {
+      "system": "ref:image_constant",
+      "soft": "mean",
+      "label": "none",
+      "uses_ground_truth": false,
+      "uses_test_image": true,
+      "paper_ablation": false
+    }
+  ],
+  "decoding": {
+    "method": "greedy, key/value cache",
+    "max_new_tokens": 24,
+    "repetition_penalty": 1.1,
+    "sampling": false,
+    "same_for_every_system": true,
+    "cache_check": {
+      "n": 8,
+      "dtype": "bfloat16",
+      "explicit_positions": true,
+      "prompt_tokens_min_max": [
+        26,
+        26
+      ],
+      "identical_captions": 7,
+      "max_abs_logprob_diff_on_identical": 0.1549474000930786,
+      "different": [
+        {
+          "row": 0,
+          "first_different_step": 7,
+          "logprob_of_own_choice": [
+            -1.595,
+            -1.569
+          ],
+          "max_abs_logprob_diff_before": 0.0551
+        }
+      ]
+    }
+  },
+  "prompt": {
+    "rendered": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n",
+    "n_left": 14,
+    "n_right": 12,
+    "left_tokens": [
+      "<|im_start|>",
+      "system",
+      "Ċ",
+      "You",
+      "Ġare",
+      "Ġa",
+      "Ġhelpful",
+      "Ġassistant",
+      ".",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "user",
+      "Ċ"
+    ],
+    "right_tokens": [
+      "Describe",
+      "Ġthis",
+      "Ġimage",
+      "Ġin",
+      "Ġone",
+      "Ġsentence",
+      ":",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "assistant",
+      "Ċ"
+    ]
+  },
+  "inputs": {
+    "cache": "nice_final",
+    "input": "image",
+    "transform": "none",
+    "features": "clip_vitl14",
+    "dim": 768,
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+    "arrays_read": [
+      "concept_test",
+      "concept_train",
+      "concept_val",
+      "cond_test",
+      "cond_train",
+      "cond_val",
+      "img_test",
+      "img_train",
+      "img_val"
+    ]
+  },
+  "adapter_sha256": "ed7e56c7b7735c1660c93658ee0de87aab1c09ba6ddb002dcff58ac8cb5dbf79",
+  "adapter_step": 2250,
+  "labels": null,
+  "text_stats": {
+    "ref:image_feature": {
+      "n": 200,
+      "n_distinct": 198,
+      "object_named": 45,
+      "ended_by_end_token": 200,
+      "most_common": "A sparrow sits on a branch.",
+      "most_common_count": 2
+    },
+    "ref:image_shuffled": {
+      "n": 200,
+      "n_distinct": 198,
+      "object_named": 0,
+      "ended_by_end_token": 200,
+      "most_common": "A sparrow sits on a branch.",
+      "most_common_count": 2
+    },
+    "ref:image_constant": {
+      "n": 200,
+      "n_distinct": 1,
+      "object_named": 1,
+      "ended_by_end_token": 200,
+      "most_common": "A bell on a table.",
+      "most_common_count": 200
+    }
+  },
+  "seconds": 6.8,
+  "test_references_read": false,
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "git": {
+    "commit": "55205d863a6da8dc7a1ca60465a2d45c93de1c32",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-27 00:09:07"
+}

@@ -1,0 +1,8 @@
+_base_: base.yaml
+# 忠实度敏感性（可选，只在 k1 组）：与 all_final 只差损失覆盖范围（两个阶段都覆盖软提示之后的全部文本）。阶段 3。
+b2t:
+  experiment: all_final_t2tloss
+  vectors: {cache: nice_final, input: eeg}
+  labels: {enabled: true, cache: nice_final}
+  adapter: {init_from: img_final_label_t2tloss}
+  train: {loss_scope: prompt_and_caption}

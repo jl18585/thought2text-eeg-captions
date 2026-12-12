@@ -1,0 +1,71 @@
+{
+  "systems": {
+    "ref:image_feature": {
+      "n": 222,
+      "n_distinct": 210,
+      "object_named": 102,
+      "ended_by_end_token": 222,
+      "most_common": "A sewing machine on a table.",
+      "most_common_count": 3
+    },
+    "ref:image_shuffled": {
+      "n": 222,
+      "n_distinct": 210,
+      "object_named": 0,
+      "ended_by_end_token": 222,
+      "most_common": "A sewing machine on a table.",
+      "most_common_count": 3
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 444,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    5,
+    8.36,
+    12
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      26,
+      26
+    ],
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.11034870147705078,
+    "different": [
+      {
+        "row": 2,
+        "first_different_step": 1,
+        "logprob_of_own_choice": [
+          -2.2742,
+          -2.4006
+        ],
+        "max_abs_logprob_diff_before": 0.0
+      },
+      {
+        "row": 7,
+        "first_different_step": 9,
+        "logprob_of_own_choice": [
+          -1.597,
+          -1.5573
+        ],
+        "max_abs_logprob_diff_before": 0.0966
+      }
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 6.0,
+  "captions_per_second": 74.54,
+  "peak_gpu_mem_gb": 25.75,
+  "unigram_f1": {
+    "ref:image_feature": 0.48269133772229744,
+    "ref:image_shuffled": 0.22972359655796187
+  },
+  "created": "2026-11-27 01:36:27"
+}

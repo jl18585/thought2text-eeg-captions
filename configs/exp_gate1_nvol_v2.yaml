@@ -1,0 +1,41 @@
+_base_: exp_gate1_nvol.yaml
+
+# Step 2 (Method 2 + Method 3): Soft Temporal Gating + High-NVOL Targets (l10, l14) + final_768 baseline.
+# All 3 branches see the full [0, 600ms] EEG; Early and Late use learnable SoftTemporalGate initialized
+# smoothly on 48-220ms and 200-560ms with mild prior + smoothness regularization (9 cells total, ~5 min on A100).
+experiment:
+  tag: nvol_v2_soft_nvol
+
+gate1:
+  tag: nvol_v2_soft_nvol
+
+  windows:
+    early:
+      slice: [0, 150]
+      soft_prior: [12, 55]      # 48..220 ms soft prior
+      init_in: 2.2
+      init_out: -0.8
+      floor: 0.10
+      ramp: 5
+      prior_weight: 0.15
+      smooth_weight: 0.10
+    late:
+      slice: [0, 150]
+      soft_prior: [50, 140]     # 200..560 ms soft prior
+      init_in: 2.2
+      init_out: -0.8
+      floor: 0.10
+      ramp: 5
+      prior_weight: 0.15
+      smooth_weight: 0.10
+    full: [0, 150]
+
+  targets:
+    l4:        null
+    l8:        null
+    l10:       clip_vitl14_l10
+    l12:       null
+    l14:       clip_vitl14_l14
+    l18:       null
+    final_768: clip_vitl14
+    clip_text: null

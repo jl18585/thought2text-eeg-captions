@@ -1,0 +1,4 @@
+23:18:17 | INFO | [Export/Qual] Exported 6 test qualitative images -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v3_method4/report_assets/qual_images
+23:18:17 | INFO | [Export/Qual] Exported 8 concept-val qualitative images -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v3_method4/report_assets/qual_images
+23:18:17 | INFO | [Export/Trace] Tracing split=test cond_idx=112 concept='meatloaf' ref='A meatloaf with spinach and tomato sauce on a plate.'
+23:18:44 | INFO | [Export/Trace] Saved trace_sample.npz (0.56 MB) + trace_sample.json | EEG='A hearty meatloaf with gravy and vegetables.' | IMG='A meatloaf on a plate.'

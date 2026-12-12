@@ -1,0 +1,201 @@
+cond_idx,img_relpath,concept,caption,source,mentions_concept
+0,test_images/00001_aircraft_carrier/aircraft_carrier_06s.jpg,aircraft_carrier,An aircraft carrier sails across the ocean.,vlm,1
+1,test_images/00002_antelope/antelope_01b.jpg,antelope,An antelope stands in the grassland.,vlm,1
+2,test_images/00003_backscratcher/backscratcher_01b.jpg,backscratcher,A wooden backscratcher lies on the table.,vlm,1
+3,test_images/00004_balance_beam/balance_beam_04s.jpg,balance_beam,A wooden balance beam on grass.,vlm,1
+4,test_images/00005_banana/banana_09s.jpg,banana,Three ripe bananas on a white plate.,vlm,1
+5,test_images/00006_baseball_bat/baseball_bat_10s.jpg,baseball_bat,Two baseball bats on artificial turf.,vlm,1
+6,test_images/00007_basil/basil_05s.jpg,basil,A potted basil plant in a greenhouse.,vlm,1
+7,test_images/00008_basketball/basketball_05s.jpg,basketball,A basketball rests on the court.,vlm,1
+8,test_images/00009_bassoon/bassoon_01b.jpg,bassoon,A bassoon stands on a stand in an empty auditorium.,vlm,1
+9,test_images/00010_baton4/baton4_05s.jpg,baton4,A yellow baton being passed between athletes.,vlm,1
+10,test_images/00011_batter/batter_01b.jpg,batter,A whisk rests in a bowl of creamy batter.,vlm,1
+11,test_images/00012_beaver/beaver_04s.jpg,beaver,A beaver eating a nut.,vlm,1
+12,test_images/00013_bench/bench_01b.jpg,bench,A wooden bench sits in a lush green garden.,vlm,1
+13,test_images/00014_bike/bike_22s.jpg,bike,A bike on a forest trail.,vlm,1
+14,test_images/00015_birthday_cake/birthday_cake_01b.jpg,birthday_cake,A birthday cake with lit candles on a table.,vlm,1
+15,test_images/00016_blowtorch/blowtorch_08s.jpg,blowtorch,A blowtorch sprays flame on a table.,vlm,1
+16,test_images/00017_boat/boat_01b.jpg,boat,A lone boat floats on calm water.,vlm,1
+17,test_images/00018_bok_choy/bok_choy_03s.jpg,bok_choy,Three bok choy on a wooden surface.,vlm,1
+18,test_images/00019_bonnet/bonnet_08s.jpg,bonnet,A straw bonnet with a bow sits on a stand.,vlm,1
+19,test_images/00020_bottle_opener/bottle_opener_13s.jpg,bottle_opener,A bottle opener with engraved name.,vlm,1
+20,test_images/00021_brace/brace_08s.jpg,brace,A black brace on a wooden surface.,vlm,1
+21,test_images/00022_bread/bread_19s.jpg,bread,A loaf of whole wheat bread on a cutting board.,vlm,1
+22,test_images/00023_breadbox/breadbox_01b.jpg,breadbox,A wooden breadbox under the counter holds bread.,vlm,1
+23,test_images/00024_bug/bug_08s.jpg,bug,A bug on a leaf.,vlm,1
+24,test_images/00025_buggy/buggy_07s.jpg,buggy,A buggy sits on a muddy trail.,vlm,1
+25,test_images/00026_bullet/bullet_01s.jpg,bullet,A single brass bullet lies on a dark surface.,vlm,1
+26,test_images/00027_bun/bun_01b.jpg,bun,Three sesame seed buns on a plate.,vlm,1
+27,test_images/00028_bush/bush_07s.jpg,bush,Three well-maintained bushes in a mulched garden bed.,vlm,1
+28,test_images/00029_calamari/calamari_01b.jpg,calamari,Several calamari rings on a plate with a lemon wedge.,vlm,1
+29,test_images/00030_candlestick/candlestick_04s.jpg,candlestick,Two brass candlesticks on the table.,vlm,1
+30,test_images/00031_cart/cart_09s.jpg,cart,A wooden cart on the grass.,vlm,1
+31,test_images/00032_cashew/cashew_01b.jpg,cashew,A glass bowl holds roasted cashews.,vlm,1
+32,test_images/00033_cat/cat_01b.jpg,cat,A cat sitting on a branch.,vlm,1
+33,test_images/00034_caterpillar/caterpillar_03s.jpg,caterpillar,A green caterpillar on a leaf.,vlm,1
+34,test_images/00035_cd_player/cd_player_02s.jpg,cd_player,A Sony CD player rests on a plain surface.,vlm,1
+35,test_images/00036_chain/chain_01b.jpg,chain,A metal chain lies on a wooden surface.,vlm,1
+36,test_images/00037_chaps/chaps_18s.jpg,chaps,Two chaps with fringes are worn by a rider.,vlm,1
+37,test_images/00038_cheese/cheese_06s.jpg,cheese,A wedge of Gruyère cheese on a plate with crackers.,vlm,1
+38,test_images/00039_cheetah/cheetah_05s.jpg,cheetah,A cheetah sits beside a dead gazelle in the savanna.,vlm,1
+39,test_images/00040_chest2/chest2_02s.jpg,chest2,A wooden chest sits in a room.,vlm,1
+40,test_images/00041_chime/chime_08s.jpg,chime,A chime stands on a stand indoors.,vlm,1
+41,test_images/00042_chopsticks/chopsticks_11s.jpg,chopsticks,Two chopsticks with wooden tips rest on a stone surface.,vlm,1
+42,test_images/00043_cleat/cleat_09s.jpg,cleat,Two Nike Hyperfuse cleats on carpet.,vlm,1
+43,test_images/00044_cleaver/cleaver_07s.jpg,cleaver,A cleaver rests on a wooden surface.,vlm,1
+44,test_images/00045_coat/coat_01b.jpg,coat,A coat hanging on a hanger.,vlm,1
+45,test_images/00046_cobra/cobra_01b.jpg,cobra,A cobra coiled on the dirt.,vlm,1
+46,test_images/00047_coconut/coconut_01b.jpg,coconut,A coconut on the ground.,vlm,1
+47,test_images/00048_coffee_bean/coffee_bean_01b.jpg,coffee_bean,Several coffee beans in a container.,vlm,1
+48,test_images/00049_coffeemaker/coffeemaker_13s.jpg,coffeemaker,A silver coffeemaker on the table.,vlm,1
+49,test_images/00050_cookie/cookie_09s.jpg,cookie,Several chocolate chip cookies on a napkin.,vlm,1
+50,test_images/00051_cordon_bleu/cordon_bleu_08s.jpg,cordon_bleu,A slice of cordon bleu on a plate.,vlm,1
+51,test_images/00052_coverall/coverall_06s.jpg,coverall,A coverall hanging on a wall.,vlm,1
+52,test_images/00053_crab/crab_17s.jpg,crab,A crab on the beach.,vlm,1
+53,test_images/00054_creme_brulee/creme_brulee_01b.jpg,creme_brulee,A creme brulee in a white bowl on a plate.,vlm,1
+54,test_images/00055_crepe/crepe_18s.jpg,crepe,Three crepes with chocolate and bananas on a plate.,vlm,1
+55,test_images/00056_crib/crib_14n.jpg,crib,A wooden crib in a store.,vlm,1
+56,test_images/00057_croissant/croissant_06s.jpg,croissant,Three golden croissants on a plate.,vlm,1
+57,test_images/00058_crow/crow_11s.jpg,crow,A crow stands on a dirt path.,vlm,1
+58,test_images/00059_cruise_ship/cruise_ship_03s.jpg,cruise_ship,A cruise ship sails on the ocean.,vlm,1
+59,test_images/00060_crumb/crumb_12s.jpg,crumb,A crumb on a plate.,vlm,1
+60,test_images/00061_cupcake/cupcake_11s.jpg,cupcake,A chocolate cupcake with a city view.,vlm,1
+61,test_images/00062_dagger/dagger_06s.jpg,dagger,A silver dagger rests on a wooden surface.,vlm,1
+62,test_images/00063_dalmatian/dalmatian_12s.jpg,dalmatian,A dalmatian runs in the grass.,vlm,1
+63,test_images/00064_dessert/dessert_01b.jpg,dessert,Several trifle desserts in glass cups on plates.,vlm,1
+64,test_images/00065_dragonfly/dragonfly_01b.jpg,dragonfly,A dragonfly perches on a leafy stem.,vlm,1
+65,test_images/00066_dreidel/dreidel_01b.jpg,dreidel,A dreidel spins on a wooden table.,vlm,1
+66,test_images/00067_drum/drum_01b.jpg,drum,A blue drum with drumsticks on a stand.,vlm,1
+67,test_images/00068_duffel_bag/duffel_bag_03s.jpg,duffel_bag,A duffel bag on the floor.,vlm,1
+68,test_images/00069_eagle/eagle_06s.jpg,eagle,An eagle soaring with a fish in its talons.,vlm,1
+69,test_images/00070_eel/eel_02s.jpg,eel,An eel in an aquarium.,vlm,1
+70,test_images/00071_egg/egg_12s.jpg,egg,Six eggs in a bowl.,vlm,1
+71,test_images/00072_elephant/elephant_11n.jpg,elephant,An elephant stands in a zoo enclosure.,vlm,1
+72,test_images/00073_espresso/espresso_01b.jpg,espresso,An espresso cup sits on a saucer.,vlm,1
+73,test_images/00074_face_mask/face_mask_12s.jpg,face_mask,A face mask on a wooden surface.,vlm,1
+74,test_images/00075_ferry/ferry_06s.jpg,ferry,A ferry travels across the water.,vlm,1
+75,test_images/00076_flamingo/flamingo_05s.jpg,flamingo,A flamingo wades in the shallow water.,vlm,1
+76,test_images/00077_folder/folder_11s.jpg,folder,A folder on the desk.,vlm,1
+77,test_images/00078_fork/fork_07s.jpg,fork,A fork on a tablecloth.,vlm,1
+78,test_images/00079_freezer/freezer_04s.jpg,freezer,A freezer with food inside.,vlm,1
+79,test_images/00080_french_horn/french_horn_03s.jpg,french_horn,A French horn rests on a white cloth.,vlm,1
+80,test_images/00081_fruit/fruit_01b.jpg,fruit,Several fruits are piled together.,vlm,1
+81,test_images/00082_garlic/garlic_12n.jpg,garlic,A single garlic bulb on a wooden surface.,vlm,1
+82,test_images/00083_glove/glove_11s.jpg,glove,Two knitted gloves on a wooden surface.,vlm,1
+83,test_images/00084_golf_cart/golf_cart_06s.jpg,golf_cart,A golf cart parked under a tree.,vlm,1
+84,test_images/00085_gondola/gondola_11s.jpg,gondola,"Three gondolas docked in Venice, Italy.",vlm,1
+85,test_images/00086_goose/goose_02s.jpg,goose,A goose flying over the water.,vlm,1
+86,test_images/00087_gopher/gopher_09s.jpg,gopher,A gopher stands alert in the dry grassland.,vlm,1
+87,test_images/00088_gorilla/gorilla_18s.jpg,gorilla,A gorilla stands on grass.,vlm,1
+88,test_images/00089_grasshopper/grasshopper_06s.jpg,grasshopper,Two grasshoppers on a reflective surface.,vlm,1
+89,test_images/00090_grenade/grenade_03s.jpg,grenade,A hand grenade on a brown surface.,vlm,1
+90,test_images/00091_hamburger/hamburger_01s.jpg,hamburger,Three hamburgers on a wooden board.,vlm,1
+91,test_images/00092_hammer/hammer_08s.jpg,hammer,A rusty hammer rests on a colorful surface.,vlm,1
+92,test_images/00093_handbrake/handbrake_08s.jpg,handbrake,The handbrake is in the car.,vlm,1
+93,test_images/00094_headscarf/headscarf_03s.jpg,headscarf,A pink headscarf tied neatly on a chair.,vlm,1
+94,test_images/00095_highchair/highchair_04s.jpg,highchair,A highchair with books on tray.,vlm,1
+95,test_images/00096_hoodie/hoodie_08s.jpg,hoodie,A white hoodie lying flat.,vlm,1
+96,test_images/00097_hummingbird/hummingbird_01b.jpg,hummingbird,A hummingbird perches on a red feeder.,vlm,1
+97,test_images/00098_ice_cube/ice_cube_11s.jpg,ice_cube,Three ice cubes on a wooden surface.,vlm,1
+98,test_images/00099_ice_pack/ice_pack_01b.jpg,ice_pack,An ice pack is on a table.,vlm,1
+99,test_images/00100_jeep/jeep_05s.jpg,jeep,A Jeep Rubicon parked on rugged terrain.,vlm,1
+100,test_images/00101_jelly_bean/jelly_bean_06s.jpg,jelly_bean,Several jelly beans scattered on the table.,vlm,1
+101,test_images/00102_jukebox/jukebox_01n.jpg,jukebox,A vintage jukebox sits in a store.,vlm,1
+102,test_images/00103_kettle/kettle_03n.jpg,kettle,A shiny silver kettle on a stove.,vlm,1
+103,test_images/00104_kneepad/kneepad_12s.jpg,kneepad,A kneepad protects the knee in the grass.,vlm,1
+104,test_images/00105_ladle/ladle_13s.jpg,ladle,A stainless steel ladle rests on a wooden cutting board.,vlm,1
+105,test_images/00106_lamb/lamb_01b.jpg,lamb,A lamb stands on a dirt path.,vlm,1
+106,test_images/00107_lampshade/lampshade_05s.jpg,lampshade,A decorative lampshade hangs from the ceiling.,vlm,1
+107,test_images/00108_laundry_basket/laundry_basket_12s.jpg,laundry_basket,A white laundry basket holds folded towels in a bathroom.,vlm,1
+108,test_images/00109_lettuce/lettuce_05n.jpg,lettuce,A fresh lettuce leaf on a wooden surface.,vlm,1
+109,test_images/00110_lightning_bug/lightning_bug_11s.jpg,lightning_bug,A lightning bug perches on a blade of grass.,vlm,1
+110,test_images/00111_manatee/manatee_05s.jpg,manatee,Two manatees swim underwater.,vlm,1
+111,test_images/00112_marijuana/marijuana_13s.jpg,marijuana,A marijuana plant growing outdoors.,vlm,1
+112,test_images/00113_meatloaf/meatloaf_12s.jpg,meatloaf,A meatloaf with spinach and tomato sauce on a plate.,vlm,1
+113,test_images/00114_metal_detector/metal_detector_02s.jpg,metal_detector,Four metal detectors lean against a wooden fence.,vlm,1
+114,test_images/00115_minivan/minivan_17s.jpg,minivan,A minivan parked on a road.,vlm,1
+115,test_images/00116_modem/modem_04s.jpg,modem,A Comcast Business modem on a wooden table.,vlm,1
+116,test_images/00117_mosquito/mosquito_02s.jpg,mosquito,A mosquito on human skin.,vlm,1
+117,test_images/00118_muff/muff_12s.jpg,muff,A purple fur muff in a person's hand.,vlm,1
+118,test_images/00119_music_box/music_box_06s.jpg,music_box,A music box in a wooden box.,vlm,1
+119,test_images/00120_mussel/mussel_11s.jpg,mussel,Several mussels in a bowl.,vlm,1
+120,test_images/00121_nightstand/nightstand_05s.jpg,nightstand,A wooden nightstand with two drawers stands beside a bed.,vlm,1
+121,test_images/00122_okra/okra_14n.jpg,okra,Several okra in a yellow basket.,vlm,1
+122,test_images/00123_omelet/omelet_10s.jpg,omelet,A savory omelet with tomatoes and cheese on a plate.,vlm,1
+123,test_images/00124_onion/onion_10s.jpg,onion,Three red onions on a white table.,vlm,1
+124,test_images/00125_orange/orange_07s.jpg,orange,Several oranges on a wooden surface.,vlm,1
+125,test_images/00126_orchid/orchid_05s.jpg,orchid,Two yellow orchids bloom in the garden.,vlm,1
+126,test_images/00127_ostrich/ostrich_03s.jpg,ostrich,An ostrich walks on a dirt road.,vlm,1
+127,test_images/00128_pajamas/pajamas_13s.jpg,pajamas,Two blue striped pajamas on a tiled floor.,vlm,1
+128,test_images/00129_panther/panther_01b.jpg,panther,A black panther prowls through the grass.,vlm,1
+129,test_images/00130_paperweight/paperweight_07s.jpg,paperweight,A paperweight on the desk.,vlm,1
+130,test_images/00131_pear/pear_01b.jpg,pear,Two pears hanging from a tree branch.,vlm,1
+131,test_images/00132_pepper1/pepper1_14s.jpg,pepper1,Several black peppercorns scattered on a white surface.,vlm,0
+132,test_images/00133_pheasant/pheasant_20s.jpg,pheasant,A pheasant stands in the grassland.,vlm,1
+133,test_images/00134_pickax/pickax_05s.jpg,pickax,A wooden-handled pickax leans against a wooden wall.,vlm,1
+134,test_images/00135_pie/pie_18s.jpg,pie,A golden apple pie sits on a cooling rack.,vlm,1
+135,test_images/00136_pigeon/pigeon_05s.jpg,pigeon,A pigeon perches on a wire.,vlm,1
+136,test_images/00137_piglet/piglet_02s.jpg,piglet,A piglet stands in the grass.,vlm,1
+137,test_images/00138_pocket/pocket_04s.jpg,pocket,A back pocket of a pair of jeans.,vlm,1
+138,test_images/00139_pocketknife/pocketknife_01b.jpg,pocketknife,A pocketknife with tools inside.,vlm,1
+139,test_images/00140_popcorn/popcorn_07s.jpg,popcorn,A bowl of popcorn on a table.,vlm,1
+140,test_images/00141_popsicle/popsicle_04s.jpg,popsicle,Three popsicles on a patterned surface.,vlm,1
+141,test_images/00142_possum/possum_05s.jpg,possum,A possum perches on a log.,vlm,1
+142,test_images/00143_pretzel/pretzel_01b.jpg,pretzel,A pretzel resting on parchment paper.,vlm,1
+143,test_images/00144_pug/pug_09s.jpg,pug,A pug standing on a mat.,vlm,1
+144,test_images/00145_punch2/punch2_14s.jpg,punch2,A silver punch on a desk near a notebook.,vlm,1
+145,test_images/00146_purse/purse_06s.jpg,purse,A green purse on the table.,vlm,1
+146,test_images/00147_radish/radish_10s.jpg,radish,Several radishes on a wooden surface.,vlm,1
+147,test_images/00148_raspberry/raspberry_10n.jpg,raspberry,A ripe raspberry hangs from a bush.,vlm,1
+148,test_images/00149_recorder/recorder_14s.jpg,recorder,A wooden recorder rests on sheet music.,vlm,1
+149,test_images/00150_rhinoceros/rhinoceros_09s.jpg,rhinoceros,A rhinoceros roams the savanna.,vlm,1
+150,test_images/00151_robot/robot_02s.jpg,robot,A robot standing on the carpet.,vlm,1
+151,test_images/00152_rooster/rooster_03s.jpg,rooster,A rooster stands in the grass.,vlm,1
+152,test_images/00153_rug/rug_09s.jpg,rug,A red rug on the hardwood floor.,vlm,1
+153,test_images/00154_sailboat/sailboat_05s.jpg,sailboat,A sailboat sails on the open sea.,vlm,1
+154,test_images/00155_sandal/sandal_03s.jpg,sandal,Two sandals on a carpet.,vlm,1
+155,test_images/00156_sandpaper/sandpaper_08s.jpg,sandpaper,A roll of sandpaper on a wooden surface.,vlm,1
+156,test_images/00157_sausage/sausage_04s.jpg,sausage,A smoked sausage on parchment paper.,vlm,1
+157,test_images/00158_scallion/scallion_04s.jpg,scallion,Four bundles of fresh scallions tied with blue rubber bands.,vlm,1
+158,test_images/00159_scallop/scallop_02s.jpg,scallop,Three seared scallops on a white plate with greens.,vlm,1
+159,test_images/00160_scooter/scooter_07s.jpg,scooter,A scooter leans against a wall.,vlm,1
+160,test_images/00161_seagull/seagull_09s.jpg,seagull,A seagull stands on sandy beach.,vlm,1
+161,test_images/00162_seaweed/seaweed_07s.jpg,seaweed,Several kelp seaweed swaying underwater.,vlm,1
+162,test_images/00163_seed/seed_07s.jpg,seed,Several flax seeds on a wooden spoon.,vlm,1
+163,test_images/00164_skateboard/skateboard_01b.jpg,skateboard,A skateboard rests on a concrete ledge near grass.,vlm,1
+164,test_images/00165_sled/sled_10s.jpg,sled,A sled on the snow.,vlm,1
+165,test_images/00166_sleeping_bag/sleeping_bag_01b.jpg,sleeping_bag,A sleeping bag on a green mat.,vlm,1
+166,test_images/00167_slide/slide_04s.jpg,slide,A slide on the grass.,vlm,1
+167,test_images/00168_slingshot/slingshot_07s.jpg,slingshot,A slingshot resting on fabric.,vlm,1
+168,test_images/00169_snowshoe/snowshoe_04s.jpg,snowshoe,Two snowshoes on a wooden floor.,vlm,1
+169,test_images/00170_spatula/spatula_08s.jpg,spatula,A metal spatula rests on a wooden table.,vlm,1
+170,test_images/00171_spoon/spoon_04s.jpg,spoon,A shiny spoon rests on a wooden surface.,vlm,1
+171,test_images/00172_station_wagon/station_wagon_04s.jpg,station_wagon,A red station wagon parked in front of a building.,vlm,1
+172,test_images/00173_stethoscope/stethoscope_11s.jpg,stethoscope,A stethoscope lies on a white surface.,vlm,1
+173,test_images/00174_strawberry/strawberry_09n.jpg,strawberry,A strawberry grows on a vine.,vlm,1
+174,test_images/00175_submarine/submarine_09s.jpg,submarine,A submarine travels through the ocean.,vlm,1
+175,test_images/00176_suit/suit_13s.jpg,suit,A man wearing a suit with hands in pockets.,vlm,1
+176,test_images/00177_t-shirt/t-shirt_15s.jpg,t-shirt,A t-shirt hanging on a hanger.,vlm,1
+177,test_images/00178_table/table_07s.jpg,table,A wooden table on the floor.,vlm,1
+178,test_images/00179_taillight/taillight_08s.jpg,taillight,A shiny taillight on a pink car.,vlm,1
+179,test_images/00180_tape_recorder/tape_recorder_01b.jpg,tape_recorder,A vintage tape recorder with a cassette and a tape.,vlm,1
+180,test_images/00181_television/television_12s.jpg,television,A silver television sits on a wooden shelf.,vlm,1
+181,test_images/00182_tiara/tiara_07s.jpg,tiara,A tiara on a blue cloth.,vlm,1
+182,test_images/00183_tick/tick_06s.jpg,tick,A lone tick clings to human skin.,vlm,1
+183,test_images/00184_tomato_sauce/tomato_sauce_02s.jpg,tomato_sauce,A tomato sauce in a pot.,vlm,1
+184,test_images/00185_tongs/tongs_12s.jpg,tongs,A pair of tongs rests on a bamboo mat.,vlm,1
+185,test_images/00186_tool/tool_10s.jpg,tool,A hammer with a tool bag.,vlm,1
+186,test_images/00187_top_hat/top_hat_13s.jpg,top_hat,A black top hat rests on a red velvet armchair.,vlm,1
+187,test_images/00188_treadmill/treadmill_11s.jpg,treadmill,A treadmill in a living room.,vlm,1
+188,test_images/00189_tube_top/tube_top_11s.jpg,tube_top,A tube top on a mannequin.,vlm,1
+189,test_images/00190_turkey/turkey_01s.jpg,turkey,A turkey stands proudly in the field.,vlm,1
+190,test_images/00191_unicycle/unicycle_10s.jpg,unicycle,A single unicycle lies on the pavement.,vlm,1
+191,test_images/00192_vise/vise_11s.jpg,vise,A bench vise on a workbench.,vlm,1
+192,test_images/00193_volleyball/volleyball_10s.jpg,volleyball,A volleyball rests on the sandy beach.,vlm,1
+193,test_images/00194_wallpaper/wallpaper_01b.jpg,wallpaper,A damask wallpaper adorns the wall.,vlm,1
+194,test_images/00195_walnut/walnut_02s.jpg,walnut,Two walnuts on a wooden surface.,vlm,1
+195,test_images/00196_wheat/wheat_05n.jpg,wheat,A golden wheat stalk stands tall against a blue sky.,vlm,1
+196,test_images/00197_wheelchair/wheelchair_02s.jpg,wheelchair,A single wheelchair rests on the pavement.,vlm,1
+197,test_images/00198_windshield/windshield_09s.jpg,windshield,A windshield on a white car in a residential street.,vlm,1
+198,test_images/00199_wine/wine_05s.jpg,wine,Two glasses of wine on a table.,vlm,1
+199,test_images/00200_wok/wok_12s.jpg,wok,A wooden-handled wok on a table.,vlm,1

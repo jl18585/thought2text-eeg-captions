@@ -1,0 +1,26 @@
+04:08:01 | INFO | LLM Qwen/Qwen2.5-7B-Instruct | prompt identical to stage 6: '<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n'
+04:08:01 | INFO | test EEG (200, 1, 63, 250) (std 0.1963); 200 conditions; shuffled-EEG control: 0 pairs share a concept
+04:08:09 | INFO | LLM loaded in 8s on cuda (torch.bfloat16); greedy decoding, at most 40 new tokens
+04:08:10 | INFO | image_clip_vitl14: adapter /scratch/NETID/b2l/checkpoints/stage6/sub-01/v3s_img_k16/image_clip_vitl14/adapter_best.pt (stage-6 step 1250, 16 soft-prompt vector(s)); input: CLIP vectors of the test pictures
+04:08:34 | INFO | image_clip_vitl14: own loop vs generate(): 8 of 8 captions identical
+04:08:37 | INFO | image_clip_vitl14: 200 captions in 24s | ended by end token 200 | distinct 199 | object named 84 (shuffled 0) | mean-vector caption: 'A wooden saxophone on a wooden table.'
+04:08:37 | INFO |       aircraft_carrier -> A warship docked at a port.
+04:08:37 | INFO |                 chest2 -> A wooden trunk sits in a room.
+04:08:37 | INFO |            french_horn -> A shiny tuba rests on a red carpet.
+04:08:37 | INFO |                 mussel -> Several mussels in a bowl.
+04:08:37 | INFO |                scooter -> A scooter leans against a wall.
+04:08:37 | INFO |                    wok -> A wok on a wooden surface.
+04:08:37 | INFO | 
+# Stage 7 — captions generated from test EEG, `v3s_img_k16` (sub-01)
+
+One caption per test condition and route (greedy decoding). This table only describes the generated text; it is not the evaluation — stage 8 compares the captions with the pictures and the references.
+
+| route | run | captions | ended by end token | distinct | mean words | object named (real / shuffled EEG) | identical to shuffled-EEG caption | same as mean-vector caption | most common caption |
+|---|---|---|---|---|---|---|---|---|---|
+| image | `image_clip_vitl14` | 200 | 200 | 199 | 6.9 | 84 / 0 of 200 | 0 | 0 | “A white shirt hanging on a hanger.” × 2 |
+
+- **object named**: the caption contains the object name of the picture as a whole word (plural tolerant; synonyms do not count). A quick count from the dataset labels, not the stage-8 evaluation.
+- **shuffled EEG**: every condition gets the EEG vector of another test condition.
+- **mean-vector caption**: what the route writes for the average training EEG vector: image: “A wooden saxophone on a wooden table.”.
+
+04:08:37 | INFO | logged in /scratch/NETID/b2l/results/stage7/sub-01/test_generations.jsonl; files -> /scratch/NETID/b2l/results/stage7/sub-01/v3s_img_k16

@@ -1,0 +1,528 @@
+{
+  "tag": "v3s_img_k1",
+  "subject": "sub-01",
+  "n_test": 200,
+  "systems": [
+    {
+      "system": "image:real",
+      "route": "image",
+      "kind": "real picture vector"
+    },
+    {
+      "system": "image:shuffled",
+      "route": "image",
+      "kind": "shuffled picture vector"
+    },
+    {
+      "system": "image:constant",
+      "route": "image",
+      "kind": "one caption for all (mean picture vector)"
+    },
+    {
+      "system": "anchor:reference_shuffled",
+      "route": "anchor",
+      "kind": "reference of another picture"
+    },
+    {
+      "system": "anchor:reference",
+      "route": "anchor",
+      "kind": "the reference itself"
+    }
+  ],
+  "metrics": {
+    "image:real": {
+      "bleu1": {
+        "mean": 0.42950403428735506,
+        "sd": 0.21036667058549735,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.15366211816319555,
+        "sd": 0.17538730479238393,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.48068128148678924,
+        "sd": 0.21324742260319993,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.23058471905263167,
+        "sd": 0.220335324184106,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.4749204271450525,
+        "sd": 0.2142354816057617,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.45526346194048256,
+        "sd": 0.2352296083769611,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.9391696572303772,
+        "sd": 0.02578344958377567,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.82,
+        "sd": 0.5362835071116768,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 2.43,
+        "sd": 1.0700934538627924,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.5414982265792787,
+        "sd": 0.1302873239498709,
+        "n": 200
+      }
+    },
+    "image:shuffled": {
+      "bleu1": {
+        "mean": 0.22398306914251592,
+        "sd": 0.13376698708191545,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.04738142662333338,
+        "sd": 0.05365000423948822,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.253154721675126,
+        "sd": 0.14379343618699328,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.04864464579489867,
+        "sd": 0.09661127952631783,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.24933673921898564,
+        "sd": 0.1424987537566624,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.22806197031104056,
+        "sd": 0.1321771731479893,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.902362088561058,
+        "sd": 0.01653678170040414,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.845,
+        "sd": 0.5205525910030608,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.085,
+        "sd": 0.29626845934051094,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.22273718715878205,
+        "sd": 0.08988289149488271,
+        "n": 200
+      }
+    },
+    "image:constant": {
+      "bleu1": {
+        "mean": 0.14139087659752253,
+        "sd": 0.11115460888988603,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.028147321613981688,
+        "sd": 0.03424643894934153,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.1554255289778628,
+        "sd": 0.1161114641181638,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.0036363635867768607,
+        "sd": 0.04049283128882352,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.1554255289778628,
+        "sd": 0.1161114641181638,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.14640355850175266,
+        "sd": 0.06467623134514434,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8967464953660965,
+        "sd": 0.012685727947815731,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.01,
+        "sd": 0.1410673597966589,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.21664559997152538,
+        "sd": 0.06302507617564347,
+        "n": 200
+      }
+    },
+    "anchor:reference_shuffled": {
+      "bleu1": {
+        "mean": 0.2009566706929052,
+        "sd": 0.12590948173315508,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.040561335016473354,
+        "sd": 0.03751651902620183,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.22811318957390672,
+        "sd": 0.13710707382148513,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.04014360527525974,
+        "sd": 0.0785169462902955,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.22385723719295433,
+        "sd": 0.13574391087693435,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.21401786499300454,
+        "sd": 0.12304658099158972,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.899190265238285,
+        "sd": 0.0168599706525831,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.79,
+        "sd": 0.534696175411794,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.08,
+        "sd": 0.2712931993250107,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.21194112264784054,
+        "sd": 0.09582303297403993,
+        "n": 200
+      }
+    },
+    "anchor:reference": {
+      "bleu1": {
+        "mean": 0.9995,
+        "sd": 0.007053367989832942,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.9982901850323813,
+        "sd": 0.024119908322278952,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.9994999949999996,
+        "sd": 0.00705336798983294,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.9988888838888886,
+        "sd": 0.01567415108851765,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.9994999949999996,
+        "sd": 0.00705336798983294,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.998367437606924,
+        "sd": 0.006613162281684542,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.9997797578573226,
+        "sd": 0.003107032967941756,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.6627363912761212,
+        "sd": 0.07817820150392675,
+        "n": 200
+      }
+    }
+  },
+  "object_named": {
+    "image:real": 81,
+    "image:shuffled": 0,
+    "image:constant": 0,
+    "anchor:reference_shuffled": 0,
+    "anchor:reference": 199
+  },
+  "paired": {
+    "image:real − image:shuffled": {
+      "rouge1": {
+        "value": 0.22752655981166328,
+        "ci95": [
+          0.19483436249140723,
+          0.2611210918753223
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.18194007325773304,
+        "ci95": [
+          0.15068525724249313,
+          0.2140220028309118
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.22558368792606692,
+        "ci95": [
+          0.19313729635460417,
+          0.25862927696614324
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.20552096514483906,
+        "ci95": [
+          0.17340884363473022,
+          0.23805819824815927
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.10628069153986221,
+        "ci95": [
+          0.08191815074746105,
+          0.1324676996087919
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.22720149162944203,
+        "ci95": [
+          0.19348363877070976,
+          0.26107089996849087
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.036807568669319154,
+        "ci95": [
+          0.03325669280439615,
+          0.040369171068072314
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": -0.025,
+        "ci95": [
+          -0.13,
+          0.075
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 1.345,
+        "ci95": [
+          1.2,
+          1.495
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": 0.31876103942049666,
+        "ci95": [
+          0.29960627934371586,
+          0.33798934220569204
+        ],
+        "n": 200
+      }
+    },
+    "image:real − image:constant": {
+      "rouge1": {
+        "value": 0.3252557525089264,
+        "ci95": [
+          0.2910538552848854,
+          0.3592604528276763
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.2269483554658548,
+        "ci95": [
+          0.19541292647462294,
+          0.2589037507118668
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.31949489816718973,
+        "ci95": [
+          0.28512198467738104,
+          0.3535683448586038
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.2881131576898325,
+        "ci95": [
+          0.2549043809874733,
+          0.3216653764378695
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.12551479654921388,
+        "ci95": [
+          0.10079852315933345,
+          0.15205021394790258
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.30885990343872993,
+        "ci95": [
+          0.2744861449851997,
+          0.34284422682591464
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.0424231618642807,
+        "ci95": [
+          0.038948812998831274,
+          0.045923220917582504
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": -0.18,
+        "ci95": [
+          -0.26,
+          -0.11
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 1.42,
+        "ci95": [
+          1.27,
+          1.57
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": 0.3248526266077533,
+        "ci95": [
+          0.3037835541606182,
+          0.3452644894301193
+        ],
+        "n": 200
+      }
+    }
+  },
+  "parts": {
+    "metrics": {
+      "nltk_data": "/scratch/NETID/b2l/cache/nltk_data",
+      "source": "https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)",
+      "bertscore": {
+        "implementation": "bert_score 0.3.12",
+        "model": "roberta-large (lang='en')",
+        "device": "cpu",
+        "rescale_with_baseline": false,
+        "earlier_errors": [
+          "roberta-large (lang='en') on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+          "FacebookAI/roberta-large, layer 17 on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl."
+        ],
+        "direct_implementation_max_abs_diff": 0.04418039321899414
+      }
+    },
+    "clipscore": {
+      "model": "openai/clip-vit-large-patch14",
+      "weight": 2.5,
+      "image_features": "clip_vitl14",
+      "definition": "w * max(cos(text embedding, image embedding), 0), no reference used"
+    },
+    "judge": {
+      "model": "microsoft/phi-4",
+      "dtype": "torch.bfloat16",
+      "decoding": "greedy, max_new_tokens 24",
+      "prompt": "You are a helpful language evaluator. Evaluate input sentence 2 and rate its fluency on a Likert scale of 1-5, where 5 is highly fluent. Then compare the two sentences and rate how adequate input sentence 2 is with respect to input sentence 1, again on a Likert scale of 1-5, where 5 is highly adequate.\nInput sentence 1: {s1}\nInput sentence 2: {s2}\nAnswer with JSON only, in this form: {{\"fluency\": <integer 1-5>, \"adequacy\": <integer 1-5>}}",
+      "sentence_1": "reference caption",
+      "sentence_2": "caption being rated",
+      "n_pairs": 996,
+      "n_rows_unparsed": 0,
+      "seconds": 96.1,
+      "note": "Thought2Text used GPT-4o with the same task; the judge model was replaced by a local one"
+    }
+  },
+  "references": {
+    "file": "/scratch/NETID/b2l/data/captions/qwen25vl7b_simple_test.csv",
+    "sha256": "6fa13f4956dfed4547d2c78040d009f12fcf7f8b045dd58a66723fd77ef09ba0",
+    "note": "written by a vision-language model with the object name given; not checked by hand"
+  },
+  "captions": {
+    "image": {
+      "file": "/scratch/NETID/b2l/results/stage7/sub-01/v3s_img_k1/image_clip_vitl14/test_captions.csv",
+      "sha256": "844316f11ce7217b2196260b06141da3140e46af29c0ee404fd74dc6f9f073fa"
+    }
+  },
+  "packages": {
+    "nltk": "3.10.4",
+    "rouge": "1.0.1",
+    "bert_score": "0.3.12",
+    "transformers": "5.24.0",
+    "torch": "2.14.1+cu126"
+  },
+  "clean_up": "Thought2Text clean-up applied to the captions being scored (first sentence, unusual symbols removed)",
+  "protocol": "scores the fixed stage-7 captions; nothing is generated or trained here",
+  "git": {
+    "commit": "726af09dc46f1312ea7724f40e26f0ce6b352028",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-24 04:16:51"
+}

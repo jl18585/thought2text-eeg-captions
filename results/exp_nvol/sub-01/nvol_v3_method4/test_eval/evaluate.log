@@ -1,0 +1,42 @@
+22:54:24 | INFO | [Test/Gate1] early__l10         | Top1=53.00% Top5=86.50% CSLS5=92.50% MRR=0.6710 cos=0.269
+22:54:25 | INFO | [Test/Gate1] late__l10          | Top1=50.50% Top5=84.50% CSLS5=91.50% MRR=0.6476 cos=0.268
+22:54:26 | INFO | [Test/Gate1] full__l10          | Top1=50.50% Top5=86.50% CSLS5=93.00% MRR=0.6578 cos=0.271
+22:54:27 | INFO | [Test/Gate1] late__l14          | Top1=40.50% Top5=76.50% CSLS5=88.00% MRR=0.5671 cos=0.214
+22:54:27 | INFO | [Test/Gate1] early__l14         | Top1=44.50% Top5=79.00% CSLS5=89.50% MRR=0.5969 cos=0.219
+22:54:28 | INFO | [Test/Gate1] full__l14          | Top1=45.00% Top5=78.00% CSLS5=88.50% MRR=0.5934 cos=0.219
+22:54:29 | INFO | [Test/Gate1] full__final_768    | Top1=15.00% Top5=43.50% CSLS5=54.50% MRR=0.3008 cos=0.127
+22:56:31 | INFO | [Test/Gate3] Loaded frozen Qwen/Qwen2.5-7B-Instruct in 108.6s
+23:01:22 | INFO | [Test/Gate1] early__l10         | Top1=53.00% Top5=86.50% CSLS5=92.50% MRR=0.6710 cos=0.269
+23:01:22 | INFO | [Test/Gate1] late__l10          | Top1=50.50% Top5=84.50% CSLS5=91.50% MRR=0.6476 cos=0.268
+23:01:23 | INFO | [Test/Gate1] full__l10          | Top1=50.50% Top5=86.50% CSLS5=93.00% MRR=0.6578 cos=0.271
+23:01:23 | INFO | [Test/Gate1] late__l14          | Top1=40.50% Top5=76.50% CSLS5=88.00% MRR=0.5671 cos=0.214
+23:01:24 | INFO | [Test/Gate1] early__l14         | Top1=44.50% Top5=79.00% CSLS5=89.50% MRR=0.5969 cos=0.219
+23:01:24 | INFO | [Test/Gate1] full__l14          | Top1=45.00% Top5=78.00% CSLS5=88.50% MRR=0.5934 cos=0.219
+23:01:25 | INFO | [Test/Gate1] full__final_768    | Top1=15.00% Top5=43.50% CSLS5=54.50% MRR=0.3008 cos=0.127
+23:01:41 | INFO | [Test/Gate3] Loaded frozen Qwen/Qwen2.5-7B-Instruct in 7.7s
+23:01:48 | INFO | [Test/Gate3] G3-0_upper_image           | NLL=1.1594 | obj= 86/200 | ex='A missile cruiser sailing in the ocean.'
+23:01:53 | INFO | [Test/Gate3] G3-1_single_final          | NLL=3.1505 | obj=  2/200 | ex='A brass keyhole on a wooden surface.'
+23:01:58 | INFO | [Test/Gate3] G3-1_final_via_nvol        | NLL=3.0764 | obj=  1/200 | ex='A seaplane is taking off from the water.'
+23:02:03 | INFO | [Test/Gate3] G3-1_final_via_nvol_dual   | NLL=2.9529 | obj=  2/200 | ex='A seaplane is parked on the water.'
+23:02:08 | INFO | [Test/Gate3] G3-2_single_mid            | NLL=2.1995 | obj=  1/200 | ex='A missile is launched from a launchpad.'
+23:02:13 | INFO | [Test/Gate3] G3-3_entangled_dual        | NLL=2.8915 | obj=  1/200 | ex='A jet plane soars over the desert.'
+23:02:18 | INFO | [Test/Gate3] G3-4_disentangled_dual     | NLL=2.9686 | obj=  4/200 | ex='A Boeing 747 soars over the clouds.'
+23:02:23 | INFO | [Test/Gate3] G3-5_swapped_control       | NLL=2.9122 | obj=  2/200 | ex='A crane stands on a construction site.'
+23:02:27 | INFO | [Test/Gate3] G3-6_shuffled_control      | NLL=3.9509 | obj=  0/200 | ex='A bus is parked near a building.'
+23:02:32 | INFO | [Test/Gate3] G3-4_recentered            | NLL=3.0693 | obj=  0/200 | ex='A vintage train locomotive sits on a track.'
+23:02:37 | INFO | [Test/Gate3] G3-4_map_rescaled          | NLL=2.9846 | obj=  0/200 | ex='A tank on the road.'
+23:02:56 | INFO | [Test/Gate4] Generated 4 causal masking modes (N=200) -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v3_method4/test_eval/gate4/causal_captions.csv
+23:03:03 | INFO | BLEU / ROUGE / METEOR for 2600 captions in 7s
+23:04:00 | INFO | BERTScore in 57s (bert_score 0.3.12)
+23:04:15 | INFO | [Test/CLIP] Computed CLIPScore & Cap2Img for 2600 captions (2054 distinct)
+23:07:53 | INFO | judge microsoft/phi-4 loaded in 215s on cuda (torch.bfloat16)
+23:07:55 | INFO | judge 16/2540 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+23:08:25 | INFO | judge 336/2540 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:08:56 | INFO | judge 656/2540 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:09:27 | INFO | judge 976/2540 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+23:09:58 | INFO | judge 1296/2540 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:10:28 | INFO | judge 1616/2540 | '```json\n{"fluency": 2, "adequacy": 1}\n``` \n\n**Explanation:**'
+23:10:59 | INFO | judge 1936/2540 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:11:29 | INFO | judge 2256/2540 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:11:57 | INFO | judge: 2540 distinct pairs rated in 243s; 0 of 2600 rows could not be parsed
+23:17:51 | INFO | [Test/Report] Done -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v3_method4/test_eval/final_report.md

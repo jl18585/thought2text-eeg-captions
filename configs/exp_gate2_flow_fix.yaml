@@ -1,0 +1,19 @@
+_base_: exp_gate2_flow.yaml
+
+# Step 1 controlled bugfix verification:
+# Reuses the EXACT SAME Gate 1 frozen encoders (`gate1_tag: nvol_v1`), changing ONLY the fixed Flow Matching
+# prior: (1) unit-variance sqrt(D) scaling on both target and cond, (2) direct [x_t, cond_scaled] residual fusion
+# with LayerNorm-balanced time/cond embeddings (eliminating conditioning ignorance), (3) t*1000 sinusoidal time
+# embedding + mild contrastive fidelity & condition noise regularization.
+gate2:
+  tag: nvol_v1_fix
+  gate1_tag: nvol_v1
+  mid_target: l8                # locked to l8 for strict apples-to-apples comparison against nvol_v1
+  high_target: final_768
+  final_target: final_768
+
+  flow:
+    ctr_weight: 0.2
+    cond_noise_std: 0.05
+    sample_steps: 12
+    n_samples: 4

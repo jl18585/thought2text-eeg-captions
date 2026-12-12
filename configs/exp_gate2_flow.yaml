@@ -1,0 +1,38 @@
+_base_: exp_gate1_nvol.yaml
+
+# Gate 2: Conditional Rectified Flow (Flow Matching) manifold bridge vs. detached MapHead vs. Raw / Recentered.
+# Trains on Gate 1 frozen contrastive EEG embeddings; strictly uses train + unseen-concept validation split.
+gate2:
+  tag: nvol_v1
+  gate1_tag: nvol_v1
+  mid_target: auto              # auto -> picks best Early mid-layer from Gate 1 (or override e.g. l12)
+  high_target: final_768        # high-level semantic target (final_768 or clip_text)
+  default_high_target: final_768
+  final_target: final_768
+  csls_k: 10
+
+  map_head:
+    hidden: 1024
+    dropout: 0.3
+    lr: 5.0e-4
+    weight_decay: 1.0e-3
+    batch_size: 128
+    epochs: 40
+
+  flow:
+    hidden_dim: 1024
+    depth: 4
+    dropout: 0.1
+    lr: 3.0e-4
+    weight_decay: 1.0e-3
+    batch_size: 128
+    epochs: 50
+    warmup_epochs: 2
+    cos_weight: 1.0
+    geo_weight: 0.5
+    cond_drop_prob: 0.05
+    sample_steps: 8
+    n_samples: 4
+    sample_method: heun
+    eval_every: 5
+    device: auto

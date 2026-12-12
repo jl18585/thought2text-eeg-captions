@@ -1,0 +1,71 @@
+{
+  "systems": {
+    "ref:image_feature": {
+      "n": 222,
+      "n_distinct": 195,
+      "object_named": 222,
+      "ended_by_end_token": 222,
+      "most_common": "Two bunkbeds in a room.",
+      "most_common_count": 3
+    },
+    "ref:image_shuffled": {
+      "n": 222,
+      "n_distinct": 215,
+      "object_named": 219,
+      "ended_by_end_token": 222,
+      "most_common": "A wooden pulpit in a church.",
+      "most_common_count": 2
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 444,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    5,
+    8.71,
+    17
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      28,
+      29
+    ],
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.10188579559326172,
+    "different": [
+      {
+        "row": 3,
+        "first_different_step": 6,
+        "logprob_of_own_choice": [
+          -0.5724,
+          -0.624
+        ],
+        "max_abs_logprob_diff_before": 0.1081
+      },
+      {
+        "row": 7,
+        "first_different_step": 7,
+        "logprob_of_own_choice": [
+          -0.775,
+          -0.8325
+        ],
+        "max_abs_logprob_diff_before": 0.0363
+      }
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 6.5,
+  "captions_per_second": 68.62,
+  "peak_gpu_mem_gb": 23.45,
+  "unigram_f1": {
+    "ref:image_feature": 0.5620458201340554,
+    "ref:image_shuffled": 0.40756135756135753
+  },
+  "created": "2026-11-26 23:18:42"
+}

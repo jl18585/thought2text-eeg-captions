@@ -1,0 +1,7 @@
+_base_: base.yaml
+# 只在 k16 组运行（工程比较基线之上的改进）。
+# 改进 B 的对照：图像域训练的 Adapter 冻结，EEG 向量不做任何处理直接输入（不做 EEG 训练）。
+b2t:
+  experiment: frozen_direct
+  vectors: {cache: nice_final, input: eeg, transform: none}
+  adapter: {init_from: img_final, train_enabled: false}

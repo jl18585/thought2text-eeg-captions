@@ -1,0 +1,46 @@
+_base_: exp_gate2_flow.yaml
+
+# Gate 3: CapDec spherical-noise-injected Dual-Stream vs Single-Stream picture adapters -> frozen LLM,
+# followed by ZERO-FINETUNE plug-in evaluation of all 7 controlled EEG groups (incl. Swapped-Window control).
+gate3:
+  tag: nvol_v1
+  gate2_tag: nvol_v1
+  captions_name: qwen25vl7b_simple
+  bridge_vector_key: flow_m4
+  n_mid_tokens: 8
+  n_high_tokens: 8             # total = 16 tokens, strictly matched to v3s_img_k16
+  max_new_tokens: 24
+  n_boot: 5000
+
+  llm:
+    name: Qwen/Qwen2.5-7B-Instruct
+    dtype: bfloat16
+    device: auto
+
+  prompt:
+    use_chat_template: true
+    system: null
+    instruction: "Describe the image in one sentence."
+    end_token: "<|im_end|>"
+    max_caption_tokens: 32
+
+  train:
+    epochs: 5
+    batch_size: 32
+    eval_batch_size: 32
+    lr: 2.0e-4
+    betas: [0.9, 0.999]
+    weight_decay: 0.01
+    warmup_steps: 100
+    min_lr_ratio: 0.01
+    eval_every_steps: 250
+    grad_clip: 1.0
+    select_on_noisy_val: true  # select checkpoint that generalizes best under noisy spherical perturbations
+    capdec_noise:
+      prob: 0.75
+      sigma_min: 0.15
+      sigma_max: 0.55
+    early_stop:
+      patience: 4
+      min_evals: 4
+      min_delta: 0.0

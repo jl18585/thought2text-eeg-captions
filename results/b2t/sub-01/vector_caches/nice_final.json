@@ -1,0 +1,69 @@
+{
+  "name": "nice_final",
+  "subject": "sub-01",
+  "encoder_checkpoint": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_final_lr1.0e-3/best.pt",
+  "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+  "encoder": {
+    "format": "stage4",
+    "features": "clip_vitl14",
+    "prepare": {
+      "time_window": [
+        0,
+        250
+      ],
+      "normalize": "none"
+    },
+    "route": "contrastive",
+    "time_slice": null,
+    "epoch": 8,
+    "split": {
+      "seed": 2023,
+      "mode": "concept",
+      "n_train": 15800,
+      "n_val": 740,
+      "train_hash": "648b0eef8caa0f2c",
+      "val_hash": "36f2dd3e18bebdba"
+    }
+  },
+  "features": "clip_vitl14",
+  "dim": 768,
+  "split": {
+    "seed": 2023,
+    "mode": "concept",
+    "n_train": 15800,
+    "n_val": 740,
+    "train_hash": "648b0eef8caa0f2c",
+    "val_hash": "36f2dd3e18bebdba"
+  },
+  "n": {
+    "train": 15800,
+    "val": 740,
+    "test": 200
+  },
+  "val_geometry": {
+    "n": 740,
+    "top1": 0.031081080436706543,
+    "top5": 0.14729729294776917,
+    "mrr": 0.09315544366836548,
+    "median_rank": 53.0,
+    "csls_k": 10,
+    "csls_top1": 0.031081080436706543,
+    "csls_top5": 0.15135134756565094,
+    "csls_mrr": 0.09865914285182953,
+    "cos_true": 0.11700975894927979,
+    "pair_cos_eeg": 0.01900206319987774,
+    "pair_cos_img": 0.5285548567771912,
+    "mean_norm_eeg": 0.14257536828517914,
+    "mean_norm_img": 0.727455735206604,
+    "cos_to_img_mean": 0.019791796803474426,
+    "mean_predictor_cos_true": 0.727455735206604
+  },
+  "test_note": "test vectors are stored but no test metric is computed here; see the evaluation ledger",
+  "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+  "git": {
+    "commit": "bad84f245f0accbf7ea907266fc789b69188ce7d",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-26 22:52:36"
+}

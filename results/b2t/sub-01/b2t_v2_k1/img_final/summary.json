@@ -1,0 +1,186 @@
+{
+  "n_train": 15800,
+  "n_val": 740,
+  "use_label": false,
+  "n_soft_tokens": 1,
+  "adapter_params": 2756096,
+  "in_dim": 768,
+  "select_by": "val_loss",
+  "best_eval": 9,
+  "best_step": 2250,
+  "best_metrics": {
+    "eval": 9,
+    "step": 2250,
+    "epoch": 4.5639,
+    "lr": 6.010195612164772e-06,
+    "val_loss": 1.717491900083612,
+    "val_tok_acc": 0.614180602006689,
+    "val_loss_shuffled_vec": 3.511483591137124,
+    "val_loss_meanvec": 3.244028010033445,
+    "val_gap_shuffled_vec": 1.7939916910535119,
+    "val_gap_meanvec": 1.526536109949833,
+    "is_best": 1,
+    "eval_seconds": 7.29
+  },
+  "steps_run": 2465,
+  "total_steps": 2465,
+  "stop_reason": "max_epochs",
+  "train_seconds_this_run": 667.6,
+  "seconds_per_step_incl_evals": 0.271,
+  "eval_seconds_mean": 7.34,
+  "seconds_per_step_train_only": 0.241,
+  "n_evals": 11,
+  "batch_size": 32,
+  "steps_per_epoch": 493,
+  "max_epochs": 5,
+  "peak_gpu_mem_gb": 22.84,
+  "init_from_checkpoint": false,
+  "input_noise": null,
+  "loss_scope": "caption",
+  "selection_note": "val_loss is always the NLL of the reference caption only, whatever the training loss covers",
+  "prompt_example": {
+    "rendered": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n",
+    "n_left": 14,
+    "n_right": 12,
+    "left_tokens": [
+      "<|im_start|>",
+      "system",
+      "Ċ",
+      "You",
+      "Ġare",
+      "Ġa",
+      "Ġhelpful",
+      "Ġassistant",
+      ".",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "user",
+      "Ċ"
+    ],
+    "right_tokens": [
+      "Describe",
+      "Ġthis",
+      "Ġimage",
+      "Ġin",
+      "Ġone",
+      "Ġsentence",
+      ":",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "assistant",
+      "Ċ"
+    ]
+  },
+  "data_scope": "training and validation splits only",
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/b2t/sub-01/b2t_v2_k1/img_final/adapter_best.pt",
+  "git": {
+    "commit": "55205d863a6da8dc7a1ca60465a2d45c93de1c32",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-27 00:08:53",
+  "experiment": "img_final",
+  "protocol": "b2t_v2",
+  "tag": "b2t_v2_k1",
+  "train_fingerprint": "50d21e25ce9a6720",
+  "train_fingerprint_parts": {
+    "captions": {
+      "name": "qwen25vl7b_simple",
+      "sha256": "9f4f1bceeb98bd0b8f5ad5b5ca2a53e01ef5fa3446ddf72f548cc05ec94ac9ff"
+    },
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "features": {
+      "dim": 768,
+      "name": "clip_vitl14"
+    },
+    "init_sha256": null,
+    "input": "image",
+    "labels": {
+      "in_prompt": false,
+      "label_cache_sha256": null,
+      "method": null,
+      "train_filter": null
+    },
+    "llm": {
+      "dtype": "bfloat16",
+      "name": "Qwen/Qwen2.5-7B-Instruct"
+    },
+    "loss_scope": "caption",
+    "n_soft_tokens": 1,
+    "prompt": {
+      "end_token": null,
+      "instruction": "Describe this image in one sentence:",
+      "label_template": "{soft} {label} {instruction}",
+      "max_caption_tokens": 48,
+      "system": "You are a helpful assistant.",
+      "use_chat_template": true
+    },
+    "seed": 2023,
+    "split": {
+      "mode": "concept",
+      "n_train": 15800,
+      "n_val": 740,
+      "seed": 2023,
+      "train_hash": "648b0eef8caa0f2c",
+      "val_hash": "36f2dd3e18bebdba"
+    },
+    "subject": "sub-01",
+    "train": {
+      "batch_size": 32,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "early_stop": {
+        "min_delta": 0.0,
+        "min_evals": 6,
+        "patience": 4
+      },
+      "epochs": 5,
+      "eval_every_steps": 250,
+      "grad_clip": 1.0,
+      "init_match_embed_norm": true,
+      "input_noise": null,
+      "loss_scope": "caption",
+      "lr": 0.0002,
+      "lr_schedule": "cosine",
+      "min_lr_ratio": 0.01,
+      "select_by": "val_loss",
+      "warmup_steps": 100,
+      "weight_decay": 0.0
+    },
+    "train_enabled": true,
+    "transform": "none",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d"
+  },
+  "labels": null,
+  "inputs": {
+    "cache": "nice_final",
+    "input": "image",
+    "transform": "none",
+    "features": "clip_vitl14",
+    "dim": 768,
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+    "arrays_read": [
+      "concept_train",
+      "concept_val",
+      "cond_train",
+      "cond_val",
+      "img_train",
+      "img_val"
+    ]
+  },
+  "captions": {
+    "name": "qwen25vl7b_simple",
+    "sha256": "9f4f1bceeb98bd0b8f5ad5b5ca2a53e01ef5fa3446ddf72f548cc05ec94ac9ff",
+    "n_truncated_train": 0
+  },
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "init_from": null,
+  "init_sha256": null,
+  "adapter_sha256": "ed7e56c7b7735c1660c93658ee0de87aab1c09ba6ddb002dcff58ac8cb5dbf79"
+}

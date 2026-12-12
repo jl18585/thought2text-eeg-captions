@@ -1,0 +1,172 @@
+subject: sub-01
+paths:
+  raw_dir: /scratch/NETID/b2l/data/raw/things-eeg2
+  eeg_dir: /scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01
+  eeg_train_file: preprocessed_eeg_training.npy
+  eeg_test_file: preprocessed_eeg_test.npy
+  images_root: /scratch/NETID/b2l/data/raw/things-eeg2/images
+  image_metadata: /scratch/NETID/b2l/data/raw/things-eeg2/image_metadata.npy
+  checksums: /scratch/NETID/b2l/data/raw/things-eeg2/checksums_sub-01.json
+  processed_dir: /scratch/NETID/b2l/data/processed/sub-01
+  features_dir: /scratch/NETID/b2l/data/features
+  captions_dir: /scratch/NETID/b2l/data/captions
+expected:
+  n_train: 16540
+  n_test: 200
+  train_reps: 4
+  test_reps: 80
+  n_channels: 63
+  n_times: 250
+  n_train_concepts: 1654
+  imgs_per_train_concept: 10
+  n_test_concepts: 200
+  imgs_per_test_concept: 1
+prepare:
+  time_window:
+  - 0
+  - 250
+  normalize: none
+split:
+  seed: 2023
+  n_val: 740
+  mode: concept
+  split_file: splits/train_val_seed2023_concept.json
+experiment:
+  tag: nvol_v1
+  seed: 2023
+  output_root: /scratch/NETID/b2l
+gate1:
+  tag: nvol_v1
+  use_raw_trials: true
+  channel_zscore: true
+  channel_names: null
+  csls_k: 10
+  n_boot: 5000
+  final_target_key: final_768
+  windows:
+    early:
+    - 12
+    - 55
+    late:
+    - 50
+    - 140
+    full:
+    - 0
+    - 150
+  targets:
+    l4: clip_vitl14_l4
+    l8: clip_vitl14_l8
+    l10: clip_vitl14_l10
+    l12: clip_vitl14_l12
+    l14: clip_vitl14_l14
+    l18: clip_vitl14_l18
+    final_768: clip_vitl14
+    clip_text: clip_vitl14_text
+  model:
+    emb_size: 40
+    adaptive_pool_len: 16
+    dropout: 0.5
+    drop_proj: 0.5
+    learnable_temp: true
+  loss:
+    kind: soft_clip
+    temperature: 0.07
+    beta: 0.3
+    soft_temp: 0.07
+    rel_weight: 0.1
+  train:
+    epochs: 30
+    batch_size: 128
+    lr: 0.0003
+    betas:
+    - 0.9
+    - 0.999
+    weight_decay: 0.001
+    lr_schedule: cosine
+    warmup_epochs: 2
+    min_lr_ratio: 0.01
+    drop_last: true
+    min_trial_reps: 1
+    eeg_noise_std: 0.05
+    select_by: mrr
+    train_eval_size: 740
+    early_stop:
+      patience: 8
+      min_epochs: 12
+      min_delta: 0.0
+    deterministic: true
+    device: auto
+gate2:
+  tag: nvol_v1
+  gate1_tag: nvol_v1
+  mid_target: auto
+  high_target: final_768
+  default_high_target: final_768
+  final_target: final_768
+  csls_k: 10
+  map_head:
+    hidden: 1024
+    dropout: 0.3
+    lr: 0.0005
+    weight_decay: 0.001
+    batch_size: 128
+    epochs: 40
+  flow:
+    hidden_dim: 1024
+    depth: 4
+    dropout: 0.1
+    lr: 0.0003
+    weight_decay: 0.001
+    batch_size: 128
+    epochs: 50
+    warmup_epochs: 2
+    cos_weight: 1.0
+    geo_weight: 0.5
+    cond_drop_prob: 0.05
+    sample_steps: 8
+    n_samples: 4
+    sample_method: heun
+    eval_every: 5
+    device: auto
+gate3:
+  tag: nvol_v1
+  gate2_tag: nvol_v1
+  captions_name: qwen25vl7b_simple
+  bridge_vector_key: flow_m4
+  n_mid_tokens: 8
+  n_high_tokens: 8
+  max_new_tokens: 24
+  n_boot: 5000
+  llm:
+    name: Qwen/Qwen2.5-7B-Instruct
+    dtype: bfloat16
+    device: auto
+  prompt:
+    use_chat_template: true
+    system: null
+    instruction: Describe the image in one sentence.
+    end_token: <|im_end|>
+    max_caption_tokens: 32
+  train:
+    epochs: 5
+    batch_size: 32
+    eval_batch_size: 32
+    lr: 0.0002
+    betas:
+    - 0.9
+    - 0.999
+    weight_decay: 0.01
+    warmup_steps: 100
+    min_lr_ratio: 0.01
+    eval_every_steps: 250
+    grad_clip: 1.0
+    select_on_noisy_val: true
+    capdec_noise:
+      prob: 0.75
+      sigma_min: 0.15
+      sigma_max: 0.55
+    early_stop:
+      patience: 4
+      min_evals: 4
+      min_delta: 0.0
+_config_path: /scratch/GITHUB_USER/thought2text-eeg-captions/configs/exp_gate3_dual_llm.yaml

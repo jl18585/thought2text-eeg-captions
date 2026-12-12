@@ -1,0 +1,59 @@
+{
+  "name": "qwen25vl7b_simple",
+  "created": "2026-11-23 21:40:26",
+  "git": {
+    "commit": "2d7ecbfcb461fe5a4a7a30a945cade7eb7885272",
+    "branch": "main",
+    "dirty": false
+  },
+  "order": "stage-1 manifest cond_idx",
+  "model_name": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "method": "vision-language model, object name given in the prompt",
+  "style": "simple",
+  "prompt": "This photo shows: {name}. Write a very short caption of 4 to 9 words. Name the {name} and say how it relates to the one or two other main things in the picture: where it is, who is holding or using it, or what it is doing. Examples: \"Several alpacas standing in the grassland.\" \"A glass ashtray on the table.\" \"A man holding a baseball bat.\" \"Two boats on a lake.\" Start with an article or a number word like the examples, and write a single clause without commas. Use at most one adjective, and only if it is the material, the number or the single most obvious property. Do not list colors or details, do not use the words \"photo\", \"image\" or \"background\", and do not write brand names, letters or numbers that appear in the picture. The caption must contain the word \"{name}\". Output only the caption.",
+  "image_size": 448,
+  "max_new_tokens": 24,
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "torch": "2.14.1+cu126",
+  "postprocess": "first line, quotes stripped, terminal punctuation, leading A/An corrected",
+  "retry": {
+    "when": "more than 10 words or a comma",
+    "prompt": "This photo shows: {name}. Write a caption of 5 to 7 words in the same form as these examples: \"Several alpacas standing in the grassland.\" \"A glass ashtray on the table.\" \"A man holding a baseball bat.\" \"Two boats on a lake.\" Start with an article or a number word, name the {name}, and mention only one other thing: where the {name} is or what it is doing. No commas, no colors, no details, no brand names or letters. The caption must contain the word \"{name}\". Output only the caption.",
+    "rule": "second attempt kept only if it is shorter (and at least 3 words)"
+  },
+  "test": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 200,
+    "distinct_ratio": 1.0,
+    "words_mean": 7.04,
+    "words_min": 4,
+    "words_max": 11,
+    "n_meta_words": 0,
+    "object_rate": 0.995,
+    "n_template_fallback": 0,
+    "n_without_object_name": 1,
+    "n_leading_article_fixed": 0,
+    "n_asked_twice": 28,
+    "n_second_try_kept": 27,
+    "n_still_over_limit": 1
+  },
+  "train": {
+    "n": 16540,
+    "n_empty": 0,
+    "n_distinct": 15240,
+    "distinct_ratio": 0.9214026602176542,
+    "words_mean": 7.205743651753325,
+    "words_min": 3,
+    "words_max": 12,
+    "n_meta_words": 30,
+    "object_rate": 0.9880290205562273,
+    "n_template_fallback": 0,
+    "n_without_object_name": 198,
+    "n_leading_article_fixed": 5,
+    "n_asked_twice": 2383,
+    "n_second_try_kept": 2366,
+    "n_still_over_limit": 21
+  }
+}

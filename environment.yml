@@ -1,0 +1,10 @@
+# conda 只负责 Python 本身和不依赖 CUDA 的包；
+# PyTorch 由 scripts/setup/00_create_env.sh 用官方 CUDA wheel 单独安装，避免 conda 求解 CUDA 版本。
+name: b2l
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

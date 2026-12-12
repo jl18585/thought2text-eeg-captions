@@ -1,0 +1,27 @@
+{
+  "name": "image_clip_vitl14",
+  "tag": "v2_imgpre_qwen25_7b",
+  "subject": "sub-01",
+  "input": "CLIP image vectors of the test pictures",
+  "adapter_checkpoint": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/image_clip_vitl14/adapter_best.pt",
+  "adapter_checkpoint_sha256": "ccb1170ae3bc63a85c555d3fecb2d977ced1ecdfa20bcffbf0d8c2557f726228",
+  "text": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 200,
+    "distinct_ratio": 1.0,
+    "words_mean": 11.11,
+    "words_min": 6,
+    "words_max": 19,
+    "n_meta_words": 0,
+    "object_rate": 0.39
+  },
+  "stopped_by_end_token": 200,
+  "note": "upper bound, not an EEG result",
+  "git": {
+    "commit": "0cda787048a823d6a0604e98987a3c1772993a3d",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 06:15:11"
+}

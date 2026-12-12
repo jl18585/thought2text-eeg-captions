@@ -1,0 +1,2469 @@
+{
+  "tag": "nvol_v3_method4",
+  "gate2_tag": "nvol_v2_soft_nvol",
+  "gate1_tag": "nvol_v2_soft_nvol",
+  "subject": "sub-01",
+  "split": "test",
+  "cond_idx": 112,
+  "concept": "meatloaf",
+  "img_relpath": "test_images/00113_meatloaf/meatloaf_12s.jpg",
+  "reference_caption": "A meatloaf with spinach and tomato sauce on a plate.",
+  "n_reps_total": 80,
+  "ch_names": [
+    "Fp1",
+    "Fp2",
+    "AF7",
+    "AF3",
+    "AFz",
+    "AF4",
+    "AF8",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT9",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "FT10",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "TP9",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "TP10",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "Pz",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO3",
+    "POz",
+    "PO4",
+    "PO8",
+    "O1",
+    "Oz",
+    "O2"
+  ],
+  "n_channels": 63,
+  "n_times_raw": 250,
+  "gate1": {
+    "early__l10": {
+      "target": "l10",
+      "target_feature": "clip_vitl14_l10",
+      "time_slice": [
+        0,
+        150
+      ],
+      "shapes": {
+        "input": [
+          1,
+          1,
+          63,
+          150
+        ],
+        "gated": [
+          1,
+          1,
+          63,
+          150
+        ],
+        "after_temporal_conv": [
+          1,
+          40,
+          63,
+          126
+        ],
+        "after_temporal_pool_elu": [
+          1,
+          40,
+          63,
+          16
+        ],
+        "after_spatial_conv": [
+          1,
+          40,
+          1,
+          16
+        ],
+        "after_1x1_proj": [
+          1,
+          40,
+          1,
+          16
+        ],
+        "flattened": [
+          1,
+          640
+        ],
+        "projector_raw": [
+          1,
+          1024
+        ],
+        "unit_embed": [
+          1,
+          1024
+        ]
+      },
+      "z_raw_norm": 31.760635375976562,
+      "cos_to_true": 0.40908825397491455,
+      "rank_raw": 1,
+      "rank_csls": 1,
+      "pool_size": 200,
+      "top10_raw": [
+        {
+          "rank": 1,
+          "cond_idx": 112,
+          "concept": "meatloaf",
+          "sim": 0.4091,
+          "is_true": true
+        },
+        {
+          "rank": 2,
+          "cond_idx": 139,
+          "concept": "popcorn",
+          "sim": 0.2855,
+          "is_true": false
+        },
+        {
+          "rank": 3,
+          "cond_idx": 122,
+          "concept": "omelet",
+          "sim": 0.2746,
+          "is_true": false
+        },
+        {
+          "rank": 4,
+          "cond_idx": 131,
+          "concept": "pepper1",
+          "sim": 0.2519,
+          "is_true": false
+        },
+        {
+          "rank": 5,
+          "cond_idx": 162,
+          "concept": "seed",
+          "sim": 0.2468,
+          "is_true": false
+        },
+        {
+          "rank": 6,
+          "cond_idx": 90,
+          "concept": "hamburger",
+          "sim": 0.2019,
+          "is_true": false
+        },
+        {
+          "rank": 7,
+          "cond_idx": 119,
+          "concept": "mussel",
+          "sim": 0.1981,
+          "is_true": false
+        },
+        {
+          "rank": 8,
+          "cond_idx": 17,
+          "concept": "bok_choy",
+          "sim": 0.1839,
+          "is_true": false
+        },
+        {
+          "rank": 9,
+          "cond_idx": 134,
+          "concept": "pie",
+          "sim": 0.1677,
+          "is_true": false
+        },
+        {
+          "rank": 10,
+          "cond_idx": 189,
+          "concept": "turkey",
+          "sim": 0.1627,
+          "is_true": false
+        }
+      ],
+      "top10_csls": [
+        {
+          "rank": 1,
+          "cond_idx": 112,
+          "concept": "meatloaf",
+          "sim": 0.2529,
+          "is_true": true
+        },
+        {
+          "rank": 2,
+          "cond_idx": 139,
+          "concept": "popcorn",
+          "sim": 0.0453,
+          "is_true": false
+        },
+        {
+          "rank": 3,
+          "cond_idx": 131,
+          "concept": "pepper1",
+          "sim": 0.0238,
+          "is_true": false
+        },
+        {
+          "rank": 4,
+          "cond_idx": 122,
+          "concept": "omelet",
+          "sim": -0.0035,
+          "is_true": false
+        },
+        {
+          "rank": 5,
+          "cond_idx": 162,
+          "concept": "seed",
+          "sim": -0.0106,
+          "is_true": false
+        },
+        {
+          "rank": 6,
+          "cond_idx": 90,
+          "concept": "hamburger",
+          "sim": -0.0787,
+          "is_true": false
+        },
+        {
+          "rank": 7,
+          "cond_idx": 17,
+          "concept": "bok_choy",
+          "sim": -0.1076,
+          "is_true": false
+        },
+        {
+          "rank": 8,
+          "cond_idx": 26,
+          "concept": "bun",
+          "sim": -0.1284,
+          "is_true": false
+        },
+        {
+          "rank": 9,
+          "cond_idx": 186,
+          "concept": "top_hat",
+          "sim": -0.1321,
+          "is_true": false
+        },
+        {
+          "rank": 10,
+          "cond_idx": 119,
+          "concept": "mussel",
+          "sim": -0.1452,
+          "is_true": false
+        }
+      ]
+    },
+    "late__l14": {
+      "target": "l14",
+      "target_feature": "clip_vitl14_l14",
+      "time_slice": [
+        0,
+        150
+      ],
+      "shapes": {
+        "input": [
+          1,
+          1,
+          63,
+          150
+        ],
+        "gated": [
+          1,
+          1,
+          63,
+          150
+        ],
+        "after_temporal_conv": [
+          1,
+          40,
+          63,
+          126
+        ],
+        "after_temporal_pool_elu": [
+          1,
+          40,
+          63,
+          16
+        ],
+        "after_spatial_conv": [
+          1,
+          40,
+          1,
+          16
+        ],
+        "after_1x1_proj": [
+          1,
+          40,
+          1,
+          16
+        ],
+        "flattened": [
+          1,
+          640
+        ],
+        "projector_raw": [
+          1,
+          1024
+        ],
+        "unit_embed": [
+          1,
+          1024
+        ]
+      },
+      "z_raw_norm": 32.448299407958984,
+      "cos_to_true": 0.33166635036468506,
+      "rank_raw": 1,
+      "rank_csls": 1,
+      "pool_size": 200,
+      "top10_raw": [
+        {
+          "rank": 1,
+          "cond_idx": 112,
+          "concept": "meatloaf",
+          "sim": 0.3317,
+          "is_true": true
+        },
+        {
+          "rank": 2,
+          "cond_idx": 131,
+          "concept": "pepper1",
+          "sim": 0.233,
+          "is_true": false
+        },
+        {
+          "rank": 3,
+          "cond_idx": 139,
+          "concept": "popcorn",
+          "sim": 0.211,
+          "is_true": false
+        },
+        {
+          "rank": 4,
+          "cond_idx": 162,
+          "concept": "seed",
+          "sim": 0.204,
+          "is_true": false
+        },
+        {
+          "rank": 5,
+          "cond_idx": 122,
+          "concept": "omelet",
+          "sim": 0.1926,
+          "is_true": false
+        },
+        {
+          "rank": 6,
+          "cond_idx": 90,
+          "concept": "hamburger",
+          "sim": 0.1811,
+          "is_true": false
+        },
+        {
+          "rank": 7,
+          "cond_idx": 119,
+          "concept": "mussel",
+          "sim": 0.1749,
+          "is_true": false
+        },
+        {
+          "rank": 8,
+          "cond_idx": 161,
+          "concept": "seaweed",
+          "sim": 0.1623,
+          "is_true": false
+        },
+        {
+          "rank": 9,
+          "cond_idx": 17,
+          "concept": "bok_choy",
+          "sim": 0.1543,
+          "is_true": false
+        },
+        {
+          "rank": 10,
+          "cond_idx": 54,
+          "concept": "crepe",
+          "sim": 0.1447,
+          "is_true": false
+        }
+      ],
+      "top10_csls": [
+        {
+          "rank": 1,
+          "cond_idx": 112,
+          "concept": "meatloaf",
+          "sim": 0.2103,
+          "is_true": true
+        },
+        {
+          "rank": 2,
+          "cond_idx": 131,
+          "concept": "pepper1",
+          "sim": 0.0518,
+          "is_true": false
+        },
+        {
+          "rank": 3,
+          "cond_idx": 139,
+          "concept": "popcorn",
+          "sim": 0.0022,
+          "is_true": false
+        },
+        {
+          "rank": 4,
+          "cond_idx": 162,
+          "concept": "seed",
+          "sim": -0.0156,
+          "is_true": false
+        },
+        {
+          "rank": 5,
+          "cond_idx": 161,
+          "concept": "seaweed",
+          "sim": -0.0437,
+          "is_true": false
+        },
+        {
+          "rank": 6,
+          "cond_idx": 122,
+          "concept": "omelet",
+          "sim": -0.0454,
+          "is_true": false
+        },
+        {
+          "rank": 7,
+          "cond_idx": 90,
+          "concept": "hamburger",
+          "sim": -0.0455,
+          "is_true": false
+        },
+        {
+          "rank": 8,
+          "cond_idx": 17,
+          "concept": "bok_choy",
+          "sim": -0.0743,
+          "is_true": false
+        },
+        {
+          "rank": 9,
+          "cond_idx": 119,
+          "concept": "mussel",
+          "sim": -0.0938,
+          "is_true": false
+        },
+        {
+          "rank": 10,
+          "cond_idx": 49,
+          "concept": "cookie",
+          "sim": -0.1058,
+          "is_true": false
+        }
+      ]
+    },
+    "full__final_768": {
+      "target": "final_768",
+      "target_feature": "clip_vitl14",
+      "time_slice": [
+        0,
+        150
+      ],
+      "shapes": {
+        "input": [
+          1,
+          1,
+          63,
+          150
+        ],
+        "gated": [
+          1,
+          1,
+          63,
+          150
+        ],
+        "after_temporal_conv": [
+          1,
+          40,
+          63,
+          126
+        ],
+        "after_temporal_pool_elu": [
+          1,
+          40,
+          63,
+          16
+        ],
+        "after_spatial_conv": [
+          1,
+          40,
+          1,
+          16
+        ],
+        "after_1x1_proj": [
+          1,
+          40,
+          1,
+          16
+        ],
+        "flattened": [
+          1,
+          640
+        ],
+        "projector_raw": [
+          1,
+          768
+        ],
+        "unit_embed": [
+          1,
+          768
+        ]
+      },
+      "z_raw_norm": 27.5788516998291,
+      "cos_to_true": 0.20655998587608337,
+      "rank_raw": 1,
+      "rank_csls": 1,
+      "pool_size": 200,
+      "top10_raw": [
+        {
+          "rank": 1,
+          "cond_idx": 112,
+          "concept": "meatloaf",
+          "sim": 0.2066,
+          "is_true": true
+        },
+        {
+          "rank": 2,
+          "cond_idx": 90,
+          "concept": "hamburger",
+          "sim": 0.1617,
+          "is_true": false
+        },
+        {
+          "rank": 3,
+          "cond_idx": 122,
+          "concept": "omelet",
+          "sim": 0.1455,
+          "is_true": false
+        },
+        {
+          "rank": 4,
+          "cond_idx": 183,
+          "concept": "tomato_sauce",
+          "sim": 0.1394,
+          "is_true": false
+        },
+        {
+          "rank": 5,
+          "cond_idx": 161,
+          "concept": "seaweed",
+          "sim": 0.1334,
+          "is_true": false
+        },
+        {
+          "rank": 6,
+          "cond_idx": 131,
+          "concept": "pepper1",
+          "sim": 0.133,
+          "is_true": false
+        },
+        {
+          "rank": 7,
+          "cond_idx": 80,
+          "concept": "fruit",
+          "sim": 0.1254,
+          "is_true": false
+        },
+        {
+          "rank": 8,
+          "cond_idx": 194,
+          "concept": "walnut",
+          "sim": 0.1249,
+          "is_true": false
+        },
+        {
+          "rank": 9,
+          "cond_idx": 54,
+          "concept": "crepe",
+          "sim": 0.1244,
+          "is_true": false
+        },
+        {
+          "rank": 10,
+          "cond_idx": 17,
+          "concept": "bok_choy",
+          "sim": 0.121,
+          "is_true": false
+        }
+      ],
+      "top10_csls": [
+        {
+          "rank": 1,
+          "cond_idx": 112,
+          "concept": "meatloaf",
+          "sim": 0.0864,
+          "is_true": true
+        },
+        {
+          "rank": 2,
+          "cond_idx": 90,
+          "concept": "hamburger",
+          "sim": 0.0254,
+          "is_true": false
+        },
+        {
+          "rank": 3,
+          "cond_idx": 183,
+          "concept": "tomato_sauce",
+          "sim": 0.005,
+          "is_true": false
+        },
+        {
+          "rank": 4,
+          "cond_idx": 122,
+          "concept": "omelet",
+          "sim": 0.0013,
+          "is_true": false
+        },
+        {
+          "rank": 5,
+          "cond_idx": 161,
+          "concept": "seaweed",
+          "sim": -0.0107,
+          "is_true": false
+        },
+        {
+          "rank": 6,
+          "cond_idx": 131,
+          "concept": "pepper1",
+          "sim": -0.014,
+          "is_true": false
+        },
+        {
+          "rank": 7,
+          "cond_idx": 162,
+          "concept": "seed",
+          "sim": -0.0282,
+          "is_true": false
+        },
+        {
+          "rank": 8,
+          "cond_idx": 17,
+          "concept": "bok_choy",
+          "sim": -0.0385,
+          "is_true": false
+        },
+        {
+          "rank": 9,
+          "cond_idx": 80,
+          "concept": "fruit",
+          "sim": -0.0406,
+          "is_true": false
+        },
+        {
+          "rank": 10,
+          "cond_idx": 194,
+          "concept": "walnut",
+          "sim": -0.0441,
+          "is_true": false
+        }
+      ]
+    }
+  },
+  "gate2": {
+    "mid_pair": "early_to_mid",
+    "high_nvol_pair": "late_to_high_nvol",
+    "use_two_stage_nvol_bridge": true,
+    "n_steps": 12,
+    "n_samples": 4,
+    "mid": {
+      "cos_raw": 0.4090883135795593,
+      "cos_recentered": 0.7331334352493286,
+      "cos_map_rescaled": 0.8729358315467834,
+      "cos_flow": 0.8592737913131714,
+      "cos_mean_baseline": 0.6141523122787476,
+      "uncertainty": 0.24483553568522132
+    },
+    "high_nvol": {
+      "cos_raw": 0.33166635036468506,
+      "cos_recentered": 0.7901347875595093,
+      "cos_map_rescaled": 0.8472771048545837,
+      "cos_flow": 0.8817189931869507,
+      "cos_mean_baseline": 0.742293655872345,
+      "uncertainty": 0.13938601811726892
+    },
+    "high_final_768": {
+      "cos_flow_via_bridge": 0.7934324741363525,
+      "cos_recentered_via_bridge": 0.7596417665481567,
+      "cos_map_via_bridge": 0.7142547369003296,
+      "cos_oracle_bridge": 0.7997311353683472
+    },
+    "shuffled_partner": {
+      "cond_idx": 189,
+      "concept": "turkey"
+    }
+  },
+  "gate3": {
+    "llm_name": "Qwen/Qwen2.5-7B-Instruct",
+    "n_mid_tokens": 8,
+    "n_high_tokens": 8,
+    "soft_prompt_shape": [
+      1,
+      16,
+      3584
+    ],
+    "embed_norm_median": 0.8587819933891296,
+    "prompt": {
+      "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+      "pre_tokens": [
+        "<|im_start|>",
+        "system",
+        "Ċ",
+        "You",
+        "Ġare",
+        "ĠQ",
+        "wen",
+        ",",
+        "Ġcreated",
+        "Ġby",
+        "ĠAlibaba",
+        "ĠCloud",
+        ".",
+        "ĠYou",
+        "Ġare",
+        "Ġa",
+        "Ġhelpful",
+        "Ġassistant",
+        ".",
+        "<|im_end|>",
+        "Ċ",
+        "<|im_start|>",
+        "user",
+        "Ċ"
+      ],
+      "post_tokens": [
+        "Describe",
+        "Ġthe",
+        "Ġimage",
+        "Ġin",
+        "Ġone",
+        "Ġsentence",
+        ".",
+        "<|im_end|>",
+        "Ċ",
+        "<|im_start|>",
+        "assistant",
+        "Ċ"
+      ],
+      "n_pre_tokens": 24,
+      "n_post_tokens": 12,
+      "end_token": "<|im_end|>"
+    },
+    "decoding": {
+      "G3-4_disentangled_dual": {
+        "inputs_embeds_shape": [
+          1,
+          52,
+          3584
+        ],
+        "caption": "A hearty meatloaf with gravy and vegetables.",
+        "n_tokens": 10,
+        "stop_reason": "end_token",
+        "steps": [
+          {
+            "step": 0,
+            "chosen_id": 32,
+            "chosen_token": "A",
+            "chosen_prob": 0.98498,
+            "chosen_logprob": -0.01513,
+            "entropy_nats": 0.1105,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 32,
+                "token": "A",
+                "prob": 0.98498
+              },
+              {
+                "id": 34762,
+                "token": "Several",
+                "prob": 0.00586
+              },
+              {
+                "id": 19641,
+                "token": "Three",
+                "prob": 0.00355
+              },
+              {
+                "id": 2082,
+                "token": "An",
+                "prob": 0.00168
+              },
+              {
+                "id": 11613,
+                "token": "Two",
+                "prob": 0.00115
+              }
+            ]
+          },
+          {
+            "step": 1,
+            "chosen_id": 81551,
+            "chosen_token": " hearty",
+            "chosen_prob": 0.23308,
+            "chosen_logprob": -1.45637,
+            "entropy_nats": 3.539,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 81551,
+                "token": " hearty",
+                "prob": 0.23308
+              },
+              {
+                "id": 15983,
+                "token": " slice",
+                "prob": 0.1101
+              },
+              {
+                "id": 7215,
+                "token": " pan",
+                "prob": 0.06678
+              },
+              {
+                "id": 93660,
+                "token": " savory",
+                "prob": 0.05893
+              },
+              {
+                "id": 13041,
+                "token": " meat",
+                "prob": 0.05893
+              }
+            ]
+          },
+          {
+            "step": 2,
+            "chosen_id": 13041,
+            "chosen_token": " meat",
+            "chosen_prob": 0.39668,
+            "chosen_logprob": -0.92462,
+            "entropy_nats": 2.8331,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 13041,
+                "token": " meat",
+                "prob": 0.39668
+              },
+              {
+                "id": 5141,
+                "token": " las",
+                "prob": 0.14593
+              },
+              {
+                "id": 3338,
+                "token": " pot",
+                "prob": 0.07811
+              },
+              {
+                "id": 24317,
+                "token": " beef",
+                "prob": 0.0369
+              },
+              {
+                "id": 15983,
+                "token": " slice",
+                "prob": 0.03256
+              }
+            ]
+          },
+          {
+            "step": 3,
+            "chosen_id": 385,
+            "chosen_token": "lo",
+            "chosen_prob": 0.95784,
+            "chosen_logprob": -0.04308,
+            "entropy_nats": 0.2779,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 385,
+                "token": "lo",
+                "prob": 0.95784
+              },
+              {
+                "id": 76148,
+                "token": " loaf",
+                "prob": 0.01366
+              },
+              {
+                "id": 4349,
+                "token": " pie",
+                "prob": 0.00731
+              },
+              {
+                "id": 26480,
+                "token": "-lo",
+                "prob": 0.00503
+              },
+              {
+                "id": 323,
+                "token": " and",
+                "prob": 0.00345
+              }
+            ]
+          },
+          {
+            "step": 4,
+            "chosen_id": 2577,
+            "chosen_token": "af",
+            "chosen_prob": 0.99999,
+            "chosen_logprob": -1e-05,
+            "entropy_nats": 0.0002,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 2577,
+                "token": "af",
+                "prob": 0.99999
+              },
+              {
+                "id": 64,
+                "token": "a",
+                "prob": 0.0
+              },
+              {
+                "id": 4405,
+                "token": "ving",
+                "prob": 0.0
+              },
+              {
+                "id": 3004,
+                "token": "vers",
+                "prob": 0.0
+              },
+              {
+                "id": 45910,
+                "token": "afi",
+                "prob": 0.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "chosen_id": 448,
+            "chosen_token": " with",
+            "chosen_prob": 0.30755,
+            "chosen_logprob": -1.17913,
+            "entropy_nats": 2.345,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.30755
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.27141
+              },
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.1282
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.06862
+              },
+              {
+                "id": 374,
+                "token": " is",
+                "prob": 0.04162
+              }
+            ]
+          },
+          {
+            "step": 6,
+            "chosen_id": 87764,
+            "chosen_token": " gravy",
+            "chosen_prob": 0.56223,
+            "chosen_logprob": -0.57584,
+            "entropy_nats": 2.1255,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 87764,
+                "token": " gravy",
+                "prob": 0.56223
+              },
+              {
+                "id": 264,
+                "token": " a",
+                "prob": 0.16108
+              },
+              {
+                "id": 69537,
+                "token": " cran",
+                "prob": 0.02799
+              },
+              {
+                "id": 19187,
+                "token": " sauce",
+                "prob": 0.02799
+              },
+              {
+                "id": 44597,
+                "token": " onions",
+                "prob": 0.0218
+              }
+            ]
+          },
+          {
+            "step": 7,
+            "chosen_id": 323,
+            "chosen_token": " and",
+            "chosen_prob": 0.37742,
+            "chosen_logprob": -0.97441,
+            "entropy_nats": 1.6163,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 323,
+                "token": " and",
+                "prob": 0.37742
+              },
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.25939
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.22891
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.07432
+              },
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.02413
+              }
+            ]
+          },
+          {
+            "step": 8,
+            "chosen_id": 23880,
+            "chosen_token": " vegetables",
+            "chosen_prob": 0.33379,
+            "chosen_logprob": -1.09723,
+            "entropy_nats": 2.7992,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 23880,
+                "token": " vegetables",
+                "prob": 0.33379
+              },
+              {
+                "id": 95134,
+                "token": " mashed",
+                "prob": 0.1228
+              },
+              {
+                "id": 82516,
+                "token": " stuffing",
+                "prob": 0.09563
+              },
+              {
+                "id": 34167,
+                "token": " potatoes",
+                "prob": 0.05119
+              },
+              {
+                "id": 6176,
+                "token": " green",
+                "prob": 0.05119
+              }
+            ]
+          },
+          {
+            "step": 9,
+            "chosen_id": 13,
+            "chosen_token": ".",
+            "chosen_prob": 0.82631,
+            "chosen_logprob": -0.19079,
+            "entropy_nats": 0.6092,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.82631
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.14359
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.01336
+              },
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.00918
+              },
+              {
+                "id": 374,
+                "token": " is",
+                "prob": 0.00181
+              }
+            ]
+          },
+          {
+            "step": 10,
+            "chosen_id": 151645,
+            "chosen_token": "<|im_end|>",
+            "chosen_prob": 0.99998,
+            "chosen_logprob": -2e-05,
+            "entropy_nats": 0.0003,
+            "is_end": true,
+            "top5": [
+              {
+                "id": 151645,
+                "token": "<|im_end|>",
+                "prob": 0.99998
+              },
+              {
+                "id": 151644,
+                "token": "<|im_start|>",
+                "prob": 0.0
+              },
+              {
+                "id": 151657,
+                "token": "<tool_call>",
+                "prob": 0.0
+              },
+              {
+                "id": 80293,
+                "token": "UrlParser",
+                "prob": 0.0
+              },
+              {
+                "id": 136879,
+                "token": "😉",
+                "prob": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      "G3-4_recentered": {
+        "inputs_embeds_shape": [
+          1,
+          52,
+          3584
+        ],
+        "caption": "A platter of lasagna with a garnish of parsley.",
+        "n_tokens": 13,
+        "stop_reason": "end_token",
+        "steps": [
+          {
+            "step": 0,
+            "chosen_id": 32,
+            "chosen_token": "A",
+            "chosen_prob": 0.64734,
+            "chosen_logprob": -0.43488,
+            "entropy_nats": 0.6977,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 32,
+                "token": "A",
+                "prob": 0.64734
+              },
+              {
+                "id": 34762,
+                "token": "Several",
+                "prob": 0.3465
+              },
+              {
+                "id": 2082,
+                "token": "An",
+                "prob": 0.00142
+              },
+              {
+                "id": 3862,
+                "token": "There",
+                "prob": 0.0011
+              },
+              {
+                "id": 8373,
+                "token": "Some",
+                "prob": 0.00059
+              }
+            ]
+          },
+          {
+            "step": 1,
+            "chosen_id": 625,
+            "chosen_token": " pl",
+            "chosen_prob": 0.18378,
+            "chosen_logprob": -1.69399,
+            "entropy_nats": 2.8971,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 625,
+                "token": " pl",
+                "prob": 0.18378
+              },
+              {
+                "id": 34688,
+                "token": " tray",
+                "prob": 0.14313
+              },
+              {
+                "id": 26306,
+                "token": " pile",
+                "prob": 0.14313
+              },
+              {
+                "id": 11968,
+                "token": " plate",
+                "prob": 0.12631
+              },
+              {
+                "id": 3460,
+                "token": " large",
+                "prob": 0.07661
+              }
+            ]
+          },
+          {
+            "step": 2,
+            "chosen_id": 1650,
+            "chosen_token": "atter",
+            "chosen_prob": 0.99868,
+            "chosen_logprob": -0.00132,
+            "entropy_nats": 0.0136,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 1650,
+                "token": "atter",
+                "prob": 0.99868
+              },
+              {
+                "id": 1095,
+                "token": "ating",
+                "prob": 0.00043
+              },
+              {
+                "id": 1510,
+                "token": "ump",
+                "prob": 0.00038
+              },
+              {
+                "id": 10175,
+                "token": "atters",
+                "prob": 0.00011
+              },
+              {
+                "id": 21924,
+                "token": "attered",
+                "prob": 4e-05
+              }
+            ]
+          },
+          {
+            "step": 3,
+            "chosen_id": 315,
+            "chosen_token": " of",
+            "chosen_prob": 0.99185,
+            "chosen_logprob": -0.00818,
+            "entropy_nats": 0.0613,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 315,
+                "token": " of",
+                "prob": 0.99185
+              },
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.00405
+              },
+              {
+                "id": 76331,
+                "token": " piled",
+                "prob": 0.00132
+              },
+              {
+                "id": 10199,
+                "token": " filled",
+                "prob": 0.00116
+              },
+              {
+                "id": 9982,
+                "token": " holds",
+                "prob": 0.00055
+              }
+            ]
+          },
+          {
+            "step": 4,
+            "chosen_id": 5141,
+            "chosen_token": " las",
+            "chosen_prob": 0.09332,
+            "chosen_logprob": -2.37172,
+            "entropy_nats": 4.1842,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 5141,
+                "token": " las",
+                "prob": 0.09332
+              },
+              {
+                "id": 38306,
+                "token": " lamb",
+                "prob": 0.08767
+              },
+              {
+                "id": 72524,
+                "token": " crispy",
+                "prob": 0.07737
+              },
+              {
+                "id": 53562,
+                "token": " roasted",
+                "prob": 0.06827
+              },
+              {
+                "id": 13041,
+                "token": " meat",
+                "prob": 0.04692
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "chosen_id": 54957,
+            "chosen_token": "agna",
+            "chosen_prob": 0.99838,
+            "chosen_logprob": -0.00162,
+            "entropy_nats": 0.0129,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 54957,
+                "token": "agna",
+                "prob": 0.99838
+              },
+              {
+                "id": 23870,
+                "token": "agne",
+                "prob": 0.00132
+              },
+              {
+                "id": 3246,
+                "token": "agn",
+                "prob": 0.00026
+              },
+              {
+                "id": 19372,
+                "token": "anga",
+                "prob": 2e-05
+              },
+              {
+                "id": 351,
+                "token": "ag",
+                "prob": 0.0
+              }
+            ]
+          },
+          {
+            "step": 6,
+            "chosen_id": 448,
+            "chosen_token": " with",
+            "chosen_prob": 0.46192,
+            "chosen_logprob": -0.77236,
+            "entropy_nats": 1.9012,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.46192
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.2182
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.13234
+              },
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.03792
+              },
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.02953
+              }
+            ]
+          },
+          {
+            "step": 7,
+            "chosen_id": 264,
+            "chosen_token": " a",
+            "chosen_prob": 0.36029,
+            "chosen_logprob": -1.02084,
+            "entropy_nats": 3.0516,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 264,
+                "token": " a",
+                "prob": 0.36029
+              },
+              {
+                "id": 23880,
+                "token": " vegetables",
+                "prob": 0.0911
+              },
+              {
+                "id": 19187,
+                "token": " sauce",
+                "prob": 0.07095
+              },
+              {
+                "id": 17163,
+                "token": " cheese",
+                "prob": 0.07095
+              },
+              {
+                "id": 49359,
+                "token": " melted",
+                "prob": 0.04876
+              }
+            ]
+          },
+          {
+            "step": 8,
+            "chosen_id": 59916,
+            "chosen_token": " garn",
+            "chosen_prob": 0.46438,
+            "chosen_logprob": -0.76705,
+            "entropy_nats": 3.0365,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 59916,
+                "token": " garn",
+                "prob": 0.46438
+              },
+              {
+                "id": 3108,
+                "token": " side",
+                "prob": 0.09144
+              },
+              {
+                "id": 2518,
+                "token": " red",
+                "prob": 0.06285
+              },
+              {
+                "id": 84847,
+                "token": " sprinkle",
+                "prob": 0.02312
+              },
+              {
+                "id": 41020,
+                "token": " tomato",
+                "prob": 0.01801
+              }
+            ]
+          },
+          {
+            "step": 9,
+            "chosen_id": 812,
+            "chosen_token": "ish",
+            "chosen_prob": 0.99338,
+            "chosen_logprob": -0.00664,
+            "entropy_nats": 0.0431,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 812,
+                "token": "ish",
+                "prob": 0.99338
+              },
+              {
+                "id": 3304,
+                "token": "ished",
+                "prob": 0.00591
+              },
+              {
+                "id": 10976,
+                "token": "ishing",
+                "prob": 0.00038
+              },
+              {
+                "id": 16025,
+                "token": "ishment",
+                "prob": 0.00018
+              },
+              {
+                "id": 295,
+                "token": "et",
+                "prob": 8e-05
+              }
+            ]
+          },
+          {
+            "step": 10,
+            "chosen_id": 315,
+            "chosen_token": " of",
+            "chosen_prob": 0.53433,
+            "chosen_logprob": -0.62674,
+            "entropy_nats": 1.0337,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 315,
+                "token": " of",
+                "prob": 0.53433
+              },
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.36724
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.07231
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.01828
+              },
+              {
+                "id": 323,
+                "token": " and",
+                "prob": 0.00232
+              }
+            ]
+          },
+          {
+            "step": 11,
+            "chosen_id": 87521,
+            "chosen_token": " parsley",
+            "chosen_prob": 0.28506,
+            "chosen_logprob": -1.25504,
+            "entropy_nats": 2.2865,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 87521,
+                "token": " parsley",
+                "prob": 0.28506
+              },
+              {
+                "id": 67086,
+                "token": " basil",
+                "prob": 0.19592
+              },
+              {
+                "id": 7722,
+                "token": " fresh",
+                "prob": 0.15258
+              },
+              {
+                "id": 41293,
+                "token": " herbs",
+                "prob": 0.11883
+              },
+              {
+                "id": 96176,
+                "token": " grated",
+                "prob": 0.05613
+              }
+            ]
+          },
+          {
+            "step": 12,
+            "chosen_id": 13,
+            "chosen_token": ".",
+            "chosen_prob": 0.9667,
+            "chosen_logprob": -0.03386,
+            "entropy_nats": 0.2077,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.9667
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.01379
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.00836
+              },
+              {
+                "id": 323,
+                "token": " and",
+                "prob": 0.00651
+              },
+              {
+                "id": 10901,
+                "token": " leaves",
+                "prob": 0.00106
+              }
+            ]
+          },
+          {
+            "step": 13,
+            "chosen_id": 151645,
+            "chosen_token": "<|im_end|>",
+            "chosen_prob": 0.99994,
+            "chosen_logprob": -6e-05,
+            "entropy_nats": 0.0011,
+            "is_end": true,
+            "top5": [
+              {
+                "id": 151645,
+                "token": "<|im_end|>",
+                "prob": 0.99994
+              },
+              {
+                "id": 151644,
+                "token": "<|im_start|>",
+                "prob": 0.0
+              },
+              {
+                "id": 4710,
+                "token": " \n\n",
+                "prob": 0.0
+              },
+              {
+                "id": 18611,
+                "token": "  \n\n",
+                "prob": 0.0
+              },
+              {
+                "id": 151657,
+                "token": "<tool_call>",
+                "prob": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      "G3-0_upper_image": {
+        "inputs_embeds_shape": [
+          1,
+          52,
+          3584
+        ],
+        "caption": "A meatloaf on a plate.",
+        "n_tokens": 8,
+        "stop_reason": "end_token",
+        "steps": [
+          {
+            "step": 0,
+            "chosen_id": 32,
+            "chosen_token": "A",
+            "chosen_prob": 0.73047,
+            "chosen_logprob": -0.31406,
+            "entropy_nats": 0.8939,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 32,
+                "token": "A",
+                "prob": 0.73047
+              },
+              {
+                "id": 34762,
+                "token": "Several",
+                "prob": 0.12694
+              },
+              {
+                "id": 19641,
+                "token": "Three",
+                "prob": 0.11202
+              },
+              {
+                "id": 11613,
+                "token": "Two",
+                "prob": 0.01947
+              },
+              {
+                "id": 2082,
+                "token": "An",
+                "prob": 0.00434
+              }
+            ]
+          },
+          {
+            "step": 1,
+            "chosen_id": 13041,
+            "chosen_token": " meat",
+            "chosen_prob": 0.57047,
+            "chosen_logprob": -0.5613,
+            "entropy_nats": 2.2613,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 13041,
+                "token": " meat",
+                "prob": 0.57047
+              },
+              {
+                "id": 19212,
+                "token": " bowl",
+                "prob": 0.09913
+              },
+              {
+                "id": 11968,
+                "token": " plate",
+                "prob": 0.03647
+              },
+              {
+                "id": 81551,
+                "token": " hearty",
+                "prob": 0.03023
+              },
+              {
+                "id": 38306,
+                "token": " lamb",
+                "prob": 0.02078
+              }
+            ]
+          },
+          {
+            "step": 2,
+            "chosen_id": 385,
+            "chosen_token": "lo",
+            "chosen_prob": 0.92134,
+            "chosen_logprob": -0.08192,
+            "entropy_nats": 0.3669,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 385,
+                "token": "lo",
+                "prob": 0.92134
+              },
+              {
+                "id": 3959,
+                "token": "ball",
+                "prob": 0.05198
+              },
+              {
+                "id": 76148,
+                "token": " loaf",
+                "prob": 0.01912
+              },
+              {
+                "id": 4349,
+                "token": " pie",
+                "prob": 0.00178
+              },
+              {
+                "id": 1717,
+                "token": "less",
+                "prob": 0.00095
+              }
+            ]
+          },
+          {
+            "step": 3,
+            "chosen_id": 2577,
+            "chosen_token": "af",
+            "chosen_prob": 0.99978,
+            "chosen_logprob": -0.00022,
+            "entropy_nats": 0.0025,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 2577,
+                "token": "af",
+                "prob": 0.99978
+              },
+              {
+                "id": 64,
+                "token": "a",
+                "prob": 0.00012
+              },
+              {
+                "id": 4405,
+                "token": "ving",
+                "prob": 3e-05
+              },
+              {
+                "id": 3004,
+                "token": "vers",
+                "prob": 2e-05
+              },
+              {
+                "id": 4693,
+                "token": "aves",
+                "prob": 2e-05
+              }
+            ]
+          },
+          {
+            "step": 4,
+            "chosen_id": 389,
+            "chosen_token": " on",
+            "chosen_prob": 0.33653,
+            "chosen_logprob": -1.08906,
+            "entropy_nats": 2.427,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.33653
+              },
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.23129
+              },
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.09642
+              },
+              {
+                "id": 272,
+                "token": " c",
+                "prob": 0.08509
+              },
+              {
+                "id": 23011,
+                "token": " sits",
+                "prob": 0.03332
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "chosen_id": 264,
+            "chosen_token": " a",
+            "chosen_prob": 0.96646,
+            "chosen_logprob": -0.03412,
+            "entropy_nats": 0.2123,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 264,
+                "token": " a",
+                "prob": 0.96646
+              },
+              {
+                "id": 279,
+                "token": " the",
+                "prob": 0.02273
+              },
+              {
+                "id": 458,
+                "token": " an",
+                "prob": 0.00155
+              },
+              {
+                "id": 11968,
+                "token": " plate",
+                "prob": 0.00136
+              },
+              {
+                "id": 86104,
+                "token": " parchment",
+                "prob": 0.00088
+              }
+            ]
+          },
+          {
+            "step": 6,
+            "chosen_id": 11968,
+            "chosen_token": " plate",
+            "chosen_prob": 0.91229,
+            "chosen_logprob": -0.0918,
+            "entropy_nats": 0.5652,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 11968,
+                "token": " plate",
+                "prob": 0.91229
+              },
+              {
+                "id": 625,
+                "token": " pl",
+                "prob": 0.01893
+              },
+              {
+                "id": 13480,
+                "token": " serving",
+                "prob": 0.01301
+              },
+              {
+                "id": 4158,
+                "token": " white",
+                "prob": 0.01301
+              },
+              {
+                "id": 22360,
+                "token": " wooden",
+                "prob": 0.00615
+              }
+            ]
+          },
+          {
+            "step": 7,
+            "chosen_id": 13,
+            "chosen_token": ".",
+            "chosen_prob": 0.52341,
+            "chosen_logprob": -0.64739,
+            "entropy_nats": 0.797,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.52341
+              },
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.46191
+              },
+              {
+                "id": 59916,
+                "token": " garn",
+                "prob": 0.00453
+              },
+              {
+                "id": 1790,
+                "token": " next",
+                "prob": 0.00311
+              },
+              {
+                "id": 39801,
+                "token": " topped",
+                "prob": 0.0013
+              }
+            ]
+          },
+          {
+            "step": 8,
+            "chosen_id": 151645,
+            "chosen_token": "<|im_end|>",
+            "chosen_prob": 0.99995,
+            "chosen_logprob": -5e-05,
+            "entropy_nats": 0.001,
+            "is_end": true,
+            "top5": [
+              {
+                "id": 151645,
+                "token": "<|im_end|>",
+                "prob": 0.99995
+              },
+              {
+                "id": 151644,
+                "token": "<|im_start|>",
+                "prob": 0.0
+              },
+              {
+                "id": 151657,
+                "token": "<tool_call>",
+                "prob": 0.0
+              },
+              {
+                "id": 18611,
+                "token": "  \n\n",
+                "prob": 0.0
+              },
+              {
+                "id": 4710,
+                "token": " \n\n",
+                "prob": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      "G3-6_shuffled_control": {
+        "inputs_embeds_shape": [
+          1,
+          52,
+          3584
+        ],
+        "caption": "A wild mustang rides in a pickup truck.",
+        "n_tokens": 10,
+        "stop_reason": "end_token",
+        "steps": [
+          {
+            "step": 0,
+            "chosen_id": 32,
+            "chosen_token": "A",
+            "chosen_prob": 0.67581,
+            "chosen_logprob": -0.39184,
+            "entropy_nats": 0.6628,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 32,
+                "token": "A",
+                "prob": 0.67581
+              },
+              {
+                "id": 2082,
+                "token": "An",
+                "prob": 0.31923
+              },
+              {
+                "id": 785,
+                "token": "The",
+                "prob": 0.00244
+              },
+              {
+                "id": 11613,
+                "token": "Two",
+                "prob": 0.00168
+              },
+              {
+                "id": 19641,
+                "token": "Three",
+                "prob": 0.00037
+              }
+            ]
+          },
+          {
+            "step": 1,
+            "chosen_id": 8380,
+            "chosen_token": " wild",
+            "chosen_prob": 0.24424,
+            "chosen_logprob": -1.40961,
+            "entropy_nats": 3.646,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 8380,
+                "token": " wild",
+                "prob": 0.24424
+              },
+              {
+                "id": 40661,
+                "token": " rode",
+                "prob": 0.13916
+              },
+              {
+                "id": 16811,
+                "token": " bull",
+                "prob": 0.08985
+              },
+              {
+                "id": 3691,
+                "token": " black",
+                "prob": 0.06998
+              },
+              {
+                "id": 883,
+                "token": " man",
+                "prob": 0.06574
+              }
+            ]
+          },
+          {
+            "step": 2,
+            "chosen_id": 1969,
+            "chosen_token": " must",
+            "chosen_prob": 0.24894,
+            "chosen_logprob": -1.39053,
+            "entropy_nats": 3.1352,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 1969,
+                "token": " must",
+                "prob": 0.24894
+              },
+              {
+                "id": 16811,
+                "token": " bull",
+                "prob": 0.20638
+              },
+              {
+                "id": 15223,
+                "token": " horse",
+                "prob": 0.08603
+              },
+              {
+                "id": 81355,
+                "token": " buffalo",
+                "prob": 0.06294
+              },
+              {
+                "id": 1513,
+                "token": " don",
+                "prob": 0.05218
+              }
+            ]
+          },
+          {
+            "step": 3,
+            "chosen_id": 524,
+            "chosen_token": "ang",
+            "chosen_prob": 0.9984,
+            "chosen_logprob": -0.0016,
+            "entropy_nats": 0.0141,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 524,
+                "token": "ang",
+                "prob": 0.9984
+              },
+              {
+                "id": 64487,
+                "token": "angs",
+                "prob": 0.00091
+              },
+              {
+                "id": 4003,
+                "token": "anger",
+                "prob": 0.00038
+              },
+              {
+                "id": 5218,
+                "token": "ANG",
+                "prob": 0.00012
+              },
+              {
+                "id": 19372,
+                "token": "anga",
+                "prob": 5e-05
+              }
+            ]
+          },
+          {
+            "step": 4,
+            "chosen_id": 31227,
+            "chosen_token": " rides",
+            "chosen_prob": 0.29176,
+            "chosen_logprob": -1.23183,
+            "entropy_nats": 3.3115,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 31227,
+                "token": " rides",
+                "prob": 0.29176
+              },
+              {
+                "id": 374,
+                "token": " is",
+                "prob": 0.12162
+              },
+              {
+                "id": 1660,
+                "token": " being",
+                "prob": 0.10083
+              },
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.05397
+              },
+              {
+                "id": 521,
+                "token": " ch",
+                "prob": 0.0507
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "chosen_id": 304,
+            "chosen_token": " in",
+            "chosen_prob": 0.36018,
+            "chosen_logprob": -1.02116,
+            "entropy_nats": 2.0658,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 304,
+                "token": " in",
+                "prob": 0.36018
+              },
+              {
+                "id": 1526,
+                "token": " through",
+                "prob": 0.17013
+              },
+              {
+                "id": 264,
+                "token": " a",
+                "prob": 0.17013
+              },
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.10319
+              },
+              {
+                "id": 389,
+                "token": " on",
+                "prob": 0.07092
+              }
+            ]
+          },
+          {
+            "step": 6,
+            "chosen_id": 264,
+            "chosen_token": " a",
+            "chosen_prob": 0.80008,
+            "chosen_logprob": -0.22305,
+            "entropy_nats": 0.7163,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 264,
+                "token": " a",
+                "prob": 0.80008
+              },
+              {
+                "id": 458,
+                "token": " an",
+                "prob": 0.11526
+              },
+              {
+                "id": 279,
+                "token": " the",
+                "prob": 0.07442
+              },
+              {
+                "id": 1181,
+                "token": " its",
+                "prob": 0.00255
+              },
+              {
+                "id": 806,
+                "token": " his",
+                "prob": 0.00113
+              }
+            ]
+          },
+          {
+            "step": 7,
+            "chosen_id": 29586,
+            "chosen_token": " pickup",
+            "chosen_prob": 0.22457,
+            "chosen_logprob": -1.49357,
+            "entropy_nats": 3.5683,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 29586,
+                "token": " pickup",
+                "prob": 0.22457
+              },
+              {
+                "id": 10855,
+                "token": " truck",
+                "prob": 0.21096
+              },
+              {
+                "id": 4282,
+                "token": " police",
+                "prob": 0.09965
+              },
+              {
+                "id": 19253,
+                "token": " trailer",
+                "prob": 0.05678
+              },
+              {
+                "id": 40661,
+                "token": " rode",
+                "prob": 0.03039
+              }
+            ]
+          },
+          {
+            "step": 8,
+            "chosen_id": 10855,
+            "chosen_token": " truck",
+            "chosen_prob": 0.99449,
+            "chosen_logprob": -0.00552,
+            "entropy_nats": 0.0384,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 10855,
+                "token": " truck",
+                "prob": 0.99449
+              },
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.00461
+              },
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.00043
+              },
+              {
+                "id": 98318,
+                "token": "truck",
+                "prob": 0.0002
+              },
+              {
+                "id": 4845,
+                "token": " bed",
+                "prob": 8e-05
+              }
+            ]
+          },
+          {
+            "step": 9,
+            "chosen_id": 13,
+            "chosen_token": ".",
+            "chosen_prob": 0.98355,
+            "chosen_logprob": -0.01659,
+            "entropy_nats": 0.1251,
+            "is_end": false,
+            "top5": [
+              {
+                "id": 13,
+                "token": ".",
+                "prob": 0.98355
+              },
+              {
+                "id": 448,
+                "token": " with",
+                "prob": 0.00851
+              },
+              {
+                "id": 16227,
+                "token": " driven",
+                "prob": 0.0019
+              },
+              {
+                "id": 3143,
+                "token": " near",
+                "prob": 0.00079
+              },
+              {
+                "id": 4845,
+                "token": " bed",
+                "prob": 0.00058
+              }
+            ]
+          },
+          {
+            "step": 10,
+            "chosen_id": 151645,
+            "chosen_token": "<|im_end|>",
+            "chosen_prob": 0.99994,
+            "chosen_logprob": -6e-05,
+            "entropy_nats": 0.0011,
+            "is_end": true,
+            "top5": [
+              {
+                "id": 151645,
+                "token": "<|im_end|>",
+                "prob": 0.99994
+              },
+              {
+                "id": 4710,
+                "token": " \n\n",
+                "prob": 1e-05
+              },
+              {
+                "id": 18611,
+                "token": "  \n\n",
+                "prob": 0.0
+              },
+              {
+                "id": 151644,
+                "token": "<|im_start|>",
+                "prob": 0.0
+              },
+              {
+                "id": 51679,
+                "token": "evity",
+                "prob": 0.0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "npz_size_mb": 0.565,
+  "git": {
+    "commit": "aa16ad34607c6e29fe783dd30e6217bc6080bd5f",
+    "branch": "feat/temporal-nvol-flow",
+    "dirty": false
+  },
+  "created": "2026-11-25 23:18:44"
+}

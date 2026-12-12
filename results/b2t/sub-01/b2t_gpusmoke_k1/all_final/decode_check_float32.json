@@ -1,0 +1,36 @@
+{
+  "n": 16,
+  "dtype": "float32",
+  "explicit_positions": true,
+  "prompt_tokens_min_max": [
+    27,
+    31
+  ],
+  "identical_captions": 16,
+  "max_abs_logprob_diff_on_identical": 8.320808410644531e-05,
+  "different": [],
+  "cached_batch_vs_single_rows": {
+    "identical_captions": 16,
+    "max_abs_logprob_diff_on_identical": 0.0001208186149597168,
+    "different": []
+  },
+  "uncached_batch_vs_single_rows": {
+    "identical_captions": 16,
+    "max_abs_logprob_diff_on_identical": 0.0001379847526550293,
+    "different": []
+  },
+  "experiment": "all_final",
+  "tag": "b2t_gpusmoke_k1",
+  "split": "val",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.float32",
+  "n_soft_tokens": 1,
+  "label_in_prompt": true,
+  "git": {
+    "commit": "43d80bf72b4da6a91637c08f08cf334d81f95f50",
+    "branch": "work/repro-six-module",
+    "dirty": true
+  },
+  "created": "2026-11-26 23:04:53",
+  "peak_gpu_mem_gb": 29.56
+}

@@ -1,0 +1,49 @@
+{
+  "systems": {
+    "ref:image_feature": {
+      "n": 100,
+      "n_distinct": 88,
+      "object_named": 99,
+      "ended_by_end_token": 100,
+      "most_common": "A toolbox with a variety of tools.",
+      "most_common_count": 2
+    },
+    "ref:image_shuffled": {
+      "n": 100,
+      "n_distinct": 94,
+      "object_named": 99,
+      "ended_by_end_token": 100,
+      "most_common": "A toolbox with a variety of tools.",
+      "most_common_count": 2
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 100,
+  "stop_reasons": {
+    "end_token": 200,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    6,
+    9.62,
+    17
+  ],
+  "cache_check": {
+    "n": 8,
+    "identical_captions": 7,
+    "max_abs_logprob_diff_on_identical": 0.09645664691925049,
+    "prompt_tokens_min_max": [
+      27,
+      29
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 3.3,
+  "captions_per_second": 60.59,
+  "peak_gpu_mem_gb": 24.98,
+  "unigram_f1": {
+    "ref:image_feature": 0.38194063272468837,
+    "ref:image_shuffled": 0.38871916026869585
+  },
+  "created": "2026-11-26 22:59:33"
+}

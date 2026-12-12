@@ -1,0 +1,4 @@
+{
+  "_readme": "Hand-written aliases for the 'Obj named (alias)' column: {concept_name: [alias, ...]}. Matching is whole-word and plural tolerant. An alias must be a name a careful reader would accept for THIS concept (near-synonym, not a broader category). The strict column never uses this file. Empty until someone reviews the misses; nothing is inferred automatically.",
+  "_example": {"aircraft_carrier": ["carrier"], "bike": ["bicycle"]}
+}

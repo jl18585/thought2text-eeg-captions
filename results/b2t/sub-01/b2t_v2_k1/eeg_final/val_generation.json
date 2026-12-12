@@ -1,0 +1,62 @@
+{
+  "systems": {
+    "eeg:real": {
+      "n": 222,
+      "n_distinct": 142,
+      "object_named": 3,
+      "ended_by_end_token": 222,
+      "most_common": "A pair of scissors on a table.",
+      "most_common_count": 16
+    },
+    "eeg:shuffled_vec": {
+      "n": 222,
+      "n_distinct": 141,
+      "object_named": 0,
+      "ended_by_end_token": 222,
+      "most_common": "A pair of scissors on a table.",
+      "most_common_count": 17
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 444,
+    "length_limit": 0
+  },
+  "tokens_generated_min_mean_max": [
+    6,
+    9.21,
+    16
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      26,
+      26
+    ],
+    "identical_captions": 7,
+    "max_abs_logprob_diff_on_identical": 0.1355971097946167,
+    "different": [
+      {
+        "row": 4,
+        "first_different_step": 3,
+        "logprob_of_own_choice": [
+          -1.5874,
+          -1.5346
+        ],
+        "max_abs_logprob_diff_before": 0.0437
+      }
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 6.2,
+  "captions_per_second": 71.26,
+  "peak_gpu_mem_gb": 22.86,
+  "unigram_f1": {
+    "eeg:real": 0.2626848907266864,
+    "eeg:shuffled_vec": 0.2288815359635793
+  },
+  "created": "2026-11-27 00:20:42"
+}

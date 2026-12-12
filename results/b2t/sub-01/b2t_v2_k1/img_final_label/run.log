@@ -1,0 +1,21 @@
+23:05:58 | INFO | img_final_label | protocol b2t_v2 | LLM Qwen/Qwen2.5-7B-Instruct (torch.bfloat16) on cuda | vectors nice_final (image, transform none) | label in prompt: True | 1 soft tokens | parts ['train', 'generate', 'refnll']
+23:05:58 | INFO | prompt: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>LABEL Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n'
+23:06:11 | INFO | eval  0 step     0 | val 6.4366 | vector shuffled 6.3950 | mean vector 6.4562 | true label 6.4366 | BEST
+23:07:27 | INFO | eval  1 step   250 | val 1.8664 | vector shuffled 2.0747 | mean vector 1.8314 | true label 1.8664 | BEST
+23:08:42 | INFO | eval  2 step   500 | val 1.4543 | vector shuffled 1.7724 | mean vector 1.5272 | true label 1.4543 | BEST
+23:09:57 | INFO | eval  3 step   750 | val 1.3550 | vector shuffled 1.7302 | mean vector 1.4882 | true label 1.3550 | BEST
+23:11:12 | INFO | eval  4 step  1000 | val 1.3136 | vector shuffled 1.7535 | mean vector 1.5330 | true label 1.3136 | BEST
+23:12:27 | INFO | eval  5 step  1250 | val 1.2931 | vector shuffled 1.7881 | mean vector 1.5355 | true label 1.2931 | BEST
+23:13:43 | INFO | eval  6 step  1500 | val 1.2802 | vector shuffled 1.8219 | mean vector 1.5553 | true label 1.2802 | BEST
+23:14:58 | INFO | eval  7 step  1750 | val 1.2853 | vector shuffled 1.8892 | mean vector 1.5411 | true label 1.2853 | no gain x1
+23:16:13 | INFO | eval  8 step  2000 | val 1.2710 | vector shuffled 1.8798 | mean vector 1.5325 | true label 1.2710 | BEST
+23:17:28 | INFO | eval  9 step  2250 | val 1.2773 | vector shuffled 1.9190 | mean vector 1.5581 | true label 1.2773 | no gain x1
+23:18:34 | INFO | eval 10 step  2465 | val 1.2739 | vector shuffled 1.9092 | mean vector 1.5644 | true label 1.2739 | no gain x2
+23:18:37 | INFO | ref:image_feature: 222 captions in 3s | e.g. 'Two beanbags on a wooden floor.'
+23:18:41 | INFO | ref:image_shuffled: 222 captions in 3s | e.g. 'A beanbag with a red cover and blue filling.'
+23:18:42 | INFO | validation: cached vs uncached decoding on 8 rows -> 6 identical captions (prompt lengths [28, 29])
+23:18:45 | INFO | ref:image_feature: 200 captions in 3s | e.g. 'A golf cart on a green field.'
+23:18:47 | INFO | ref:image_shuffled: 200 captions in 3s | e.g. 'A golf cart parked on the grass near a road.'
+23:18:49 | INFO | ref:image_constant: 200 captions in 2s | e.g. 'A golf cart on a green field.'
+23:18:50 | INFO | key/value-cache decoding vs full re-encoding on 8 samples: 8 identical captions
+23:18:53 | INFO | reference NLL (diagnostic, not a selection criterion): ref:image_feature 2.967, ref:image_shuffled 3.494, ref:image_constant 3.257

@@ -1,0 +1,5 @@
+_base_: base.yaml
+# NO_STAGE2（对应无标签系统 eeg_final）：不做图片预训练，其余条件与 eeg_final 相同。
+b2t:
+  experiment: eeg_final_nostage2
+  vectors: {cache: nice_final, input: eeg}

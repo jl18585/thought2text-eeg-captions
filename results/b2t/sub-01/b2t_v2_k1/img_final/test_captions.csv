@@ -1,0 +1,601 @@
+protocol,tag,experiment,system,split,sample_id,concept,candidate_raw,candidate,n_tokens,stop_reason,gen_nll,label_pred,label_correct,label_source,soft_input,paper_ablation,uses_ground_truth,uses_test_image
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,0,aircraft_carrier,A yacht with a black hull and red flag.,A yacht with a black hull and red flag.,10,end_token,0.8152068633228076,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,1,antelope,A gazelle stands in the grass.,A gazelle stands in the grass.,8,end_token,0.3907665620334026,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,2,backscratcher,A wooden mallet rests on a hardwood floor.,A wooden mallet rests on a hardwood floor.,10,end_token,0.7529883296624988,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,3,balance_beam,A stone wall with a wooden fence.,A stone wall with a wooden fence.,8,end_token,1.0242127156119143,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,4,banana,Two bananas on a plate.,Two bananas on a plate.,6,end_token,0.401199526131677,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,5,baseball_bat,Two baseball bats on a table.,Two baseball bats on a table.,7,end_token,0.5029052646850687,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,6,basil,A basil plant growing in a pot.,A basil plant growing in a pot.,8,end_token,0.38020743522206935,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,7,basketball,A basketball floats in midair.,A basketball floats in midair.,7,end_token,0.5390513865272055,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,8,bassoon,A cello rests on a wooden floor.,A cello rests on a wooden floor.,9,end_token,0.39704801943137225,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,9,baton4,A football player in a red uniform holding a ball.,A football player in a red uniform holding a ball.,11,end_token,0.9745929526776914,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,10,batter,A yellow bowl of cornbread sits on a wooden cutting board.,A yellow bowl of cornbread sits on a wooden cutting board.,13,end_token,0.8830890029596178,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,11,beaver,A muskrat is not described.,A muskrat is not described.,8,end_token,0.5081607049432427,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,12,bench,A wooden fence stands in a field.,A wooden fence stands in a field.,8,end_token,0.6411669735484035,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,13,bike,A bicycle rests on a stand.,A bicycle rests on a stand.,7,end_token,0.405782833011358,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,14,birthday_cake,A cake with candles on a table.,A cake with candles on a table.,8,end_token,0.5787814097055465,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,15,blowtorch,A lighter is placed on a table.,A lighter is placed on a table.,8,end_token,0.8390324364104091,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,16,boat,A wooden boat sits on the shore.,A wooden boat sits on the shore.,8,end_token,0.6482256390153225,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,17,bok_choy,A bunch of asparagus on a wooden board.,A bunch of asparagus on a wooden board.,10,end_token,0.5912873834245147,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,18,bonnet,A brown leather belt with a buckle.,A brown leather belt with a buckle.,8,end_token,0.9756522166211047,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,19,bottle_opener,A corkscrew sits on a wooden surface.,A corkscrew sits on a wooden surface.,10,end_token,0.4991532164455996,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,20,brace,A metal crutch rests on a wooden floor.,A metal crutch rests on a wooden floor.,10,end_token,0.48006474762207124,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,21,bread,A loaf of bread on a cutting board.,A loaf of bread on a cutting board.,9,end_token,0.5004766162712485,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,22,breadbox,A wooden box with a lid on the counter.,A wooden box with a lid on the counter.,10,end_token,0.8477898932635732,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,23,bug,A bee perches on a yellow flower.,A bee perches on a yellow flower.,9,end_token,0.6108850428833307,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,24,buggy,A snowmobile on the ice.,A snowmobile on the ice.,7,end_token,0.5650744952426976,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,25,bullet,A brass compass lies on a wooden surface.,A brass compass lies on a wooden surface.,9,end_token,0.6485469122129871,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,26,bun,Three hotdogs on a plate.,Three hotdogs on a plate.,7,end_token,0.7057804951400612,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,27,bush,A row of evergreen trees lines the property.,A row of evergreen trees lines the property.,10,end_token,0.7046779610723619,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,28,calamari,Several shrimp on a plate.,Several shrimp on a plate.,6,end_token,0.5240507380211576,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,29,candlestick,A brass bell on a wooden surface.,A brass bell on a wooden surface.,8,end_token,0.8454756553724615,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,30,cart,A red plow sits in a field.,A red plow sits in a field.,9,end_token,0.6258303217588036,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,31,cashew,A handful of hazelnuts on a plate.,A handful of hazelnuts on a plate.,10,end_token,0.4959825147853239,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,32,cat,A fox stands on the grass.,A fox stands on the grass.,7,end_token,0.636104872914018,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,33,caterpillar,A caterpillar munches on a leaf.,A caterpillar munches on a leaf.,9,end_token,0.5628186276829752,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,34,cd_player,A wallet sits on a table.,A wallet sits on a table.,7,end_token,0.6941737730721798,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,35,chain,A chain wrapped around a metal ring.,A chain wrapped around a metal ring.,8,end_token,0.6786945613305811,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,36,chaps,A pair of jeans with a pocket on the right side.,A pair of jeans with a pocket on the right side.,12,end_token,0.6534549711571415,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,37,cheese,A slice of salami on a plate.,A slice of salami on a plate.,9,end_token,0.4886492422408992,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,38,cheetah,A lion stands in the grass.,A lion stands in the grass.,7,end_token,0.5796584393825981,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,39,chest2,A wooden chest on a floor.,A wooden chest on a floor.,7,end_token,0.6658055295653185,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,40,chime,A wooden xylophone on a stand.,A wooden xylophone on a stand.,9,end_token,0.603803584377124,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,41,chopsticks,A hand holds a metal object.,A hand holds a metal object.,7,end_token,1.2024767103380327,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,42,cleat,Two hockey sticks on a table.,Two hockey sticks on a table.,7,end_token,0.7606057296216022,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,43,cleaver,A chef's knife on a wooden cutting board.,A chef's knife on a wooden cutting board.,10,end_token,0.2947476872405291,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,44,coat,A suit coat hangs on a hanger.,A suit coat hangs on a hanger.,9,end_token,0.3529901075278758,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,45,cobra,A cobra coiled on the ground.,A cobra coiled on the ground.,9,end_token,0.4250829272901456,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,46,coconut,A slice of yellow cheese is on a wooden board.,A slice of yellow cheese is on a wooden board.,11,end_token,0.531947819988441,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,47,coffee_bean,A coffee cup with a sprinkle of cinnamon on top.,A coffee cup with a sprinkle of cinnamon on top.,11,end_token,0.6567790334419404,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,48,coffeemaker,A coffee machine on a table.,A coffee machine on a table.,7,end_token,0.5525169306356474,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,49,cookie,Three chocolate chip cookies on a plate.,Three chocolate chip cookies on a plate.,8,end_token,0.43936306682472703,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,50,cordon_bleu,A slice of pizza on a plate.,A slice of pizza on a plate.,8,end_token,0.5739492885801761,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,51,coverall,A man wearing a yellow shirt and jeans holding a tool.,A man wearing a yellow shirt and jeans holding a tool.,12,end_token,0.7108626717772407,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,52,crab,A crab scuttles across the sand.,A crab scuttles across the sand.,9,end_token,0.3614273817277763,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,53,creme_brulee,A chocolate cake on a plate.,A chocolate cake on a plate.,7,end_token,0.4431299932746242,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,54,crepe,A strawberry and banana smoothie in a glass.,A strawberry and banana smoothie in a glass.,10,end_token,0.4352765661718546,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,55,crib,A baby crib with a blanket and stuffed animals.,A baby crib with a blanket and stuffed animals.,10,end_token,0.794976955088962,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,56,croissant,A pastry with a sprinkle of sugar.,A pastry with a sprinkle of sugar.,8,end_token,0.9703076001664814,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,57,crow,A crow perched on a branch.,A crow perched on a branch.,8,end_token,0.40127066445173415,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,58,cruise_ship,A cruise ship is docked at a pier.,A cruise ship is docked at a pier.,10,end_token,0.441963991571418,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,59,crumb,A plate holds a slice of cake.,A plate holds a slice of cake.,8,end_token,0.6137450140752966,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,60,cupcake,A chocolate cake with frosting sits on a plate.,A chocolate cake with frosting sits on a plate.,10,end_token,0.6382049509639646,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,61,dagger,A sword rests on a stone.,A sword rests on a stone.,7,end_token,0.5179662429721645,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,62,dalmatian,A brown dog running in a field.,A brown dog running in a field.,8,end_token,0.5636374453180856,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,63,dessert,Several glasses of sangria on a table.,Several glasses of sangria on a table.,9,end_token,0.7013332392773919,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,64,dragonfly,A sparrow sits on a branch.,A sparrow sits on a branch.,8,end_token,0.45859541423194766,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,65,dreidel,A wooden toy telephone on a table.,A wooden toy telephone on a table.,8,end_token,0.8920951564276088,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,66,drum,A tambourine rests on a table.,A tambourine rests on a table.,9,end_token,0.42413279439740564,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,67,duffel_bag,A parachute on the ground.,A parachute on the ground.,6,end_token,0.6300604438168064,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,68,eagle,A falcon soars through the sky.,A falcon soars through the sky.,9,end_token,0.2797594080005865,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,69,eel,A catfish swims in water.,A catfish swims in water.,7,end_token,0.42722185351846065,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,70,egg,Three eggs in a bowl.,Three eggs in a bowl.,6,end_token,0.3094820905607776,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,71,elephant,A concrete wall stands tall.,A concrete wall stands tall.,6,end_token,0.5787033257722994,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,72,espresso,A coffee cup on a saucer.,A coffee cup on a saucer.,8,end_token,0.47959423889925445,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,73,face_mask,A hockey stick is placed on a table.,A hockey stick is placed on a table.,9,end_token,0.7883148686958293,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,74,ferry,A ship is sailing on the ocean.,A ship is sailing on the ocean.,8,end_token,0.5106125787518876,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,75,flamingo,A seagull perches on a rock.,A seagull perches on a rock.,10,end_token,0.35985094530136313,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,76,folder,A sheet of paper with a note.,A sheet of paper with a note.,8,end_token,0.7528433402370764,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,77,fork,A knife and fork on a plate.,A knife and fork on a plate.,8,end_token,0.4934310184545312,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,78,freezer,A large metal trash can in a kitchen.,A large metal trash can in a kitchen.,9,end_token,0.7815568644902668,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,79,french_horn,A brass saxophone rests on a wooden stand.,A brass saxophone rests on a wooden stand.,10,end_token,0.5344618849279538,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,80,fruit,Several fruits and vegetables on a cutting board.,Several fruits and vegetables on a cutting board.,9,end_token,0.5858328504022211,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,81,garlic,A garlic bulb on a wooden board.,A garlic bulb on a wooden board.,8,end_token,0.5842452351934071,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,82,glove,Two knitted mittens sit on a wooden surface.,Two knitted mittens sit on a wooden surface.,11,end_token,0.5903190027282411,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,83,golf_cart,A snow plow sits on the side of a road.,A snow plow sits on the side of a road.,12,end_token,0.4565407573601043,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,84,gondola,Several gondolas on the canal.,Several gondolas on the canal.,8,end_token,0.6497102257280353,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,85,goose,A duck swimming on the water.,A duck swimming on the water.,7,end_token,0.4174111951141981,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,86,gopher,A rock stands alone in the grass.,A rock stands alone in the grass.,8,end_token,0.7288723987419417,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,87,gorilla,A lion stands on a rocky outcrop.,A lion stands on a rocky outcrop.,9,end_token,0.576225191167896,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,88,grasshopper,A praying mantis on a leaf.,A praying mantis on a leaf.,8,end_token,0.30819247772506564,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,89,grenade,A firecracker on a black background.,A firecracker on a black background.,9,end_token,0.5917120906725813,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,90,hamburger,Three burgers with toppings on a plate.,Three burgers with toppings on a plate.,8,end_token,0.4591847841402341,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,91,hammer,A chisel and hammer on a wooden surface.,A chisel and hammer on a wooden surface.,10,end_token,0.4972001529196694,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,92,handbrake,A car is parked in a parking lot.,A car is parked in a parking lot.,9,end_token,0.5333237668497077,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,93,headscarf,A red scarf draped over a woman's shoulders.,A red scarf draped over a woman's shoulders.,10,end_token,0.6710301214106328,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,94,highchair,A wooden rocking chair in a living room.,A wooden rocking chair in a living room.,9,end_token,0.4887457312077004,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,95,hoodie,A black jacket is hanging on a rack.,A black jacket is hanging on a rack.,9,end_token,0.6601638935679148,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,96,hummingbird,A red brick wall with a blue bird.,A red brick wall with a blue bird.,9,end_token,1.3763489110319824,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,97,ice_cube,Two ice cubes in a glass.,Two ice cubes in a glass.,7,end_token,0.3869401598822151,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,98,ice_pack,A hand holds a box of tissues.,A hand holds a box of tissues.,8,end_token,0.7569544007700542,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,99,jeep,A red motorcycle parked on the side of a road.,A red motorcycle parked on the side of a road.,11,end_token,0.6803423377719563,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,100,jelly_bean,Several colorful candies are scattered on a surface.,Several colorful candies are scattered on a surface.,9,end_token,0.6945112359340783,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,101,jukebox,A vintage telephone on a table.,A vintage telephone on a table.,7,end_token,0.4966309407752192,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,102,kettle,A silver kettle on a stove.,A silver kettle on a stove.,7,end_token,0.6493657119561931,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,103,kneepad,A woman wears a knee brace.,A woman wears a knee brace.,7,end_token,0.4549367189172955,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,104,ladle,A cast iron skillet on a cutting board.,A cast iron skillet on a cutting board.,9,end_token,0.41288286595295176,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,105,lamb,A lamb stands in the grass.,A lamb stands in the grass.,7,end_token,0.3808958854058062,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,106,lampshade,A floral wreath hangs on a wall.,A floral wreath hangs on a wall.,9,end_token,0.6427497229106394,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,107,laundry_basket,A white washer hangs on a rack.,A white washer hangs on a rack.,8,end_token,0.8180096596474363,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,108,lettuce,A bowl of fresh spinach leaves.,A bowl of fresh spinach leaves.,7,end_token,0.7284741066391405,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,109,lightning_bug,A praying mantis perches on a leaf.,A praying mantis perches on a leaf.,10,end_token,0.33142241211873047,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,110,manatee,A sea turtle swims in the ocean.,A sea turtle swims in the ocean.,8,end_token,0.3784854564193741,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,111,marijuana,A cactus in a pot.,A cactus in a pot.,7,end_token,0.5355800508405082,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,112,meatloaf,A meatball with marinara sauce on a plate.,A meatball with marinara sauce on a plate.,11,end_token,0.5649766109395765,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,113,metal_detector,Several blue and white plastic buckets are on the ground.,Several blue and white plastic buckets are on the ground.,11,end_token,1.0413255927851424,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,114,minivan,A car parked on the street.,A car parked on the street.,7,end_token,0.7592639233914724,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,115,modem,A router sits on a wooden table.,A router sits on a wooden table.,8,end_token,0.5862957546535957,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,116,mosquito,A bee is perched on a flower.,A bee is perched on a flower.,9,end_token,0.5199295222874412,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,117,muff,A beanie on a head.,A beanie on a head.,7,end_token,0.5509305639961894,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,118,music_box,A wooden music box sits on a table.,A wooden music box sits on a table.,9,end_token,0.5921562892380734,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,119,mussel,Several shrimp on a plate.,Several shrimp on a plate.,6,end_token,0.6392197374630736,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,120,nightstand,A wooden dresser with a white bed in the room.,A wooden dresser with a white bed in the room.,11,end_token,0.9674911725376205,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,121,okra,Several green bananas on a wooden board.,Several green bananas on a wooden board.,8,end_token,0.8276937624515818,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,122,omelet,A bowl of soup with a spoon.,A bowl of soup with a spoon.,8,end_token,1.0175602073874568,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,123,onion,Two lemons on a wooden board.,Two lemons on a wooden board.,8,end_token,0.5231188508778865,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,124,orange,Several lemons on a wooden board.,Several lemons on a wooden board.,8,end_token,0.4488221503277903,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,125,orchid,Two cacti stand in the sun.,Two cacti stand in the sun.,9,end_token,0.6168682404786068,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,126,ostrich,A crocodile lies on the sand.,A crocodile lies on the sand.,8,end_token,0.5802183139311536,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,127,pajamas,Two pairs of women's pantyhose on a bed.,Two pairs of women's pantyhose on a bed.,12,end_token,0.7679911012047131,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,128,panther,A wolf stands in the snow.,A wolf stands in the snow.,7,end_token,0.6118936501429744,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,129,paperweight,A magnifying glass on a wooden desk.,A magnifying glass on a wooden desk.,9,end_token,0.8675892703230375,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,130,pear,Two apples hanging on a tree branch.,Two apples hanging on a tree branch.,8,end_token,0.33838240152903787,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,131,pepper1,A bowl of sugar cubes on a wooden table.,A bowl of sugar cubes on a wooden table.,10,end_token,0.8762425044200923,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,132,pheasant,A wild duck swims in the water.,A wild duck swims in the water.,8,end_token,0.5107208499425219,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,133,pickax,A hammer and chisel on a wooden surface.,A hammer and chisel on a wooden surface.,10,end_token,0.6891431760104131,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,134,pie,A pie on a plate.,A pie on a plate.,6,end_token,0.45856357652207536,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,135,pigeon,A sparrow sits on a branch.,A sparrow sits on a branch.,8,end_token,0.22996164587102108,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,136,piglet,A pig snouts in the grass.,A pig snouts in the grass.,8,end_token,0.3960372960291857,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,137,pocket,A pair of jeans with a pocket.,A pair of jeans with a pocket.,8,end_token,0.812466708546506,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,138,pocketknife,A razor blade in a leather case.,A razor blade in a leather case.,8,end_token,0.6420497372741415,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,139,popcorn,A bowl of yellow mustard sits on a wooden table.,A bowl of yellow mustard sits on a wooden table.,11,end_token,0.623520268854539,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,140,popsicle,Two ice cream cones with sprinkles.,Two ice cream cones with sprinkles.,8,end_token,0.5949984749791434,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,141,possum,A raccoon is not described.,A raccoon is not described.,7,end_token,0.5673945067141517,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,142,pretzel,A pizza with pepperoni and cheese on a plate.,A pizza with pepperoni and cheese on a plate.,11,end_token,0.6986283785604428,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,143,pug,A chihuahua stands on a red carpet.,A chihuahua stands on a red carpet.,11,end_token,0.7148420842762183,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,144,punch2,A pair of scissors on a wooden surface.,A pair of scissors on a wooden surface.,9,end_token,0.4851803337385718,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,145,purse,A handbag sits on a table.,A handbag sits on a table.,8,end_token,0.4488065098412335,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,146,radish,Several eggplants on a wooden board.,Several eggplants on a wooden board.,8,end_token,0.36126842370297,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,147,raspberry,A blueberry sits on a leaf.,A blueberry sits on a leaf.,8,end_token,0.6562834026080459,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,148,recorder,A flute rests on a wooden table.,A flute rests on a wooden table.,8,end_token,0.5092479499674786,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,149,rhinoceros,A giraffe standing in the savanna.,A giraffe standing in the savanna.,9,end_token,0.4405204938258521,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,150,robot,A yellow robot stands on a floor.,A yellow robot stands on a floor.,8,end_token,0.9175753591272142,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,151,rooster,A chicken stands on a grassy field.,A chicken stands on a grassy field.,9,end_token,0.29647432242626337,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,152,rug,A white rug on the floor.,A white rug on the floor.,7,end_token,0.7877621690857097,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,153,sailboat,A sailboat on the water.,A sailboat on the water.,7,end_token,0.2655950298066614,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,154,sandal,Two flip flops on a wooden floor.,Two flip flops on a wooden floor.,9,end_token,0.4603527730017959,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,155,sandpaper,A wooden block is on a surface.,A wooden block is on a surface.,8,end_token,0.9626260356676286,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,156,sausage,A slice of salami on a cutting board.,A slice of salami on a cutting board.,10,end_token,0.5590905001693252,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,157,scallion,Several lemons are placed on a wooden cutting board.,Several lemons are placed on a wooden cutting board.,11,end_token,0.5208742775234138,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,158,scallop,Three shrimp on a plate.,Three shrimp on a plate.,6,end_token,0.43616527284237755,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,159,scooter,A blue bicycle rests on a stand.,A blue bicycle rests on a stand.,8,end_token,0.6695339398724072,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,160,seagull,A seagull perches on the ground.,A seagull perches on the ground.,10,end_token,0.3003933659915674,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,161,seaweed,A kelp forest thrives in the ocean.,A kelp forest thrives in the ocean.,10,end_token,0.6232955480290084,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,162,seed,A handful of walnuts on a wooden board.,A handful of walnuts on a wooden board.,10,end_token,0.48658716224492143,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,163,skateboard,A skateboard leans against a wall.,A skateboard leans against a wall.,7,end_token,0.4747016194735352,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,164,sled,A wooden sled rests on the snow.,A wooden sled rests on the snow.,8,end_token,0.360856345955603,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,165,sleeping_bag,A tent in the snow.,A tent in the snow.,6,end_token,0.7855362571754085,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,166,slide,A swing set stands in a playground.,A swing set stands in a playground.,8,end_token,0.5828874280870069,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,167,slingshot,A leather thong hangs from a wooden stick.,A leather thong hangs from a wooden stick.,10,end_token,0.6765113252594223,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,168,snowshoe,A pair of skis on the floor.,A pair of skis on the floor.,9,end_token,0.5502290827133038,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,169,spatula,A metal spatula on a wooden surface.,A metal spatula on a wooden surface.,9,end_token,0.4942456013882975,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,170,spoon,A wooden spoon on a white surface.,A wooden spoon on a white surface.,8,end_token,0.6701716555624494,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,171,station_wagon,A 1950s car parked on the street.,A 1950s car parked on the street.,13,end_token,0.4952788775342632,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,172,stethoscope,A stethoscope rests on a wooden table.,A stethoscope rests on a wooden table.,10,end_token,0.3216695436390596,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,173,strawberry,Two raspberries on a plate.,Two raspberries on a plate.,7,end_token,0.6431861505550387,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,174,submarine,A submarine in the water.,A submarine in the water.,6,end_token,0.44027307676131905,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,175,suit,A suit jacket on a hanger.,A suit jacket on a hanger.,8,end_token,0.5214377406413809,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,176,t-shirt,A black leather jacket with a white shirt and jeans.,A black leather jacket with a white shirt and jeans.,11,end_token,0.9867555725584983,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,177,table,A wooden table with a checkerboard pattern.,A wooden table with a checkerboard pattern.,9,end_token,0.5861003743012588,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,178,taillight,A car with a red license plate.,A car with a red license plate.,8,end_token,0.9607304235879737,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,179,tape_recorder,A telephone receiver lies on a table.,A telephone receiver lies on a table.,8,end_token,0.5520560002562687,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,180,television,A monitor with a laptop and webcam on top.,A monitor with a laptop and webcam on top.,10,end_token,0.9329909249513135,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,181,tiara,A crown adorns a table.,A crown adorns a table.,7,end_token,0.5105676399107324,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,182,tick,A spider with eight legs.,A spider with eight legs.,6,end_token,0.7942865139670923,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,183,tomato_sauce,A bowl of soup with a ladle.,A bowl of soup with a ladle.,9,end_token,0.6759143078200396,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,184,tongs,A pair of tongs rests on a cutting board.,A pair of tongs rests on a cutting board.,11,end_token,0.48410546698930074,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,185,tool,A screwdriver set on a wooden surface.,A screwdriver set on a wooden surface.,9,end_token,0.747241752104037,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,186,top_hat,A mannequin in a velvet robe.,A mannequin in a velvet robe.,9,end_token,0.9546559037262341,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,187,treadmill,A desk with a computer and chair in a room.,A desk with a computer and chair in a room.,11,end_token,0.5758210067771378,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,188,tube_top,A blackboard with a chalk drawing of a face.,A blackboard with a chalk drawing of a face.,11,end_token,0.7630043157056434,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,189,turkey,A wild turkey stands in the grass.,A wild turkey stands in the grass.,8,end_token,0.6092902334509316,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,190,unicycle,A bicycle rests on a concrete surface.,A bicycle rests on a concrete surface.,8,end_token,0.6390984069760685,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,191,vise,A wooden screwdriver on a workbench.,A wooden screwdriver on a workbench.,9,end_token,0.6297964398748945,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,192,volleyball,A beach ball rests on the sand.,A beach ball rests on the sand.,8,end_token,0.20476990296586134,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,193,wallpaper,A white curtain hangs in a window.,A white curtain hangs in a window.,8,end_token,0.6630257575046825,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,194,walnut,A nut in a hand.,A nut in a hand.,6,end_token,0.7587798163281799,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,195,wheat,A wheat ear stands tall against the blue sky.,A wheat ear stands tall against the blue sky.,10,end_token,0.8144999768753884,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,196,wheelchair,A wheelchair is parked on the sidewalk.,A wheelchair is parked on the sidewalk.,8,end_token,0.6746930602102515,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,197,windshield,A car is parked on a driveway.,A car is parked on a driveway.,8,end_token,0.527777188353361,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,198,wine,A glass of wine with a slice of lemon.,A glass of wine with a slice of lemon.,10,end_token,0.6164952477106866,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_feature,test,199,wok,A black pot on a wooden surface.,A black pot on a wooden surface.,8,end_token,0.6260927372300861,,,none,real,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,0,aircraft_carrier,A giraffe standing in the savanna.,A giraffe standing in the savanna.,9,end_token,0.4405204938258521,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,1,antelope,A wooden sled rests on the snow.,A wooden sled rests on the snow.,8,end_token,0.360856345955603,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,2,backscratcher,A praying mantis on a leaf.,A praying mantis on a leaf.,8,end_token,0.30819247772506564,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,3,balance_beam,A hand holds a box of tissues.,A hand holds a box of tissues.,8,end_token,0.7569544007700542,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,4,banana,A hammer and chisel on a wooden surface.,A hammer and chisel on a wooden surface.,10,end_token,0.6891431760104131,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,5,baseball_bat,A submarine in the water.,A submarine in the water.,6,end_token,0.44027307676131905,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,6,basil,A firecracker on a black background.,A firecracker on a black background.,9,end_token,0.5917120906725813,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,7,basketball,A chihuahua stands on a red carpet.,A chihuahua stands on a red carpet.,11,end_token,0.7148420842762183,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,8,bassoon,A wooden boat sits on the shore.,A wooden boat sits on the shore.,8,end_token,0.6482256390153225,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,9,baton4,A brown dog running in a field.,A brown dog running in a field.,8,end_token,0.5636374453180856,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,10,batter,A coffee machine on a table.,A coffee machine on a table.,7,end_token,0.5525169306356474,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,11,beaver,A wild duck swims in the water.,A wild duck swims in the water.,8,end_token,0.5107208499425219,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,12,bench,A duck swimming on the water.,A duck swimming on the water.,7,end_token,0.4174111951141981,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,13,bike,A wolf stands in the snow.,A wolf stands in the snow.,7,end_token,0.6118936501429744,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,14,birthday_cake,A desk with a computer and chair in a room.,A desk with a computer and chair in a room.,11,end_token,0.5758210067771378,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,15,blowtorch,A wheat ear stands tall against the blue sky.,A wheat ear stands tall against the blue sky.,10,end_token,0.8144999768753884,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,16,boat,A ship is sailing on the ocean.,A ship is sailing on the ocean.,8,end_token,0.5106125787518876,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,17,bok_choy,Two knitted mittens sit on a wooden surface.,Two knitted mittens sit on a wooden surface.,11,end_token,0.5903190027282411,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,18,bonnet,A crab scuttles across the sand.,A crab scuttles across the sand.,9,end_token,0.3614273817277763,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,19,bottle_opener,A bee perches on a yellow flower.,A bee perches on a yellow flower.,9,end_token,0.6108850428833307,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,20,brace,A black pot on a wooden surface.,A black pot on a wooden surface.,8,end_token,0.6260927372300861,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,21,bread,A handful of hazelnuts on a plate.,A handful of hazelnuts on a plate.,10,end_token,0.4959825147853239,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,22,breadbox,A corkscrew sits on a wooden surface.,A corkscrew sits on a wooden surface.,10,end_token,0.4991532164455996,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,23,bug,A row of evergreen trees lines the property.,A row of evergreen trees lines the property.,10,end_token,0.7046779610723619,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,24,buggy,A wooden table with a checkerboard pattern.,A wooden table with a checkerboard pattern.,9,end_token,0.5861003743012588,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,25,bullet,A beach ball rests on the sand.,A beach ball rests on the sand.,8,end_token,0.20476990296586134,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,26,bun,A cobra coiled on the ground.,A cobra coiled on the ground.,9,end_token,0.4250829272901456,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,27,bush,A lion stands on a rocky outcrop.,A lion stands on a rocky outcrop.,9,end_token,0.576225191167896,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,28,calamari,A wooden fence stands in a field.,A wooden fence stands in a field.,8,end_token,0.6411669735484035,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,29,candlestick,Three eggs in a bowl.,Three eggs in a bowl.,6,end_token,0.3094820905607776,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,30,cart,A kelp forest thrives in the ocean.,A kelp forest thrives in the ocean.,10,end_token,0.6232955480290084,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,31,cashew,A pig snouts in the grass.,A pig snouts in the grass.,8,end_token,0.3960372960291857,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,32,cat,A coffee cup with a sprinkle of cinnamon on top.,A coffee cup with a sprinkle of cinnamon on top.,11,end_token,0.6567790334419404,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,33,caterpillar,A metal spatula on a wooden surface.,A metal spatula on a wooden surface.,9,end_token,0.4942456013882975,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,34,cd_player,A catfish swims in water.,A catfish swims in water.,7,end_token,0.42722185351846065,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,35,chain,A blackboard with a chalk drawing of a face.,A blackboard with a chalk drawing of a face.,11,end_token,0.7630043157056434,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,36,chaps,A vintage telephone on a table.,A vintage telephone on a table.,7,end_token,0.4966309407752192,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,37,cheese,A telephone receiver lies on a table.,A telephone receiver lies on a table.,8,end_token,0.5520560002562687,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,38,cheetah,A praying mantis perches on a leaf.,A praying mantis perches on a leaf.,10,end_token,0.33142241211873047,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,39,chest2,A raccoon is not described.,A raccoon is not described.,7,end_token,0.5673945067141517,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,40,chime,A wooden rocking chair in a living room.,A wooden rocking chair in a living room.,9,end_token,0.4887457312077004,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,41,chopsticks,A car is parked on a driveway.,A car is parked on a driveway.,8,end_token,0.527777188353361,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,42,cleat,Two raspberries on a plate.,Two raspberries on a plate.,7,end_token,0.6431861505550387,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,43,cleaver,A pizza with pepperoni and cheese on a plate.,A pizza with pepperoni and cheese on a plate.,11,end_token,0.6986283785604428,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,44,coat,A snow plow sits on the side of a road.,A snow plow sits on the side of a road.,12,end_token,0.4565407573601043,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,45,cobra,Three hotdogs on a plate.,Three hotdogs on a plate.,7,end_token,0.7057804951400612,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,46,coconut,A chisel and hammer on a wooden surface.,A chisel and hammer on a wooden surface.,10,end_token,0.4972001529196694,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,47,coffee_bean,A blueberry sits on a leaf.,A blueberry sits on a leaf.,8,end_token,0.6562834026080459,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,48,coffeemaker,A bowl of soup with a ladle.,A bowl of soup with a ladle.,9,end_token,0.6759143078200396,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,49,cookie,Several colorful candies are scattered on a surface.,Several colorful candies are scattered on a surface.,9,end_token,0.6945112359340783,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,50,cordon_bleu,A gazelle stands in the grass.,A gazelle stands in the grass.,8,end_token,0.3907665620334026,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,51,coverall,A floral wreath hangs on a wall.,A floral wreath hangs on a wall.,9,end_token,0.6427497229106394,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,52,crab,A pastry with a sprinkle of sugar.,A pastry with a sprinkle of sugar.,8,end_token,0.9703076001664814,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,53,creme_brulee,A bowl of soup with a spoon.,A bowl of soup with a spoon.,8,end_token,1.0175602073874568,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,54,crepe,A slice of salami on a cutting board.,A slice of salami on a cutting board.,10,end_token,0.5590905001693252,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,55,crib,A bowl of yellow mustard sits on a wooden table.,A bowl of yellow mustard sits on a wooden table.,11,end_token,0.623520268854539,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,56,croissant,Two bananas on a plate.,Two bananas on a plate.,6,end_token,0.401199526131677,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,57,crow,A pie on a plate.,A pie on a plate.,6,end_token,0.45856357652207536,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,58,cruise_ship,Several glasses of sangria on a table.,Several glasses of sangria on a table.,9,end_token,0.7013332392773919,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,59,crumb,A pair of scissors on a wooden surface.,A pair of scissors on a wooden surface.,9,end_token,0.4851803337385718,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,60,cupcake,Three shrimp on a plate.,Three shrimp on a plate.,6,end_token,0.43616527284237755,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,61,dagger,A black jacket is hanging on a rack.,A black jacket is hanging on a rack.,9,end_token,0.6601638935679148,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,62,dalmatian,A stethoscope rests on a wooden table.,A stethoscope rests on a wooden table.,10,end_token,0.3216695436390596,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,63,dessert,A wooden music box sits on a table.,A wooden music box sits on a table.,9,end_token,0.5921562892380734,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,64,dragonfly,A chef's knife on a wooden cutting board.,A chef's knife on a wooden cutting board.,10,end_token,0.2947476872405291,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,65,dreidel,A snowmobile on the ice.,A snowmobile on the ice.,7,end_token,0.5650744952426976,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,66,drum,A metal crutch rests on a wooden floor.,A metal crutch rests on a wooden floor.,10,end_token,0.48006474762207124,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,67,duffel_bag,A strawberry and banana smoothie in a glass.,A strawberry and banana smoothie in a glass.,10,end_token,0.4352765661718546,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,68,eagle,A meatball with marinara sauce on a plate.,A meatball with marinara sauce on a plate.,11,end_token,0.5649766109395765,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,69,eel,A wooden xylophone on a stand.,A wooden xylophone on a stand.,9,end_token,0.603803584377124,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,70,egg,A sparrow sits on a branch.,A sparrow sits on a branch.,8,end_token,0.22996164587102108,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,71,elephant,A pair of jeans with a pocket on the right side.,A pair of jeans with a pocket on the right side.,12,end_token,0.6534549711571415,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,72,espresso,A seagull perches on the ground.,A seagull perches on the ground.,10,end_token,0.3003933659915674,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,73,face_mask,A suit coat hangs on a hanger.,A suit coat hangs on a hanger.,9,end_token,0.3529901075278758,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,74,ferry,A cactus in a pot.,A cactus in a pot.,7,end_token,0.5355800508405082,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,75,flamingo,A caterpillar munches on a leaf.,A caterpillar munches on a leaf.,9,end_token,0.5628186276829752,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,76,folder,A skateboard leans against a wall.,A skateboard leans against a wall.,7,end_token,0.4747016194735352,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,77,fork,A handful of walnuts on a wooden board.,A handful of walnuts on a wooden board.,10,end_token,0.48658716224492143,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,78,freezer,A crown adorns a table.,A crown adorns a table.,7,end_token,0.5105676399107324,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,79,french_horn,A large metal trash can in a kitchen.,A large metal trash can in a kitchen.,9,end_token,0.7815568644902668,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,80,fruit,A football player in a red uniform holding a ball.,A football player in a red uniform holding a ball.,11,end_token,0.9745929526776914,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,81,garlic,A chicken stands on a grassy field.,A chicken stands on a grassy field.,9,end_token,0.29647432242626337,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,82,glove,A brass saxophone rests on a wooden stand.,A brass saxophone rests on a wooden stand.,10,end_token,0.5344618849279538,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,83,golf_cart,A loaf of bread on a cutting board.,A loaf of bread on a cutting board.,9,end_token,0.5004766162712485,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,84,gondola,Several blue and white plastic buckets are on the ground.,Several blue and white plastic buckets are on the ground.,11,end_token,1.0413255927851424,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,85,goose,A monitor with a laptop and webcam on top.,A monitor with a laptop and webcam on top.,10,end_token,0.9329909249513135,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,86,gopher,Three chocolate chip cookies on a plate.,Three chocolate chip cookies on a plate.,8,end_token,0.43936306682472703,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,87,gorilla,A red plow sits in a field.,A red plow sits in a field.,9,end_token,0.6258303217588036,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,88,grasshopper,A wild turkey stands in the grass.,A wild turkey stands in the grass.,8,end_token,0.6092902334509316,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,89,grenade,A silver kettle on a stove.,A silver kettle on a stove.,7,end_token,0.6493657119561931,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,90,hamburger,A lion stands in the grass.,A lion stands in the grass.,7,end_token,0.5796584393825981,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,91,hammer,A fox stands on the grass.,A fox stands on the grass.,7,end_token,0.636104872914018,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,92,handbrake,A seagull perches on a rock.,A seagull perches on a rock.,10,end_token,0.35985094530136313,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,93,headscarf,A lamb stands in the grass.,A lamb stands in the grass.,7,end_token,0.3808958854058062,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,94,highchair,A woman wears a knee brace.,A woman wears a knee brace.,7,end_token,0.4549367189172955,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,95,hoodie,A wooden chest on a floor.,A wooden chest on a floor.,7,end_token,0.6658055295653185,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,96,hummingbird,A handbag sits on a table.,A handbag sits on a table.,8,end_token,0.4488065098412335,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,97,ice_cube,A wooden box with a lid on the counter.,A wooden box with a lid on the counter.,10,end_token,0.8477898932635732,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,98,ice_pack,A yellow bowl of cornbread sits on a wooden cutting board.,A yellow bowl of cornbread sits on a wooden cutting board.,13,end_token,0.8830890029596178,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,99,jeep,A blue bicycle rests on a stand.,A blue bicycle rests on a stand.,8,end_token,0.6695339398724072,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,100,jelly_bean,A baby crib with a blanket and stuffed animals.,A baby crib with a blanket and stuffed animals.,10,end_token,0.794976955088962,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,101,jukebox,A wooden screwdriver on a workbench.,A wooden screwdriver on a workbench.,9,end_token,0.6297964398748945,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,102,kettle,Several shrimp on a plate.,Several shrimp on a plate.,6,end_token,0.5240507380211576,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,103,kneepad,A cruise ship is docked at a pier.,A cruise ship is docked at a pier.,10,end_token,0.441963991571418,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,104,ladle,A knife and fork on a plate.,A knife and fork on a plate.,8,end_token,0.4934310184545312,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,105,lamb,A rock stands alone in the grass.,A rock stands alone in the grass.,8,end_token,0.7288723987419417,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,106,lampshade,Several eggplants on a wooden board.,Several eggplants on a wooden board.,8,end_token,0.36126842370297,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,107,laundry_basket,A bowl of sugar cubes on a wooden table.,A bowl of sugar cubes on a wooden table.,10,end_token,0.8762425044200923,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,108,lettuce,A hand holds a metal object.,A hand holds a metal object.,7,end_token,1.2024767103380327,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,109,lightning_bug,A bicycle rests on a stand.,A bicycle rests on a stand.,7,end_token,0.405782833011358,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,110,manatee,A red scarf draped over a woman's shoulders.,A red scarf draped over a woman's shoulders.,10,end_token,0.6710301214106328,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,111,marijuana,A wooden dresser with a white bed in the room.,A wooden dresser with a white bed in the room.,11,end_token,0.9674911725376205,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,112,meatloaf,A tambourine rests on a table.,A tambourine rests on a table.,9,end_token,0.42413279439740564,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,113,metal_detector,Two pairs of women's pantyhose on a bed.,Two pairs of women's pantyhose on a bed.,12,end_token,0.7679911012047131,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,114,minivan,A magnifying glass on a wooden desk.,A magnifying glass on a wooden desk.,9,end_token,0.8675892703230375,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,115,modem,A basil plant growing in a pot.,A basil plant growing in a pot.,8,end_token,0.38020743522206935,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,116,mosquito,A slice of salami on a plate.,A slice of salami on a plate.,9,end_token,0.4886492422408992,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,117,muff,A cake with candles on a table.,A cake with candles on a table.,8,end_token,0.5787814097055465,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,118,music_box,Two ice cubes in a glass.,Two ice cubes in a glass.,7,end_token,0.3869401598822151,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,119,mussel,A swing set stands in a playground.,A swing set stands in a playground.,8,end_token,0.5828874280870069,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,120,nightstand,A wallet sits on a table.,A wallet sits on a table.,7,end_token,0.6941737730721798,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,121,okra,Two ice cream cones with sprinkles.,Two ice cream cones with sprinkles.,8,end_token,0.5949984749791434,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,122,omelet,A brass bell on a wooden surface.,A brass bell on a wooden surface.,8,end_token,0.8454756553724615,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,123,onion,A chocolate cake on a plate.,A chocolate cake on a plate.,7,end_token,0.4431299932746242,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,124,orange,A car with a red license plate.,A car with a red license plate.,8,end_token,0.9607304235879737,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,125,orchid,A nut in a hand.,A nut in a hand.,6,end_token,0.7587798163281799,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,126,ostrich,A beanie on a head.,A beanie on a head.,7,end_token,0.5509305639961894,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,127,pajamas,A slice of pizza on a plate.,A slice of pizza on a plate.,8,end_token,0.5739492885801761,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,128,panther,A wooden toy telephone on a table.,A wooden toy telephone on a table.,8,end_token,0.8920951564276088,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,129,paperweight,A pair of jeans with a pocket.,A pair of jeans with a pocket.,8,end_token,0.812466708546506,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,130,pear,A black leather jacket with a white shirt and jeans.,A black leather jacket with a white shirt and jeans.,11,end_token,0.9867555725584983,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,131,pepper1,Several shrimp on a plate.,Several shrimp on a plate.,6,end_token,0.6392197374630736,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,132,pheasant,A spider with eight legs.,A spider with eight legs.,6,end_token,0.7942865139670923,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,133,pickax,A white curtain hangs in a window.,A white curtain hangs in a window.,8,end_token,0.6630257575046825,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,134,pie,A bunch of asparagus on a wooden board.,A bunch of asparagus on a wooden board.,10,end_token,0.5912873834245147,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,135,pigeon,A hockey stick is placed on a table.,A hockey stick is placed on a table.,9,end_token,0.7883148686958293,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,136,piglet,A brown leather belt with a buckle.,A brown leather belt with a buckle.,8,end_token,0.9756522166211047,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,137,pocket,A sailboat on the water.,A sailboat on the water.,7,end_token,0.2655950298066614,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,138,pocketknife,A sword rests on a stone.,A sword rests on a stone.,7,end_token,0.5179662429721645,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,139,popcorn,A basketball floats in midair.,A basketball floats in midair.,7,end_token,0.5390513865272055,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,140,popsicle,A 1950s car parked on the street.,A 1950s car parked on the street.,13,end_token,0.4952788775342632,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,141,possum,Three burgers with toppings on a plate.,Three burgers with toppings on a plate.,8,end_token,0.4591847841402341,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,142,pretzel,A bowl of fresh spinach leaves.,A bowl of fresh spinach leaves.,7,end_token,0.7284741066391405,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,143,pug,A mannequin in a velvet robe.,A mannequin in a velvet robe.,9,end_token,0.9546559037262341,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,144,punch2,Several gondolas on the canal.,Several gondolas on the canal.,8,end_token,0.6497102257280353,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,145,purse,Several lemons are placed on a wooden cutting board.,Several lemons are placed on a wooden cutting board.,11,end_token,0.5208742775234138,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,146,radish,A pair of tongs rests on a cutting board.,A pair of tongs rests on a cutting board.,11,end_token,0.48410546698930074,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,147,raspberry,Two flip flops on a wooden floor.,Two flip flops on a wooden floor.,9,end_token,0.4603527730017959,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,148,recorder,A yacht with a black hull and red flag.,A yacht with a black hull and red flag.,10,end_token,0.8152068633228076,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,149,rhinoceros,A wheelchair is parked on the sidewalk.,A wheelchair is parked on the sidewalk.,8,end_token,0.6746930602102515,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,150,robot,A chocolate cake with frosting sits on a plate.,A chocolate cake with frosting sits on a plate.,10,end_token,0.6382049509639646,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,151,rooster,A slice of yellow cheese is on a wooden board.,A slice of yellow cheese is on a wooden board.,11,end_token,0.531947819988441,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,152,rug,A crow perched on a branch.,A crow perched on a branch.,8,end_token,0.40127066445173415,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,153,sailboat,A leather thong hangs from a wooden stick.,A leather thong hangs from a wooden stick.,10,end_token,0.6765113252594223,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,154,sandal,A brass compass lies on a wooden surface.,A brass compass lies on a wooden surface.,9,end_token,0.6485469122129871,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,155,sandpaper,A plate holds a slice of cake.,A plate holds a slice of cake.,8,end_token,0.6137450140752966,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,156,sausage,A flute rests on a wooden table.,A flute rests on a wooden table.,8,end_token,0.5092479499674786,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,157,scallion,A lighter is placed on a table.,A lighter is placed on a table.,8,end_token,0.8390324364104091,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,158,scallop,A car parked on the street.,A car parked on the street.,7,end_token,0.7592639233914724,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,159,scooter,A muskrat is not described.,A muskrat is not described.,8,end_token,0.5081607049432427,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,160,seagull,A sea turtle swims in the ocean.,A sea turtle swims in the ocean.,8,end_token,0.3784854564193741,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,161,seaweed,A pair of skis on the floor.,A pair of skis on the floor.,9,end_token,0.5502290827133038,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,162,seed,A yellow robot stands on a floor.,A yellow robot stands on a floor.,8,end_token,0.9175753591272142,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,163,skateboard,A bicycle rests on a concrete surface.,A bicycle rests on a concrete surface.,8,end_token,0.6390984069760685,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,164,sled,A screwdriver set on a wooden surface.,A screwdriver set on a wooden surface.,9,end_token,0.747241752104037,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,165,sleeping_bag,A white washer hangs on a rack.,A white washer hangs on a rack.,8,end_token,0.8180096596474363,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,166,slide,A sparrow sits on a branch.,A sparrow sits on a branch.,8,end_token,0.45859541423194766,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,167,slingshot,A glass of wine with a slice of lemon.,A glass of wine with a slice of lemon.,10,end_token,0.6164952477106866,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,168,snowshoe,Several fruits and vegetables on a cutting board.,Several fruits and vegetables on a cutting board.,9,end_token,0.5858328504022211,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,169,spatula,A bee is perched on a flower.,A bee is perched on a flower.,9,end_token,0.5199295222874412,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,170,spoon,A tent in the snow.,A tent in the snow.,6,end_token,0.7855362571754085,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,171,station_wagon,A coffee cup on a saucer.,A coffee cup on a saucer.,8,end_token,0.47959423889925445,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,172,stethoscope,A wooden spoon on a white surface.,A wooden spoon on a white surface.,8,end_token,0.6701716555624494,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,173,strawberry,A car is parked in a parking lot.,A car is parked in a parking lot.,9,end_token,0.5333237668497077,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,174,submarine,A white rug on the floor.,A white rug on the floor.,7,end_token,0.7877621690857097,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,175,suit,A concrete wall stands tall.,A concrete wall stands tall.,6,end_token,0.5787033257722994,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,176,t-shirt,A cello rests on a wooden floor.,A cello rests on a wooden floor.,9,end_token,0.39704801943137225,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,177,table,A garlic bulb on a wooden board.,A garlic bulb on a wooden board.,8,end_token,0.5842452351934071,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,178,taillight,A sheet of paper with a note.,A sheet of paper with a note.,8,end_token,0.7528433402370764,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,179,tape_recorder,A cast iron skillet on a cutting board.,A cast iron skillet on a cutting board.,9,end_token,0.41288286595295176,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,180,television,A router sits on a wooden table.,A router sits on a wooden table.,8,end_token,0.5862957546535957,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,181,tiara,A stone wall with a wooden fence.,A stone wall with a wooden fence.,8,end_token,1.0242127156119143,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,182,tick,Two apples hanging on a tree branch.,Two apples hanging on a tree branch.,8,end_token,0.33838240152903787,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,183,tomato_sauce,A wooden mallet rests on a hardwood floor.,A wooden mallet rests on a hardwood floor.,10,end_token,0.7529883296624988,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,184,tongs,A crocodile lies on the sand.,A crocodile lies on the sand.,8,end_token,0.5802183139311536,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,185,tool,A parachute on the ground.,A parachute on the ground.,6,end_token,0.6300604438168064,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,186,top_hat,Several green bananas on a wooden board.,Several green bananas on a wooden board.,8,end_token,0.8276937624515818,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,187,treadmill,Two cacti stand in the sun.,Two cacti stand in the sun.,9,end_token,0.6168682404786068,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,188,tube_top,A red brick wall with a blue bird.,A red brick wall with a blue bird.,9,end_token,1.3763489110319824,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,189,turkey,A suit jacket on a hanger.,A suit jacket on a hanger.,8,end_token,0.5214377406413809,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,190,unicycle,Two hockey sticks on a table.,Two hockey sticks on a table.,7,end_token,0.7606057296216022,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,191,vise,A man wearing a yellow shirt and jeans holding a tool.,A man wearing a yellow shirt and jeans holding a tool.,12,end_token,0.7108626717772407,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,192,volleyball,A red motorcycle parked on the side of a road.,A red motorcycle parked on the side of a road.,11,end_token,0.6803423377719563,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,193,wallpaper,A falcon soars through the sky.,A falcon soars through the sky.,9,end_token,0.2797594080005865,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,194,walnut,Two baseball bats on a table.,Two baseball bats on a table.,7,end_token,0.5029052646850687,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,195,wheat,Two lemons on a wooden board.,Two lemons on a wooden board.,8,end_token,0.5231188508778865,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,196,wheelchair,A razor blade in a leather case.,A razor blade in a leather case.,8,end_token,0.6420497372741415,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,197,windshield,Several lemons on a wooden board.,Several lemons on a wooden board.,8,end_token,0.4488221503277903,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,198,wine,A wooden block is on a surface.,A wooden block is on a surface.,8,end_token,0.9626260356676286,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_shuffled,test,199,wok,A chain wrapped around a metal ring.,A chain wrapped around a metal ring.,8,end_token,0.6786945613305811,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,0,aircraft_carrier,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,1,antelope,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,2,backscratcher,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,3,balance_beam,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,4,banana,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,5,baseball_bat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,6,basil,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,7,basketball,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,8,bassoon,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,9,baton4,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,10,batter,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,11,beaver,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,12,bench,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,13,bike,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,14,birthday_cake,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,15,blowtorch,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,16,boat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,17,bok_choy,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,18,bonnet,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,19,bottle_opener,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,20,brace,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,21,bread,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,22,breadbox,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,23,bug,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,24,buggy,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,25,bullet,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,26,bun,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,27,bush,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,28,calamari,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,29,candlestick,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,30,cart,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,31,cashew,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,32,cat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,33,caterpillar,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,34,cd_player,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,35,chain,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,36,chaps,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,37,cheese,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,38,cheetah,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,39,chest2,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,40,chime,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,41,chopsticks,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,42,cleat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,43,cleaver,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,44,coat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,45,cobra,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,46,coconut,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,47,coffee_bean,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,48,coffeemaker,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,49,cookie,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,50,cordon_bleu,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,51,coverall,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,52,crab,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,53,creme_brulee,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,54,crepe,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,55,crib,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,56,croissant,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,57,crow,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,58,cruise_ship,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,59,crumb,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,60,cupcake,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,61,dagger,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,62,dalmatian,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,63,dessert,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,64,dragonfly,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,65,dreidel,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,66,drum,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,67,duffel_bag,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,68,eagle,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,69,eel,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,70,egg,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,71,elephant,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,72,espresso,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,73,face_mask,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,74,ferry,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,75,flamingo,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,76,folder,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,77,fork,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,78,freezer,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,79,french_horn,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,80,fruit,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,81,garlic,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,82,glove,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,83,golf_cart,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,84,gondola,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,85,goose,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,86,gopher,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,87,gorilla,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,88,grasshopper,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,89,grenade,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,90,hamburger,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,91,hammer,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,92,handbrake,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,93,headscarf,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,94,highchair,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,95,hoodie,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,96,hummingbird,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,97,ice_cube,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,98,ice_pack,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,99,jeep,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,100,jelly_bean,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,101,jukebox,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,102,kettle,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,103,kneepad,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,104,ladle,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,105,lamb,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,106,lampshade,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,107,laundry_basket,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,108,lettuce,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,109,lightning_bug,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,110,manatee,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,111,marijuana,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,112,meatloaf,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,113,metal_detector,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,114,minivan,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,115,modem,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,116,mosquito,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,117,muff,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,118,music_box,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,119,mussel,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,120,nightstand,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,121,okra,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,122,omelet,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,123,onion,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,124,orange,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,125,orchid,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,126,ostrich,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,127,pajamas,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,128,panther,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,129,paperweight,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,130,pear,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,131,pepper1,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,132,pheasant,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,133,pickax,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,134,pie,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,135,pigeon,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,136,piglet,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,137,pocket,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,138,pocketknife,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,139,popcorn,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,140,popsicle,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,141,possum,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,142,pretzel,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,143,pug,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,144,punch2,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,145,purse,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,146,radish,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,147,raspberry,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,148,recorder,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,149,rhinoceros,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,150,robot,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,151,rooster,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,152,rug,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,153,sailboat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,154,sandal,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,155,sandpaper,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,156,sausage,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,157,scallion,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,158,scallop,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,159,scooter,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,160,seagull,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,161,seaweed,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,162,seed,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,163,skateboard,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,164,sled,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,165,sleeping_bag,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,166,slide,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,167,slingshot,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,168,snowshoe,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,169,spatula,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,170,spoon,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,171,station_wagon,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,172,stethoscope,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,173,strawberry,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,174,submarine,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,175,suit,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,176,t-shirt,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,177,table,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,178,taillight,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,179,tape_recorder,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,180,television,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,181,tiara,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,182,tick,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,183,tomato_sauce,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,184,tongs,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,185,tool,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,186,top_hat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,187,treadmill,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,188,tube_top,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,189,turkey,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,190,unicycle,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,191,vise,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,192,volleyball,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,193,wallpaper,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,194,walnut,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,195,wheat,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,196,wheelchair,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,197,windshield,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,198,wine,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k1,img_final,ref:image_constant,test,199,wok,A bell on a table.,A bell on a table.,6,end_token,0.750583366090593,,,none,mean,0,0,1

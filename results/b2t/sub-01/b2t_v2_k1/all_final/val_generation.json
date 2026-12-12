@@ -1,0 +1,62 @@
+{
+  "systems": {
+    "ALL": {
+      "n": 222,
+      "n_distinct": 153,
+      "object_named": 29,
+      "ended_by_end_token": 222,
+      "most_common": "Several gumballs in a machine.",
+      "most_common_count": 10
+    },
+    "ONLY_OBJ": {
+      "n": 222,
+      "n_distinct": 57,
+      "object_named": 14,
+      "ended_by_end_token": 126,
+      "most_common": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image?",
+      "most_common_count": 17
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 222,
+  "stop_reasons": {
+    "end_token": 348,
+    "length_limit": 96
+  },
+  "tokens_generated_min_mean_max": [
+    5,
+    14.7,
+    24
+  ],
+  "cache_check": {
+    "n": 8,
+    "dtype": "bfloat16",
+    "explicit_positions": true,
+    "prompt_tokens_min_max": [
+      28,
+      29
+    ],
+    "identical_captions": 7,
+    "max_abs_logprob_diff_on_identical": 0.1390148401260376,
+    "different": [
+      {
+        "row": 4,
+        "first_different_step": 1,
+        "logprob_of_own_choice": [
+          -1.7546,
+          -1.8555
+        ],
+        "max_abs_logprob_diff_before": 0.0
+      }
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 8.8,
+  "captions_per_second": 50.49,
+  "peak_gpu_mem_gb": 23.47,
+  "unigram_f1": {
+    "ALL": 0.28979427284380843,
+    "ONLY_OBJ": 0.10756664391601879
+  },
+  "created": "2026-11-26 23:32:01"
+}

@@ -1,0 +1,11 @@
+22:49:46 | INFO | Gate 1 start: tag=nvol_v2_soft_nvol subject=sub-01 dev=cuda split={'seed': 2023, 'mode': 'concept', 'n_train': 15800, 'n_val': 740, 'train_hash': '648b0eef8caa0f2c', 'val_hash': '36f2dd3e18bebdba'} raw_trials=True
+22:50:49 | INFO | [Gate1] early  [  0,150) -> l10        (dim=1024) | ep 30/30 | val Top1 16.89% Top5 42.84% MRR 0.2932 | CSLS Top1 22.03% Top5 49.05% | Gini 0.541->0.330 | trsub Top5 71.49% | gate E=0.90 L=0.44 (56.59s)
+22:51:44 | INFO | [Gate1] early  [  0,150) -> l14        (dim=1024) | ep 27/30 | val Top1 15.14% Top5 37.16% MRR 0.2647 | CSLS Top1 17.97% Top5 43.11% | Gini 0.529->0.326 | trsub Top5 68.65% | gate E=0.90 L=0.44 (52.77s)
+22:52:38 | INFO | [Gate1] early  [  0,150) -> final_768  (dim= 768) | ep 22/30 | val Top1  6.08% Top5 17.84% MRR 0.1326 | CSLS Top1  6.89% Top5 20.00% | Gini 0.605->0.366 | trsub Top5 55.27% | gate E=0.90 L=0.44 (51.12s)
+22:53:33 | INFO | [Gate1] late   [  0,150) -> l10        (dim=1024) | ep 24/30 | val Top1 17.03% Top5 39.59% MRR 0.2901 | CSLS Top1 21.35% Top5 46.22% | Gini 0.547->0.327 | trsub Top5 68.24% | gate E=0.45 L=0.90 (52.93s)
+22:54:27 | INFO | [Gate1] late   [  0,150) -> l14        (dim=1024) | ep 28/30 | val Top1 15.41% Top5 39.32% MRR 0.2703 | CSLS Top1 18.51% Top5 43.11% | Gini 0.540->0.330 | trsub Top5 68.24% | gate E=0.46 L=0.90 (53.05s)
+22:55:20 | INFO | [Gate1] late   [  0,150) -> final_768  (dim= 768) | ep 24/30 | val Top1  4.46% Top5 17.57% MRR 0.1208 | CSLS Top1  5.68% Top5 18.92% | Gini 0.597->0.359 | trsub Top5 56.08% | gate E=0.46 L=0.90 (50.49s)
+22:55:59 | INFO | [Gate1] full   [  0,150) -> l10        (dim=1024) | ep 27/30 | val Top1 17.43% Top5 41.08% MRR 0.2974 | CSLS Top1 21.49% Top5 48.78% | Gini 0.540->0.324 | trsub Top5 70.41% (37.52s)
+22:56:39 | INFO | [Gate1] full   [  0,150) -> l14        (dim=1024) | ep 28/30 | val Top1 15.54% Top5 37.70% MRR 0.2723 | CSLS Top1 18.78% Top5 44.05% | Gini 0.535->0.322 | trsub Top5 70.81% (37.92s)
+22:57:16 | INFO | [Gate1] full   [  0,150) -> final_768  (dim= 768) | ep 25/30 | val Top1  5.68% Top5 19.19% MRR 0.1331 | CSLS Top1  6.35% Top5 19.32% | Gini 0.603->0.366 | trsub Top5 58.38% (35.88s)
+22:57:17 | INFO | Gate 1 complete -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v2_soft_nvol/gate1/gate1_report.md

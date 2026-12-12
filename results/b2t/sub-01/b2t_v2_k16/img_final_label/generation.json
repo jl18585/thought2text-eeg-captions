@@ -1,0 +1,166 @@
+{
+  "protocol": "b2t_v2",
+  "tag": "b2t_v2_k16",
+  "experiment": "img_final_label",
+  "split": "test",
+  "n": 200,
+  "systems": [
+    {
+      "system": "ref:image_feature",
+      "soft": "real",
+      "label": "pred",
+      "uses_ground_truth": false,
+      "uses_test_image": true,
+      "paper_ablation": false
+    },
+    {
+      "system": "ref:image_shuffled",
+      "soft": "shuffled",
+      "label": "pred",
+      "uses_ground_truth": false,
+      "uses_test_image": true,
+      "paper_ablation": false
+    },
+    {
+      "system": "ref:image_constant",
+      "soft": "mean",
+      "label": "pred",
+      "uses_ground_truth": false,
+      "uses_test_image": true,
+      "paper_ablation": false
+    }
+  ],
+  "decoding": {
+    "method": "greedy, key/value cache",
+    "max_new_tokens": 24,
+    "repetition_penalty": 1.1,
+    "sampling": false,
+    "same_for_every_system": true,
+    "cache_check": {
+      "n": 8,
+      "dtype": "bfloat16",
+      "explicit_positions": true,
+      "prompt_tokens_min_max": [
+        27,
+        29
+      ],
+      "identical_captions": 7,
+      "max_abs_logprob_diff_on_identical": 0.07443058490753174,
+      "different": [
+        {
+          "row": 4,
+          "first_different_step": 5,
+          "logprob_of_own_choice": [
+            -1.5149,
+            -1.4252
+          ],
+          "max_abs_logprob_diff_before": 0.0049
+        }
+      ]
+    }
+  },
+  "prompt": {
+    "rendered": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>golf cart Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n",
+    "n_left": 14,
+    "n_right": 15,
+    "left_tokens": [
+      "<|im_start|>",
+      "system",
+      "Ċ",
+      "You",
+      "Ġare",
+      "Ġa",
+      "Ġhelpful",
+      "Ġassistant",
+      ".",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "user",
+      "Ċ"
+    ],
+    "right_tokens": [
+      "g",
+      "olf",
+      "Ġcart",
+      "ĠDescribe",
+      "Ġthis",
+      "Ġimage",
+      "Ġin",
+      "Ġone",
+      "Ġsentence",
+      ":",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "assistant",
+      "Ċ"
+    ]
+  },
+  "inputs": {
+    "cache": "nice_final",
+    "input": "image",
+    "transform": "none",
+    "features": "clip_vitl14",
+    "dim": 768,
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+    "arrays_read": [
+      "concept_test",
+      "concept_train",
+      "concept_val",
+      "cond_test",
+      "cond_train",
+      "cond_val",
+      "img_test",
+      "img_train",
+      "img_val"
+    ]
+  },
+  "adapter_sha256": "ff2a15fcabf7cef4a8bbff07c8b5f7015b80612f971b471ee6b3db9396c0f45f",
+  "adapter_step": 750,
+  "labels": {
+    "source": "eeg_retrieval",
+    "gallery": "200 test pictures, features clip_vitl14 (vector cache nice_final)",
+    "method": "raw",
+    "csls_k": null,
+    "n_candidates": 200,
+    "n_correct": 31
+  },
+  "text_stats": {
+    "ref:image_feature": {
+      "n": 200,
+      "n_distinct": 185,
+      "object_named": 33,
+      "ended_by_end_token": 200,
+      "most_common": "A gopher in the grass.",
+      "most_common_count": 7
+    },
+    "ref:image_shuffled": {
+      "n": 200,
+      "n_distinct": 195,
+      "object_named": 31,
+      "ended_by_end_token": 200,
+      "most_common": "A gopher in the grass.",
+      "most_common_count": 3
+    },
+    "ref:image_constant": {
+      "n": 200,
+      "n_distinct": 71,
+      "object_named": 31,
+      "ended_by_end_token": 200,
+      "most_common": "A gopher in a garden.",
+      "most_common_count": 18
+    }
+  },
+  "seconds": 9.3,
+  "test_references_read": false,
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "git": {
+    "commit": "c40104a71927fe33e8c23119f56d842e7b16edd3",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-27 00:55:57"
+}

@@ -1,0 +1,28 @@
+01:07:44 | INFO | all_final_nostage2 | protocol b2t_v2 | LLM Qwen/Qwen2.5-7B-Instruct (torch.bfloat16) on cuda | vectors nice_final (eeg, transform none) | label in prompt: True | 16 soft tokens | parts ['train', 'generate', 'refnll']
+01:07:44 | INFO | prompt: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>LABEL Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n'
+01:07:46 | INFO | labels from retrieval (raw): validation 14.9% correct (740 val pictures, features clip_vitl14 (vector cache nice_final)); training 10.6% correct among 15800 training pictures
+01:08:05 | INFO | eval  0 step     0 | val 7.0253 | vector shuffled 7.0476 | mean vector 7.0641 | true label 5.6657 | BEST
+01:09:45 | INFO | eval  1 step   250 | val 5.6110 | vector shuffled 5.7066 | mean vector 4.8916 | true label 4.8362 | BEST
+01:11:24 | INFO | eval  2 step   500 | val 3.8278 | vector shuffled 3.8125 | mean vector 3.2189 | true label 2.6733 | BEST
+01:13:04 | INFO | eval  3 step   750 | val 3.2516 | vector shuffled 3.3119 | mean vector 3.3070 | true label 1.6364 | BEST
+01:14:44 | INFO | eval  4 step  1000 | val 3.2158 | vector shuffled 3.2810 | mean vector 3.1032 | true label 1.5216 | BEST
+01:16:23 | INFO | eval  5 step  1250 | val 3.1987 | vector shuffled 3.2650 | mean vector 3.1542 | true label 1.4253 | BEST
+01:18:03 | INFO | eval  6 step  1500 | val 3.1740 | vector shuffled 3.2494 | mean vector 3.1477 | true label 1.3996 | BEST
+01:19:42 | INFO | eval  7 step  1750 | val 3.2076 | vector shuffled 3.2779 | mean vector 3.1881 | true label 1.3882 | no gain x1
+01:21:21 | INFO | eval  8 step  2000 | val 3.2013 | vector shuffled 3.2789 | mean vector 3.1529 | true label 1.3796 | no gain x2
+01:22:59 | INFO | eval  9 step  2250 | val 3.2134 | vector shuffled 3.2994 | mean vector 3.1654 | true label 1.3771 | no gain x3
+01:24:26 | INFO | eval 10 step  2465 | val 3.2161 | vector shuffled 3.2997 | mean vector 3.1649 | true label 1.3769 | no gain x4
+01:24:32 | INFO | ALL: 222 captions in 3s | e.g. 'A beanbag in a basket.'
+01:24:37 | INFO | ONLY_OBJ: 222 captions in 5s | e.g. 'The image shows a soft, round beanbag cushion sitting on a floor.'
+01:24:38 | INFO | validation: cached vs uncached decoding on 8 rows -> 6 identical captions (prompt lengths [28, 29])
+01:24:41 | INFO | ALL: 200 captions in 3s | e.g. 'A golf cart parked in a parking lot.'
+01:24:45 | INFO | ONLY_OBJ: 200 captions in 4s | e.g. 'A small, four-wheeled golf cart parked on a sunny driveway with its doors slightly open.'
+01:24:49 | INFO | ONLY_EEG: 200 captions in 3s | e.g. 'A black and white dog stands on a red carpet.'
+01:24:51 | INFO | OBJ+RAND_EMB: 200 captions in 3s | e.g. 'A golf cart sits on a concrete surface.'
+01:24:54 | INFO | ALL:shuffled_vec_fixed_label: 200 captions in 3s | e.g. 'A golf cart on a green.'
+01:24:57 | INFO | ALL:shuffled_joint: 200 captions in 3s | e.g. 'A gorilla in a zoo.'
+01:24:59 | INFO | ALL:constant_mean_fixed_label: 200 captions in 3s | e.g. 'A golf cart parked on a grassy field.'
+01:25:02 | INFO | ref:oracle_label: 200 captions in 3s | e.g. 'A U.S. Navy aircraft carrier on the water.'
+01:25:05 | INFO | ref:image_feature: 200 captions in 3s | e.g. 'A golf cart parked on a grassy field.'
+01:25:06 | INFO | key/value-cache decoding vs full re-encoding on 8 samples: 8 identical captions
+01:25:15 | INFO | reference NLL (diagnostic, not a selection criterion): ALL 2.885, ONLY_OBJ 7.684, ONLY_EEG 2.234, OBJ+RAND_EMB 2.933, ALL:shuffled_vec_fixed_label 2.902, ALL:shuffled_joint 3.562, ALL:constant_mean_fixed_label 2.833, ref:oracle_label 1.229, ref:image_feature 2.804

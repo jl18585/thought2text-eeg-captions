@@ -1,0 +1,26 @@
+{
+  "bridge_name": "dual_l10_l14_to_final_768",
+  "best_epoch": 35,
+  "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v2_soft_nvol/gate2/nvol_bridge_dual/visual_bridge_best.pt",
+  "oracle_clean": {
+    "cos_to_true": 0.7694591879844666,
+    "pair_cos": 0.46742984652519226,
+    "emb_mean_norm": 0.6842145323753357,
+    "val_top1": 0.6310811042785645,
+    "val_top5": 0.8945946097373962,
+    "val_mrr": 0.7444034218788147,
+    "val_csls_top1": 0.7810810804367065,
+    "val_csls_top5": 0.9675675630569458
+  },
+  "oracle_noisy": {
+    "cos_to_true": 0.7461428642272949,
+    "pair_cos": 0.45828714966773987,
+    "emb_mean_norm": 0.6775094866752625,
+    "val_top1": 0.5594594478607178,
+    "val_top5": 0.8486486673355103,
+    "val_mrr": 0.6871474385261536,
+    "val_csls_top1": 0.6918919086456299,
+    "val_csls_top5": 0.9418919086456299
+  },
+  "eval_noise_sigma": 0.75
+}

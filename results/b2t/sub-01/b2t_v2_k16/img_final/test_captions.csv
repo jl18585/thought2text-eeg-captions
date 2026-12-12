@@ -1,0 +1,601 @@
+protocol,tag,experiment,system,split,sample_id,concept,candidate_raw,candidate,n_tokens,stop_reason,gen_nll,label_pred,label_correct,label_source,soft_input,paper_ablation,uses_ground_truth,uses_test_image
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,0,aircraft_carrier,A battleship anchors in the sea.,A battleship anchors in the sea.,8,end_token,0.532298430384521,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,1,antelope,A deer stands in the grass.,A deer stands in the grass.,7,end_token,0.3262424366544394,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,2,backscratcher,A wooden flyswatter on a white surface.,A wooden flyswatter on a white surface.,10,end_token,0.6402478047552491,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,3,balance_beam,A wooden hurdle on a grassy lawn.,A wooden hurdle on a grassy lawn.,9,end_token,0.3849498403124471,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,4,banana,Two bananas on a wooden surface.,Two bananas on a wooden surface.,7,end_token,0.44787341622406984,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,5,baseball_bat,Two pool cues on a wooden surface.,Two pool cues on a wooden surface.,8,end_token,0.47365751316475424,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,6,basil,Several basil plants in a pot.,Several basil plants in a pot.,7,end_token,0.3166003042269381,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,7,basketball,A basketball rests on the court.,A basketball rests on the court.,7,end_token,0.3663677161051737,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,8,bassoon,A clarinet rests on a stand.,A clarinet rests on a stand.,8,end_token,0.37262586129125136,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,9,baton4,A yellow baton in hand.,A yellow baton in hand.,7,end_token,0.5502633975107187,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,10,batter,A bowl of whipped cream.,A bowl of whipped cream.,6,end_token,0.34628258377831245,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,11,beaver,A groundhog sits on the grass.,A groundhog sits on the grass.,8,end_token,0.4519343401638152,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,12,bench,A wooden bench under a tree.,A wooden bench under a tree.,7,end_token,0.13842175772714427,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,13,bike,A bicycle rests on the grass.,A bicycle rests on the grass.,7,end_token,0.36482496466186376,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,14,birthday_cake,A pink candle with a wick.,A pink candle with a wick.,8,end_token,0.663714153095902,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,15,blowtorch,A hair dryer on a wooden surface.,A hair dryer on a wooden surface.,8,end_token,0.598262382411071,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,16,boat,A wooden rowboat floats on the water.,A wooden rowboat floats on the water.,9,end_token,0.36027374748518926,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,17,bok_choy,Several crisp white asparagus on a wooden surface.,Several crisp white asparagus on a wooden surface.,10,end_token,0.6593412557791783,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,18,bonnet,A white hat on a stand.,A white hat on a stand.,7,end_token,0.6944084368260519,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,19,bottle_opener,A bottle opener on a wooden surface.,A bottle opener on a wooden surface.,8,end_token,0.5381970700345846,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,20,brace,A metal knee brace on a wooden surface.,A metal knee brace on a wooden surface.,9,end_token,0.3479501970844467,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,21,bread,A slice of bread on a plate.,A slice of bread on a plate.,8,end_token,0.31540026515141206,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,22,breadbox,A wooden bread box on the countertop.,A wooden bread box on the countertop.,9,end_token,0.38758573357313253,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,23,bug,A single green caterpillar on a leaf.,A single green caterpillar on a leaf.,9,end_token,0.2253445383508506,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,24,buggy,A red buggy on the rocky terrain.,A red buggy on the rocky terrain.,8,end_token,0.8232609659422047,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,25,bullet,A silver bullet on a wooden surface.,A silver bullet on a wooden surface.,8,end_token,0.7056649697707245,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,26,bun,Three golden hamburger patties on a plate.,Three golden hamburger patties on a plate.,9,end_token,0.39753883666649015,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,27,bush,A row of hedges line the driveway.,A row of hedges line the driveway.,9,end_token,0.6389861427454889,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,28,calamari,Several shrimp on a plate.,Several shrimp on a plate.,6,end_token,0.37473847077827876,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,29,candlestick,A silver handle on a wooden surface.,A silver handle on a wooden surface.,8,end_token,0.9249338669097698,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,30,cart,A wooden wheelbarrow sits on the grass.,A wooden wheelbarrow sits on the grass.,10,end_token,0.4570721211639466,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,31,cashew,Several pecans in a bowl.,Several pecans in a bowl.,7,end_token,0.3231842366383262,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,32,cat,A cat standing on a stone wall.,A cat standing on a stone wall.,8,end_token,0.45860887903336334,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,33,caterpillar,A black and white caterpillar on a leaf.,A black and white caterpillar on a leaf.,10,end_token,0.2977093827523318,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,34,cd_player,A cassette player on a surface.,A cassette player on a surface.,7,end_token,0.5949601342094866,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,35,chain,A chain wrapped around a metal object.,A chain wrapped around a metal object.,8,end_token,0.5502931758453795,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,36,chaps,A pair of pants on a hanger.,A pair of pants on a hanger.,9,end_token,0.5294779679972634,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,37,cheese,A wheel of brie cheese on a wooden board.,A wheel of brie cheese on a wooden board.,11,end_token,0.3630330694883999,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,38,cheetah,A hyena standing on a rocky hill.,A hyena standing on a rocky hill.,9,end_token,0.6863634597129249,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,39,chest2,A wooden chest with a lock.,A wooden chest with a lock.,7,end_token,0.695103675066548,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,40,chime,A gong stands on a stand.,A gong stands on a stand.,8,end_token,0.6892113168194859,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,41,chopsticks,Two metal skewers on a wooden surface.,Two metal skewers on a wooden surface.,9,end_token,0.6432278435131593,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,42,cleat,A pair of green football cleats.,A pair of green football cleats.,8,end_token,0.36578315752689783,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,43,cleaver,A chef's knife on a wooden surface.,A chef's knife on a wooden surface.,9,end_token,0.1678813262697986,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,44,coat,A black suit hangs on a hanger.,A black suit hangs on a hanger.,9,end_token,0.37292032314326207,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,45,cobra,A black snake coiled on the ground.,A black snake coiled on the ground.,9,end_token,0.2659945235111536,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,46,coconut,A coconut half on a wooden surface.,A coconut half on a wooden surface.,8,end_token,0.39009898031609835,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,47,coffee_bean,A coffee cup with a spoon on the table.,A coffee cup with a spoon on the table.,10,end_token,0.8860072755163938,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,48,coffeemaker,A coffee maker on a table.,A coffee maker on a table.,7,end_token,0.4415037678514864,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,49,cookie,Three chocolate cookies on a plate.,Three chocolate cookies on a plate.,7,end_token,0.50325788742839,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,50,cordon_bleu,A piece of pork sausage on a plate.,A piece of pork sausage on a plate.,9,end_token,0.6217211201716963,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,51,coverall,A person wearing a black jumpsuit.,A person wearing a black jumpsuit.,8,end_token,0.49452779870403496,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,52,crab,A crab on the sandy beach.,A crab on the sandy beach.,7,end_token,0.37453792086995463,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,53,creme_brulee,A creme brulee with a burnt sugar topping.,A creme brulee with a burnt sugar topping.,12,end_token,0.5143920936853786,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,54,crepe,A banana waffle with chocolate spread.,A banana waffle with chocolate spread.,8,end_token,0.8800731469263054,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,55,crib,A crib with a blanket.,A crib with a blanket.,6,end_token,0.6515785270072618,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,56,croissant,Three croissants on a plate.,Three croissants on a plate.,8,end_token,0.27388831102803124,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,57,crow,A black crow perched on a branch.,A black crow perched on a branch.,9,end_token,0.3589931869639713,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,58,cruise_ship,A ship sails in the ocean.,A ship sails in the ocean.,7,end_token,0.35512599767810116,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,59,crumb,A crumpled paper napkin on the table.,A crumpled paper napkin on the table.,11,end_token,0.4410789982501531,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,60,cupcake,A cupcake sits on a table.,A cupcake sits on a table.,8,end_token,0.42958605877356604,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,61,dagger,A sword rests on a wooden surface.,A sword rests on a wooden surface.,8,end_token,0.6466165696133935,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,62,dalmatian,A dog standing on a grassy field.,A dog standing on a grassy field.,9,end_token,0.524052152346485,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,63,dessert,Three chocolate mousse cups on a plate.,Three chocolate mousse cups on a plate.,9,end_token,0.6023016817824101,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,64,dragonfly,A green lacewing perches on a leaf.,A green lacewing perches on a leaf.,10,end_token,0.3039010418576502,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,65,dreidel,A wooden dice on a white surface.,A wooden dice on a white surface.,8,end_token,0.5969657769116262,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,66,drum,A drum set with a snare and cymbals.,A drum set with a snare and cymbals.,12,end_token,0.717673533170385,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,67,duffel_bag,A backpack on a wooden table.,A backpack on a wooden table.,7,end_token,0.8870517481034312,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,68,eagle,A hawk soars in the sky.,A hawk soars in the sky.,8,end_token,0.3374859899616038,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,69,eel,A fish swims in a clear tank.,A fish swims in a clear tank.,8,end_token,0.808271240856205,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,70,egg,Three eggs in a bowl.,Three eggs in a bowl.,6,end_token,0.2841683226870373,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,71,elephant,A group of elephants in a zoo.,A group of elephants in a zoo.,8,end_token,0.4270242270463819,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,72,espresso,A coffee cup on a wooden surface.,A coffee cup on a wooden surface.,8,end_token,0.4665365761335225,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,73,face_mask,A hockey mask on a table.,A hockey mask on a table.,7,end_token,0.4279540461665192,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,74,ferry,A ship sails on the water.,A ship sails on the water.,7,end_token,0.40550871111821607,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,75,flamingo,A flamingo stands on a rock.,A flamingo stands on a rock.,8,end_token,0.47444062232610423,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,76,folder,A notebook on the table.,A notebook on the table.,6,end_token,0.5705318947057094,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,77,fork,A silver fork on a plate.,A silver fork on a plate.,7,end_token,0.45402888091814475,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,78,freezer,A refrigerator with a door open.,A refrigerator with a door open.,7,end_token,0.8798596933460203,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,79,french_horn,A shiny silver trumpet rests on a white surface.,A shiny silver trumpet rests on a white surface.,10,end_token,0.5593163957812728,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,80,fruit,Several fruits in a basket.,Several fruits in a basket.,6,end_token,0.41897718827281744,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,81,garlic,Three garlic cloves on a wooden surface.,Three garlic cloves on a wooden surface.,8,end_token,0.39425162686368115,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,82,glove,Two mittens on a wooden surface.,Two mittens on a wooden surface.,8,end_token,0.30615636392677614,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,83,golf_cart,A golf cart parked on the grass.,A golf cart parked on the grass.,8,end_token,0.31529237125353876,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,84,gondola,Three gondolas in the water.,Three gondolas in the water.,8,end_token,0.5371723273094378,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,85,goose,A black duck flying in the sky.,A black duck flying in the sky.,8,end_token,0.4816018994312496,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,86,gopher,A groundhog stands on a rock.,A groundhog stands on a rock.,8,end_token,0.4518670195502384,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,87,gorilla,A gorilla stands in a grassy field.,A gorilla stands in a grassy field.,10,end_token,0.35418775654312123,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,88,grasshopper,A yellow horned insect perched on a leaf.,A yellow horned insect perched on a leaf.,11,end_token,0.4960271796245858,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,89,grenade,A grenade is displayed on a wooden surface.,A grenade is displayed on a wooden surface.,9,end_token,0.676107878326593,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,90,hamburger,Three grilled chicken sandwiches on a wooden board.,Three grilled chicken sandwiches on a wooden board.,9,end_token,0.4919897163229507,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,91,hammer,A wrench rests on a wooden surface.,A wrench rests on a wooden surface.,8,end_token,0.5120703242852566,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,92,handbrake,A leather gear shift in a car.,A leather gear shift in a car.,8,end_token,0.3602701967768351,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,93,headscarf,A red kerchief on a woman's head.,A red kerchief on a woman's head.,10,end_token,0.4379899892772466,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,94,highchair,A wooden rocking chair with a cushion.,A wooden rocking chair with a cushion.,8,end_token,0.6124111479552489,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,95,hoodie,A black hoodie with a white logo is being worn.,A black hoodie with a white logo is being worn.,11,end_token,0.6609371939275661,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,96,hummingbird,A red bird feeder hangs on a tree branch.,A red bird feeder hangs on a tree branch.,10,end_token,0.41754244503879984,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,97,ice_cube,Three ice cubes in a glass.,Three ice cubes in a glass.,7,end_token,0.29963695641794175,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,98,ice_pack,A bag of potato chips on a table.,A bag of potato chips on a table.,9,end_token,0.7681995251193712,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,99,jeep,A black Jeep Wrangler parked on a dirt road.,A black Jeep Wrangler parked on a dirt road.,11,end_token,0.5874250950464935,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,100,jelly_bean,Several colorful candies scattered on a surface.,Several colorful candies scattered on a surface.,8,end_token,0.3016913069192621,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,101,jukebox,A vintage jukebox stands in a room.,A vintage jukebox stands in a room.,10,end_token,0.32775227931696543,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,102,kettle,A stainless steel kettle on a stove.,A stainless steel kettle on a stove.,8,end_token,0.510518195631044,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,103,kneepad,A person wearing a knee brace.,A person wearing a knee brace.,7,end_token,0.5393726900152842,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,104,ladle,A stainless steel spatula on a wooden surface.,A stainless steel spatula on a wooden surface.,10,end_token,0.3291466230798092,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,105,lamb,A white sheep standing in the grass.,A white sheep standing in the grass.,8,end_token,0.49422903180389866,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,106,lampshade,A chandelier hangs above the table.,A chandelier hangs above the table.,8,end_token,0.3484772265393177,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,107,laundry_basket,A laundry basket with clothes inside.,A laundry basket with clothes inside.,7,end_token,0.5094321085965703,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,108,lettuce,A crisp iceberg lettuce on a wooden surface.,A crisp iceberg lettuce on a wooden surface.,9,end_token,0.394011909554888,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,109,lightning_bug,A greenfly perches on a leaf.,A greenfly perches on a leaf.,9,end_token,0.4834979375821149,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,110,manatee,Two seals on the beach.,Two seals on the beach.,6,end_token,0.5214539282019034,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,111,marijuana,A cannabis plant grows in the garden.,A cannabis plant grows in the garden.,8,end_token,0.42552892894562117,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,112,meatloaf,A meatloaf on a plate.,A meatloaf on a plate.,8,end_token,0.2738348846121678,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,113,metal_detector,Several golf tees on the ground.,Several golf tees on the ground.,8,end_token,0.4703256381375872,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,114,minivan,A car parked in the driveway.,A car parked in the driveway.,7,end_token,0.6254421991736763,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,115,modem,A router on a table.,A router on a table.,6,end_token,0.5318172616521873,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,116,mosquito,A bee perched on a leaf.,A bee perched on a leaf.,8,end_token,0.39221364921963364,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,117,muff,A red fur hat on a hand.,A red fur hat on a hand.,8,end_token,0.3875380023610988,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,118,music_box,A wooden box with a tape recorder.,A wooden box with a tape recorder.,8,end_token,0.7994291657899643,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,119,mussel,Several mussels in a bowl with lemon.,Several mussels in a bowl with lemon.,9,end_token,0.5317961401404773,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,120,nightstand,A wooden desk with a lamp on it.,A wooden desk with a lamp on it.,9,end_token,0.5465247787040426,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,121,okra,Several green okra in a basket.,Several green okra in a basket.,8,end_token,0.41413462759434577,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,122,omelet,A poached egg on a plate with toast.,A poached egg on a plate with toast.,10,end_token,0.5185878496759787,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,123,onion,Three red onions on a wooden surface.,Three red onions on a wooden surface.,8,end_token,0.2552500757030632,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,124,orange,Several orange segments on a wooden surface.,Several orange segments on a wooden surface.,8,end_token,0.2926467603503827,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,125,orchid,Two yellow orchids in a garden.,Two yellow orchids in a garden.,8,end_token,0.5589657794490045,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,126,ostrich,A zebra stands in the grass.,A zebra stands in the grass.,8,end_token,0.2966983109516453,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,127,pajamas,A pair of striped pajamas on a bed.,A pair of striped pajamas on a bed.,10,end_token,0.4214317459879815,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,128,panther,A black bear standing on a fallen log.,A black bear standing on a fallen log.,9,end_token,0.4417014396597551,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,129,paperweight,A pen rests on a glass slide.,A pen rests on a glass slide.,8,end_token,0.7672037319021506,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,130,pear,Three ripe plums hang from a tree branch.,Three ripe plums hang from a tree branch.,10,end_token,0.27203412164503377,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,131,pepper1,A bottle of mustard on a wooden surface.,A bottle of mustard on a wooden surface.,9,end_token,0.5165794368167553,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,132,pheasant,A pheasant perches on a fallen log.,A pheasant perches on a fallen log.,11,end_token,0.3983188409360234,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,133,pickax,A wooden-handled mattock on a concrete surface.,A wooden-handled mattock on a concrete surface.,12,end_token,0.7665929224988128,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,134,pie,A pumpkin pie on a white plate.,A pumpkin pie on a white plate.,8,end_token,0.43164225628616903,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,135,pigeon,A pigeon perches on a branch.,A pigeon perches on a branch.,8,end_token,0.20735784140113842,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,136,piglet,A piglet in a grassy field.,A piglet in a grassy field.,9,end_token,0.4517309306629613,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,137,pocket,A pair of blue jeans with a zipper.,A pair of blue jeans with a zipper.,9,end_token,0.6085890709936393,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,138,pocketknife,A pocket knife with a blade and screwdriver.,A pocket knife with a blade and screwdriver.,10,end_token,0.9287977100201797,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,139,popcorn,A popcorn kernel sits in a bowl.,A popcorn kernel sits in a bowl.,8,end_token,0.43504497905006345,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,140,popsicle,Three strawberry sorbets on a wooden board.,Three strawberry sorbets on a wooden board.,10,end_token,0.4678274571494347,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,141,possum,A striped skunk stands on a wooden surface.,A striped skunk stands on a wooden surface.,10,end_token,0.5295729718927347,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,142,pretzel,A golden ring dough is on a plate.,A golden ring dough is on a plate.,9,end_token,0.5825374722349806,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,143,pug,A piglet in a cage.,A piglet in a cage.,7,end_token,0.5533069104395736,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,144,punch2,A pair of scissors on a wooden surface.,A pair of scissors on a wooden surface.,9,end_token,0.29636177904021677,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,145,purse,A black handbag on the floor.,A black handbag on the floor.,8,end_token,0.48083223058509045,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,146,radish,Several beets on a wooden surface.,Several beets on a wooden surface.,8,end_token,0.34744056279153784,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,147,raspberry,Three blackberries in a basket.,Three blackberries in a basket.,7,end_token,0.49013373244054037,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,148,recorder,A flute rests on a wooden stand.,A flute rests on a wooden stand.,8,end_token,0.5305782890637702,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,149,rhinoceros,A zebra grazes in the grassland.,A zebra grazes in the grassland.,10,end_token,0.2637104610872401,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,150,robot,A robot on a table.,A robot on a table.,6,end_token,0.5614423288615009,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,151,rooster,A chicken stands on the grass.,A chicken stands on the grass.,7,end_token,0.2542206738639834,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,152,rug,A carpet lies on the floor.,A carpet lies on the floor.,7,end_token,0.314726657756637,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,153,sailboat,A sailboat on the water.,A sailboat on the water.,7,end_token,0.30092477582616084,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,154,sandal,Two sandals on the floor.,Two sandals on the floor.,6,end_token,0.36087788877687543,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,155,sandpaper,A wooden block is held by a hand.,A wooden block is held by a hand.,9,end_token,0.6451886430349077,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,156,sausage,Three sausages on a cutting board.,Three sausages on a cutting board.,9,end_token,0.2787545949016703,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,157,scallion,Several celery stalks in a basket.,Several celery stalks in a basket.,8,end_token,0.41643508569763477,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,158,scallop,Three scallops on a plate.,Three scallops on a plate.,7,end_token,0.41234218202589545,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,159,scooter,A scooter parked on the sidewalk.,A scooter parked on the sidewalk.,7,end_token,0.45875642704197617,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,160,seagull,A seagull perches on a rock.,A seagull perches on a rock.,10,end_token,0.3533855985471994,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,161,seaweed,Several seaweed strands sway in the ocean.,Several seaweed strands sway in the ocean.,9,end_token,0.5623830881195317,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,162,seed,Several sunflower seeds in a bowl.,Several sunflower seeds in a bowl.,8,end_token,0.27041847567630206,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,163,skateboard,A skateboard rests on the concrete sidewalk.,A skateboard rests on the concrete sidewalk.,8,end_token,0.39319299526000073,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,164,sled,A wooden sleigh stands on the snow.,A wooden sleigh stands on the snow.,9,end_token,0.4914664548019573,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,165,sleeping_bag,A tent on the grass.,A tent on the grass.,6,end_token,0.48059688508315695,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,166,slide,A slide in a green park.,A slide in a green park.,7,end_token,0.5466251140915119,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,167,slingshot,A wooden hook rests on a dark surface.,A wooden hook rests on a dark surface.,9,end_token,0.7283218060589206,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,168,snowshoe,Two sandals on a wooden floor.,Two sandals on a wooden floor.,7,end_token,0.4520188292142393,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,169,spatula,A black spatula on a wooden surface.,A black spatula on a wooden surface.,9,end_token,0.29611178135000954,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,170,spoon,A white spoon on a wooden surface.,A white spoon on a wooden surface.,8,end_token,0.35921486179540807,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,171,station_wagon,A classic car is parked on the street.,A classic car is parked on the street.,9,end_token,0.5533830324038718,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,172,stethoscope,A stethoscope lies on a table.,A stethoscope lies on a table.,9,end_token,0.4188854263596113,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,173,strawberry,Three raspberries on a leaf.,Three raspberries on a leaf.,7,end_token,0.46206513884055767,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,174,submarine,A submarine in the ocean.,A submarine in the ocean.,6,end_token,0.5216357058672136,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,175,suit,A man wears a suit.,A man wears a suit.,6,end_token,0.39269192454282476,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,176,t-shirt,A closet with a jacket and hat.,A closet with a jacket and hat.,8,end_token,1.0736401942007836,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,177,table,A wooden table with a vase on it.,A wooden table with a vase on it.,9,end_token,0.40786848435395767,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,178,taillight,A classic car with a red and white paint job.,A classic car with a red and white paint job.,11,end_token,0.8087890998696518,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,179,tape_recorder,A tape player sits on a wooden surface.,A tape player sits on a wooden surface.,9,end_token,0.5177087413016125,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,180,television,A television on a table.,A television on a table.,6,end_token,0.5032820307748287,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,181,tiara,A crown on a velvet cushion.,A crown on a velvet cushion.,7,end_token,0.4838428706835316,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,182,tick,A single ant on a leaf.,A single ant on a leaf.,7,end_token,0.3901482264044063,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,183,tomato_sauce,A pot of tomato sauce on the stove.,A pot of tomato sauce on the stove.,9,end_token,0.34602284943507583,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,184,tongs,A metal fork rests on a wooden surface.,A metal fork rests on a wooden surface.,9,end_token,0.5344199016170024,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,185,tool,A toolbox with tools on a table.,A toolbox with tools on a table.,8,end_token,0.6029176203848894,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,186,top_hat,A black hat rests on a wooden table.,A black hat rests on a wooden table.,9,end_token,0.4498211915699358,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,187,treadmill,A treadmill stands in a room.,A treadmill stands in a room.,7,end_token,0.39816839152649663,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,188,tube_top,A striped vest on a mannequin.,A striped vest on a mannequin.,9,end_token,0.3196163623005305,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,189,turkey,A turkey standing on a snowy field.,A turkey standing on a snowy field.,8,end_token,0.4785176791995127,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,190,unicycle,A bicycle wheel rests on the ground.,A bicycle wheel rests on the ground.,8,end_token,0.4828210642702591,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,191,vise,A black hand drill with a metal bit.,A black hand drill with a metal bit.,9,end_token,1.0815598480394328,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,192,volleyball,A beach ball rests on the sand.,A beach ball rests on the sand.,8,end_token,0.17846052305422846,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,193,wallpaper,A wooden spiral staircase in the living room.,A wooden spiral staircase in the living room.,9,end_token,0.5327936229325132,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,194,walnut,A walnut on a wooden surface.,A walnut on a wooden surface.,7,end_token,0.44170959327288983,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,195,wheat,Several wheat stalks sway in the wind.,Several wheat stalks sway in the wind.,9,end_token,0.27752280553713715,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,196,wheelchair,A wheelchair rests on a concrete surface.,A wheelchair rests on a concrete surface.,8,end_token,0.5491503832943434,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,197,windshield,A car window is tinted.,A car window is tinted.,7,end_token,0.6244733826370066,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,198,wine,Three glasses of wine on a table.,Three glasses of wine on a table.,8,end_token,0.2287184887866513,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_feature,test,199,wok,A black wok on a wooden surface.,A black wok on a wooden surface.,9,end_token,0.4900216280288078,,,none,real,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,0,aircraft_carrier,A zebra grazes in the grassland.,A zebra grazes in the grassland.,10,end_token,0.2637104610872401,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,1,antelope,A wooden sleigh stands on the snow.,A wooden sleigh stands on the snow.,9,end_token,0.4914664548019573,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,2,backscratcher,A yellow horned insect perched on a leaf.,A yellow horned insect perched on a leaf.,11,end_token,0.4960271796245858,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,3,balance_beam,A bag of potato chips on a table.,A bag of potato chips on a table.,9,end_token,0.7681995251193712,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,4,banana,A wooden-handled mattock on a concrete surface.,A wooden-handled mattock on a concrete surface.,12,end_token,0.7665929224988128,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,5,baseball_bat,A submarine in the ocean.,A submarine in the ocean.,6,end_token,0.5216357058672136,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,6,basil,A grenade is displayed on a wooden surface.,A grenade is displayed on a wooden surface.,9,end_token,0.676107878326593,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,7,basketball,A piglet in a cage.,A piglet in a cage.,7,end_token,0.5533069104395736,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,8,bassoon,A wooden rowboat floats on the water.,A wooden rowboat floats on the water.,9,end_token,0.36027374748518926,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,9,baton4,A dog standing on a grassy field.,A dog standing on a grassy field.,9,end_token,0.524052152346485,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,10,batter,A coffee maker on a table.,A coffee maker on a table.,7,end_token,0.4415037678514864,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,11,beaver,A pheasant perches on a fallen log.,A pheasant perches on a fallen log.,11,end_token,0.3983188409360234,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,12,bench,A black duck flying in the sky.,A black duck flying in the sky.,8,end_token,0.4816018994312496,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,13,bike,A black bear standing on a fallen log.,A black bear standing on a fallen log.,9,end_token,0.4417014396597551,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,14,birthday_cake,A treadmill stands in a room.,A treadmill stands in a room.,7,end_token,0.39816839152649663,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,15,blowtorch,Several wheat stalks sway in the wind.,Several wheat stalks sway in the wind.,9,end_token,0.27752280553713715,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,16,boat,A ship sails on the water.,A ship sails on the water.,7,end_token,0.40550871111821607,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,17,bok_choy,Two mittens on a wooden surface.,Two mittens on a wooden surface.,8,end_token,0.30615636392677614,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,18,bonnet,A crab on the sandy beach.,A crab on the sandy beach.,7,end_token,0.37453792086995463,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,19,bottle_opener,A single green caterpillar on a leaf.,A single green caterpillar on a leaf.,9,end_token,0.2253445383508506,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,20,brace,A black wok on a wooden surface.,A black wok on a wooden surface.,9,end_token,0.4900216280288078,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,21,bread,Several pecans in a bowl.,Several pecans in a bowl.,7,end_token,0.3231842366383262,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,22,breadbox,A bottle opener on a wooden surface.,A bottle opener on a wooden surface.,8,end_token,0.5381970700345846,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,23,bug,A row of hedges line the driveway.,A row of hedges line the driveway.,9,end_token,0.6389861427454889,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,24,buggy,A wooden table with a vase on it.,A wooden table with a vase on it.,9,end_token,0.40786848435395767,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,25,bullet,A beach ball rests on the sand.,A beach ball rests on the sand.,8,end_token,0.17846052305422846,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,26,bun,A black snake coiled on the ground.,A black snake coiled on the ground.,9,end_token,0.2659945235111536,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,27,bush,A gorilla stands in a grassy field.,A gorilla stands in a grassy field.,10,end_token,0.35418775654312123,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,28,calamari,A wooden bench under a tree.,A wooden bench under a tree.,7,end_token,0.13842175772714427,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,29,candlestick,Three eggs in a bowl.,Three eggs in a bowl.,6,end_token,0.2841683226870373,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,30,cart,Several seaweed strands sway in the ocean.,Several seaweed strands sway in the ocean.,9,end_token,0.5623830881195317,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,31,cashew,A piglet in a grassy field.,A piglet in a grassy field.,9,end_token,0.4517309306629613,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,32,cat,A coffee cup with a spoon on the table.,A coffee cup with a spoon on the table.,10,end_token,0.8860072755163938,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,33,caterpillar,A black spatula on a wooden surface.,A black spatula on a wooden surface.,9,end_token,0.29611178135000954,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,34,cd_player,A fish swims in a clear tank.,A fish swims in a clear tank.,8,end_token,0.808271240856205,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,35,chain,A striped vest on a mannequin.,A striped vest on a mannequin.,9,end_token,0.3196163623005305,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,36,chaps,A vintage jukebox stands in a room.,A vintage jukebox stands in a room.,10,end_token,0.32775227931696543,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,37,cheese,A tape player sits on a wooden surface.,A tape player sits on a wooden surface.,9,end_token,0.5177087413016125,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,38,cheetah,A greenfly perches on a leaf.,A greenfly perches on a leaf.,9,end_token,0.4834979375821149,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,39,chest2,A striped skunk stands on a wooden surface.,A striped skunk stands on a wooden surface.,10,end_token,0.5295729718927347,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,40,chime,A wooden rocking chair with a cushion.,A wooden rocking chair with a cushion.,8,end_token,0.6124111479552489,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,41,chopsticks,A car window is tinted.,A car window is tinted.,7,end_token,0.6244733826370066,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,42,cleat,Three raspberries on a leaf.,Three raspberries on a leaf.,7,end_token,0.46206513884055767,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,43,cleaver,A golden ring dough is on a plate.,A golden ring dough is on a plate.,9,end_token,0.5825374722349806,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,44,coat,A golf cart parked on the grass.,A golf cart parked on the grass.,8,end_token,0.31529237125353876,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,45,cobra,Three golden hamburger patties on a plate.,Three golden hamburger patties on a plate.,9,end_token,0.39753883666649015,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,46,coconut,A wrench rests on a wooden surface.,A wrench rests on a wooden surface.,8,end_token,0.5120703242852566,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,47,coffee_bean,Three blackberries in a basket.,Three blackberries in a basket.,7,end_token,0.49013373244054037,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,48,coffeemaker,A pot of tomato sauce on the stove.,A pot of tomato sauce on the stove.,9,end_token,0.34602284943507583,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,49,cookie,Several colorful candies scattered on a surface.,Several colorful candies scattered on a surface.,8,end_token,0.3016913069192621,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,50,cordon_bleu,A deer stands in the grass.,A deer stands in the grass.,7,end_token,0.3262424366544394,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,51,coverall,A chandelier hangs above the table.,A chandelier hangs above the table.,8,end_token,0.3484772265393177,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,52,crab,Three croissants on a plate.,Three croissants on a plate.,8,end_token,0.27388831102803124,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,53,creme_brulee,A poached egg on a plate with toast.,A poached egg on a plate with toast.,10,end_token,0.5185878496759787,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,54,crepe,Three sausages on a cutting board.,Three sausages on a cutting board.,9,end_token,0.2787545949016703,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,55,crib,A popcorn kernel sits in a bowl.,A popcorn kernel sits in a bowl.,8,end_token,0.43504497905006345,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,56,croissant,Two bananas on a wooden surface.,Two bananas on a wooden surface.,7,end_token,0.44787341622406984,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,57,crow,A pumpkin pie on a white plate.,A pumpkin pie on a white plate.,8,end_token,0.43164225628616903,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,58,cruise_ship,Three chocolate mousse cups on a plate.,Three chocolate mousse cups on a plate.,9,end_token,0.6023016817824101,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,59,crumb,A pair of scissors on a wooden surface.,A pair of scissors on a wooden surface.,9,end_token,0.29636177904021677,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,60,cupcake,Three scallops on a plate.,Three scallops on a plate.,7,end_token,0.41234218202589545,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,61,dagger,A black hoodie with a white logo is being worn.,A black hoodie with a white logo is being worn.,11,end_token,0.6609371939275661,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,62,dalmatian,A stethoscope lies on a table.,A stethoscope lies on a table.,9,end_token,0.4188854263596113,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,63,dessert,A wooden box with a tape recorder.,A wooden box with a tape recorder.,8,end_token,0.7994291657899643,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,64,dragonfly,A chef's knife on a wooden surface.,A chef's knife on a wooden surface.,9,end_token,0.1678813262697986,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,65,dreidel,A red buggy on the rocky terrain.,A red buggy on the rocky terrain.,8,end_token,0.8232609659422047,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,66,drum,A metal knee brace on a wooden surface.,A metal knee brace on a wooden surface.,9,end_token,0.3479501970844467,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,67,duffel_bag,A banana waffle with chocolate spread.,A banana waffle with chocolate spread.,8,end_token,0.8800731469263054,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,68,eagle,A meatloaf on a plate.,A meatloaf on a plate.,8,end_token,0.2738348846121678,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,69,eel,A gong stands on a stand.,A gong stands on a stand.,8,end_token,0.6892113168194859,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,70,egg,A pigeon perches on a branch.,A pigeon perches on a branch.,8,end_token,0.20735784140113842,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,71,elephant,A pair of pants on a hanger.,A pair of pants on a hanger.,9,end_token,0.5294779679972634,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,72,espresso,A seagull perches on a rock.,A seagull perches on a rock.,10,end_token,0.3533855985471994,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,73,face_mask,A black suit hangs on a hanger.,A black suit hangs on a hanger.,9,end_token,0.37292032314326207,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,74,ferry,A cannabis plant grows in the garden.,A cannabis plant grows in the garden.,8,end_token,0.42552892894562117,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,75,flamingo,A black and white caterpillar on a leaf.,A black and white caterpillar on a leaf.,10,end_token,0.2977093827523318,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,76,folder,A skateboard rests on the concrete sidewalk.,A skateboard rests on the concrete sidewalk.,8,end_token,0.39319299526000073,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,77,fork,Several sunflower seeds in a bowl.,Several sunflower seeds in a bowl.,8,end_token,0.27041847567630206,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,78,freezer,A crown on a velvet cushion.,A crown on a velvet cushion.,7,end_token,0.4838428706835316,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,79,french_horn,A refrigerator with a door open.,A refrigerator with a door open.,7,end_token,0.8798596933460203,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,80,fruit,A yellow baton in hand.,A yellow baton in hand.,7,end_token,0.5502633975107187,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,81,garlic,A chicken stands on the grass.,A chicken stands on the grass.,7,end_token,0.2542206738639834,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,82,glove,A shiny silver trumpet rests on a white surface.,A shiny silver trumpet rests on a white surface.,10,end_token,0.5593163957812728,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,83,golf_cart,A slice of bread on a plate.,A slice of bread on a plate.,8,end_token,0.31540026515141206,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,84,gondola,Several golf tees on the ground.,Several golf tees on the ground.,8,end_token,0.4703256381375872,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,85,goose,A television on a table.,A television on a table.,6,end_token,0.5032820307748287,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,86,gopher,Three chocolate cookies on a plate.,Three chocolate cookies on a plate.,7,end_token,0.50325788742839,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,87,gorilla,A wooden wheelbarrow sits on the grass.,A wooden wheelbarrow sits on the grass.,10,end_token,0.4570721211639466,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,88,grasshopper,A turkey standing on a snowy field.,A turkey standing on a snowy field.,8,end_token,0.4785176791995127,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,89,grenade,A stainless steel kettle on a stove.,A stainless steel kettle on a stove.,8,end_token,0.510518195631044,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,90,hamburger,A hyena standing on a rocky hill.,A hyena standing on a rocky hill.,9,end_token,0.6863634597129249,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,91,hammer,A cat standing on a stone wall.,A cat standing on a stone wall.,8,end_token,0.45860887903336334,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,92,handbrake,A flamingo stands on a rock.,A flamingo stands on a rock.,8,end_token,0.47444062232610423,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,93,headscarf,A white sheep standing in the grass.,A white sheep standing in the grass.,8,end_token,0.49422903180389866,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,94,highchair,A person wearing a knee brace.,A person wearing a knee brace.,7,end_token,0.5393726900152842,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,95,hoodie,A wooden chest with a lock.,A wooden chest with a lock.,7,end_token,0.695103675066548,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,96,hummingbird,A black handbag on the floor.,A black handbag on the floor.,8,end_token,0.48083223058509045,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,97,ice_cube,A wooden bread box on the countertop.,A wooden bread box on the countertop.,9,end_token,0.38758573357313253,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,98,ice_pack,A bowl of whipped cream.,A bowl of whipped cream.,6,end_token,0.34628258377831245,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,99,jeep,A scooter parked on the sidewalk.,A scooter parked on the sidewalk.,7,end_token,0.45875642704197617,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,100,jelly_bean,A crib with a blanket.,A crib with a blanket.,6,end_token,0.6515785270072618,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,101,jukebox,A black hand drill with a metal bit.,A black hand drill with a metal bit.,9,end_token,1.0815598480394328,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,102,kettle,Several shrimp on a plate.,Several shrimp on a plate.,6,end_token,0.37473847077827876,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,103,kneepad,A ship sails in the ocean.,A ship sails in the ocean.,7,end_token,0.35512599767810116,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,104,ladle,A silver fork on a plate.,A silver fork on a plate.,7,end_token,0.45402888091814475,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,105,lamb,A groundhog stands on a rock.,A groundhog stands on a rock.,8,end_token,0.4518670195502384,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,106,lampshade,Several beets on a wooden surface.,Several beets on a wooden surface.,8,end_token,0.34744056279153784,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,107,laundry_basket,A bottle of mustard on a wooden surface.,A bottle of mustard on a wooden surface.,9,end_token,0.5165794368167553,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,108,lettuce,Two metal skewers on a wooden surface.,Two metal skewers on a wooden surface.,9,end_token,0.6432278435131593,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,109,lightning_bug,A bicycle rests on the grass.,A bicycle rests on the grass.,7,end_token,0.36482496466186376,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,110,manatee,A red kerchief on a woman's head.,A red kerchief on a woman's head.,10,end_token,0.4379899892772466,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,111,marijuana,A wooden desk with a lamp on it.,A wooden desk with a lamp on it.,9,end_token,0.5465247787040426,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,112,meatloaf,A drum set with a snare and cymbals.,A drum set with a snare and cymbals.,12,end_token,0.717673533170385,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,113,metal_detector,A pair of striped pajamas on a bed.,A pair of striped pajamas on a bed.,10,end_token,0.4214317459879815,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,114,minivan,A pen rests on a glass slide.,A pen rests on a glass slide.,8,end_token,0.7672037319021506,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,115,modem,Several basil plants in a pot.,Several basil plants in a pot.,7,end_token,0.3166003042269381,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,116,mosquito,A wheel of brie cheese on a wooden board.,A wheel of brie cheese on a wooden board.,11,end_token,0.3630330694883999,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,117,muff,A pink candle with a wick.,A pink candle with a wick.,8,end_token,0.663714153095902,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,118,music_box,Three ice cubes in a glass.,Three ice cubes in a glass.,7,end_token,0.29963695641794175,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,119,mussel,A slide in a green park.,A slide in a green park.,7,end_token,0.5466251140915119,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,120,nightstand,A cassette player on a surface.,A cassette player on a surface.,7,end_token,0.5949601342094866,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,121,okra,Three strawberry sorbets on a wooden board.,Three strawberry sorbets on a wooden board.,10,end_token,0.4678274571494347,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,122,omelet,A silver handle on a wooden surface.,A silver handle on a wooden surface.,8,end_token,0.9249338669097698,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,123,onion,A creme brulee with a burnt sugar topping.,A creme brulee with a burnt sugar topping.,12,end_token,0.5143920936853786,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,124,orange,A classic car with a red and white paint job.,A classic car with a red and white paint job.,11,end_token,0.8087890998696518,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,125,orchid,A walnut on a wooden surface.,A walnut on a wooden surface.,7,end_token,0.44170959327288983,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,126,ostrich,A red fur hat on a hand.,A red fur hat on a hand.,8,end_token,0.3875380023610988,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,127,pajamas,A piece of pork sausage on a plate.,A piece of pork sausage on a plate.,9,end_token,0.6217211201716963,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,128,panther,A wooden dice on a white surface.,A wooden dice on a white surface.,8,end_token,0.5969657769116262,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,129,paperweight,A pair of blue jeans with a zipper.,A pair of blue jeans with a zipper.,9,end_token,0.6085890709936393,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,130,pear,A closet with a jacket and hat.,A closet with a jacket and hat.,8,end_token,1.0736401942007836,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,131,pepper1,Several mussels in a bowl with lemon.,Several mussels in a bowl with lemon.,9,end_token,0.5317961401404773,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,132,pheasant,A single ant on a leaf.,A single ant on a leaf.,7,end_token,0.3901482264044063,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,133,pickax,A wooden spiral staircase in the living room.,A wooden spiral staircase in the living room.,9,end_token,0.5327936229325132,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,134,pie,Several crisp white asparagus on a wooden surface.,Several crisp white asparagus on a wooden surface.,10,end_token,0.6593412557791783,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,135,pigeon,A hockey mask on a table.,A hockey mask on a table.,7,end_token,0.4279540461665192,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,136,piglet,A white hat on a stand.,A white hat on a stand.,7,end_token,0.6944084368260519,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,137,pocket,A sailboat on the water.,A sailboat on the water.,7,end_token,0.30092477582616084,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,138,pocketknife,A sword rests on a wooden surface.,A sword rests on a wooden surface.,8,end_token,0.6466165696133935,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,139,popcorn,A basketball rests on the court.,A basketball rests on the court.,7,end_token,0.3663677161051737,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,140,popsicle,A classic car is parked on the street.,A classic car is parked on the street.,9,end_token,0.5533830324038718,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,141,possum,Three grilled chicken sandwiches on a wooden board.,Three grilled chicken sandwiches on a wooden board.,9,end_token,0.4919897163229507,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,142,pretzel,A crisp iceberg lettuce on a wooden surface.,A crisp iceberg lettuce on a wooden surface.,9,end_token,0.394011909554888,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,143,pug,A black hat rests on a wooden table.,A black hat rests on a wooden table.,9,end_token,0.4498211915699358,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,144,punch2,Three gondolas in the water.,Three gondolas in the water.,8,end_token,0.5371723273094378,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,145,purse,Several celery stalks in a basket.,Several celery stalks in a basket.,8,end_token,0.41643508569763477,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,146,radish,A metal fork rests on a wooden surface.,A metal fork rests on a wooden surface.,9,end_token,0.5344199016170024,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,147,raspberry,Two sandals on the floor.,Two sandals on the floor.,6,end_token,0.36087788877687543,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,148,recorder,A battleship anchors in the sea.,A battleship anchors in the sea.,8,end_token,0.532298430384521,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,149,rhinoceros,A wheelchair rests on a concrete surface.,A wheelchair rests on a concrete surface.,8,end_token,0.5491503832943434,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,150,robot,A cupcake sits on a table.,A cupcake sits on a table.,8,end_token,0.42958605877356604,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,151,rooster,A coconut half on a wooden surface.,A coconut half on a wooden surface.,8,end_token,0.39009898031609835,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,152,rug,A black crow perched on a branch.,A black crow perched on a branch.,9,end_token,0.3589931869639713,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,153,sailboat,A wooden hook rests on a dark surface.,A wooden hook rests on a dark surface.,9,end_token,0.7283218060589206,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,154,sandal,A silver bullet on a wooden surface.,A silver bullet on a wooden surface.,8,end_token,0.7056649697707245,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,155,sandpaper,A crumpled paper napkin on the table.,A crumpled paper napkin on the table.,11,end_token,0.4410789982501531,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,156,sausage,A flute rests on a wooden stand.,A flute rests on a wooden stand.,8,end_token,0.5305782890637702,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,157,scallion,A hair dryer on a wooden surface.,A hair dryer on a wooden surface.,8,end_token,0.598262382411071,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,158,scallop,A car parked in the driveway.,A car parked in the driveway.,7,end_token,0.6254421991736763,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,159,scooter,A groundhog sits on the grass.,A groundhog sits on the grass.,8,end_token,0.4519343401638152,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,160,seagull,Two seals on the beach.,Two seals on the beach.,6,end_token,0.5214539282019034,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,161,seaweed,Two sandals on a wooden floor.,Two sandals on a wooden floor.,7,end_token,0.4520188292142393,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,162,seed,A robot on a table.,A robot on a table.,6,end_token,0.5614423288615009,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,163,skateboard,A bicycle wheel rests on the ground.,A bicycle wheel rests on the ground.,8,end_token,0.4828210642702591,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,164,sled,A toolbox with tools on a table.,A toolbox with tools on a table.,8,end_token,0.6029176203848894,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,165,sleeping_bag,A laundry basket with clothes inside.,A laundry basket with clothes inside.,7,end_token,0.5094321085965703,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,166,slide,A green lacewing perches on a leaf.,A green lacewing perches on a leaf.,10,end_token,0.3039010418576502,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,167,slingshot,Three glasses of wine on a table.,Three glasses of wine on a table.,8,end_token,0.2287184887866513,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,168,snowshoe,Several fruits in a basket.,Several fruits in a basket.,6,end_token,0.41897718827281744,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,169,spatula,A bee perched on a leaf.,A bee perched on a leaf.,8,end_token,0.39221364921963364,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,170,spoon,A tent on the grass.,A tent on the grass.,6,end_token,0.48059688508315695,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,171,station_wagon,A coffee cup on a wooden surface.,A coffee cup on a wooden surface.,8,end_token,0.4665365761335225,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,172,stethoscope,A white spoon on a wooden surface.,A white spoon on a wooden surface.,8,end_token,0.35921486179540807,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,173,strawberry,A leather gear shift in a car.,A leather gear shift in a car.,8,end_token,0.3602701967768351,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,174,submarine,A carpet lies on the floor.,A carpet lies on the floor.,7,end_token,0.314726657756637,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,175,suit,A group of elephants in a zoo.,A group of elephants in a zoo.,8,end_token,0.4270242270463819,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,176,t-shirt,A clarinet rests on a stand.,A clarinet rests on a stand.,8,end_token,0.37262586129125136,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,177,table,Three garlic cloves on a wooden surface.,Three garlic cloves on a wooden surface.,8,end_token,0.39425162686368115,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,178,taillight,A notebook on the table.,A notebook on the table.,6,end_token,0.5705318947057094,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,179,tape_recorder,A stainless steel spatula on a wooden surface.,A stainless steel spatula on a wooden surface.,10,end_token,0.3291466230798092,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,180,television,A router on a table.,A router on a table.,6,end_token,0.5318172616521873,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,181,tiara,A wooden hurdle on a grassy lawn.,A wooden hurdle on a grassy lawn.,9,end_token,0.3849498403124471,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,182,tick,Three ripe plums hang from a tree branch.,Three ripe plums hang from a tree branch.,10,end_token,0.27203412164503377,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,183,tomato_sauce,A wooden flyswatter on a white surface.,A wooden flyswatter on a white surface.,10,end_token,0.6402478047552491,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,184,tongs,A zebra stands in the grass.,A zebra stands in the grass.,8,end_token,0.2966983109516453,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,185,tool,A backpack on a wooden table.,A backpack on a wooden table.,7,end_token,0.8870517481034312,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,186,top_hat,Several green okra in a basket.,Several green okra in a basket.,8,end_token,0.41413462759434577,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,187,treadmill,Two yellow orchids in a garden.,Two yellow orchids in a garden.,8,end_token,0.5589657794490045,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,188,tube_top,A red bird feeder hangs on a tree branch.,A red bird feeder hangs on a tree branch.,10,end_token,0.41754244503879984,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,189,turkey,A man wears a suit.,A man wears a suit.,6,end_token,0.39269192454282476,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,190,unicycle,A pair of green football cleats.,A pair of green football cleats.,8,end_token,0.36578315752689783,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,191,vise,A person wearing a black jumpsuit.,A person wearing a black jumpsuit.,8,end_token,0.49452779870403496,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,192,volleyball,A black Jeep Wrangler parked on a dirt road.,A black Jeep Wrangler parked on a dirt road.,11,end_token,0.5874250950464935,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,193,wallpaper,A hawk soars in the sky.,A hawk soars in the sky.,8,end_token,0.3374859899616038,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,194,walnut,Two pool cues on a wooden surface.,Two pool cues on a wooden surface.,8,end_token,0.47365751316475424,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,195,wheat,Three red onions on a wooden surface.,Three red onions on a wooden surface.,8,end_token,0.2552500757030632,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,196,wheelchair,A pocket knife with a blade and screwdriver.,A pocket knife with a blade and screwdriver.,10,end_token,0.9287977100201797,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,197,windshield,Several orange segments on a wooden surface.,Several orange segments on a wooden surface.,8,end_token,0.2926467603503827,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,198,wine,A wooden block is held by a hand.,A wooden block is held by a hand.,9,end_token,0.6451886430349077,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_shuffled,test,199,wok,A chain wrapped around a metal object.,A chain wrapped around a metal object.,8,end_token,0.5502931758453795,,,none,shuffled,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,0,aircraft_carrier,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,1,antelope,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,2,backscratcher,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,3,balance_beam,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,4,banana,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,5,baseball_bat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,6,basil,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,7,basketball,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,8,bassoon,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,9,baton4,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,10,batter,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,11,beaver,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,12,bench,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,13,bike,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,14,birthday_cake,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,15,blowtorch,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,16,boat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,17,bok_choy,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,18,bonnet,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,19,bottle_opener,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,20,brace,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,21,bread,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,22,breadbox,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,23,bug,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,24,buggy,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,25,bullet,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,26,bun,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,27,bush,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,28,calamari,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,29,candlestick,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,30,cart,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,31,cashew,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,32,cat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,33,caterpillar,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,34,cd_player,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,35,chain,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,36,chaps,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,37,cheese,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,38,cheetah,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,39,chest2,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,40,chime,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,41,chopsticks,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,42,cleat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,43,cleaver,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,44,coat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,45,cobra,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,46,coconut,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,47,coffee_bean,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,48,coffeemaker,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,49,cookie,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,50,cordon_bleu,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,51,coverall,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,52,crab,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,53,creme_brulee,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,54,crepe,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,55,crib,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,56,croissant,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,57,crow,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,58,cruise_ship,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,59,crumb,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,60,cupcake,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,61,dagger,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,62,dalmatian,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,63,dessert,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,64,dragonfly,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,65,dreidel,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,66,drum,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,67,duffel_bag,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,68,eagle,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,69,eel,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,70,egg,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,71,elephant,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,72,espresso,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,73,face_mask,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,74,ferry,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,75,flamingo,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,76,folder,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,77,fork,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,78,freezer,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,79,french_horn,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,80,fruit,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,81,garlic,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,82,glove,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,83,golf_cart,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,84,gondola,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,85,goose,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,86,gopher,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,87,gorilla,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,88,grasshopper,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,89,grenade,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,90,hamburger,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,91,hammer,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,92,handbrake,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,93,headscarf,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,94,highchair,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,95,hoodie,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,96,hummingbird,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,97,ice_cube,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,98,ice_pack,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,99,jeep,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,100,jelly_bean,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,101,jukebox,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,102,kettle,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,103,kneepad,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,104,ladle,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,105,lamb,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,106,lampshade,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,107,laundry_basket,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,108,lettuce,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,109,lightning_bug,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,110,manatee,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,111,marijuana,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,112,meatloaf,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,113,metal_detector,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,114,minivan,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,115,modem,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,116,mosquito,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,117,muff,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,118,music_box,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,119,mussel,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,120,nightstand,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,121,okra,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,122,omelet,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,123,onion,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,124,orange,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,125,orchid,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,126,ostrich,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,127,pajamas,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,128,panther,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,129,paperweight,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,130,pear,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,131,pepper1,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,132,pheasant,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,133,pickax,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,134,pie,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,135,pigeon,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,136,piglet,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,137,pocket,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,138,pocketknife,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,139,popcorn,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,140,popsicle,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,141,possum,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,142,pretzel,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,143,pug,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,144,punch2,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,145,purse,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,146,radish,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,147,raspberry,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,148,recorder,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,149,rhinoceros,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,150,robot,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,151,rooster,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,152,rug,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,153,sailboat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,154,sandal,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,155,sandpaper,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,156,sausage,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,157,scallion,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,158,scallop,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,159,scooter,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,160,seagull,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,161,seaweed,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,162,seed,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,163,skateboard,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,164,sled,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,165,sleeping_bag,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,166,slide,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,167,slingshot,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,168,snowshoe,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,169,spatula,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,170,spoon,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,171,station_wagon,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,172,stethoscope,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,173,strawberry,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,174,submarine,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,175,suit,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,176,t-shirt,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,177,table,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,178,taillight,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,179,tape_recorder,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,180,television,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,181,tiara,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,182,tick,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,183,tomato_sauce,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,184,tongs,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,185,tool,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,186,top_hat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,187,treadmill,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,188,tube_top,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,189,turkey,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,190,unicycle,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,191,vise,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,192,volleyball,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,193,wallpaper,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,194,walnut,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,195,wheat,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,196,wheelchair,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,197,windshield,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,198,wine,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1
+b2t_v2,b2t_v2_k16,img_final,ref:image_constant,test,199,wok,A silverware holder on a wooden surface.,A silverware holder on a wooden surface.,9,end_token,0.7542311582214097,,,none,mean,0,0,1

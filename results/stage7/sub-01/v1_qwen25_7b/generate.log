@@ -1,0 +1,36 @@
+03:55:59 | INFO | LLM Qwen/Qwen2.5-7B-Instruct | prompt identical to stage 6: '<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n'
+03:56:09 | INFO | test EEG (200, 1, 63, 250) (std 0.1963); 200 conditions; shuffled-EEG control: 0 pairs share a concept
+03:57:36 | INFO | LLM loaded in 87s on cuda (torch.bfloat16); greedy decoding, at most 40 new tokens
+03:57:38 | INFO | contrastive_seed2023_lr2.0e-4: adapter /scratch/NETID/b2l/checkpoints/stage6/sub-01/v1_qwen25_7b/contrastive_seed2023_lr2.0e-4/adapter_best.pt (stage-6 step 2465); EEG checkpoint epoch 20; max |z - stage-5 z| = 2.520345151424408e-05
+03:58:11 | INFO | contrastive_seed2023_lr2.0e-4: own loop vs generate(): 7 of 8 captions identical
+03:58:11 | INFO | contrastive_seed2023_lr2.0e-4: 200 captions in 32s | ended by end token 200 | distinct 176 | object named 1 (shuffled 0) | mean-vector caption: 'A large, red fire hydrant stands tall in a green landscape.'
+03:58:11 | INFO |       aircraft_carrier -> A sleek, black motorcycle with a red seat and handlebars.
+03:58:11 | INFO |                 chest2 -> A rustic wooden table with a vase of wildflowers and a book.
+03:58:11 | INFO |            french_horn -> A large, colorful hot air balloon floats above a serene landscape.
+03:58:11 | INFO |                 mussel -> Several colorful candies in a bowl.
+03:58:11 | INFO |                scooter -> A sleek, black laptop with a silver Apple logo on its lid.
+03:58:11 | INFO |                    wok -> A sleek, black laptop with a silver Apple logo on its lid.
+03:58:12 | INFO | mse_seed2023_lr2.0e-4: adapter /scratch/NETID/b2l/checkpoints/stage6/sub-01/v1_qwen25_7b/mse_seed2023_lr2.0e-4/adapter_best.pt (stage-6 step 2465); EEG checkpoint epoch 17; max |z - stage-5 z| = 8.862465620040894e-06
+03:58:41 | INFO | mse_seed2023_lr2.0e-4: own loop vs generate(): 4 of 8 captions identical
+03:58:41 | INFO | mse_seed2023_lr2.0e-4: 200 captions in 29s | ended by end token 200 | distinct 68 | object named 0 (shuffled 0) | mean-vector caption: 'An elegant black and white checkered tablecloth adorns a dining table.'
+03:58:41 | INFO |       aircraft_carrier -> A sleek, black laptop with a white keyboard and a red power button.
+03:58:41 | INFO |                 chest2 -> Several colorful balloons hanging from a tree branch.
+03:58:41 | INFO |            french_horn -> Several colorful plastic cups on a white table.
+03:58:41 | INFO |                 mussel -> Several colorful balloons hanging from a tree branch.
+03:58:41 | INFO |                scooter -> An elegant black pen with a gold clip rests on a white surface.
+03:58:41 | INFO |                    wok -> An elegant black pen with a gold clip rests on a white surface.
+03:58:41 | INFO | 
+# Stage 7 — captions generated from test EEG, `v1_qwen25_7b` (sub-01)
+
+One caption per test condition and route (greedy decoding). This table only describes the generated text; it is not the evaluation — stage 8 compares the captions with the pictures and the references.
+
+| route | run | captions | ended by end token | distinct | mean words | object named (real / shuffled EEG) | identical to shuffled-EEG caption | same as mean-vector caption | most common caption |
+|---|---|---|---|---|---|---|---|---|---|
+| contrastive | `contrastive_seed2023_lr2.0e-4` | 200 | 200 | 176 | 11.6 | 1 / 0 of 200 | 0 | 0 | “Several colorful candies in a bowl.” × 3 |
+| mse | `mse_seed2023_lr2.0e-4` | 200 | 200 | 68 | 11.5 | 0 / 0 of 200 | 7 | 9 | “An elegant black pen with a gold cap rests on a white surface.” × 24 |
+
+- **object named**: the caption contains the object name of the picture as a whole word (plural tolerant; synonyms do not count). A quick count from the dataset labels, not the stage-8 evaluation.
+- **shuffled EEG**: every condition gets the EEG vector of another test condition.
+- **mean-vector caption**: what the route writes for the average training EEG vector: contrastive: “A large, red fire hydrant stands tall in a green landscape.”; mse: “An elegant black and white checkered tablecloth adorns a dining table.”.
+
+03:58:41 | INFO | logged in /scratch/NETID/b2l/results/stage7/sub-01/test_generations.jsonl; files -> /scratch/NETID/b2l/results/stage7/sub-01/v1_qwen25_7b

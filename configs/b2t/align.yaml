@@ -1,0 +1,13 @@
+_base_: ../stage4_base.yaml
+
+# M3/M4 在统一协议下的对齐训练：配方与 main 分支阶段④相同（TSConv + Projector，固定 τ = 0.07，Adam，
+# batch 128，最多 40 轮，按验证集 Top-5 选模），只改两处：概念级验证划分；目标特征由命令行给出。
+#   最终层：  --set experiment.tag=b2t_v2_final
+#   中间层：  --set experiment.tag=b2t_v2_l10 features.name=clip_vitl14_l10 features.dim=1024 model.proj_dim=1024
+# 不同目标只差输出维度：Projector 是 1440→D 加 D→D 的残差层，D=768 时 1,802,496 个参数，D=1024 时更多（见 docs/six_modules.md）。
+split:
+  mode: concept
+  split_file: splits/train_val_seed{seed}_{mode}.json
+
+experiment:
+  tag: b2t_v2_final

@@ -1,0 +1,24 @@
+23:25:45 | INFO | route=mse seed=2023 device=cuda torch=2.14.1+cu126
+23:25:45 | INFO | train (15800, 1, 63, 250) val (740, 1, 63, 250) split={'seed': 2023, 'mode': 'condition', 'n_train': 15800, 'n_val': 740, 'train_hash': 'b0722a42eb885c88', 'val_hash': 'cf85c979b669ac6b'}
+23:25:46 | INFO | EEGAligner params: 1,802,496 (flatten dim 1440)
+23:25:50 | INFO | ep   1 | train 0.0012 | val 0.0007 | val_top1 0.000 top5 0.011 | cos 0.723  *best
+23:25:52 | INFO | ep   2 | train 0.0008 | val 0.0007 | val_top1 0.001 top5 0.008 | cos 0.729  *best
+23:25:53 | INFO | ep   3 | train 0.0007 | val 0.0007 | val_top1 0.001 top5 0.011 | cos 0.732  *best
+23:25:55 | INFO | ep   4 | train 0.0007 | val 0.0007 | val_top1 0.005 top5 0.018 | cos 0.734  *best
+23:25:56 | INFO | ep   5 | train 0.0007 | val 0.0007 | val_top1 0.004 top5 0.015 | cos 0.734  *best
+23:25:58 | INFO | ep   6 | train 0.0007 | val 0.0007 | val_top1 0.005 top5 0.020 | cos 0.736  *best
+23:26:00 | INFO | ep   7 | train 0.0007 | val 0.0007 | val_top1 0.005 top5 0.022 | cos 0.737  *best
+23:26:01 | INFO | ep   8 | train 0.0007 | val 0.0007 | val_top1 0.005 top5 0.022 | cos 0.738  *best
+23:26:03 | INFO | ep   9 | train 0.0007 | val 0.0007 | val_top1 0.005 top5 0.024 | cos 0.738  *best
+23:26:04 | INFO | ep  10 | train 0.0007 | val 0.0007 | val_top1 0.007 top5 0.024 | cos 0.739  *best
+23:26:06 | INFO | ep  11 | train 0.0007 | val 0.0007 | val_top1 0.007 top5 0.026 | cos 0.739  *best
+23:26:07 | INFO | ep  12 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.024 | cos 0.740  *best
+23:26:09 | INFO | ep  13 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.026 | cos 0.740  *best
+23:26:11 | INFO | ep  14 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.026 | cos 0.741  *best
+23:26:12 | INFO | ep  15 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.026 | cos 0.741  *best
+23:26:14 | INFO | ep  16 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.027 | cos 0.741  *best
+23:26:15 | INFO | ep  17 | train 0.0007 | val 0.0007 | val_top1 0.009 top5 0.027 | cos 0.742  *best
+23:26:17 | INFO | ep  18 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.032 | cos 0.742  *best
+23:26:19 | INFO | ep  19 | train 0.0007 | val 0.0007 | val_top1 0.009 top5 0.026 | cos 0.742  *best
+23:26:20 | INFO | ep  20 | train 0.0007 | val 0.0007 | val_top1 0.008 top5 0.032 | cos 0.743  *best
+23:26:20 | INFO | done: best epoch 20 (val_loss); results -> /scratch/NETID/b2l/results/stage4/sub-01/mse_seed2023

@@ -1,0 +1,55 @@
+_base_: stage4_base.yaml
+
+# 阶段⑥：每条路线训练一个线性 Adapter，把 768 维 EEG 向量变成冻结 LLM 的一个 soft prompt 向量。
+# EEG 模型（阶段④选出的 checkpoint）和 LLM 都冻结，只更新 Adapter。两条路线除 EEG 模型外完全相同：
+# 同一句指令、同一批参考描述、同一个 seed（Adapter 初始值和 batch 顺序相同）、同样的训练预算和选模规则。
+# 这一阶段只用训练集和验证集，不读测试集的 EEG、图片特征或描述。
+captions:
+  name: qwen25vl7b          # 阶段③第 2 部分生成的参考描述：data/captions/<name>_train.csv
+
+adapter:
+  tag: v1_qwen25_7b         # 一组可比较的 Adapter 共用一个 tag（输出目录名）
+  eeg_tag: null             # 用哪一组阶段④模型：读 selected_<eeg_tag>.json；null = experiment.tag
+  routes: [contrastive, mse]
+  n_soft_tokens: 1          # 线性层一次写出几个 soft prompt 向量（1 = 一个）
+  holdout_concepts:
+    n: 0                    # > 0：拿出这么多个训练概念不参与 Adapter 训练，当作“没见过的概念”开发集（configs/stage6_image_simple.yaml）
+  image_pretrain:
+    enabled: false          # true = 先用 CLIP 图片向量训练一个 Adapter，各路线再从它出发（configs/stage6_adapter_imgpre.yaml）
+
+  llm:
+    name: Qwen/Qwen2.5-7B-Instruct    # Apache-2.0，不需要 HF token；输入向量维度 3584
+    dtype: bfloat16                   # GPU 上的 LLM 精度；Adapter 自己用 float32
+    device: auto
+
+  prompt:
+    instruction: "Describe the image in one sentence."
+    use_chat_template: true   # 用 LLM 自带的对话模板包住“EEG 向量 + 指令”；false = 直接拼接
+    system: null              # null = 模板默认的 system 提示
+    end_token: null           # 描述结尾的结束符；null = tokenizer 的 eos（Qwen 为 <|im_end|>）
+    max_caption_tokens: 48    # 参考描述超过这么多 token 就截断（统计会写进 summary）
+
+  train:
+    epochs: 5                 # 最多训练这么多轮（早停可能提前结束）
+    batch_size: 32
+    lr: 2.0e-4                # Adam 每步把每个权重移动约 lr；Adapter 初始权重约 0.02，2e-4 约为每步 1%
+    betas: [0.9, 0.999]
+    weight_decay: 0.0
+    lr_schedule: cosine       # 按 step：先线性预热，再余弦衰减到 lr × min_lr_ratio
+    warmup_steps: 100
+    min_lr_ratio: 0.01
+    grad_clip: 1.0            # 梯度范数上限；steps.csv 记录的是裁剪前的范数
+    init_match_embed_norm: true   # 初始化时把 soft prompt 的长度调到 LLM 词向量的中位长度（只缩放初始权重）
+    eval_every_steps: 250     # 每这么多步在验证集上评估一次（约半轮）；0 = 每轮一次
+    select_by: val_loss       # 验证集描述 token 的平均交叉熵，越小越好
+    early_stop:
+      patience: 4             # 连续这么多次评估没有刷新最好值就停止；0 = 不早停
+      min_evals: 6            # 至少评估这么多次才允许早停
+      min_delta: 0.0
+
+  eval:
+    batch_size: 64
+    train_eval_size: 740      # 固定的训练子集，每次评估算一次损失（看过拟合）
+    n_samples: 16             # 每次评估给固定的这么多个验证样本生成描述（samples.jsonl）
+    max_new_tokens: 40
+    control_seed: 2023        # “打乱 EEG”对照的固定配对

@@ -1,0 +1,41 @@
+21:08:56 | INFO | Frozen LLM Qwen/Qwen2.5-7B-Instruct loaded in 114.0s on cuda (torch.bfloat16); hidden=3584
+21:09:07 | INFO | [CapDec:dual] step     0 | val_clean 7.9199 | val_noisy 7.9136 | BEST
+21:10:47 | INFO | [CapDec:dual] step   250 | val_clean 1.5530 | val_noisy 1.5804 | BEST
+21:12:27 | INFO | [CapDec:dual] step   500 | val_clean 1.4119 | val_noisy 1.4379 | BEST
+21:14:08 | INFO | [CapDec:dual] step   750 | val_clean 1.3713 | val_noisy 1.4058 | BEST
+21:15:47 | INFO | [CapDec:dual] step  1000 | val_clean 1.3660 | val_noisy 1.4064 | no_gain x1
+21:17:28 | INFO | [CapDec:dual] step  1250 | val_clean 1.3593 | val_noisy 1.3988 | BEST
+21:19:08 | INFO | [CapDec:dual] step  1500 | val_clean 1.3805 | val_noisy 1.4193 | no_gain x1
+21:20:47 | INFO | [CapDec:dual] step  1750 | val_clean 1.3943 | val_noisy 1.4437 | no_gain x2
+21:22:27 | INFO | [CapDec:dual] step  2000 | val_clean 1.4209 | val_noisy 1.4708 | no_gain x3
+21:24:06 | INFO | [CapDec:dual] step  2250 | val_clean 1.4399 | val_noisy 1.4911 | no_gain x4
+21:24:18 | INFO | [CapDec:single_final] step     0 | val_clean 7.8424 | val_noisy 7.8434 | BEST
+21:25:58 | INFO | [CapDec:single_final] step   250 | val_clean 1.5520 | val_noisy 1.5860 | BEST
+21:27:39 | INFO | [CapDec:single_final] step   500 | val_clean 1.4361 | val_noisy 1.4664 | BEST
+21:29:19 | INFO | [CapDec:single_final] step   750 | val_clean 1.4162 | val_noisy 1.4520 | BEST
+21:30:59 | INFO | [CapDec:single_final] step  1000 | val_clean 1.4036 | val_noisy 1.4400 | BEST
+21:32:40 | INFO | [CapDec:single_final] step  1250 | val_clean 1.4021 | val_noisy 1.4370 | BEST
+21:34:19 | INFO | [CapDec:single_final] step  1500 | val_clean 1.4582 | val_noisy 1.5030 | no_gain x1
+21:35:59 | INFO | [CapDec:single_final] step  1750 | val_clean 1.4490 | val_noisy 1.5046 | no_gain x2
+21:37:38 | INFO | [CapDec:single_final] step  2000 | val_clean 1.4921 | val_noisy 1.5458 | no_gain x3
+21:39:18 | INFO | [CapDec:single_final] step  2250 | val_clean 1.5170 | val_noisy 1.5636 | no_gain x4
+21:39:30 | INFO | [CapDec:single_mid] step     0 | val_clean 7.9089 | val_noisy 7.9011 | BEST
+21:41:11 | INFO | [CapDec:single_mid] step   250 | val_clean 2.0488 | val_noisy 2.0649 | BEST
+21:42:52 | INFO | [CapDec:single_mid] step   500 | val_clean 1.9458 | val_noisy 1.9599 | BEST
+21:44:32 | INFO | [CapDec:single_mid] step   750 | val_clean 1.9159 | val_noisy 1.9385 | BEST
+21:46:12 | INFO | [CapDec:single_mid] step  1000 | val_clean 1.9151 | val_noisy 1.9385 | no_gain x1
+21:47:53 | INFO | [CapDec:single_mid] step  1250 | val_clean 1.8915 | val_noisy 1.9136 | BEST
+21:49:33 | INFO | [CapDec:single_mid] step  1500 | val_clean 1.9322 | val_noisy 1.9609 | no_gain x1
+21:51:12 | INFO | [CapDec:single_mid] step  1750 | val_clean 1.9274 | val_noisy 1.9580 | no_gain x2
+21:52:52 | INFO | [CapDec:single_mid] step  2000 | val_clean 1.9369 | val_noisy 1.9662 | no_gain x3
+21:54:32 | INFO | [CapDec:single_mid] step  2250 | val_clean 1.9409 | val_noisy 1.9759 | no_gain x4
+21:54:51 | INFO | [Gate3] G3-0_upper_image         | loss 1.3593 | obj 306/740 (41.4%) | f1 0.483 | distinct 657 | 'Two plush cushions on a bed.'
+21:55:06 | INFO | [Gate3] G3-1_single_final        | loss 3.5064 | obj   5/740 ( 0.7%) | f1 0.265 | distinct 729 | 'A hamster in a blue cup.'
+21:55:21 | INFO | [Gate3] G3-2_single_mid          | loss 2.4442 | obj   5/740 ( 0.7%) | f1 0.274 | distinct 654 | 'A white paper towel on a surface.'
+21:55:36 | INFO | [Gate3] G3-3_entangled_dual      | loss 3.5030 | obj   1/740 ( 0.1%) | f1 0.255 | distinct 731 | 'A blue hamster in a cage.'
+21:55:51 | INFO | [Gate3] G3-4_disentangled_dual   | loss 3.5972 | obj   3/740 ( 0.4%) | f1 0.259 | distinct 731 | 'A brass plaque hangs on a wall.'
+21:56:07 | INFO | [Gate3] G3-5_swapped_control     | loss 3.6414 | obj   1/740 ( 0.1%) | f1 0.254 | distinct 729 | 'A file box on a table.'
+21:56:22 | INFO | [Gate3] G3-6_shuffled_control    | loss 4.0717 | obj   0/740 ( 0.0%) | f1 0.234 | distinct 731 | 'A wooden bucket on the ground.'
+21:56:38 | INFO | [Gate3] G3-4_map_rescaled        | loss 3.3291 | obj   4/740 ( 0.5%) | f1 0.260 | distinct 695 | 'Four pieces of terry cloth on a white surface.'
+21:56:53 | INFO | [Gate3] G3-2_mid_map_rescaled    | loss 2.4088 | obj   3/740 ( 0.4%) | f1 0.279 | distinct 626 | 'A white pillow on a bed.'
+21:56:54 | INFO | Gate 3 complete -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v1_fix/gate3/gate3_report.md

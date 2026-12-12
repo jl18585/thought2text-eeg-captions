@@ -1,0 +1,27 @@
+{
+  "window": "late",
+  "time_slice": [
+    50,
+    140
+  ],
+  "target": "final_768",
+  "target_feature": "clip_vitl14",
+  "target_dim": 768,
+  "best_epoch": 25,
+  "epochs_run": 30,
+  "val_top1": 0.03378378599882126,
+  "val_top5": 0.12162162363529205,
+  "val_mrr": 0.08854331076145172,
+  "val_csls_top1": 0.03378378599882126,
+  "val_csls_top5": 0.12702703475952148,
+  "val_csls_mrr": 0.09141676872968674,
+  "val_cos": 0.08973012864589691,
+  "val_pair_cos": 0.028879763558506966,
+  "val_hubness_gini": 0.5836113951789628,
+  "val_csls_hubness_gini": 0.353045288531775,
+  "trsub_top5": 0.524324357509613,
+  "trsub_mrr": 0.4033302664756775,
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v1/gate1/late__final_768/best.pt",
+  "predictions_npz": "/scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v1/gate1/late__final_768/val_predictions.npz",
+  "elapsed_s": 31.93
+}

@@ -1,0 +1,43 @@
+23:14:35 | INFO | Frozen LLM Qwen/Qwen2.5-7B-Instruct loaded in 112.9s on cuda (torch.bfloat16); hidden=3584
+23:14:45 | INFO | [CapDec:dual] step     0 | val_clean 7.9151 | val_noisy 7.9112 | BEST
+23:16:25 | INFO | [CapDec:dual] step   250 | val_clean 1.5611 | val_noisy 1.5850 | BEST
+23:18:05 | INFO | [CapDec:dual] step   500 | val_clean 1.4326 | val_noisy 1.4580 | BEST
+23:19:45 | INFO | [CapDec:dual] step   750 | val_clean 1.3907 | val_noisy 1.4249 | BEST
+23:21:23 | INFO | [CapDec:dual] step  1000 | val_clean 1.4024 | val_noisy 1.4420 | no_gain x1
+23:23:03 | INFO | [CapDec:dual] step  1250 | val_clean 1.3754 | val_noisy 1.4112 | BEST
+23:24:41 | INFO | [CapDec:dual] step  1500 | val_clean 1.4204 | val_noisy 1.4610 | no_gain x1
+23:26:19 | INFO | [CapDec:dual] step  1750 | val_clean 1.4387 | val_noisy 1.4839 | no_gain x2
+23:27:57 | INFO | [CapDec:dual] step  2000 | val_clean 1.4369 | val_noisy 1.4812 | no_gain x3
+23:29:36 | INFO | [CapDec:dual] step  2250 | val_clean 1.4598 | val_noisy 1.5080 | no_gain x4
+23:29:47 | INFO | [CapDec:single_final] step     0 | val_clean 7.8424 | val_noisy 7.8434 | BEST
+23:31:27 | INFO | [CapDec:single_final] step   250 | val_clean 1.5520 | val_noisy 1.5860 | BEST
+23:33:06 | INFO | [CapDec:single_final] step   500 | val_clean 1.4361 | val_noisy 1.4664 | BEST
+23:34:45 | INFO | [CapDec:single_final] step   750 | val_clean 1.4162 | val_noisy 1.4520 | BEST
+23:36:25 | INFO | [CapDec:single_final] step  1000 | val_clean 1.4036 | val_noisy 1.4400 | BEST
+23:38:04 | INFO | [CapDec:single_final] step  1250 | val_clean 1.4021 | val_noisy 1.4370 | BEST
+23:39:42 | INFO | [CapDec:single_final] step  1500 | val_clean 1.4582 | val_noisy 1.5030 | no_gain x1
+23:41:20 | INFO | [CapDec:single_final] step  1750 | val_clean 1.4490 | val_noisy 1.5046 | no_gain x2
+23:42:58 | INFO | [CapDec:single_final] step  2000 | val_clean 1.4921 | val_noisy 1.5458 | no_gain x3
+23:44:36 | INFO | [CapDec:single_final] step  2250 | val_clean 1.5170 | val_noisy 1.5636 | no_gain x4
+23:44:48 | INFO | [CapDec:single_mid] step     0 | val_clean 7.8853 | val_noisy 7.8843 | BEST
+23:46:28 | INFO | [CapDec:single_mid] step   250 | val_clean 1.9763 | val_noisy 1.9937 | BEST
+23:48:07 | INFO | [CapDec:single_mid] step   500 | val_clean 1.8625 | val_noisy 1.8861 | BEST
+23:49:47 | INFO | [CapDec:single_mid] step   750 | val_clean 1.8164 | val_noisy 1.8416 | BEST
+23:51:25 | INFO | [CapDec:single_mid] step  1000 | val_clean 1.8188 | val_noisy 1.8477 | no_gain x1
+23:53:05 | INFO | [CapDec:single_mid] step  1250 | val_clean 1.8020 | val_noisy 1.8331 | BEST
+23:54:43 | INFO | [CapDec:single_mid] step  1500 | val_clean 1.8170 | val_noisy 1.8518 | no_gain x1
+23:56:22 | INFO | [CapDec:single_mid] step  1750 | val_clean 1.8133 | val_noisy 1.8583 | no_gain x2
+23:58:00 | INFO | [CapDec:single_mid] step  2000 | val_clean 1.8393 | val_noisy 1.8896 | no_gain x3
+23:59:38 | INFO | [CapDec:single_mid] step  2250 | val_clean 1.8515 | val_noisy 1.8916 | no_gain x4
+23:59:56 | INFO | [Gate3] G3-0_upper_image         | loss 1.3754 | obj 339/740 (45.8%) | f1 0.501 | distinct 650 | 'Three lavender pillows on a wooden table.'
+00:00:12 | INFO | [Gate3] G3-1_single_final        | loss 3.4374 | obj   4/740 ( 0.5%) | f1 0.268 | distinct 722 | 'A clear plastic lid on a table.'
+00:00:28 | INFO | [Gate3] G3-1_final_via_nvol      | loss 3.5952 | obj   4/740 ( 0.5%) | f1 0.255 | distinct 733 | 'A spoon rests on a white cup.'
+00:00:44 | INFO | [Gate3] G3-1_final_via_nvol_dual | loss 3.4624 | obj   5/740 ( 0.7%) | f1 0.256 | distinct 726 | 'A clean aluminum foil rests on a white surface.'
+00:00:59 | INFO | [Gate3] G3-2_single_mid          | loss 2.6121 | obj   3/740 ( 0.4%) | f1 0.268 | distinct 697 | 'A roll of toilet paper on a surface.'
+00:01:15 | INFO | [Gate3] G3-3_entangled_dual      | loss 3.4947 | obj   4/740 ( 0.5%) | f1 0.251 | distinct 732 | 'A ceramic mold on a surface.'
+00:01:31 | INFO | [Gate3] G3-4_disentangled_dual   | loss 3.4869 | obj   5/740 ( 0.7%) | f1 0.257 | distinct 736 | 'A white bandage on a blue surface.'
+00:01:47 | INFO | [Gate3] G3-5_swapped_control     | loss 3.5162 | obj   3/740 ( 0.4%) | f1 0.261 | distinct 736 | 'A white hospital bed with a metal frame.'
+00:02:03 | INFO | [Gate3] G3-6_shuffled_control    | loss 4.1461 | obj   0/740 ( 0.0%) | f1 0.221 | distinct 736 | 'A metal grater sits on a countertop.'
+00:02:19 | INFO | [Gate3] G3-4_map_rescaled        | loss 3.4068 | obj   4/740 ( 0.5%) | f1 0.258 | distinct 711 | 'Two white paper towels on a surface.'
+00:02:34 | INFO | [Gate3] G3-2_mid_map_rescaled    | loss 2.5273 | obj   8/740 ( 1.1%) | f1 0.275 | distinct 673 | 'A roll of toilet paper on a surface.'
+00:02:36 | INFO | Gate 3 complete -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v2_soft_nvol/gate3/gate3_report.md

@@ -1,0 +1,253 @@
+{
+  "protocol": "b2t_v2",
+  "tag": "b2t_v2_k16",
+  "experiment": "all_final",
+  "split": "test",
+  "n": 200,
+  "systems": [
+    {
+      "system": "ALL",
+      "soft": "real",
+      "label": "pred",
+      "paper_ablation": true,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ONLY_OBJ",
+      "soft": "none",
+      "label": "pred",
+      "paper_ablation": true,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ONLY_EEG",
+      "soft": "real",
+      "label": "none",
+      "paper_ablation": true,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "OBJ+RAND_EMB",
+      "soft": "random",
+      "label": "pred",
+      "paper_ablation": true,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ALL:shuffled_vec_fixed_label",
+      "soft": "shuffled",
+      "label": "pred",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ALL:shuffled_joint",
+      "soft": "shuffled",
+      "label": "pred_donor",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ALL:constant_mean_fixed_label",
+      "soft": "mean",
+      "label": "pred",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ref:oracle_label",
+      "soft": "real",
+      "label": "true",
+      "paper_ablation": false,
+      "uses_ground_truth": true,
+      "uses_test_image": false
+    },
+    {
+      "system": "ref:image_feature",
+      "soft": "image",
+      "label": "pred",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": true
+    }
+  ],
+  "decoding": {
+    "method": "greedy, key/value cache",
+    "max_new_tokens": 24,
+    "repetition_penalty": 1.1,
+    "sampling": false,
+    "same_for_every_system": true,
+    "cache_check": {
+      "n": 8,
+      "dtype": "bfloat16",
+      "explicit_positions": true,
+      "prompt_tokens_min_max": [
+        27,
+        29
+      ],
+      "identical_captions": 8,
+      "max_abs_logprob_diff_on_identical": 0.08400821685791016,
+      "different": []
+    }
+  },
+  "prompt": {
+    "rendered": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>golf cart Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n",
+    "n_left": 14,
+    "n_right": 15,
+    "left_tokens": [
+      "<|im_start|>",
+      "system",
+      "Ċ",
+      "You",
+      "Ġare",
+      "Ġa",
+      "Ġhelpful",
+      "Ġassistant",
+      ".",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "user",
+      "Ċ"
+    ],
+    "right_tokens": [
+      "g",
+      "olf",
+      "Ġcart",
+      "ĠDescribe",
+      "Ġthis",
+      "Ġimage",
+      "Ġin",
+      "Ġone",
+      "Ġsentence",
+      ":",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "assistant",
+      "Ċ"
+    ]
+  },
+  "inputs": {
+    "cache": "nice_final",
+    "input": "eeg",
+    "transform": "none",
+    "features": "clip_vitl14",
+    "dim": 768,
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+    "arrays_read": [
+      "concept_test",
+      "concept_train",
+      "concept_val",
+      "cond_test",
+      "cond_train",
+      "cond_val",
+      "img_test",
+      "z_test",
+      "z_train",
+      "z_val"
+    ]
+  },
+  "adapter_sha256": "e7d349cfe392461e0bd7c2ddf4d68d616fc8f44e594574f5a9a3a4875e17f471",
+  "adapter_step": 250,
+  "labels": {
+    "source": "eeg_retrieval",
+    "gallery": "200 test pictures, features clip_vitl14 (vector cache nice_final)",
+    "method": "raw",
+    "csls_k": null,
+    "n_candidates": 200,
+    "n_correct": 31
+  },
+  "text_stats": {
+    "ALL": {
+      "n": 200,
+      "n_distinct": 155,
+      "object_named": 31,
+      "ended_by_end_token": 200,
+      "most_common": "A pair of chopsticks on a table.",
+      "most_common_count": 4
+    },
+    "ONLY_OBJ": {
+      "n": 200,
+      "n_distinct": 53,
+      "object_named": 20,
+      "ended_by_end_token": 71,
+      "most_common": "I'm sorry, but I don't see any image attached to your request. Could you please describe the image or upload.",
+      "most_common_count": 35
+    },
+    "ONLY_EEG": {
+      "n": 200,
+      "n_distinct": 101,
+      "object_named": 1,
+      "ended_by_end_token": 197,
+      "most_common": "A man in a black shirt and jeans is standing on the beach.",
+      "most_common_count": 16
+    },
+    "OBJ+RAND_EMB": {
+      "n": 200,
+      "n_distinct": 173,
+      "object_named": 31,
+      "ended_by_end_token": 200,
+      "most_common": "A slingshot with a leather strap and rubber bands.",
+      "most_common_count": 4
+    },
+    "ALL:shuffled_vec_fixed_label": {
+      "n": 200,
+      "n_distinct": 161,
+      "object_named": 31,
+      "ended_by_end_token": 200,
+      "most_common": "A gopher in a field.",
+      "most_common_count": 6
+    },
+    "ALL:shuffled_joint": {
+      "n": 200,
+      "n_distinct": 154,
+      "object_named": 0,
+      "ended_by_end_token": 200,
+      "most_common": "A pair of chopsticks on a table.",
+      "most_common_count": 4
+    },
+    "ALL:constant_mean_fixed_label": {
+      "n": 200,
+      "n_distinct": 71,
+      "object_named": 30,
+      "ended_by_end_token": 200,
+      "most_common": "A gopher in a field.",
+      "most_common_count": 18
+    },
+    "ref:oracle_label": {
+      "n": 200,
+      "n_distinct": 200,
+      "object_named": 200,
+      "ended_by_end_token": 200,
+      "most_common": "A man in a suit and tie stands on the street.",
+      "most_common_count": 1
+    },
+    "ref:image_feature": {
+      "n": 200,
+      "n_distinct": 157,
+      "object_named": 31,
+      "ended_by_end_token": 200,
+      "most_common": "A gopher in the grass.",
+      "most_common_count": 15
+    }
+  },
+  "seconds": 28.9,
+  "test_references_read": false,
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "git": {
+    "commit": "c40104a71927fe33e8c23119f56d842e7b16edd3",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-27 01:07:16"
+}

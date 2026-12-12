@@ -1,0 +1,7 @@
+_base_: base.yaml
+# 只在 k16 组运行（工程比较基线之上的改进）。
+# 改进 B（组合方法）：抗噪 Adapter + 重中心。按组合报告。
+b2t:
+  experiment: frozen_noise_recenter
+  vectors: {cache: nice_final, input: eeg, transform: recenter}
+  adapter: {init_from: img_final_noise, train_enabled: false}

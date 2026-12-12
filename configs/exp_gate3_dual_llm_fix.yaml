@@ -1,0 +1,10 @@
+_base_: exp_gate3_dual_llm.yaml
+
+# Step 1 controlled bugfix verification for Gate 3:
+# Uses the fixed Flow Matching outputs from `nvol_v1_fix` and directly benchmarks `flow_m4` against `map_rescaled`
+# on the exact same frozen CapDec adapters (zero EEG fine-tuning).
+gate3:
+  tag: nvol_v1_fix
+  gate2_tag: nvol_v1_fix
+  bridge_vector_key: flow_m4
+  extra_bridge_keys: [map_rescaled]

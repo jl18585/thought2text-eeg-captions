@@ -1,0 +1,18 @@
+00:43:47 | INFO | img_final_label | protocol b2t_v2 | LLM Qwen/Qwen2.5-7B-Instruct (torch.bfloat16) on cuda | vectors nice_final (image, transform none) | label in prompt: True | 16 soft tokens | parts ['train', 'generate', 'refnll']
+00:43:47 | INFO | prompt: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>LABEL Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n'
+00:44:05 | INFO | eval  0 step     0 | val 5.7243 | vector shuffled 5.7055 | mean vector 5.6987 | true label 5.7243 | BEST
+00:45:45 | INFO | eval  1 step   250 | val 1.2307 | vector shuffled 1.6941 | mean vector 1.4635 | true label 1.2307 | BEST
+00:47:24 | INFO | eval  2 step   500 | val 1.1369 | vector shuffled 1.9509 | mean vector 1.5637 | true label 1.1369 | BEST
+00:49:03 | INFO | eval  3 step   750 | val 1.0972 | vector shuffled 2.0282 | mean vector 1.6127 | true label 1.0972 | BEST
+00:50:42 | INFO | eval  4 step  1000 | val 1.1145 | vector shuffled 2.3598 | mean vector 1.8030 | true label 1.1145 | no gain x1
+00:52:20 | INFO | eval  5 step  1250 | val 1.1199 | vector shuffled 2.3994 | mean vector 1.9194 | true label 1.1199 | no gain x2
+00:53:58 | INFO | eval  6 step  1500 | val 1.1856 | vector shuffled 2.7835 | mean vector 2.0671 | true label 1.1856 | no gain x3
+00:55:36 | INFO | eval  7 step  1750 | val 1.1883 | vector shuffled 2.7984 | mean vector 2.1949 | true label 1.1883 | no gain x4
+00:55:42 | INFO | ref:image_feature: 222 captions in 3s | e.g. 'A beanbag on the floor.'
+00:55:46 | INFO | ref:image_shuffled: 222 captions in 3s | e.g. 'A beanbag with a hot dog in it.'
+00:55:47 | INFO | validation: cached vs uncached decoding on 8 rows -> 6 identical captions (prompt lengths [28, 29])
+00:55:50 | INFO | ref:image_feature: 200 captions in 3s | e.g. 'A golf cart on the course.'
+00:55:53 | INFO | ref:image_shuffled: 200 captions in 3s | e.g. 'A golf cart on the grassland.'
+00:55:55 | INFO | ref:image_constant: 200 captions in 2s | e.g. 'A golf cart parked on a green surface.'
+00:55:56 | INFO | key/value-cache decoding vs full re-encoding on 8 samples: 7 identical captions
+00:55:59 | INFO | reference NLL (diagnostic, not a selection criterion): ref:image_feature 2.766, ref:image_shuffled 3.636, ref:image_constant 3.467

@@ -1,0 +1,250 @@
+{
+  "tag": "nvol_v1",
+  "subject": "sub-01",
+  "gate2_tag": "nvol_v1",
+  "adapters": {
+    "dual": {
+      "name": "dual",
+      "kind": "dual_stream",
+      "n_params": 51437568,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.3593021007525083,
+        "val_loss_noisy": 1.3988248589046823,
+        "val_tok_acc_clean": 0.6710367892976589,
+        "select_loss": 1.3988248589046823,
+        "is_best": 1,
+        "elapsed_s": 508.7
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v1/gate3/adapter_dual_best.pt"
+    },
+    "single_final": {
+      "name": "single_final",
+      "kind": "linear",
+      "n_params": 44097536,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.4020610367892976,
+        "val_loss_noisy": 1.4369870923913044,
+        "val_tok_acc_clean": 0.6667558528428094,
+        "select_loss": 1.4369870923913044,
+        "is_best": 1,
+        "elapsed_s": 507.6
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v1/gate3/adapter_single_final_best.pt"
+    },
+    "single_mid": {
+      "name": "single_mid",
+      "kind": "linear",
+      "n_params": 58777600,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.8914828072742476,
+        "val_loss_noisy": 1.9136201400501671,
+        "val_tok_acc_clean": 0.6081605351170568,
+        "select_loss": 1.9136201400501671,
+        "is_best": 1,
+        "elapsed_s": 509.2
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v1/gate3/adapter_single_mid_best.pt"
+    }
+  },
+  "groups": [
+    {
+      "group": "G3-0_upper_image",
+      "val_loss": 1.3593021007525083,
+      "val_tok_acc": 0.6710367892976589,
+      "object_named": 306,
+      "object_rate": 0.4135135135135135,
+      "unigram_f1": 0.48308622850805505,
+      "n_distinct": 657,
+      "example": "Two plush cushions on a bed."
+    },
+    {
+      "group": "G3-1_single_final",
+      "val_loss": 3.260647470735786,
+      "val_tok_acc": 0.5079598662207357,
+      "object_named": 2,
+      "object_rate": 0.002702702702702703,
+      "unigram_f1": 0.2677563040488737,
+      "n_distinct": 707,
+      "example": "A white envelope on a carpet."
+    },
+    {
+      "group": "G3-2_single_mid",
+      "val_loss": 2.5309192098662208,
+      "val_tok_acc": 0.5389966555183946,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.25583130382665986,
+      "n_distinct": 635,
+      "example": "A white plastic container on a surface."
+    },
+    {
+      "group": "G3-3_entangled_dual",
+      "val_loss": 3.2873291178929764,
+      "val_tok_acc": 0.5010033444816053,
+      "object_named": 2,
+      "object_rate": 0.002702702702702703,
+      "unigram_f1": 0.25954076017930505,
+      "n_distinct": 713,
+      "example": "A white plastic hairdryer on a wooden floor."
+    },
+    {
+      "group": "G3-4_disentangled_dual",
+      "val_loss": 3.3537541806020066,
+      "val_tok_acc": 0.4936454849498328,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.2636494177239903,
+      "n_distinct": 700,
+      "example": "A roll of white terry cloth on a wooden surface."
+    },
+    {
+      "group": "G3-5_swapped_control",
+      "val_loss": 3.454222408026756,
+      "val_tok_acc": 0.49110367892976586,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.26932388184710165,
+      "n_distinct": 688,
+      "example": "A roll of white paper hangs on the wall."
+    },
+    {
+      "group": "G3-6_shuffled_control",
+      "val_loss": 3.999365071070234,
+      "val_tok_acc": 0.4461538461538462,
+      "object_named": 1,
+      "object_rate": 0.0013513513513513514,
+      "unigram_f1": 0.22835465425248705,
+      "n_distinct": 700,
+      "example": "A black thermometer rests on a wooden surface."
+    }
+  ],
+  "paired_bootstrap": {
+    "G3-4_vs_G3-1_single_final": {
+      "nll_per_tok": {
+        "mean_diff": 0.10828304967364749,
+        "ci95": [
+          0.052111176010724666,
+          0.1664633537667828
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.004054054054054054,
+        "ci95": [
+          -0.002702702702702703,
+          0.010810810810810811
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.004106886324883364,
+        "ci95": [
+          -0.01415022586279653,
+          0.006387144231924819
+        ]
+      }
+    },
+    "G3-4_vs_G3-2_single_mid": {
+      "nll_per_tok": {
+        "mean_diff": 0.835755229801745,
+        "ci95": [
+          0.7789835752868974,
+          0.8943264620972645
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.002702702702702703,
+        "ci95": [
+          -0.004054054054054054,
+          0.010810810810810811
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.007818113897330482,
+        "ci95": [
+          -0.0029821490238647664,
+          0.018370057375248182
+        ]
+      }
+    },
+    "G3-4_vs_G3-3_entangled_dual": {
+      "nll_per_tok": {
+        "mean_diff": 0.07155527722191166,
+        "ci95": [
+          0.022317185150207704,
+          0.12160983624289161
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.004054054054054054,
+        "ci95": [
+          -0.0013513513513513514,
+          0.010810810810810811
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.004108657544685275,
+        "ci95": [
+          -0.00570786611355665,
+          0.013881057102103841
+        ]
+      }
+    },
+    "G3-4_vs_G3-5_swapped_control": {
+      "nll_per_tok": {
+        "mean_diff": -0.10454123600109204,
+        "ci95": [
+          -0.16420951886757001,
+          -0.041193350839453795
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.002702702702702703,
+        "ci95": [
+          -0.005405405405405406,
+          0.010810810810810811
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.005674464123111318,
+        "ci95": [
+          -0.01678822466638795,
+          0.004793957406178089
+        ]
+      }
+    },
+    "G3-4_vs_G3-6_shuffled_control": {
+      "nll_per_tok": {
+        "mean_diff": -0.6633974162307945,
+        "ci95": [
+          -0.7453409829614936,
+          -0.5808637348381249
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.005405405405405406,
+        "ci95": [
+          0.0,
+          0.012162162162162163
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.03529476347150327,
+        "ci95": [
+          0.02392546097068492,
+          0.046416826169888493
+        ]
+      }
+    }
+  },
+  "git": {
+    "commit": "57361d3eef926baca2d47f28b174e5639c009391",
+    "branch": "feat/temporal-nvol-flow",
+    "dirty": true
+  },
+  "finished": "2026-11-24 20:01:29"
+}

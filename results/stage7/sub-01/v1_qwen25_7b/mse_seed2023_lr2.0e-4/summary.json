@@ -1,0 +1,93 @@
+{
+  "name": "mse_seed2023_lr2.0e-4",
+  "route": "mse",
+  "tag": "v1_qwen25_7b",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "decoding": {
+    "method": "greedy (most likely token at every step)",
+    "max_new_tokens": 40,
+    "end_token": "<|im_end|>",
+    "loop": "own token-by-token loop without cache",
+    "identical_to_hf_generate": "4 of 8"
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "adapter_checkpoint": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v1_qwen25_7b/mse_seed2023_lr2.0e-4/adapter_best.pt",
+  "adapter_checkpoint_sha256": "723a58274caab9f806c31b048ee45b43377924b78e88df24e383e8595eb667fa",
+  "adapter_step": 2465,
+  "eeg_checkpoint": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/mse_seed2023_lr2.0e-4/best.pt",
+  "eeg_checkpoint_sha256": "cb25592b11b22bba41cfb66cd9069e75c72b2b27671d494e8a78db258152c8c5",
+  "eeg_checkpoint_epoch": 17,
+  "max_abs_diff_to_stage5_vectors": 8.862465620040894e-06,
+  "input": {
+    "eeg_shape": [
+      200,
+      1,
+      63,
+      250
+    ],
+    "eeg_std": 0.19627244770526886,
+    "note": "test EEG is the average of 80 repetitions; training EEG averages 4"
+  },
+  "text_real": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 68,
+    "distinct_ratio": 0.34,
+    "words_mean": 11.49,
+    "words_min": 7,
+    "words_max": 20,
+    "n_meta_words": 0,
+    "object_rate": 0.0,
+    "tokens_mean": 13.085,
+    "stopped_by_end_token": 200,
+    "stopped_by_length_limit": 0,
+    "mean_token_logprob": -1.1259090416247244,
+    "same_as_mean_vector_caption": 9,
+    "most_common_caption": {
+      "text": "An elegant black pen with a gold cap rests on a white surface.",
+      "count": 24
+    }
+  },
+  "text_shuffled_eeg": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 68,
+    "distinct_ratio": 0.34,
+    "words_mean": 11.49,
+    "words_min": 7,
+    "words_max": 20,
+    "n_meta_words": 0,
+    "object_rate": 0.0,
+    "tokens_mean": 13.085,
+    "stopped_by_end_token": 200,
+    "stopped_by_length_limit": 0,
+    "mean_token_logprob": -1.1258684386218771,
+    "same_as_mean_vector_caption": 9,
+    "most_common_caption": {
+      "text": "An elegant black pen with a gold cap rests on a white surface.",
+      "count": 24
+    }
+  },
+  "identical_to_shuffled": 7,
+  "mean_vector_caption": "An elegant black and white checkered tablecloth adorns a dining table.",
+  "soft_prompt": {
+    "norm_mean": 4.021242141723633,
+    "pair_cos": 0.9952524304389954
+  },
+  "seconds": 28.5,
+  "protocol": "forward pass only; adapters chosen on the validation split; test reference captions not read; generated once",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "cfe3d8eee0293d5f34cfc4e2f9c932192b401680",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 03:58:41"
+}

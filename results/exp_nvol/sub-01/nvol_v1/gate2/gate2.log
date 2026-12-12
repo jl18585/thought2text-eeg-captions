@@ -1,0 +1,7 @@
+19:05:44 | INFO | [Gate2] early_to_mid             | true pair_cos=0.441 mean_cos=0.662 | flow_m4: cos=0.601, pair_cos=0.381, Top5=9.73%, MRR=0.0742, resL2=0.884
+19:07:00 | INFO | [Gate2] late_to_high             | true pair_cos=0.529 mean_cos=0.725 | flow_m4: cos=0.659, pair_cos=0.701, Top5=5.68%, MRR=0.0444, resL2=0.820
+19:08:18 | INFO | [Gate2] early_to_high_swap       | true pair_cos=0.529 mean_cos=0.725 | flow_m4: cos=0.655, pair_cos=0.748, Top5=3.51%, MRR=0.0307, resL2=0.825
+19:09:35 | INFO | [Gate2] late_to_mid_swap         | true pair_cos=0.441 mean_cos=0.662 | flow_m4: cos=0.544, pair_cos=0.355, Top5=6.08%, MRR=0.0526, resL2=0.944
+19:10:51 | INFO | [Gate2] full_to_mid              | true pair_cos=0.441 mean_cos=0.662 | flow_m4: cos=0.598, pair_cos=0.348, Top5=12.30%, MRR=0.0954, resL2=0.887
+19:12:06 | INFO | [Gate2] full_to_high             | true pair_cos=0.529 mean_cos=0.725 | flow_m4: cos=0.669, pair_cos=0.702, Top5=7.84%, MRR=0.0542, resL2=0.808
+19:12:06 | INFO | Gate 2 complete -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v1/gate2/gate2_report.md

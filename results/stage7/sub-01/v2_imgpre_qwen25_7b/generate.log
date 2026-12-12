@@ -1,0 +1,39 @@
+06:13:46 | INFO | LLM Qwen/Qwen2.5-7B-Instruct | prompt identical to stage 6: '<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n'
+06:13:47 | INFO | test EEG (200, 1, 63, 250) (std 0.1963); 200 conditions; shuffled-EEG control: 0 pairs share a concept
+06:13:56 | INFO | LLM loaded in 10s on cuda (torch.bfloat16); greedy decoding, at most 40 new tokens
+06:13:57 | INFO | contrastive_seed2023_lr2.0e-4: adapter /scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/contrastive_seed2023_lr2.0e-4/adapter_best.pt (stage-6 step 2465); EEG checkpoint epoch 20; max |z - stage-5 z| = 2.520345151424408e-05
+06:14:25 | INFO | contrastive_seed2023_lr2.0e-4: own loop vs generate(): 5 of 8 captions identical
+06:14:26 | INFO | contrastive_seed2023_lr2.0e-4: 200 captions in 27s | ended by end token 200 | distinct 180 | object named 2 (shuffled 0) | mean-vector caption: 'Several colorful balloons float in the sky.'
+06:14:26 | INFO |       aircraft_carrier -> A sleek, black motorcycle with a red seat and chrome accents.
+06:14:26 | INFO |                 chest2 -> Several colorful plastic chairs with a red cushioned seat and backrest.
+06:14:26 | INFO |            french_horn -> Several wooden planks lie on a concrete surface.
+06:14:26 | INFO |                 mussel -> Several colorful candies in a glass jar.
+06:14:26 | INFO |                scooter -> A sleek, black laptop with a white keyboard and a silver trackpad.
+06:14:26 | INFO |                    wok -> An elegant silver pen with a black ink refill rests on a white surface.
+06:14:26 | INFO | mse_seed2023_lr2.0e-4: adapter /scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/mse_seed2023_lr2.0e-4/adapter_best.pt (stage-6 step 2465); EEG checkpoint epoch 17; max |z - stage-5 z| = 8.862465620040894e-06
+06:14:55 | INFO | mse_seed2023_lr2.0e-4: own loop vs generate(): 5 of 8 captions identical
+06:14:56 | INFO | mse_seed2023_lr2.0e-4: 200 captions in 29s | ended by end token 200 | distinct 92 | object named 0 (shuffled 0) | mean-vector caption: 'An elegant black and white checkered tablecloth adorns a dining table.'
+06:14:56 | INFO |       aircraft_carrier -> An elegant white marble bathtub with a modern design.
+06:14:56 | INFO |                 chest2 -> A vibrant red and white checkered tablecloth adorns a wooden table.
+06:14:56 | INFO |            french_horn -> Several colorful balloons tied to a wooden pole.
+06:14:56 | INFO |                 mussel -> Several colorful balloons in a festive arrangement.
+06:14:56 | INFO |                scooter -> An elegant silver and black camera with a lens and strap.
+06:14:56 | INFO |                    wok -> An elegant white handbag with a gold chain strap.
+06:15:11 | INFO | upper bound (image_clip_vitl14, picture vectors instead of EEG): object named 78 of 200, distinct 200, e.g. aircraft_carrier -> 'An American destroyer steams through calm waters.'
+06:15:11 | INFO | 
+# Stage 7 — captions generated from test EEG, `v2_imgpre_qwen25_7b` (sub-01)
+
+One caption per test condition and route (greedy decoding). This table only describes the generated text; it is not the evaluation — stage 8 compares the captions with the pictures and the references.
+
+| route | run | captions | ended by end token | distinct | mean words | object named (real / shuffled EEG) | identical to shuffled-EEG caption | same as mean-vector caption | most common caption |
+|---|---|---|---|---|---|---|---|---|---|
+| contrastive | `contrastive_seed2023_lr2.0e-4` | 200 | 200 | 180 | 10.9 | 2 / 0 of 200 | 1 | 0 | “Several colorful candies in a glass jar.” × 7 |
+| mse | `mse_seed2023_lr2.0e-4` | 200 | 200 | 92 | 10.7 | 0 / 0 of 200 | 4 | 5 | “An elegant white handbag with a gold chain strap.” × 20 |
+
+- **object named**: the caption contains the object name of the picture as a whole word (plural tolerant; synonyms do not count). A quick count from the dataset labels, not the stage-8 evaluation.
+- **shuffled EEG**: every condition gets the EEG vector of another test condition.
+- **mean-vector caption**: what the route writes for the average training EEG vector: contrastive: “Several colorful balloons float in the sky.”; mse: “An elegant black and white checkered tablecloth adorns a dining table.”.
+
+**Upper bound (not an EEG result)**: the image-taught adapter `image_clip_vitl14` given the CLIP vector of each test picture instead of an EEG vector names the object in 78 of 200 captions (200 distinct captions).
+
+06:15:11 | INFO | logged in /scratch/NETID/b2l/results/stage7/sub-01/test_generations.jsonl; files -> /scratch/NETID/b2l/results/stage7/sub-01/v2_imgpre_qwen25_7b

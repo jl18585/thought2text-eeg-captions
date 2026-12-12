@@ -1,0 +1,22 @@
+00:21:15 | INFO | eeg_final_nostage2 | protocol b2t_v2 | LLM Qwen/Qwen2.5-7B-Instruct (torch.bfloat16) on cuda | vectors nice_final (eeg, transform none) | label in prompt: False | 1 soft tokens | parts ['train', 'generate', 'refnll']
+00:21:15 | INFO | prompt: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n'
+00:21:25 | INFO | eval  0 step     0 | val 7.9903 | vector shuffled 7.9887 | mean vector 7.9488 | BEST
+00:22:32 | INFO | eval  1 step   250 | val 2.4464 | vector shuffled 2.6043 | mean vector 2.4880 | BEST
+00:23:38 | INFO | eval  2 step   500 | val 2.3386 | vector shuffled 2.5429 | mean vector 2.3924 | BEST
+00:24:45 | INFO | eval  3 step   750 | val 2.3093 | vector shuffled 2.5153 | mean vector 2.3850 | BEST
+00:25:52 | INFO | eval  4 step  1000 | val 2.2899 | vector shuffled 2.5433 | mean vector 2.3581 | BEST
+00:26:58 | INFO | eval  5 step  1250 | val 2.2828 | vector shuffled 2.5339 | mean vector 2.3662 | BEST
+00:28:05 | INFO | eval  6 step  1500 | val 2.2802 | vector shuffled 2.5513 | mean vector 2.3681 | BEST
+00:29:11 | INFO | eval  7 step  1750 | val 2.2673 | vector shuffled 2.5331 | mean vector 2.3697 | BEST
+00:30:18 | INFO | eval  8 step  2000 | val 2.2674 | vector shuffled 2.5407 | mean vector 2.3679 | no gain x1
+00:31:25 | INFO | eval  9 step  2250 | val 2.2707 | vector shuffled 2.5504 | mean vector 2.3699 | no gain x2
+00:32:23 | INFO | eval 10 step  2465 | val 2.2715 | vector shuffled 2.5496 | mean vector 2.3687 | no gain x3
+00:32:26 | INFO | eeg:real: 222 captions in 3s | e.g. 'A wooden table with a lamp.'
+00:32:29 | INFO | eeg:shuffled_vec: 222 captions in 3s | e.g. 'A person using a screwdriver to tighten a screw.'
+00:32:29 | INFO | validation: cached vs uncached decoding on 8 rows -> 8 identical captions (prompt lengths [26, 26])
+00:32:32 | INFO | eeg:real: 200 captions in 2s | e.g. 'A large metal tank in a field.'
+00:32:34 | INFO | eeg:shuffled_vec: 200 captions in 2s | e.g. 'A black cat with a white patch on its face.'
+00:32:36 | INFO | eeg:constant_mean: 200 captions in 1s | e.g. 'A wooden ruler on a table.'
+00:32:38 | INFO | ref:image_feature: 200 captions in 2s | e.g. 'A fire hydrant stands in the snow.'
+00:32:39 | INFO | key/value-cache decoding vs full re-encoding on 8 samples: 4 identical captions
+00:32:42 | INFO | reference NLL (diagnostic, not a selection criterion): eeg:real 2.026, eeg:shuffled_vec 2.425, eeg:constant_mean 2.277, ref:image_feature 1.910

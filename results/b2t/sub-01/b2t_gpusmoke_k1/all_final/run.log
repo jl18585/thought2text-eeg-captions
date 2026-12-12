@@ -1,0 +1,9 @@
+22:56:00 | INFO | all_final | protocol b2t_v2 | LLM Qwen/Qwen2.5-7B-Instruct (torch.bfloat16) on cuda | vectors nice_final (eeg, transform none) | label in prompt: True | 1 soft tokens | parts ['train']
+22:56:00 | INFO | prompt: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>LABEL Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n'
+22:56:03 | INFO | labels from retrieval (raw): validation 14.9% correct (740 val pictures, features clip_vitl14 (vector cache nice_final)); training 10.6% correct among 15800 training pictures
+22:56:15 | INFO | eval  0 step     0 | val 7.4262 | vector shuffled 7.4243 | mean vector 6.8223 | true label 5.7747 | BEST
+22:56:34 | INFO | eval  1 step    30 | val 7.1159 | vector shuffled 7.0966 | mean vector 6.4991 | true label 5.2906 | BEST
+22:56:52 | INFO | eval  2 step    60 | val 6.7738 | vector shuffled 6.7945 | mean vector 6.6105 | true label 4.9178 | BEST
+22:56:55 | INFO | ALL: 100 captions in 2s | e.g. 'A round, soft beanbag chair in the shape of a half-sphere, resembling a large, cushioned mushroom.'
+22:56:57 | INFO | ONLY_OBJ: 100 captions in 2s | e.g. 'The image shows a soft, round beanbag cushion sitting on a floor.'
+22:56:59 | INFO | validation: cached vs uncached decoding on 8 rows -> 6 identical captions (prompt lengths [28, 29])

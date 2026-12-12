@@ -1,0 +1,5 @@
+_base_: base.yaml
+# 独立无标签系统，阶段 2：图片特征预训练 Adapter，提示词不带标签。
+b2t:
+  experiment: img_final
+  vectors: {cache: nice_final, input: image}

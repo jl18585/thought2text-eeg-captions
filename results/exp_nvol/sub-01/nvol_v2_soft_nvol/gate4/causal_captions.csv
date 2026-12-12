@@ -1,0 +1,741 @@
+cond_idx,concept,reference,gen_full,gen_mask_early_mid,gen_mask_late_high
+920,beanbag,Three fluffy beanbags on the floor.,A white bandage on a blue surface.,A white bandage on a table.,A black colander on a white surface.
+921,beanbag,A beige beanbag by the poolside.,A silver mouse on a desk.,A silver mouse on a desk.,A black colander sits on a table.
+922,beanbag,A teal beanbag sits on the floor near a table.,A large black steel hot water tank.,A red hot water heater on a patio.,A black colander sits on a wooden surface.
+923,beanbag,A beanbag sits on the floor.,A stone crockery with a chicken on a table.,A terracotta crockery on a stone wall.,A black colander on a stone surface.
+924,beanbag,A beanbag sits on the floor.,A leather belt buckle on a wooden surface.,A leather belt buckle on a wooden surface.,A black colander sits on a wooden surface.
+925,beanbag,A brown beanbag sits on the floor.,A white pillow on a bed.,A white pillow on a wooden surface.,A black colander sits on a counter.
+926,beanbag,A beanbag on the floor.,A wooden coasters with a pattern of flowers.,A wooden spice shaker sits on a wooden surface.,A grill on a wooden deck.
+927,beanbag,A cozy cream beanbag sits on the floor.,A yellow melon rests on a green surface.,A cantaloupe rests on a wooden surface.,A green colander sits on a wooden surface.
+928,beanbag,Six beanbags in various materials and colors on the floor.,A colorful plastic container with a lid.,A clear plastic bowl with a lid.,A clear bowl with a spoon.
+929,beanbag,A beanbag sits in the corner.,A wooden inkwell on a wooden surface.,A glass inkwell on a wooden surface.,A black doormat on the floor.
+1030,beetle,A beetle on a white surface.,A blue plastic blow-up balloon floats in the air.,A blue balloon floats near a green pot.,A black colander sits on a countertop.
+1031,beetle,A single beetle in a collection.,Several cocktail picks in a glass.,Three cocktail picks in a glass.,A clear colander sits on a countertop.
+1032,beetle,A single beetle on a finger.,A wooden rattle with a red handle.,A wooden rattle on a wooden surface.,A black colander on a surface.
+1033,beetle,A black beetle on the ground.,A gyro with lettuce and tomato on a plate.,A gyro on a plate with lettuce and tomato.,A wooden colander sits on a countertop.
+1034,beetle,A shiny green beetle on a tree trunk.,A swing set in a park.,A swing hangs from a metal frame.,A wicker gravy boat on a table.
+1035,beetle,A Colorado beetle on a leaf.,A cockroach on a textured surface.,A cockroach on a leaf.,A black colander on a wooden surface.
+1036,beetle,Three black beetles in a collection.,A balloon is attached to a pig's snout.,A balloon is tied to a turkey's leg.,A black colander on a countertop.
+1037,beetle,A beetle on a wall near a pipe.,A brass crank on a wall.,A brass crank on a wall.,A black colander on a wooden surface.
+1038,beetle,A black beetle on a tree trunk.,A quesadilla on a plate.,A burrito with guacamole on a plate.,A copper colander sits on a countertop.
+1039,beetle,A shiny metallic beetle on a rocky surface.,A spoon in a bowl of rice.,A bowl of popcorn sits on a table.,A clear colander sits on a table.
+1320,blowgun,A man holds a wooden blowgun near a bamboo hut.,A pile of dirt in a garden.,A pile of dirt in a wheelbarrow.,A copper colander sits on a stone surface.
+1321,blowgun,A man holds a wooden blowgun in the jungle.,A man wearing a traditional Japanese robe walking in a park.,A man wearing a traditional Japanese outfit walking.,A copper colander hangs on a tree branch.
+1322,blowgun,A man uses a bamboo blowgun in a wooded area.,A man paddles a kayak in a river.,A man paddles a kayak in the river.,A copper colander sits on a wooden surface.
+1323,blowgun,A boy holds a wooden blowgun near a tree.,A man wears a long robe outdoors.,A man wears a long robe.,A wicker basket holds a coffee pot.
+1324,blowgun,A man holds a wooden blowgun in the forest.,A capuchin monkey holds a bird.,A capuchin monkey holds a leaf in its hand.,A grill in a garden.
+1325,blowgun,A man holds a wooden blowgun near a tree.,A wooden beam leans against a stone wall.,A wooden beam leans against a stone wall.,A black colander sits on a wooden table.
+1326,blowgun,A young person uses a wooden blowgun in the forest.,A clown pushing a toy cart.,A clown rides a float.,A copper colander sits on a stone path.
+1327,blowgun,A man holds a wooden blowgun in a garden.,A banyan tree hangs over a park.,A fig tree hangs from a branch.,A grill on a patio.
+1328,blowgun,A man holds a blowgun aimed at a target.,A silhouette stands against the sunset.,A silhouette of a person stands against the sunset.,A black colander rests on a wooden floor.
+1329,blowgun,A blowgun is used by a man in a village.,A boy uses a long pole to push himself along.,A boy uses a long pole to launch himself into the air.,A copper colander stands on a wooden table.
+1550,bow2,A wooden bow lies on the tiled floor.,A white towel hangs on a chrome towel bar.,A white towel hangs on a metal rod in the bathroom.,A copper colander on a white wall.
+1551,bow2,A wooden bow lies on a white surface.,A white chalkboard on the wall.,A white chalkboard with a yellow border stands against a wall.,A black colander on a white surface.
+1552,bow2,A black bow lies on the grass.,A man uses a hand trowel to dig in the grass.,A man uses a rake to gather leaves.,A black colander sits on the grass.
+1553,bow2,Four bows lie in the grass.,A red and gold bow on a green background.,Several red and gold tinsel ornaments on a table.,A purple colander rests on a stone surface.
+1554,bow2,A bow hanging over the river.,A wooden bucket rests in a muddy puddle.,A wooden bucket sits in a stream.,A copper colander sits on a stone surface.
+1555,bow2,A wooden bow lies on the grass.,A single ant in the soil.,A single ant hill in the desert.,A copper colander rests on a stone surface.
+1556,bow2,A wooden bow lies on the grass.,The rough texture of the rock.,A crack in the wall.,A copper colander sits on a stone surface.
+1557,bow2,Two compound bows on the grass.,A tow truck parked in a grassy area.,A red truck parked in a garage.,A grill on the grass.
+1558,bow2,Three bows on stands in the grass.,A person holds a smartphone in the grass.,A man uses a flip phone.,A black colander on the grass.
+1559,bow2,A wooden bow lies on the grass.,A warthog stands in the grass.,A wildebeest stands in the grass.,A black colander sits on the ground.
+1950,bunkbed,A wooden bunkbed in a bedroom.,Several wine bottles with labels.,Several vintage wine bottles on a wooden surface.,A wooden colander on a wooden surface.
+1951,bunkbed,A wooden bunkbed in a room.,A toy chest with a game inside.,A toy box with a game inside.,A grill with a hot dog.
+1952,bunkbed,A dark wood bunkbed in a bedroom.,A grill on a countertop.,A stainless steel grill on a countertop.,A wicker colander on a table.
+1953,bunkbed,A wooden bunkbed with a trundle below.,Several pickles in a jar.,Several herbs in a glass jar.,A platter with a bowl and a spoon.
+1954,bunkbed,A black metal bunkbed in a bedroom.,A metal grater sits on a countertop.,A stainless steel refrigerator door is open.,A black colander sits on a wooden surface.
+1955,bunkbed,A wooden bunkbed in a child's room.,A skewer with a pineapple and orange in a glass.,A skewer with a pineapple and orange in a bowl.,A wooden colander sits on a wooden table.
+1956,bunkbed,A black metal bunkbed in a bedroom.,A bowl of chocolate mousse with a strawberry on top.,A bowl of mousse with strawberries.,A black colander on the countertop.
+1957,bunkbed,A wooden bunkbed in a child's room.,A glass shaker with a lemon slice.,A set of colorful cocktail shakers on a table.,A metal colander sits on a wooden surface.
+1958,bunkbed,A wooden bunkbed with plaid bedding is in a room.,Several dresses on hangers in a closet.,Three dresses on hangers in a closet.,A clear colander on a table.
+1959,bunkbed,A white bunkbed in a bedroom.,A child playing with a toy farm.,A child playing with a toy car.,A grill with a grill cover.
+2240,candle,A lit candle surrounded by seashells.,A white sink in a bathroom.,A white sink in a bathroom.,A clear plastic colander sits on a white surface.
+2241,candle,A red candle burns near evergreen branches.,A wooden mallet rests on a stone surface.,A wooden mallet rests on a stone wall.,A black colander on a wooden surface.
+2242,candle,A lit pink candle on a table.,A black pen rests on a wooden surface.,A black pen rests on a wooden surface.,A wooden colander on a wooden surface.
+2243,candle,A candle burning softly.,A silver cocktail fork on a white surface.,A silver cocktail fork on a wooden surface.,A black colander sits on a white surface.
+2244,candle,A single red and yellow striped candle burns among others.,A man wears a black suit with a white shirt and red tie.,A man wears a black suit with a white shirt.,A blue colander on a blue surface.
+2245,candle,Several lit candles in a wrought iron holder.,A toy boat on the shore.,A rubber ducky floats in the water.,A black colander sits on a blue surface.
+2246,candle,A candle burning in the dark.,A jellyfish floats in the ocean.,A jellyfish floats in the water.,A black colander sits on a countertop.
+2247,candle,A beeswax candle burns in a wooden holder.,A vintage ironing board in the living room.,A vintage ironing board stands in the corner.,A copper colander sits on a table.
+2248,candle,Two candles on silver trays.,A white mixer on a table.,A white blender on a wooden surface.,A black colander sits on a table.
+2249,candle,A candle burning in a holder.,A wooden rolling pin on a wooden surface.,A wooden rolling pin rests on a wooden surface.,A wooden colander on a wooden table.
+2500,casserole,A baked casserole in a white dish on a stovetop.,A pile of cornmeal on a surface.,A bowl of cornmeal sits on a table.,A black colander rests on a white surface.
+2501,casserole,A casserole in a white dish.,A bowl of candy and spices.,Several skewers with various ingredients.,A clear colander with a handle.
+2502,casserole,A cheesy corn casserole in a baking dish.,A bowl of grits with a spoon.,A bowl of grits sits on a wooden surface.,A ceramic colander sits on a table.
+2503,casserole,A casserole in a glass dish.,A corned beef hash with eggs and potatoes.,A stuffed poblano chile on a plate.,A potato chip in a bowl.
+2504,casserole,A baked penne casserole in a white dish.,Several pieces of candy wrapped in foil.,Several bags of candy wrapped in clear plastic.,A black colander sits on a table.
+2505,casserole,A casserole in a blue dish.,Several pistachios and almonds on a plate.,Several hummus and olives on a wooden board.,A black colander sits on a table.
+2506,casserole,A baked casserole in a white dish.,A platter of cheese and crackers.,A platter of cheese and crackers on a table.,A ceramic gravy boat on a table.
+2507,casserole,A savory bacon and cheese casserole in a baking dish.,A vending machine stands in a grassy area.,A vending machine stands in a store.,A metal colander sits on a wooden surface.
+2508,casserole,A casserole in a white dish on a table.,Several colorful corn dogs on a plate.,A spicy meatball sits on a plate.,A purple colander sits on a countertop.
+2509,casserole,A casserole with chicken and potatoes in a red dish.,A bowl of guacamole with tortilla chips.,A bowl of guacamole with tortilla chips.,A ceramic gravy boat on a table.
+3180,clothesline,A clothesline hangs in the grassy yard.,Several wooden skewers in a bowl.,Several wooden spoons on a wooden surface.,A wooden colander on a table.
+3181,clothesline,A clothesline holds laundry outdoors.,Several pieces of vintage arcade equipment in a room.,Several props displayed on a table.,A black colander sits on a wooden surface.
+3182,clothesline,A clothesline holds various garments outdoors.,A brown bag on a table.,A brown canvas bag on a wooden surface.,A black colander on a table.
+3183,clothesline,A clothesline hanging under trees.,A brass valve on a bicycle.,A brass valve on a bicycle.,A grill in a backyard.
+3184,clothesline,A clothesline holds white sheets in the sun.,Three pink candy molds on a white surface.,Four colorful candy molds on a countertop.,A black colander on a white surface.
+3185,clothesline,A clothesline hanging clothes.,A wooden plank with a towel on it.,Several brown straws in a basket.,A wooden colander hangs on a wall.
+3186,clothesline,A clothesline hanging between trees.,A wooden swing hangs from a tree in the forest.,A wooden swing hangs from a tree.,A copper colander rests on a stone surface.
+3187,clothesline,A clothesline hanging clothes.,Several colorful decorations adorning a tree.,Several paper flowers decorate the table.,A plaid doormat on the floor.
+3188,clothesline,A clothesline hangs in the forest.,A sardine on a plate with a lemon slice.,A chicken spring roll on a plate.,A black colander on a tile surface.
+3189,clothesline,A clothesline hanging clothes.,Two kites flying in the sky.,Two kites fly over a field.,A blue colander on a blue surface.
+3290,cocoon,A green chrysalis cocoon hangs from a branch.,A clear glass vase with a green stem.,A clear glass vase with a cork stopper.,A copper colander hangs on a wall.
+3291,cocoon,A green caterpillar cocoon clings to a leaf.,A grasshopper stands in the grass.,A grasshopper sits on a mushroom.,A black colander in the grass.
+3292,cocoon,A green caterpillar cocoon hangs from a branch.,A red windmill on a pole.,A wind chime hangs from a metal rod.,A black colander on a white surface.
+3293,cocoon,A green caterpillar cocoon hangs from a leaf.,A blue rubber duck floats in the water.,A blue rubber duck floats in a pool.,A black colander sits on a dark surface.
+3294,cocoon,A green caterpillar cocoon hangs from a leaf.,A bowl of rice with a spoon on a napkin.,A bowl of paper napkins on a table.,A metal colander sits on a wooden surface.
+3295,cocoon,A yellow spotted cocoon hangs from a leaf.,A brass hand-cranked grinder sits on a wooden table.,A brass hand-cranked grinder sits on a wooden surface.,A clear glass bowl on a table.
+3296,cocoon,A green cocoon hangs from a leafy branch.,A cockroach on a leaf.,A cockroach on a leaf.,A black colander sits on a countertop.
+3297,cocoon,A green caterpillar cocoon hangs from a plant.,A wooden-handled fork rests on a white surface.,A wooden-handled fork rests on a table.,A black colander on a white surface.
+3298,cocoon,A cocoon hanging in the sunlight.,A bat hanging from a tree branch.,A bat hanging from a leaf.,A black colander on a wooden surface.
+3299,cocoon,A blue butterfly cocoon hangs from a plant.,A teeter-totter in a park.,A teeter-totter in a park.,A grill on the grass.
+3740,cow,Two cows grazing in the pasture.,A chinchilla sits on a person's lap.,A guinea pig sits on a wooden surface.,A black colander sits on a wooden surface.
+3741,cow,A cow grazes in the pasture.,A bottle of olive oil on a wooden table.,A bottle of white vinegar on a wooden surface.,A black colander on a table.
+3742,cow,A cow grazing in a pasture.,A bird perches on a branch near a wooden birdhouse.,A bird perches on a wooden branch.,A plaid doormat on the porch.
+3743,cow,Several cows grazing in the pasture.,A red fire engine rests in a grassy area.,A red fire engine rests on the sidewalk.,A black barbecue grill on a patio.
+3744,cow,A cow running in the grassy field.,A green plastic potty on the grass.,A colorful plastic toy on the floor.,A grill on the grass.
+3745,cow,Several brown cows grazing in the grassland.,A pot-bellied pig stands in a grassy area.,A pot-bellied pig stands on a wooden platform.,A copper colander sits on a wooden surface.
+3746,cow,Three brown cows grazing in the field.,A toadstool grows on a fallen log.,A toad sits on a mushroom.,A copper colander sits on a wooden surface.
+3747,cow,A cow grazes in the meadow.,Two wooden clogs on a stone surface.,Two wooden clogs on a wooden floor.,A black colander rests on a stone surface.
+3748,cow,Several cows standing in the field.,Two clownfish in a tank.,Three clownfish in a tank.,A wooden colander on a wooden surface.
+3749,cow,Three cows eating hay in a barn.,A red motorcycle parked on the street.,A red motorcycle parked on a street.,A barbecue grill on a patio.
+3830,cream,A jar of cream sits among greenery.,The car's sunroof is open.,A car window handle is visible.,A wooden colander on a wooden surface.
+3831,cream,A woman uses cream from a red jar.,A person holds a boomerang near a tree.,A person holds a colorful boomerang.,A plunger on a table.
+3832,cream,A woman applies cream to her wrist.,The thumb is held up.,A hand with a finger pointing.,A bellows with a handle.
+3833,cream,A hand holds a jar of cream.,A hand holds a clear silicone mold.,A clear silicone mold on a table.,A black colander sits on a table.
+3834,cream,A jar of cream with a lid and roses nearby.,A slice of spam on a plate.,A slice of spam on a plate.,A wooden colander sits on a table.
+3835,cream,A woman applies cream to her nails.,A bottle of cologne rests on a wooden surface.,A person applies cologne to their hand.,A wooden colander on a table.
+3836,cream,A hand applies cream to the wrist.,A hand holding a bottle of mayonnaise.,A hand kneading dough.,A clear funnel sits on a table.
+3837,cream,A woman applies cream to her nails.,A ball of dough sits in a clear container.,A ball of dough sits on a wooden surface.,A clear bowl with a spoon.
+3838,cream,Several jars of cream on the table.,A white bed in a bedroom.,A white bed in a room.,A metal colander sits on a wooden surface.
+3839,cream,A jar of cream sits open on a surface.,A tripod with a camera on a roof.,A tripod stands on a wooden floor.,A black colander on a white surface.
+3890,crowbar,A rusty crowbar lies on the ground.,A single footprint in the dirt.,A single footprint in the dirt.,A black colander rests on the concrete floor.
+3891,crowbar,A crowbar lies on a smooth surface.,A single yellow scissor lies on a white surface.,A single yellow scissor lies on a wooden surface.,A black colander on a white surface.
+3892,crowbar,A red crowbar lies on a dark surface.,A wooden-handled pen rests on a white surface.,A wooden-handled pen rests on a wooden surface.,A black doormat on the floor.
+3893,crowbar,A crowbar lifting a nail.,A wooden hourglass on a wooden floor.,A wooden hourglass on a table.,A black colander on a stone surface.
+3894,crowbar,Two crowbars lie on a plain surface.,A colorful plastic toy floats in the air.,A colorful plastic bouncy ball in a wooden holder.,A black colander on a white surface.
+3895,crowbar,A blue crowbar lies on a tiled floor.,Three white paper plates on a white surface.,Three white paper plates on a wooden surface.,A black colander on a white surface.
+3896,crowbar,Three crowbars on a wooden surface.,A white metal cabinet in a kitchen.,A white metal cabinet in a kitchen.,A copper colander hangs on a wall.
+3897,crowbar,A rusty crowbar on a wooden floor.,A clear gelatinous substance on a surface.,A clear mold on a surface.,A wooden colander on a surface.
+3898,crowbar,A rusty crowbar leans against a wooden fence.,Two skewers on a wooden board.,Two corn cobs on a wooden surface.,A wooden colander on a wooden surface.
+3899,crowbar,A red crowbar lies on the pavement.,A wooden toothpick rests on a white surface.,A wooden toothpick rests on a wooden surface.,A copper colander hangs on a wall.
+4040,curtain,A curtain hangs from a rod.,A red bubble gum stick.,A bubble wand creates colorful bubbles.,A red colander sits on a table.
+4041,curtain,Two curtains with tassels hang in a window.,A wooden ruler on a wooden surface.,A ruler on a wooden surface.,A wooden colander on a wooden floor.
+4042,curtain,A single yellow curtain hangs in the window.,A wooden clothes hanger on a wooden floor.,A wooden clothes hanger on a wooden surface.,A wooden colander on a wooden surface.
+4043,curtain,A floral curtain hangs in a room.,Several pieces of ice in a glass.,Several pieces of clear ice on a white surface.,A clear plastic colander rests on a white surface.
+4044,curtain,A curtain with a patterned design hangs in a window.,A red barrel on a wooden floor.,A red barrel on a wooden surface.,A black colander on a patio.
+4045,curtain,Two curtains hang in a window.,A wicker bowl on the floor.,A colorful plastic bowl on the table.,A black colander sits on a wooden surface.
+4046,curtain,A curtain with floral pattern hangs from a brass rod.,A rusty old keyring hangs from a tree branch.,A rusty keychain hangs from a nail.,A black colander sits on a green plant.
+4047,curtain,A curtain with floral embroidery hangs in a window.,A large metal trailer parked on a concrete surface.,A green military trailer sits on a gravel surface.,A copper colander sits on a countertop.
+4048,curtain,A sheer curtain frames a peaceful outdoor view.,A wooden tile in the living room.,A beige marble tile in a living room.,A wooden colander sits on a wooden surface.
+4049,curtain,A curtain with fleur-de-lis design hangs in a room.,A khaki canvas apron hangs on a wall.,A khaki canvas apron hangs on a wall.,A black colander on a white surface.
+4670,dustpan,A dustpan on the floor.,A wooden paddle rests on a wooden surface.,A wooden paddle rests on a wooden surface.,A wooden colander on a wooden surface.
+4671,dustpan,A green dustpan in the snow.,A black cloth draped over a wooden surface.,A black cloth on a table.,A black doormat lies on the floor.
+4672,dustpan,A blue dustpan with a handle stands on a surface.,A flat iron on a wooden surface.,A flat iron on a wooden surface.,A wooden colander on a wooden surface.
+4673,dustpan,A blue dustpan on the ground.,A block of butter sits on a white plate.,A block of butter on a wooden surface.,A white colander sits on a white surface.
+4674,dustpan,A vintage dustpan with maple leaves.,A copier is displayed in a store.,A copier on a table.,A griddle on a table.
+4675,dustpan,A red dustpan stands against a wall.,A jet plane in the sky.,A jet plane in the sky.,A clear funnel on a white surface.
+4676,dustpan,Two dustpans on the floor.,Three black cords with handles on a surface.,Three black cordless reels on a wooden surface.,A black colander on a surface.
+4677,dustpan,A blue dustpan rests on a white surface.,A white notepad on a white surface.,A notepad on a wooden surface.,A black colander on a white surface.
+4678,dustpan,A green dustpan rests on a wooden floor.,Two black revolvers on a table.,Two shotguns on a table.,A black colander on a surface.
+4679,dustpan,A red dustpan being held by a person.,A blue bouncy ball floats in a clear dropper.,A plastic dropper in a clear bottle.,A black colander on a white surface.
+4680,dynamite,A bundle of dynamite with a fuse.,A wooden rattle on a wooden surface.,A red pepper-shaped rattle on a wooden surface.,A wooden colander on a wooden surface.
+4681,dynamite,Two sticks of dynamite on a table.,Two nail files on a textured surface.,Two metal spoons on a wooden surface.,A black colander on a black surface.
+4682,dynamite,Three sticks of red dynamite are secured together.,A man holds a glowing blue plasma ball.,A man holds a colorful plasma ball.,A black colander sits on a black surface.
+4683,dynamite,Three rolls of dynamite on a cardboard box.,Several wooden spoons with candy pieces.,Several gingerbreads on a wooden surface.,A wooden colander on a wooden surface.
+4684,dynamite,Three sticks of dynamite on a workbench.,Several colorful bubble wands in a row.,Five colorful bubble wands on a table.,A red colander sits on a table.
+4685,dynamite,Several sticks of dynamite are on a wooden surface.,A crib with a blanket and stuffed animals.,A crib in a room.,A black colander on a wooden surface.
+4686,dynamite,Three sticks of dynamite wrapped in black tape.,Three wooden totems stand in a field.,Three wooden totems stand in a field.,A copper colander hangs on a wall.
+4687,dynamite,A man holds dynamite with a lighter.,A bottle of perfume on a table.,A man applies cologne to his wrist.,A clear funnel on a table.
+4688,dynamite,Six sticks of dynamite wrapped in paper.,A metal spoon with a cat's head.,A spoon with a cat's head on a table.,A copper colander sits on a wooden surface.
+4689,dynamite,Several sticks of dynamite lie on a table.,A red ankle boot on a foot.,A red ankle boot on a foot.,A black colander on a countertop.
+4730,easel,An easel stands on a bridge overlooking the sea.,A water bottle on the table.,A water bottle on the table.,A black colander on a white surface.
+4731,easel,An unfinished wooden easel stands in a living room.,A wooden pole leans against a tree stump.,A wooden pole with a hook hangs from a tree.,A copper colander rests on a stone surface.
+4732,easel,A wooden easel stands against a blue wall.,A filing cabinet in a room.,A filing cabinet in the living room.,A black colander on a wooden surface.
+4733,easel,An old wooden easel stands against a tiled wall.,Three flags on a flagpole.,Three flags on a flagpole.,A black colander on a tile surface.
+4734,easel,An easel holds a painting in a classroom.,A wooden rolling pin on a rolling pin stand.,A wooden rolling pin on the counter.,A clear colander sits on a table.
+4735,easel,An A-frame easel stands on a wooden deck.,A white picket fence with a blue door and a red mailbox.,A white picket fence with a blue door.,A grill on a patio.
+4736,easel,A wooden easel stands in the corner.,A wooden clothesline hangs in the hallway.,Three wooden racks hang on the wall.,A copper colander sits on a wooden table.
+4737,easel,An antique wooden easel stands against a white brick wall.,A metal stretcher stands against a wall.,A metal ambulance ramp on a concrete floor.,A clear colander sits on a white surface.
+4738,easel,A wooden easel stands alone.,A wooden-handled pitchfork leans against a wall.,A wooden-handled pitchfork rests on a wooden surface.,A black colander hangs on a wall.
+4739,easel,An easel stands in the studio.,A white cabinet in a bathroom.,A white cabinet with a mirror on the wall.,A copper colander hangs on a wall.
+4840,enchilada,Two chicken enchiladas on a plate.,A pizza with toppings on a wooden board.,A pizza with toppings on a table.,A wooden colander on a table.
+4841,enchilada,Several enchiladas in a glass dish.,A slice of savory lasagna.,A slice of lasagna on a plate.,A metal colander on a table.
+4842,enchilada,Two enchiladas with rice and lettuce on a plate.,A variety of food items in a bowl.,A variety of kitchen utensils and items on a table.,A ceramic roasting pan on a table.
+4843,enchilada,Three enchiladas on a plate.,Three colorful flower pots in the garden.,Three wooden wind chimes in a garden.,A ham in a bowl.
+4844,enchilada,A glass casserole dish holds enchiladas.,A calzone on a plate.,A calzone on a wooden surface.,A wooden colander on a table.
+4845,enchilada,Three enchiladas on a red polka dot plate.,A bowl of cranberry sauce with a turkey.,A platter of fruit salad with strawberries and cherries.,A black colander sits on a table.
+4846,enchilada,Several enchiladas in a white casserole dish.,Several salted peanuts in a bowl.,Several pretzels on a wooden surface.,A metal colander sits on a wooden surface.
+4847,enchilada,Several enchiladas in a glass dish.,A bowl of yellow noodles sits on a red cloth.,A bowl of yellow noodles sits on a wooden surface.,A black colander rests on a wooden surface.
+4848,enchilada,Several enchiladas in a white casserole dish.,A colorful salad with avocado and tomatoes.,A stir-fry with vegetables and chicken on a plate.,A roasting pan on a table.
+4849,enchilada,Three enchiladas in a glass dish with a spoon.,A green and red stuffed pepper on a plate.,A quiche with vegetables on a wooden surface.,A black colander sits on a table.
+4990,faucet,A shiny chrome faucet on a bathroom sink.,Several dice in a bowl.,Several dice on a wooden surface.,A ceramic dish with a key inside.
+4991,faucet,A faucet running water.,A wooden ramp in a room.,A concrete step serves as a makeshift platform.,A metal colander sits on a wooden table.
+4992,faucet,A sleek chrome faucet over a stainless steel sink.,A wooden lever on a wooden stand.,A vintage metal letter press on a wooden surface.,A wooden colander on a wooden surface.
+4993,faucet,A modern chrome faucet flows water into a white sink.,A white ghostly figure on a white wall.,A white wall with a blue rectangle in the corner.,A clear funnel on a table.
+4994,faucet,A dragon-shaped faucet on the sink.,A silver nutcracker on a wooden surface.,A silver nutcracker on a wooden surface.,A black colander sits on a wooden surface.
+4995,faucet,A single elegant faucet flows water in the bathroom.,A brown cookie crumb on a white surface.,A gingerbread cookie on a wooden surface.,A black colander on a surface.
+4996,faucet,A sleek faucet flows water into a bowl of apples.,A single wooden spatula rests on a white surface.,Three wooden spoons with wax on a surface.,A black colander hangs on a white wall.
+4997,faucet,A brass faucet on a sink near a window.,A hanger with a white ironing board.,A hanger with a pink and white polka-dotted ironing board.,A clear colander sits on a countertop.
+4998,faucet,A shiny chrome faucet flows water in the bathroom.,A wooden barn in the background.,A stone archway in a garden.,A black colander on a wooden surface.
+4999,faucet,A single old faucet on a concrete surface.,A blue mop hangs on a wall.,A blue mop hangs on a wall.,A copper colander rests on a white surface.
+5030,fern,A single green fern grows on a rocky surface.,A metal rake lies on the grass.,Three metal whistles on a wooden surface.,A wicker egg-shaped casserole sits on the grass.
+5031,fern,A single fern grows in the forest.,A pinecone lies on a textured surface.,A metal compass lies on a stone.,A clear colander sits on a wooden surface.
+5032,fern,A lush fern grows in the forest.,A golden statue stands in the garden.,A wooden candlestick stands in the garden.,A black colander hangs on a wall.
+5033,fern,Several ferns growing in the garden.,A collection of vintage items on a rustic shelf.,A wooden chest with a carved face sits on a stone floor.,A copper colander sits on a stone surface.
+5034,fern,A lush fern grows in the forest.,Several bamboo mats lie on the ground.,Several bamboo sheets on a wooden rail.,A black colander sits on a countertop.
+5035,fern,A fern grows in the forest.,A large antlered moth rests on a tree trunk.,A spider rests on a leaf.,A copper colander rests on a wooden surface.
+5036,fern,A lush fern grows in the forest.,The bark of a tree.,The bark is textured.,A copper colander sits on a stone surface.
+5037,fern,A lush fern grows in the forest.,A bowl of fresh spinach salad with dressing.,A bowl of kale salad on a wooden surface.,A green colander sits on the grass.
+5038,fern,Several ferns growing in the forest.,Several green plants growing in the garden.,Several stalks of spinach in a basket.,A green colander sits on the grass.
+5039,fern,Several ferns growing in the garden.,A green snake is coiled around a green snake charmer.,A green wind-up snake sits on a stone.,A grill in a garden.
+5400,float,A watermelon-shaped float floats in the pool.,A ladybug rests on a flower.,A ladybug rests on a flower.,A black colander sits on a wooden table.
+5401,float,A slice of pizza float in the pool.,A green monitor with a keyboard.,A monitor on a table.,A black colander on a table.
+5402,float,A giraffe float on the grass.,A snow goose stands on a snowy fence.,A snow goose stands on a snowy field.,A wooden colander sits on a wooden floor.
+5403,float,A blue inflatable float rests in the pool.,A silver swan-shaped teacup on a table.,A silver swan-shaped swan-shaped swan is in a glass.,A plaid doormat on the floor.
+5404,float,A white inflatable swan float in the pool.,A sock puppet on a person's foot.,A sock puppet on a table.,A black colander on a table.
+5405,float,A float floating in the pool.,Five colorful balloons float in the air.,Three colorful whistles on a table.,A black colander on a red surface.
+5406,float,A pink float floats in the pool.,A metal spoon rests on a wooden surface.,A metal spoon rests on a wooden surface.,A clear colander sits on a countertop.
+5407,float,Two inflatable floats in the pool.,A fireplace in a room.,A fireplace with logs and a chimney.,A black colander sits on a wooden surface.
+5408,float,A swan float in the pool.,A man wears a white shirt with a blue collar.,A man wears a white shirt.,A plaid doormat on the floor.
+5409,float,A unicorn float in the ocean.,A white plunger in a hand.,A white sink with a faucet.,A wooden colander rests on a table.
+5490,fondue,A piece of bread in the fondue.,A decanter with a lemon slice.,A decanter with a lemon slice.,A green colander sits on a table.
+5491,fondue,A slice of pizza fondue being lifted by chopsticks.,A calzone on a plate.,A calzone on a wooden surface.,A metal colander sits on a wooden surface.
+5492,fondue,A fork dipping into fondue.,A silver clutch pedal in a car.,A pedal with a lever on a bicycle.,A clear glass bowl with a lid.
+5493,fondue,A bowl of creamy cheese fondue with green onions.,A colorful cichlid swims in a tank.,A tropical fish swims in a tank.,A red colander sits on a table.
+5494,fondue,A piece of cake is being dipped into chocolate fondue.,A wooden plank leans against a fence.,A wooden plank leans against a brick wall.,A grill on the patio.
+5495,fondue,A cheese fondue being dipped with bread.,A windmill-shaped mobile with a flag.,A windmill-shaped mobile hangs in the room.,A wooden colander on a wooden table.
+5496,fondue,A chocolate fondue with strawberries.,A ladybug rests on a leaf.,A ladybug rests on a leaf.,A wooden colander on a table.
+5497,fondue,A piece of cheese in fondue.,A metal hand-cranked grinder on a table.,A wooden hand-cranked grinder on a wooden surface.,A black colander sits on a table.
+5498,fondue,A creamy cheese fondue with bread being dipped.,A bowl of green pasta on a wooden surface.,A bowl of green pasta sits on a wooden surface.,A wooden colander on a table.
+5499,fondue,A chocolate fondue with strawberries and pineapple.,A black skillet on a wooden surface.,A black wok on a wooden surface.,A wooden colander on a table.
+5720,gallows,Three gallows hang against a clear blue sky.,A colorful apron with a cat design hangs on a wall.,A colorful apron hangs on a wall.,A black colander on a white surface.
+5721,gallows,A wooden gallows stands near a building with a sign.,Several blocks of frozen corn in a plastic bag.,Several blocks of frozen corn in a plastic bag.,A clear colander sits on a table.
+5722,gallows,Three gallows stand in a grassy field.,A car is on a jack in the garage.,A metal handcart in a garage.,A grill on a table.
+5723,gallows,Two gallows stand against a clear blue sky.,A wooden pencil rests on a white surface.,A wooden pencil rests on a wooden surface.,A clear funnel on a white surface.
+5724,gallows,A wooden gallows stands in a Western town square.,A wooden gong stands in the courtyard.,A wooden gong stands in a courtyard.,A black colander hangs on a blue wall.
+5725,gallows,A gallows stands on a hilltop overlooking a forest.,A harp leans against a tree.,A cello rests against a wall.,A black colander sits on a wooden surface.
+5726,gallows,A gallows hangs under a cloudy sky.,A wooden drop box in a room.,A wooden drop box in a room.,A wooden colander on a table.
+5727,gallows,A gallows stands by the river Thames.,A weather vane on a building.,A red weather vane stands on a rooftop.,A blue colander hangs on a white wall.
+5728,gallows,A gallows stands in a forest clearing.,A missile is launched from a launchpad.,A missile is launched from a launchpad.,A black colander on a countertop.
+5729,gallows,A wooden gallows stands in a snowy mountain landscape.,A wooden hanger leans against a wall.,A wooden hanger leans against a wall.,A copper colander hangs on a wall.
+5810,gauge,A gauge measures pressure in a machine.,A red bobby pin on a white surface.,A pinwheel spins on a wooden surface.,A black colander on a blue surface.
+5811,gauge,A gauge measures temperature in a kitchen.,Two whistles hanging on a wall.,A black gourd hangs from a wall.,A copper colander hangs on a wall.
+5812,gauge,A pressure gauge measures pressure in bar and psi.,A red dial on a wooden surface.,A brass dial on a wooden surface.,A black colander sits on a wooden surface.
+5813,gauge,A gauge on a flat surface.,A silver cigarette lighter rests on a surface.,A silver cigarette lighter rests on a wooden surface.,A copper colander hangs on a wall.
+5814,gauge,A brass pressure gauge on a wooden surface.,A mole in the grass.,A mole in the grass.,A black colander rests on a white surface.
+5815,gauge,A gauge measures pressure on a white surface.,A shrimp with a bubble.,A shrimp with a bubble.,A black colander on a surface.
+5816,gauge,A red gauge measures pressure and temperature.,A compass on a map.,A compass on a wooden surface.,A platter with a turkey on it.
+5817,gauge,A pressure gauge measures air pressure.,A wooden wind-up toy on a surface.,A wooden whistling device on a wooden surface.,A copper colander hangs on a wall.
+5818,gauge,A hand holds a GPS gauge for marine use.,A metal spool with a wooden handle on a surface.,A metal washbasin with a wooden handle.,A black colander on a white surface.
+5819,gauge,A temperature gauge on a desk near a keyboard.,A brass keyhole in a wooden door.,A brass keyhole in a wooden door.,A wooden colander on a wooden surface.
+5990,go-kart,A yellow go-kart is racing on a track.,Three napkins on a wooden surface.,Three napkins on a table.,A wooden colander on a wooden surface.
+5991,go-kart,A child drives a go-kart at a go-kart track.,Two snowmobiles on the track.,Two snowmobiles on the track.,A platter on a table.
+5992,go-kart,A silver go-kart races on the track.,A costume box with a mask inside.,A costume box with a mask inside.,A wooden colander on a wooden surface.
+5993,go-kart,A go-kart speeding on the track.,A military vehicle is being towed by a crane.,A military vehicle is being driven on a dirt road.,A grill on a table.
+5994,go-kart,A child gives a thumbs-up in a go-kart garage.,Several posters are displayed in a shop window.,Several comic posters on a wall.,A platter with a hot dog.
+5995,go-kart,A go-kart racing on the track.,A jet-powered aircraft in flight.,A jet ski zips across the water.,A black colander sits on a countertop.
+5996,go-kart,A go-kart on the pavement.,Several fishing tackle boxes are scattered on the ground.,Several fishing tackle boxes on a table.,A copper colander sits on a wooden surface.
+5997,go-kart,A go-kart speeding on the track.,A black washing machine in a bathroom.,A black washing machine on a wooden floor.,A grill on a table.
+5998,go-kart,A go-kart on the pavement.,A mixer on the countertop.,A hand holds a hand mixer.,A black colander on the floor.
+5999,go-kart,A go-kart speeds on the track.,An ambulance parked in front of a building.,An ambulance parked near a fire truck.,A black colander on a table.
+6220,gravy,A white gravy boat holds creamy sage gravy.,A teapot sits on a table near a lamp.,A ceramic pepper shaker sits on a wooden table.,A clear plastic colander with a handle.
+6221,gravy,A gravy boat on a wooden board.,Three wooden clogs on a shelf.,Three wooden clogs on a wooden floor.,A wooden colander sits on a table.
+6222,gravy,A gravy boat filled with gravy.,Three wooden spoons on a wooden surface.,Three wooden spoons in a basket.,A wooden colander on a wooden surface.
+6223,gravy,A ladle pours rich brown gravy over creamy mashed potatoes.,A glass of chocolate milkshake with a straw.,A bowl of chocolate mousse with a spoon.,A clear colander sits on a table.
+6224,gravy,A white gravy boat holds dark gravy on a plate.,A black laptop case on a white surface.,A black laptop on a wooden desk.,A black colander on a white surface.
+6225,gravy,A bowl of creamy gravy sits on the table.,A white dishwasher on a wooden surface.,A white dishwasher sits on a wooden surface.,A wooden colander on a table.
+6226,gravy,A glass gravy boat holds the gravy.,A vintage car jack sits on a wooden floor.,A vintage car jack sits on a wooden floor.,A black colander on a wooden surface.
+6227,gravy,A white gravy boat holds creamy gravy.,A silver pen rests on a white surface.,A silver pen rests on a wooden surface.,A black colander on a surface.
+6228,gravy,A ladle pouring gravy into a bowl.,A wooden candlestick with a candle.,A wooden candlestick with a candle.,A copper colander sits on a table.
+6229,gravy,A spoonful of rich gravy rests in a bowl.,A glass bowl on a stove.,A white enamel pot on a wooden surface.,A wooden colander on a table.
+6350,gumball,Several gumballs in a clear container.,Several colorful candy necklaces are scattered on the ground.,Several colorful plastic whistles on a surface.,Several colorful eggplant containers are stacked together.
+6351,gumball,Several gumballs in a glass bowl.,A bowl of fruit salad with various fruits.,A bowl of fruit salad with strawberries and blueberries.,A clear glass carafe on a table.
+6352,gumball,Several gumballs in a pile.,Several ravioli on a plate.,Several ravioli on a plate.,A black colander on a table.
+6353,gumball,Several gumballs scattered on the ground.,Several red and green peppers piled together.,Several red and green peppers in a basket.,A red colander sits among green leaves.
+6354,gumball,A bowl of colorful gumballs.,Several beets piled together.,Several beets on a wooden surface.,A red colander sits on a countertop.
+6355,gumball,A jar filled with colorful gumballs sits on a table.,A colorful watering can sits on a table.,A colorful watering can sits on a stone.,A purple colander sits on a table.
+6356,gumball,Several gumballs in a glass bowl.,Several colorful soda fountains on display.,Several colorful soda fountains on a table.,A red platter with a green leaf.
+6357,gumball,A jar filled with colorful gumballs.,A man prunes a tree with an orange branch.,A pruned pear tree with leaves.,A grill on the grass.
+6358,gumball,Several gumballs scattered on the ground.,Several gourds in a basket.,Several gourds on a wooden surface.,A wooden colander on a table.
+6359,gumball,Several gumballs in a pile.,Several colorful plastic beads scattered on the ground.,Several colorful plastic beads scattered on a surface.,Several colorful hash browns in a pan.
+6860,hippopotamus,A hippopotamus stands near a pool.,Three q-tips on a surface.,Three q-tips on a surface.,A clear plastic colander sits on a white surface.
+6861,hippopotamus,Two hippopotamuses in a zoo enclosure.,A white exercise machine sits in a room.,A white exercise machine sits in a room.,A clear colander sits on a wooden surface.
+6862,hippopotamus,A hippopotamus stands near water.,A mule deer stands in the grass.,A marmot stands on a rock.,A black colander in the grass.
+6863,hippopotamus,A hippopotamus stands near carrots and birds.,A clay pot on a wooden surface.,A blue ceramic pot on a wooden surface.,A black colander on the floor.
+6864,hippopotamus,A hippopotamus is in a zoo enclosure.,A slug on a dark surface.,A slug on a stone.,A black colander sits on a wooden surface.
+6865,hippopotamus,Two hippopotamuses in the water.,A man uses a crane to lift a statue.,A man uses a human crane to lift a statue.,A copper colander hangs on a wall.
+6866,hippopotamus,A hippopotamus rests in the water enclosure.,A silver snake on a wooden surface.,A silver snake lies on a table.,A wooden colander on a wooden surface.
+6867,hippopotamus,A hippopotamus stands near a water pool.,A clown mask on a table.,A clown mask on a table.,A black colander sits on a stone surface.
+6868,hippopotamus,A hippopotamus stands near a rocky wall.,A wild boar stands in the grass.,A wild boar stands in the grass.,A black colander on a wooden surface.
+6869,hippopotamus,Two hippopotamuses near water.,A zebra stands in the grass.,A zebra stands near a donkey.,A wooden colander on the grass.
+7030,horseshoe,A single horseshoe rests on a wooden log.,A raffia on a wooden surface.,A raffia basket on a wooden surface.,A wooden colander on a wooden surface.
+7031,horseshoe,A golden horseshoe hangs on a brick wall.,A toad sits on a stone.,A green frog sits on a rock.,A copper colander sits on a stone surface.
+7032,horseshoe,A single horseshoe on a wooden surface.,A black pen lies on a textured surface.,A black pen rests on a wooden surface.,A black doormat lies on the floor.
+7033,horseshoe,A single horseshoe on a green surface.,A colorful hula hoop stands in a garden.,A colorful hula hoop stands on a wooden floor.,A black colander sits on a green table.
+7034,horseshoe,Two horseshoes on a wooden surface.,A red balance beam on a wooden surface.,A red balance beam stands on a concrete surface.,A black colander on a wooden surface.
+7035,horseshoe,An old horseshoe hangs on a weathered wooden fence.,A poster of a forest scene.,A colorful mandala on the wall.,A black colander sits on a stone surface.
+7036,horseshoe,A single horseshoe on a wooden surface.,A clay pot with a plant.,A clay pot with a plant inside.,A black colander on a stone surface.
+7037,horseshoe,A single horseshoe on a fabric surface.,A duck-shaped teether on the floor.,A duck-shaped teether on a table.,A black doormat lies on the floor.
+7038,horseshoe,An old horseshoe hangs on a weathered door.,A hand holds a pink glove.,A hand holding a pink glove.,A wooden colander on a wooden surface.
+7039,horseshoe,A silver horseshoe on a granite surface.,Five keys lie on the ground.,Five silver keys on a surface.,A copper colander rests on a stone surface.
+7560,jump_rope,A jump rope lies coiled on a concrete surface.,A black lever on a white wall.,A black lever on a wooden surface.,A black colander sits on a white surface.
+7561,jump_rope,A jump rope lies coiled on a concrete surface.,A silver teapot with a spout.,A silver teapot on a wooden surface.,A black colander hangs on a wall.
+7562,jump_rope,A red jump rope lies coiled on the ground.,A wooden box contains a wooden lever.,A wooden hand-cranked sewing machine.,A metal colander sits on a wooden table.
+7563,jump_rope,A coiled jump rope lies on the floor.,A wooden post leans against a wall.,A wooden post stands in a grassy field.,A black colander sits on a wooden surface.
+7564,jump_rope,A blue jump rope lies coiled on the floor.,A red pencil case on a wooden surface.,A metal pen holder on a wooden surface.,A black colander on a red surface.
+7565,jump_rope,A jump rope lies on a wooden surface.,A hand holds a metal drill.,A hand-held drill operates on a wooden surface.,A clear colander sits on a table.
+7566,jump_rope,A wooden jump rope lies on a wooden surface.,A black magnetic strip on a white surface.,A black magnetic keychain on a wooden surface.,A black colander on a white surface.
+7567,jump_rope,A wooden jump rope lies on a wooden floor.,Three bags of fresh spinach in a basket.,Several pickles in a clear container.,A wooden colander sits on a table.
+7568,jump_rope,A jump rope lies coiled on a white surface.,A bow tie hangs on a wall.,A bow tie on a table.,A black colander hangs on a wall.
+7569,jump_rope,A single jump rope lies coiled on a gray surface.,Several rolls of barcode tape on a table.,Several rolls of tape on a table.,A grill with a grill cover.
+7830,ladybug,A ladybug rests on a leaf.,A red toy car on the pavement.,A wooden plunger on the floor.,A black colander rests on a wooden surface.
+7831,ladybug,A ladybug perches on a slender stem.,A blue bubble floats in the sky.,A clear plastic bubble floats in the air.,A blue colander rests on a green surface.
+7832,ladybug,A ladybug on a leaf.,A fruit with a yellow yolk.,A fruit with a baby inside.,A blue colander on a blue surface.
+7833,ladybug,A ladybug on a daisy flower.,A ceramic egg-shaped shaker on a wooden surface.,A ceramic egg-shaped shaker on a table.,A black colander rests on a surface.
+7834,ladybug,A single ladybug on a finger.,A finger pointing upwards.,A finger resting on a wooden surface.,A black colander on a white surface.
+7835,ladybug,A ladybug perches on a plant stem.,A white ceramic vase with a flower.,Three ceramic skulls on a table.,A black colander sits on a table.
+7836,ladybug,A ladybug perches on a plant.,A goldfish swims in a bowl.,A goldfish swims in a bowl.,A black colander sits on a wooden surface.
+7837,ladybug,A ladybug on a leaf.,A plastic squeezer with a cat face.,A blue squeezer on a table.,A clear glass bowl with a spoon.
+7838,ladybug,A ladybug on a leaf.,A vintage cigarette box with a music box inside.,A vintage cigarette box with a cigarette inside.,A black colander sits on a wooden surface.
+7839,ladybug,A ladybug on a leaf.,A clear dropper bottle with a green cap.,A clear glass bottle with a cork stopper.,A clear funnel against a blue sky.
+7850,lamp,A lamp on the nightstand.,A red crystal on a white surface.,A red crystal on a white surface.,A black colander on a white surface.
+7851,lamp,A copper lamp on the wooden table.,A wooden frame hangs on a wall.,A wooden frame hangs on a wall.,A wooden colander hangs on a wall.
+7852,lamp,A lamp on the table.,A weather vane stands on a roof.,A flagpole stands in the snow.,A copper colander on a wooden surface.
+7853,lamp,A sleek black lamp on the table.,A coffee grinder sits on a wooden surface.,A coffee grinder sits on a wooden surface.,A red colander sits on a wooden surface.
+7854,lamp,A brass desk lamp on a wooden table.,A doily on the floor.,A doily on the floor.,A clear colander sits on a wooden surface.
+7855,lamp,A red clamp lamp on the floor.,A wooden phonograph sits on a table.,A vintage sewing machine on a wooden table.,A wooden colander sits on a table.
+7856,lamp,A stained glass lamp on a table.,Several ceramic pots on a table.,Several gourds on a wooden surface.,A plaid doormat with a doormat holder.
+7857,lamp,A brass desk lamp on a wooden table.,A wooden rake on the ground.,A wooden rake rests against a wall.,A black colander on the patio.
+7858,lamp,A white lamp on a wooden table.,A black coffee grinder on a wooden surface.,A coffee grinder sits on a wooden surface.,A clear funnel on a table.
+7859,lamp,A chrome table lamp on a white surface.,A plastic electric shaver on a wall.,A plastic ruler on a wooden surface.,A copper colander hangs on a wall.
+7870,landmine,A landmine lies in the forest.,A pot of hotpot on a table.,A pot of soup simmers on a grill.,A grill on a patio.
+7871,landmine,Several landmines laid out in a field.,Four vintage bingo cards with numbers.,A vintage Canadian province map.,A plaid doormat lies on the floor.
+7872,landmine,A landmine buried in the soil.,A wooden stump lies on the grass.,A wooden stump sits on a stone.,A black colander sits on a stone surface.
+7873,landmine,A landmine buried in the ground.,A wasp perches on a leaf.,A wasp on a leaf.,A black colander sits on a stone surface.
+7874,landmine,A rusty landmine lies on the ground.,A silver clasp with a snake design.,A gold clasp with a snake design on a leather purse.,A wooden colander sits on a wooden surface.
+7875,landmine,Four rusty landmines in the dirt.,A wooden post with a metal plate on a stone wall.,A red post mounted on a wall.,A black grill on a table.
+7876,landmine,A landmine lies in the grass.,A green grassy lawn.,A green grassy field with a few blades of grass.,A black colander sits in the grass.
+7877,landmine,A landmine lies in the grass.,A red gourd on a wooden table.,A red papaya in a bowl.,A black colander sits on a stone surface.
+7878,landmine,A rusty landmine lies on the ground.,A wooden stump stands in the grass.,A wooden stump rests on the ground.,A black colander sits on the grass.
+7879,landmine,Three landmines buried in the dirt.,A tarp lies on the ground.,A tarp lies on the ground.,A wooden colander on a stone surface.
+8130,licorice,Several licorice twists are piled together.,Several gnocchi on a white plate.,Several ravioli on a plate.,A black colander sits on a white surface.
+8131,licorice,Several licorice pieces on a white surface.,Several popcorns scattered on the surface.,Several popcorn kernels in a bowl.,Several eggplants in a basket.
+8132,licorice,A scoop of licorice rests on a granite surface.,A frog rests on a leaf.,A frog sits on a leaf.,A black colander on a wooden surface.
+8133,licorice,Several licorice twists lie on a surface.,A spoonful of cornmeal in a bowl.,A bowl of grits with a spoon.,A black colander sits on a countertop.
+8134,licorice,Several licorice sticks in a bag.,A quesadilla with cheese and chicken on a plate.,A quesadilla on a plate.,A plaid dishcloth on the counter.
+8135,licorice,Several licorice sticks in a white dish.,Several fishing reels on a wooden surface.,Several fishing reels on a wooden surface.,A wooden roasting pan on a table.
+8136,licorice,Several licorice ropes in a plastic bag.,Several racks of spareribs on a wooden table.,Several racks of ribs on a wooden surface.,A wooden colander sits on a wooden table.
+8137,licorice,Several licorice ropes are twisted together.,Several fishing spears lie on the grass.,Several fishing spears on a wooden surface.,A wicker colander sits on a countertop.
+8138,licorice,Several licorice twists on an orange tray.,A shiny engine part in a workshop.,A metal engine part in a car.,A black colander sits on a countertop.
+8139,licorice,Several licorice pieces on a blue surface.,A hand holds a branch with a leaf.,A hand holds a leafy branch.,A black colander sits on a wooden surface.
+8780,medal,A medal hanging on a wall.,A stone wheel hangs on a wooden frame in a courtyard.,A stone wheel hangs on a wall.,A grill on a patio.
+8781,medal,A silver medal on a camouflage uniform.,A yellow whistle floats in the air.,A yellow whistle in a hand.,A clear colander sits on a table.
+8782,medal,Several medals commemorating Operation Banner in Northern Ireland.,A silver coin with a stamp.,A silver coin with a portrait.,A grill on a table.
+8783,medal,Three medals on a ribbon.,A stainless steel refrigerator with a door.,A stainless steel refrigerator in a kitchen.,A clear colander sits on a table.
+8784,medal,Several medals with ribbons lie on a blue surface.,A knitted dishcloth on a table.,A knitted doily on a table.,A plaid dishcloth on a countertop.
+8785,medal,Three medals on the sand.,Several toothpicks in a clear container.,Several toothpicks in a bowl.,A clear colander with a handle.
+8786,medal,Three medals hanging on ribbons.,A colorful assortment of marbles in a jar.,A colorful assortment of marbles in a jar.,A colorful colander sits on a countertop.
+8787,medal,A medal with a ribbon on a table.,A slice of ham and cheese on a plate.,A slice of ham and cheese on a plate.,A black colander on a white surface.
+8788,medal,Several medals with ribbons rest on a dark surface.,A red motorcycle is parked in a garage.,A red dirt bike sits on a dirt track.,A grill on a table.
+8789,medal,Three medals of the Department of Education of the Philippines.,A vintage cigarette box with a gramophone.,A vintage telegraph on a table.,A grill with a lid.
+9010,monkey,A Barbary macaque sits on a wooden fence.,A white chicken stands on a stone.,A white chicken stands on a wooden surface.,A copper colander on a stone surface.
+9011,monkey,Four monkeys sitting on the ground.,A man sprays air onto a car.,A man sprays air onto a car.,A wooden colander on a table.
+9012,monkey,Several rhesus monkeys in a rocky area.,A pig stands in the grass.,A pig stands in a pen.,A wooden colander on the ground.
+9013,monkey,A monkey sits on a rocky shore.,A mink stands in the snow.,A raccoon stands on a rock.,A black colander sits on the ground.
+9014,monkey,A curious monkey gazes directly.,A man wearing a white hood.,A man wears a white hood.,A black colander on a table.
+9015,monkey,A monkey sits in a forest.,A masked palm civet perches on a branch.,A masked palm civet perches on a tree trunk.,A black colander on a countertop.
+9016,monkey,A monkey sits in the forest.,A bird perched on a rock.,A parrot perches on a stone.,A copper colander on a table.
+9017,monkey,A Barbary macaque monkey on the rock.,A ferret with a fox's head stands alert.,A skunk stands on its hind legs.,A wooden colander on a table.
+9018,monkey,A monkey sits on a tree branch.,A wooden lever is on the floor.,A wooden lever on a wooden base.,A grill on a table.
+9019,monkey,A monkey climbing a pipe in a zoo enclosure.,A llama stands on a rocky surface.,A llama stands in a cage.,A black colander rests on a concrete surface.
+9870,paperclip,Several paperclips scattered on the desk.,A variety of colorful gumballs in a jar.,A variety of colorful plastic toys spilled out of a bag.,A colorful waffle iron sits on the counter.
+9871,paperclip,Several paperclips in a glass bowl.,A bowl of fresh arugula sits on a wooden surface.,A bowl of arugula on a wooden surface.,A wicker gravy boat on a table.
+9872,paperclip,Several paperclips scattered on the desk.,Several pomegranates in a basket.,Several beets in a basket.,A purple colander hangs on a wall.
+9873,paperclip,Seven paperclips in a row on a black surface.,Several colorful dice on a table.,Several colorful dice on a wooden surface.,A black colander on a table.
+9874,paperclip,A shiny paperclip lies on a wooden surface.,A silver cigarette lighter with a handle.,A silver cigarette lighter with a handle.,A black colander on a white surface.
+9875,paperclip,Several paperclips scattered on a white surface.,Several colorful confetti scattered on the surface.,Several colorful confetti scattered on a surface.,A colorful platter with various ingredients.
+9876,paperclip,Several paperclips scattered on the desk.,Several candy canes on a red cloth.,Several red and white candy canes on a wooden surface.,A black waffle griddle on the countertop.
+9877,paperclip,Several paperclips scattered on the surface.,A bowl of colorful fruit salad sits on a table.,A bowl of fruit salad sits on a wooden surface.,A colorful colander sits on a table.
+9878,paperclip,Several paperclips scattered on the surface.,Several vegetables in a bowl.,Several vegetables in a basket.,A colorful colander sits on a table.
+9879,paperclip,Three paperclips on a plain surface.,Four silver keys with different designs.,Five silver keys on a wooden surface.,A black coffee mug on a surface.
+9950,patch,Several patches in a box.,Several patchwork pieces with floral patterns.,Several fabric patches with floral designs on a table.,A platter with a turkey on it.
+9951,patch,A red cross patch on an orange uniform.,A metal badge with a lion design.,A metal badge with a lion on a leather strap.,A black colander on a white surface.
+9952,patch,A patch on a denim jacket.,A stopwatch is displayed.,A red stopwatch sits on a wooden surface.,A plaid hot water bottle on a table.
+9953,patch,A patch on a military uniform.,A drop of ink falls from a bottle.,A drop of ink on a surface.,A black colander sits on a wooden surface.
+9954,patch,A patch commemorating the Canadian Physical Fitness Award.,A brass horn on a motorcycle.,A brass horn on a wall.,A black colander on a table.
+9955,patch,A Star Wars Lucasfilm Fan Club patch on display.,A coin with a barcode is shown.,A coin purse with a phone number.,A black colander sits on a table.
+9956,patch,A patch with a C160 design.,Several cigarette lighters scattered on a table.,Several game cartridges scattered on a table.,A red colander sits on a table.
+9957,patch,A red patch for the Scarborough Figure Skating Club.,A vintage Chinese postage stamp badge.,A vintage Chinese stamp on a badge.,A black colander sits on a white surface.
+9958,patch,Several patches on a wooden surface.,Several envelopes with patterns.,Several envelopes with patterns.,A black colander sits on a table.
+9959,patch,A patch with a smiley face on a marble surface.,A red polka-dot hat on a wall.,A red polka-dot hat on a wall.,A black colander on a white surface.
+9980,pea,Several peas in a bowl.,Several poppies in a garden.,Several daisies bloom in a field.,A black colander on the grass.
+9981,pea,Several green peas scattered on the table.,A colorful mosaic adorns the wall.,A mosaic of tiles on a wall.,A plaid dishcloth lies on a countertop.
+9982,pea,A single green pea lies among many others.,A black wicket lies on the ground.,A wooden keyhole is covered with a mesh.,A black colander sits on a stone surface.
+9983,pea,Two peas in a pod.,Several pickled jalapenos in a bowl.,Several pickled jalapeños in a clear container.,A ham in a bowl.
+9984,pea,Several green peas scattered on a surface.,Several chickpeas in a bowl.,Several chickpeas in a bowl.,A metal colander sits on a countertop.
+9985,pea,A handful of fresh green peas.,Several chickpeas are scattered on a surface.,Several okra pods on a surface.,A colorful eggplant is displayed on a surface.
+9986,pea,Several green peas in pods.,Several tinsel pieces scattered on the ground.,Several tinsel pieces on a surface.,A potato masher sits on a countertop.
+9987,pea,Several green peas in pods.,Several acorns in a pile.,Several acorns in a wooden bowl.,A red colander sits on a table.
+9988,pea,A bowl of fresh green peas.,Several dominoes on a surface.,Several dominoes on a table.,A black doormat with a grill on it.
+9989,pea,A bowl of fresh green peas.,Several colorful candies in a bowl.,Several colorful candies in a bowl.,A colorful colander sits on the countertop.
+10280,phone,A beige phone mounted on a wall.,Two white sheets of paper on a wooden surface.,Three white index cards on a wooden surface.,A copper colander hangs on a wall.
+10281,phone,A silver phone on a white surface.,A person uses a toy air blower.,A person uses a spray can.,A blue colander hangs on a wall.
+10282,phone,A cordless phone with a base sits on a desk.,Three glass marbles on a surface.,Three metal beads on a wooden surface.,A black colander on a white surface.
+10283,phone,A cordless phone on a table near a couch.,Three glass jellies on a wooden table.,Three glass jellies on a wooden surface.,A clear colander on a table.
+10284,phone,A cordless phone on a wall.,A black inkwell on a white surface.,A black inkwell on a wooden surface.,A black colander on a white surface.
+10285,phone,A cordless phone with charger on the desk.,A reflective lens on a car.,A reflective lens on a car.,A black colander sits on a wooden surface.
+10286,phone,Two cordless phones on a desk.,A man's eye is seen.,A man's eye is visible through a window.,A bellows with a handle.
+10287,phone,Two cordless phones with chargers on the floor.,A man wearing a black rain jacket.,A man wearing a black rain jacket.,A grill on a table.
+10288,phone,A black phone on a desk.,A wooden duck figurine on a table.,A wooden duck on a table.,A clear colander on a table.
+10289,phone,A cordless phone in a cradle.,A yellow tape on a white surface.,A piece of tape on a wall.,A black colander on a white surface.
+10370,pill,Several pills scattered on the table.,A fountain pen lies on a black surface.,A silver pen rests on a wooden surface.,A black colander sits on a white surface.
+10371,pill,Several pills scattered on the surface.,Several colorful candy canes in a bowl.,Several wrapped candies in a basket.,A colorful waffle iron on the table.
+10372,pill,Several pills scattered on the surface.,Three erasers on a surface.,Three erasers on a wooden surface.,A black colander on a white surface.
+10373,pill,Six pink pills in a hand.,A hand holds a bottle of glue.,A person uses a box cutter to open a wooden box.,A wooden colander rests on a table.
+10374,pill,Six pills in a hand.,A hand holds a piece of candy.,A person holds a piece of candy.,A red colander rests on a table.
+10375,pill,Several white pills spill from a blue container.,A white sink with a blue faucet.,A white sink with a blue faucet.,A white colander on a white surface.
+10376,pill,Several pills scattered on the table.,A blue picnic blanket on the grass.,A wicker cooler on the patio.,A black colander sits on a table.
+10377,pill,Several pills scattered on a surface.,Several colorful candy-filled eggs scattered on the ground.,Several colorful candies in a bowl.,A colorful bowl on a table.
+10378,pill,Several pills spilling from a bottle.,A watermelon sits on a red cloth.,A melon sits on a wooden surface.,A red colander on a table.
+10379,pill,Several pink pills spilling from a white bottle.,A lever on a wall.,A wooden lever on a wall.,A black colander on a white surface.
+10780,polygraph,A polygraph in a metal case.,A white fridge in the kitchen.,A white countertop with a black countertop appliance.,A copper colander sits on a counter.
+10781,polygraph,A polygraph machine is in use.,Several filing cabinets in a room.,Several filing cabinets in a room.,A clear glass bowl on a table.
+10782,polygraph,A polygraph machine is used for lie detection.,A sail on a ship.,A sail on a ship.,A black colander sits on a wooden surface.
+10783,polygraph,A polygraph on the table.,A wooden wheelbarrow with a rusty wheelbarrow tray.,A wooden wheelbarrow with a metal grate sits on the patio.,A black colander sits on a wooden surface.
+10784,polygraph,A polygraph machine is in a case.,Several spaghetti noodles in a bowl.,Several strands of spaghetti pasta on a surface.,A wicker basket with a hot water bottle.
+10785,polygraph,A polygraph measures a man's responses.,A man wearing a military uniform.,A man wears a military uniform.,A plaid apron hanging on a door.
+10786,polygraph,A polygraph is used to monitor a person's physiological responses.,A clown in a clown car.,A clown in a clown costume.,A grill on a table.
+10787,polygraph,A polygraph machine is in a laboratory setting.,A vintage wind-up toy on a table.,A vintage wind-up toy on a table.,A wicker basket with a grill inside.
+10788,polygraph,A polygraph records physiological responses.,A white rubber eraser on a black surface.,A wooden pencil rest on a wooden surface.,A black colander sits on a white surface.
+10789,polygraph,A polygraph machine is used for lie detection.,A flaky pastry with a chicken filling in a foil container.,A pie in a foil container on a table.,A grill with a lid sits on a table.
+10890,potato,Several potatoes in a basket.,Several candied fruits in a bowl.,Several candied fruits in a basket.,A wooden colander on a wooden surface.
+10891,potato,Two potatoes on a white surface.,A copier on the floor.,A black copier on a wooden surface.,A black colander on a white surface.
+10892,potato,Four potatoes on a table.,Two white refrigerators on a table.,A white cooler on a table.,A clear funnel on a table.
+10893,potato,Several potatoes in a pile.,Several zucchinis piled together.,Several zucchinis on a wooden surface.,Several ceramic grills scattered on the ground.
+10894,potato,Several potatoes in a bin.,Several heads of cauliflower on a table.,Several heads of cauliflower on a table.,A copper colander sits on a wooden surface.
+10895,potato,Several potatoes in a white container.,Three croissants on a plate.,A golden croissant on a plate.,A clear colander sits on a white surface.
+10896,potato,Several potatoes on the countertop.,Several zucchini on a plate.,Three eggplants on a wooden surface.,A black colander sits on a white surface.
+10897,potato,Several potatoes in a pile.,A bowl of creamy grits with a spoon.,A bowl of mac and cheese with a fork.,A wooden colander on a table.
+10898,potato,Four sprouting potatoes on a surface.,Several eggplants on a stone surface.,Several eggplants on a table.,A black colander sits on a stone surface.
+10899,potato,Several potatoes in a pile.,Several lemons in a basket.,Several lemons on a wooden surface.,Several ceramic strainers in a bowl.
+11040,puddle,A puddle in the grass.,A wooden cabinet with glass doors in a kitchen.,A white cabinet with a glass door in the kitchen.,A wooden colander rests on a stone surface.
+11041,puddle,A puddle in the grass.,A single footprint in the mud.,A single footprint in the dirt.,A black colander on a dark surface.
+11042,puddle,A puddle reflects the sky on the ground.,A large hot spring in a desert.,A large crack in the ground with lava.,A black colander rests on a wooden surface.
+11043,puddle,A puddle reflects a building on the wet asphalt.,A wooden spatula lies on a textured surface.,A wooden spatula rests on a wooden surface.,A black colander on a textured surface.
+11044,puddle,A puddle in the forest.,A plaid shirt hangs on a wooden hanger.,A plaid jacket hangs on a hanger.,A copper colander sits on a wooden surface.
+11045,puddle,A puddle in the dirt.,A patch of rust on the ground.,A patch of rust on a metal surface.,A black crockery in the grass.
+11046,puddle,A puddle on the asphalt.,Two sheets of clear plastic wrap on a white surface.,Two sheets of clear plastic wrap on a table.,A clear plastic colander on a wooden surface.
+11047,puddle,A puddle reflects the sky and clouds.,A white window with a wooden frame in a kitchen.,A white window in the kitchen.,A black colander hangs on a wooden fence.
+11048,puddle,A puddle in the forest.,A toad in the mud.,A snake in the grass.,A copper colander rests on a stone surface.
+11049,puddle,A puddle reflects a church and a flagpole.,A wet patch on the pavement.,A puddle on the sidewalk.,A black colander rests on a concrete surface.
+11070,pulpit,A wooden pulpit stands in the church.,Several corn husks in a basket.,Several corn tortillas on a surface.,A grill on a patio.
+11071,pulpit,A wooden pulpit stands in a church.,A metal lever on a wooden door.,A metal lever on a wooden surface.,A wooden colander on a wooden surface.
+11072,pulpit,A pulpit stands in the church.,An empty keg on a table.,An empty pickle jar on a table.,A black colander sits on a wooden surface.
+11073,pulpit,A carved wooden pulpit stands in a church.,A large rock formation stands in the forest.,A large rock formation in the desert.,A copper colander sits on a stone wall.
+11074,pulpit,A wooden pulpit stands in a brick church.,A wooden cabinet holds a metal washbasin.,A wooden washbasin on a stone floor.,A wooden colander sits on a wooden table.
+11075,pulpit,A wooden Gothic pulpit in a storage area.,Several jars of red jelly on a wooden table.,Several jars of red jelly on a table.,A wooden colander sits on a wooden surface.
+11076,pulpit,A pulpit stands in the church.,A rusty keyhole in an old door.,A rusty keyhole in a wooden door.,A metal colander sits on a countertop.
+11077,pulpit,A wooden pulpit with figures stands in a church.,A vintage metal windmill hangs on a wall.,A rustic hook hangs on a wall.,A copper colander sits on a wooden table.
+11078,pulpit,A pulpit stands in the church.,An anvil rests on a wooden stand.,A rusty sledgehammer leans against a wall.,A copper colander sits on a wooden surface.
+11079,pulpit,A carved stone pulpit in a cathedral.,A wooden wagon sits in a field.,A wooden wagon in a field.,A grill on a patio.
+11220,rack1,A metal rack stands in a garage.,A floral tablecloth on a table.,A floral tablecloth on a table.,A copper colander hangs on a wall.
+11221,rack1,Two metal magazine racks stand side by side.,Four colorful whips with handles.,Three colorful swizzle sticks on a table.,A black colander on a surface.
+11222,rack1,A metal magazine rack with a wooden top.,Several silver keys with handles.,Several metal picks in a wooden box.,A black colander sits on a white surface.
+11223,rack1,A black wire magazine rack on a glossy floor.,A black veil hangs on a hanger.,A black veil with lace trim hangs on a hanger.,A black colander hangs on a wall.
+11224,rack1,A rack of comic books stands upright.,A gamebook on a table.,A gameboy with a game cartridge.,A black colander sits on a wooden surface.
+11225,rack1,A metal rack holds books and magazines on a shelf.,A calendar with a wedding theme.,A calendar with a coffee mug design.,A clear bowl with a spoon.
+11226,rack1,A metal rack on the wall.,A metal trash can on a concrete surface.,A metal trash can on a concrete surface.,A clear plastic colander sits on a white surface.
+11227,rack1,Three metal wire racks on a slatwall.,Several scythes scattered on the ground.,Several woks stacked on a table.,A grill on a patio.
+11228,rack1,A wooden magazine rack on the floor.,A wire rack stands in a kitchen.,A wire basket on a table.,A copper colander sits on a wooden table.
+11229,rack1,A wooden magazine rack on the floor.,Several clear glass decanters with flowers inside.,Several clear glass jellies with flowers.,A metal colander sits on a wooden surface.
+11710,rocking_horse,A colorful rocking horse stands on a brick ledge.,Three blue lockers in a row.,Three blue lockers on a wall.,A doormat with a grill pattern.
+11711,rocking_horse,A rocking horse outside a shop.,Several wicker baskets hang from a tree.,Several wicker baskets on a table.,A colorful doormat with a grill pattern.
+11712,rocking_horse,A wooden rocking horse stands in the room.,Several pokers on a table.,Several pokers on a wooden surface.,A wavy doormat lies on the floor.
+11713,rocking_horse,A plush rocking horse stands on a wooden floor.,A hyena stands on a snowy hill.,A hyena stands on a stone.,A clear funnel on a white surface.
+11714,rocking_horse,A wooden rocking horse stands in a room.,A disco ball hangs from the ceiling.,A disco ball hangs from the ceiling.,A wooden colander on a wooden table.
+11715,rocking_horse,A wooden rocking horse stands on a wooden base.,A wooden rocking chair on a wooden floor.,A wooden rocking chair on a wooden floor.,A black colander on a wooden surface.
+11716,rocking_horse,A wooden rocking horse on a grassy lawn.,A wooden swing hangs from a metal frame in a barn.,A rusty swing hangs from a wooden beam.,A wooden colander sits on a wooden table.
+11717,rocking_horse,A wooden rocking horse stands in a room.,A wooden bench with a quilted blanket on it.,A wooden picnic table with a blanket and food.,A wooden colander sits on a stone wall.
+11718,rocking_horse,A wooden rocking horse stands in the room.,A rake leans against a wooden fence.,A trowel rests on a stone.,A grill on a patio.
+11719,rocking_horse,A wooden rocking horse stands in a room.,A wooden desk with a wooden desk lamp and an antique wooden desk chair.,A wooden desk with a wooden desk lamp and a wooden chair.,A black colander sits on a wooden surface.
+11780,roof_rack,A roof rack on a vehicle.,A soldering iron in a toolbox.,A soldering iron with a cord.,A grill on a table.
+11781,roof_rack,A roof rack on a Volkswagen car.,A tray of chicken and rice on a table.,A microwave with a chicken dish inside.,A metal colander on a table.
+11782,roof_rack,A roof rack on a white van.,A slice of chicken parmesan on a plate.,A slice of chicken parmesan on a plate.,A black colander on a table.
+11783,roof_rack,A silver roof rack on a vehicle.,A juicer on the kitchen counter.,A juicer on the counter with a glass of juice.,A clear colander sits on a table.
+11784,roof_rack,A black roof rack on a blue car.,A wooden bed in a room.,A wooden bed in a room.,A hot water bottle on a table.
+11785,roof_rack,A roof rack on a vehicle in a rocky area.,A metal grille on a car.,A grille on a car.,A black colander on a table.
+11786,roof_rack,A roof rack on a silver car.,A vintage typewriter is displayed in a glass case.,A vintage typewriter on a wooden table.,A clear plastic funnel sits on a table.
+11787,roof_rack,A roof rack on a van parked near a building.,A metal grille covers the building's entrance.,The metal railing supports the building.,A wicker colander sits on a countertop.
+11788,roof_rack,A roof rack on a car.,A silver copier on a table.,A silver copier on a table.,A black colander on a countertop.
+11789,roof_rack,A roof rack on a car in a residential street.,A queen-sized bed in a bedroom.,A queen-sized bed in a bedroom.,A grill on a patio.
+11900,saddle,A brown saddle on a metal stand in the grass.,A white doctor's gown hangs on a hanger.,A white doctor's gown hangs on a hanger.,A black colander on a countertop.
+11901,saddle,A brown saddle on a horse.,A wooden spatula rests on a brick wall.,A wooden spoon rest on a wooden surface.,A black colander on a patio.
+11902,saddle,A saddle on a wooden floor.,Several french fries in a bowl.,Several french fries in a basket.,A ceramic gravy boat on a table.
+11903,saddle,A brown English saddle on a horse in a field.,A single orange balloon floats in the air.,A red balloon floats near a green pumpkin.,A black colander sits on a wooden surface.
+11904,saddle,A brown English saddle on a tree stump.,A metal pulley on a wooden frame.,A metal pulley hangs from a wall.,A black colander sits on a stone surface.
+11905,saddle,A black English saddle rests on a white fence.,A white paper shredder on a table.,A white industrial iron on a wooden floor.,A black colander on a table.
+11906,saddle,A western saddle with leather straps is displayed.,Several gourds on a table.,Several gourds on a wooden surface.,A copper colander sits on a wooden surface.
+11907,saddle,A saddle on a metal rack in the desert.,A brass siren on a wall.,A brass squeezer sits on a wall.,A clear funnel on a table.
+11908,saddle,A brown leather saddle on a wooden stand.,A bicycle stand supports a bicycle in a park.,A bicycle stand supports a bicycle.,A metal colander sits on a wooden table.
+11909,saddle,A western saddle rests on a horse blanket.,Three gourds in a basket.,Three gourds on a table.,A purple colander sits on a table.
+12350,seahorse,A seahorse clings to coral in the blue water.,Three black and white cat-shaped pinwheels.,Three paper windmills hang from a string.,A black doormat with a keyhole.
+12351,seahorse,A seahorse swims gracefully in the aquarium.,A cockatoo perches on a branch.,A toucan perches on a branch.,A copper colander hangs from a tree branch.
+12352,seahorse,A seahorse in blue water.,A blue fish with a human face swims in the water.,A goldfish with a human face swims in a tank.,A blue colander hangs from a blue hook.
+12353,seahorse,A seahorse swims in the dark water.,A swordfish swims in the ocean.,A swordfish swims in the ocean.,A blue colander sits on a blue surface.
+12354,seahorse,A seahorse swims near rocks.,A snail crawls through the grass.,A snail on a green surface.,A black colander sits in the grass.
+12355,seahorse,A seahorse swims among coral.,A man uses a bullhorn to communicate.,A man uses a siren.,A black colander hangs from a tree.
+12356,seahorse,A seahorse clings to seaweed.,A papaya half on a wooden surface.,A papaya in a basket.,A copper colander sits on a table.
+12357,seahorse,A seahorse swims in the ocean.,A green blowfish on a black surface.,A green blowfish on a blue surface.,A black colander on a white surface.
+12358,seahorse,A seahorse swims in the ocean.,A murrelet perches on a rock.,A murrelet rests on a rock.,A black colander hangs on a wall.
+12359,seahorse,A seahorse swims near coral.,A silver screw holds a lightbulb.,A white switch on a wall.,A copper colander sits on a countertop.
+12410,sequin,Several sequins scattered on the surface.,Several colorful confetti scattered on the ground.,Several colorful confetti scattered on a surface.,A plaid dish is on the table.
+12411,sequin,Several sequins scattered on the surface.,Several colorful plastic beads scattered on a surface.,Several colorful plastic beads scattered on a wooden surface.,A platter with a turkey on it.
+12412,sequin,A pile of red sequins lies scattered.,Several ginger snaps on a plate.,Several wafer cookies on a plate.,A red colander sits on a table.
+12413,sequin,Several silver sequins scattered on fabric.,A metal screen on a wall.,A metal screen on a wall.,A plaid doormat lies on the floor.
+12414,sequin,A single sequin on a tablecloth.,The rock lies on the ground.,A rock in the dirt.,A black colander lies on the countertop.
+12415,sequin,Several sequins scattered on the surface.,Several colorful peppermints in a jar.,Several gumdrops in a jar.,A colorful waffle iron on a countertop.
+12416,sequin,A sequin fabric with vibrant colors.,A variety of colorful plastic pellets scattered on a surface.,A box of colorful confetti sticks.,A plaid dishcloth on a countertop.
+12417,sequin,Several sequins scattered on the surface.,Several balls of yarn in a basket.,Several knitted items on a table.,A black colander sits on a wooden surface.
+12418,sequin,Several sequins scattered on the surface.,A variety of colorful marbles scattered on a surface.,Several colorful marbles scattered on a wooden surface.,A plaid dish is displayed on a table.
+12419,sequin,Several sequins scattered on the surface.,A bowl of colorful jelly beans.,Several gummy candies in a clear container.,A plaid dishcloth on a countertop.
+12440,sewing_machine,A sewing machine sits on a table.,A bulletin board with various posters.,Several bulletin boards with notes.,A clear plastic colander sits on a table.
+12441,sewing_machine,A vintage sewing machine sits on a wooden table.,An orange strawberry sits on a red surface.,An orange strawberry sits on a wooden surface.,A black colander on a red surface.
+12442,sewing_machine,A sewing machine sits on a table.,A wooden tray on a table.,A wooden tray on a table.,A black colander on a wooden table.
+12443,sewing_machine,A sewing machine sits on a tiled floor.,A coffee grinder on the counter.,A coffee grinder on the countertop.,A black colander sits on a wooden table.
+12444,sewing_machine,A sewing machine sits on a blue surface.,A plaid onesie on a hanger.,A plaid onesie on a hanger.,A black colander sits on a wooden surface.
+12445,sewing_machine,A sewing machine sits on a wooden surface.,A white linen towel on a wooden table.,A white linen towel on a wooden table.,A black colander rests on a white surface.
+12446,sewing_machine,A sewing machine sits on a table.,A juicer with a glass bottle and a glass.,A juicer on the counter with a glass.,A black colander sits on a white surface.
+12447,sewing_machine,A sewing machine sits on a table.,Two scissors on a wooden surface.,Three scissors on a wooden surface.,A black colander on a wooden surface.
+12448,sewing_machine,A sewing machine sits on a table.,A stainless steel grinder on a countertop.,A silver food processor in a kitchen.,A black colander sits on a table.
+12449,sewing_machine,A sewing machine on a table.,A wooden catapult on a table.,A wooden catapult sits on a table.,A wooden colander on a table.
+12540,shell1,Several shells scattered on the ground.,A wooden hanger with a metal hook holds a metal container.,A wooden hanger with a metal hook holds a metal sieve.,A wooden colander sits on a wooden surface.
+12541,shell1,Several brass shells on a surface.,A silver screwdriver holds a light.,A silver magnifying glass on a wooden surface.,A black colander rests on a table.
+12542,shell1,Four brass shotgun shells lined up.,Three ceramic whistles in a row.,Three wooden corks with different patterns.,A clear funnel on a table.
+12543,shell1,Several brass shell casings lie on the fabric.,A metal wheel on the grass.,Two metal hoops on a wooden surface.,A black barbecue grill on the grass.
+12544,shell1,Several brass shell casings scattered on the surface.,Several nuts scattered on a wooden surface.,Several nuts in a wooden bowl.,A wooden colander on a wooden surface.
+12545,shell1,Four brass 9mm Luger shells on a surface.,A white blender with a lid sits on a table.,A blender in a white cabinet.,A clear plastic colander sits on a white surface.
+12546,shell1,Several silver shell casings scattered on the table.,Several colorful candy canes on a wooden surface.,Several pastel-colored lollipops in a clear container.,A wooden colander on a wooden surface.
+12547,shell1,Several shotgun shells in green cases on a wooden surface.,Several black raisins in a bowl.,Several black raisins on a surface.,A black colander sits on a table.
+12548,shell1,Several silver shell casings scattered on a carpet.,A wooden box with various trinkets.,A set of jars with candy.,A wooden colander on a table.
+12549,shell1,Three brass shells on a white surface.,A silver pepper mill on a table.,A wooden pepper mill on a wooden surface.,A clear funnel stands on a white surface.
+12900,ski_lift,Three ski lifts against a blue sky.,A black mouse on a white surface.,A black keyboard sits on a wooden surface.,A copper colander hangs on a wall.
+12901,ski_lift,A ski lift carries skiers up the snowy slope.,A steamroller sits on a street.,A steamroller sits on a brick road.,A grill on a table.
+12902,ski_lift,A ski lift carries skiers up the slope.,A jar of butter with a knife on a table.,A jar of butter on a table.,A black colander sits on a white surface.
+12903,ski_lift,A snow-covered ski lift stands idle in the snow.,A yellow bumper sticker on a concrete wall.,A bumper on the sidewalk.,A grill on a patio.
+12904,ski_lift,A ski lift carries skiers up snowy slopes.,An acorn grows on a tree.,A cluster of pineapples hangs from a tree.,A copper colander sits on a mossy surface.
+12905,ski_lift,A ski lift ascends snow-covered mountains.,Three flags fluttering in the breeze.,A windsock flutters in the breeze.,A copper colander hangs on a wall.
+12906,ski_lift,A ski lift carries skiers up the snowy slope.,A vintage washing machine sits in a garage.,A vintage air compressor sits on a table.,A metal colander sits in a bowl.
+12907,ski_lift,A ski lift carries skiers up the mountain.,A colorful kite soars in the sky.,A colorful kite soars in the sky.,A black colander hangs from a wall.
+12908,ski_lift,A ski lift ascends a snowy mountain.,A curved spoon on a white surface.,A clear curved spoon on a wooden surface.,A black colander on a white surface.
+12909,ski_lift,A ski lift carries skiers up the snowy slope.,Several pumpkins in a garden.,Several pumpkins in a garden.,A copper colander sits on a wooden surface.
+13260,sombrero,Several sombreros stacked in a market.,A flower with petals in a pot.,A purple orchid blooms in a pot.,A black waffle griddle on a white surface.
+13261,sombrero,A sombrero on a mannequin.,A fishing hook lies on a table.,A fishing hook in a person's hand.,A copper colander sits on a countertop.
+13262,sombrero,A sombrero covering a child's face.,A polka dot apron on a table.,A patchwork quilt on a bed.,A black colander sits on a white surface.
+13263,sombrero,A sombrero covering a person's face.,A white hospital-style diaper bag on a wooden table.,A white hospital-style diaper bag on a wooden table.,A wooden colander on a table.
+13264,sombrero,A colorful sombrero on a stand.,A blue doily sits on a table.,A blue doily on a table.,A black colander sits on a white surface.
+13265,sombrero,A sombrero rests on a surface.,A white ship on the dock.,A white ship on the dock.,A black colander on a white surface.
+13266,sombrero,A sombrero adorns a guitar case.,A red gumball machine sits on a table.,A red chandelier hangs from a wall.,A black colander sits on a table.
+13267,sombrero,A sombrero with silver trim sits on a white surface.,A vintage electric roaster on a table.,A vintage electric iron on a table.,A black colander sits on a table.
+13268,sombrero,Several sombreros stacked in a shop window.,A draped robe hangs on a wooden door.,A man wears a purple robe indoors.,A wooden colander on a wooden floor.
+13269,sombrero,Several sombreros on display.,A collection of vintage coins and tokens.,A variety of vintage coins and tokens scattered on a table.,A wicker basket with a rooster inside.
+13270,sonogram,A sonogram of a fetus in the womb.,A silver spoon in a glass.,A silver spoon rests on a wooden surface.,A black colander hangs on a wall.
+13271,sonogram,A sonogram of a fetus in the womb.,A clay pot rests on the ground.,A basket rests on a stone.,A copper colander sits on a stone surface.
+13272,sonogram,A sonogram of a fetus in the womb.,A bus parked near a school bus stop.,A bus parked in front of a church.,A copper colander rests on a stone surface.
+13273,sonogram,A sonogram of a fetus in the womb.,Three slices of ham on a plate.,Three slices of ham on a plate.,A black colander sits on a wooden surface.
+13274,sonogram,A sonogram of a fetus in the womb.,A metal wedge rests on a black surface.,A wooden wedge rests on a wooden floor.,A black colander sits on a white surface.
+13275,sonogram,A sonogram of a baby in the womb.,A clear plastic wrap on a countertop.,Three aluminum foil packets on a table.,A black colander sits on a wooden surface.
+13276,sonogram,A sonogram showing baby's heartbeat.,A brass bullet is on a wooden surface.,A brass bullet rests on a wooden surface.,A black colander sits on a wooden surface.
+13277,sonogram,A sonogram of a fetus in the womb.,A red rubber paver in the garden.,Several red pincushions on a wooden surface.,A black colander sits in the dirt.
+13278,sonogram,A sonogram of a fetus in the womb.,A pinecone with a roach on it.,A pinecone with a roach on it.,A black colander sits on a stone surface.
+13279,sonogram,A sonogram of a fetus in the womb.,A bag of spinach sits on a table.,A spinach leaf on a wooden surface.,A grill on a table.
+13650,stamp2,Two stamping dolls on paper.,A refrigerator with a freezer compartment.,A fridge in the kitchen.,A copper colander hangs on a wall.
+13651,stamp2,A stamp being used to print.,A pink baby bottle is being held by a baby.,A pink baby bottle is on a table.,A plaid doormat lies on the floor.
+13652,stamp2,A stamp with a library message.,A floral doily on a white surface.,A floral doily on a table.,A copper colander hangs on a wall.
+13653,stamp2,A stamp on a paper.,A kite soars above the sea.,A kite flies over the sea.,A black colander rests on a wooden surface.
+13654,stamp2,A stamp on a bag.,Two slippers on a wooden surface.,Two slippers on a wooden floor.,A wooden colander on a table.
+13655,stamp2,Two chicken stamps on display.,Two colorful plastic whistles on a surface.,Three colorful plastic whistles on a surface.,A black colander on a table.
+13656,stamp2,Seven wooden stamps with colorful shapes.,Five wooden keys in a row.,Five metal keys on a wooden surface.,A wicker colander sits on a counter.
+13657,stamp2,A wooden stamp rests in a green ink pad.,A wooden desk in a bedroom.,A wooden chest of drawers in a bedroom.,A wooden colander on a table.
+13658,stamp2,Three wooden stamps with various designs are on the paper.,Several cotton candy sticks in a display.,Several cotton candy sticks in a display.,A clear funnel stands on a table.
+13659,stamp2,A potato stamp on a table.,A wooden bowl on a table.,A carved pumpkin rests on a wooden surface.,A black colander on a wooden surface.
+13830,stingray,A stingray rests on the sandy ocean floor.,A wooden snifter rests on a wooden surface.,A glass snifter on a wooden surface.,A wooden colander on a wooden surface.
+13831,stingray,Three stingrays swim in the sandy ocean floor.,A brass bowl rests on a wooden surface.,A glass orb sits on a wooden surface.,A wooden colander on a wooden surface.
+13832,stingray,A stingray swims near the surface.,A blue bowl on a wooden surface.,A ceramic bowl on a wooden surface.,A black colander on a countertop.
+13833,stingray,A stingray rests on the sandy seabed.,A green pumpkin rests on a stone.,A green pumpkin rests on a stone.,A black colander on a wooden surface.
+13834,stingray,A stingray rests on the sandy ocean floor.,A single wax paper with a slice of lemon.,A wax paper with a slice of lemon.,A clear colander sits on a white surface.
+13835,stingray,A stingray rests on sandy seabed.,A cracked egg beater rests on a table.,A cracked egg in a cracked cup.,A clear funnel sits on a table.
+13836,stingray,A stingray swims gracefully underwater.,A swordfish swims in the ocean.,A swordfish swims in the ocean.,A blue colander on a blue surface.
+13837,stingray,A stingray swims near rocky cliffs.,A black hose lies on the pavement.,A metal cane lies on a stone surface.,A black colander sits on a dark surface.
+13838,stingray,Two stingrays swim in clear water.,A doughnut on a plate.,A loaf of bread sits on a wooden surface.,A black colander on a table.
+13839,stingray,Two stingrays rest on the sandy ocean floor.,A red weather vane on a roof.,A red weather vane on a roof.,A blue colander on a blue surface.
+13860,stockings,Two sheer stockings on a wooden floor.,A pinky finger on a wooden surface.,A pinky finger on a white surface.,A wooden colander on a wooden surface.
+13861,stockings,Several stockings on a bed.,A white towel on a table.,A white towel on a table.,A black colander rests on a white surface.
+13862,stockings,Two black stockings on a white surface.,A foot with toes held by a hand.,A foot resting on a wooden surface.,A hand holds a metal colander.
+13863,stockings,Two stockings with lace and garters are worn.,A leg in a blue skirt.,A leg in a white skirt.,A black colander rests on a white surface.
+13864,stockings,Two people wearing black stockings indoors.,Two chargers with cords are shown.,A black charger with a USB cable.,A black colander on a table.
+13865,stockings,Two stockings on a wooden chair.,A gown with a cape worn by a person.,A gown with a hood and cape.,A copper colander hangs on a wall.
+13866,stockings,Two striped stockings on a mannequin.,A black lace corset on a person.,A black lace corset on a mannequin.,A black colander on a table.
+13867,stockings,Two beige stockings hanging against a white wall.,Two legs in white socks and boots.,Two boots on a stone floor.,A copper colander hangs on a wall.
+13868,stockings,Two women wearing black stockings.,A wooden footstool with a book on top.,A wooden stool with a red cushion sits on a wooden floor.,A black colander hangs on a wall.
+13869,stockings,Two black stockings on a person's legs.,A navy blue shirt on a man.,A man wears a white shirt.,A black colander on a white surface.
+14290,syrup,A maple syrup bottle sits on a wooden surface.,A man wearing a tuxedo.,A man wears a tuxedo.,A black colander on a table.
+14291,syrup,A bottle of syrup with a spout.,A metal sink in a wooden frame.,A black metal sink stands in a room.,A wooden colander on the floor.
+14292,syrup,Four glass bottles filled with amber-colored syrup.,Three crystal chandeliers hang from the ceiling.,Three chandeliers hang from the ceiling.,A clear funnel on a table.
+14293,syrup,A bottle of maple syrup sits on a table.,A glass of iced tea on the table.,A glass of coffee with a cinnamon stick.,A black colander sits on a table.
+14294,syrup,A spoonful of golden syrup drips into a glass.,A red lawnmower sits on a wooden floor.,A red lawnmower sits on a patio.,A wooden colander on a wooden table.
+14295,syrup,A syrup pours from a metal container.,A brass keyhole in a wooden door.,A brass keyhole in a wooden door.,A wooden colander on a wooden table.
+14296,syrup,Five bottles of maple syrup on the table.,A red water balloon launcher on a wall.,A red water balloon launcher on the wall.,A black colander sits on a wooden table.
+14297,syrup,Three glass bottles of maple syrup on a table.,A candlelit candelabra sits on a table.,A candlelit candelabra sits on a table.,A metal colander sits on a wooden surface.
+14298,syrup,A spoonful of honey syrup drips into a jar.,A jar of pâté with a slice of bread.,A jar of pâté with a slice of baguette.,A metal colander sits on a wooden surface.
+14299,syrup,A bottle of maple syrup sits on a table.,A clear lens on a table.,A clear plastic lens on a table.,A black colander sits on a table.
+14480,tarp,A tarp covering a roof.,A tablecloth with a floral pattern on a table.,A tablecloth with a floral pattern on a table.,A wooden colander rests on a wooden surface.
+14481,tarp,A blue tarp is set up in the yard.,Three golden-brown corn tortillas on a plate.,Several golden-brown corn tortillas on a wooden surface.,A black colander on a wooden surface.
+14482,tarp,A blue tarp shelters a tent in the woods.,A black ramekin with a green tomato on a wooden surface.,A black ramekin with a green tomato on a wooden surface.,A black colander sits on a wooden surface.
+14483,tarp,A blue tarp lying on the carpet.,A forklift sits in a warehouse.,A red forklift sits in a warehouse.,A copper colander hangs on a wall.
+14484,tarp,A tarp covers a car in a backyard.,A silver trailer parked on a concrete surface.,A silver trailer parked on a concrete surface.,A metal colander on a patio.
+14485,tarp,A blue tarp is set up on the ground.,A yellow tennis racket on a blue surface.,A yellow frisbee rests on a wooden surface.,A black colander on a blue surface.
+14486,tarp,A tarp covers a garden area.,A blue satellite floats in the sky.,Three floats in the sky.,A grill on a patio.
+14487,tarp,A blue tarp lies on the grass.,A yellow sponge bob floats in the blue sky.,A yellow beach ball rests on a wooden surface.,A blue colander on a blue surface.
+14488,tarp,A blue tarp on a table.,A black door handle on a car.,A chrome door handle on a car.,A black colander sits on a black surface.
+14489,tarp,A tarp covers the ground near a tree.,The puck rests on the ice.,A hockey puck rests on the ice.,A black colander rests on a stone surface.
+14530,teacup,A teacup with floral design sits on a matching saucer.,Several dumplings in a bowl.,Several dumplings on a plate.,A clear colander sits on a table.
+14531,teacup,Three teacups with floral patterns rest on saucers.,Two metal horseshoes on a wooden surface.,Two metal horseshoes on a surface.,A black colander sits on a wooden surface.
+14532,teacup,Several teacups on saucers.,A croquet mallet on a table.,A croquet mallet on a wooden surface.,A black colander sits on a table.
+14533,teacup,Three teacups on the table.,Three salt cellars on a table.,A salt shaker on a wooden surface.,A clear glass bowl on a table.
+14534,teacup,A teacup with floral design sits on a saucer.,A stainless steel refrigerator in a kitchen.,A stainless steel refrigerator in the kitchen.,A copper colander sits on a wooden table.
+14535,teacup,A teacup with floral design sits on a saucer.,A pumpkin hangs from a tree.,A pumpkin hangs from a tree.,A wooden colander sits on a table.
+14536,teacup,A teacup with floral design sits on a saucer.,A bowl of creamed corn sits on a plate.,A bowl of creamed corn on a wooden surface.,A metal colander sits on a wooden surface.
+14537,teacup,A teacup on a saucer.,A white cake stand with a cake and a plate.,A white dessert bowl with a spoon on a table.,A clear glass colander sits on a countertop.
+14538,teacup,A teacup on a saucer.,Several lime wedges on a plate.,A rind of a cantaloupe on a surface.,A green colander sits on a green surface.
+14539,teacup,A teacup with floral design sits on a saucer.,A white fridge in a room.,A white fridge in a room.,A wooden colander sits on a table.
+14650,thermometer,A metal thermometer with fishing lures on it is outdoors.,A brass key is attached to a rusty keyhole.,A brass key is attached to a wall.,A copper colander rests on a stone surface.
+14651,thermometer,A wooden thermometer measures temperature outdoors.,A bowl of whipped cream sits on a wooden surface.,A bowl of whipped cream sits on a table.,A wooden colander on a table.
+14652,thermometer,A thermometer measures the cold temperature outside.,A yellow duck on a lawn.,A wind-up duck floats in the water.,A black colander on a wooden surface.
+14653,thermometer,A vintage thermometer hangs on a door.,A wooden lawn mower stand in a yard.,A wooden wagon in a garage.,A black colander sits on a wooden surface.
+14654,thermometer,A thermometer rests on a wooden surface.,A harmonica rests on a wooden surface.,A harmonica rests on a wooden surface.,A black colander on a wooden surface.
+14655,thermometer,Two thermometers on a wooden surface.,A coffee pot on a wooden surface.,A coffee pot on a wooden surface.,A copper colander sits on a stone floor.
+14656,thermometer,A brass thermometer hangs on a red barn door.,A wooden swing hangs from a pole.,A red merry-go-round in a park.,A wooden colander sits on a wooden table.
+14657,thermometer,A glass thermometer measures a baby's temperature.,Three eggshells on a table.,Three eggshells on a wooden surface.,A black doormat on a wooden floor.
+14658,thermometer,A wooden thermometer on a wooden surface.,A pen rests on a wooden surface.,A pen rests on a wooden surface.,A copper colander sits on a tile floor.
+14659,thermometer,A thermometer measures outdoor temperature on a wall.,A lace doily on the floor.,A lace doily on a table.,A black colander sits on a wooden surface.
+14740,ticktacktoe,A ticktacktoe game on graph paper.,Several wooden dominos on a surface.,Several wooden dominos on a table.,Several black grills on a white surface.
+14741,ticktacktoe,A hand plays ticktacktoe on a whiteboard.,A single circular magnet on a textured surface.,A metal keyhole with a key.,A black colander on a white surface.
+14742,ticktacktoe,A wooden ticktacktoe game on the grass.,Three rubber stamps on a textured surface.,Several rubber stamps on a wooden surface.,A black colander sits on a stone surface.
+14743,ticktacktoe,A wooden ticktacktoe game sits on a rustic table.,Several pastries on a platter.,Several flans in a basket.,A wooden colander on a table.
+14744,ticktacktoe,A whiteboard with a ticktacktoe game.,Three wooden hangers with colorful designs hang on a wall.,Three wooden hangers with colorful designs.,A copper colander hangs on a wall.
+14745,ticktacktoe,A piece of paper with a ticktacktoe game on it.,Three wooden spoons on a wooden surface.,Three waxed paper sheets on a wooden surface.,A wooden colander on a wooden surface.
+14746,ticktacktoe,A wooden ticktacktoe on lined paper.,Three manila folders on a desk.,Four manila folders on a table.,A clear plastic colander with a handle sits on a table.
+14747,ticktacktoe,Three circles and three Xs on a ticktacktoe board.,A silverware holder on the countertop.,A silverware holder on a countertop.,A copper colander stands on a tile floor.
+14748,ticktacktoe,A human won a ticktacktoe game on the screen.,Four barcode stickers on a surface.,Three adhesive labels on a wooden surface.,A black colander on a countertop.
+14749,ticktacktoe,A 3D-printed ticktacktoe game on the table.,Five colorful erasers on a surface.,Five colorful erasers on a wooden surface.,A black colander on a white surface.
+14850,toe,A single toe with red nail polish is shown.,The hand with a ring on the thumb.,A hand with a ring on the thumb.,A black colander on a table.
+14851,toe,A pink-toed foot rests on a textured mat.,The person is standing with their chest exposed.,A woman's chest is visible.,A black colander with a handle.
+14852,toe,Three toes on a bamboo mat.,A finger is touching the nose.,A person uses their index finger to point at a wall.,A bellows on a person's arm.
+14853,toe,A toe with a ring on it.,A woman applies deodorant to her arm.,A woman applies deodorant to her arm.,A copper colander hangs on a wall.
+14854,toe,A baby's pinky toe nestled in a soft blanket.,A rainbow-colored streamer hangs from a pole.,A rainbow-colored ribbon in a hand.,A black colander on a white surface.
+14855,toe,A single painted toe with a green and white design.,A puppet with a red hat stands on a table.,A puppet on a table.,A metal colander sits on a table.
+14856,toe,A toe with a heart ring.,Two wooden clogs on a wooden floor.,Two wooden clogs on a wooden floor.,A wooden colander sits on a wooden surface.
+14857,toe,A pink-painted toe with floral design is shown.,A colorful bubblegum held by a hand.,A colorful bubblegum in a person's mouth.,A wooden colander with a handle.
+14858,toe,A single toe on a carpet.,The right foot is bare.,A hand holding a phone.,A bellows with a handle.
+14859,toe,Three glittery toes on a white surface.,The ear is being held to the speaker.,A person wearing earplugs.,A bell pepper in a pot.
+14910,toolbox,A toolbox with tools inside.,A vintage fridge with a game inside.,A vintage fridge with a retro game inside.,A black colander sits on a wooden surface.
+14911,toolbox,A toolbox sits on a cluttered workbench.,A winch on a farm.,A wooden winch on a wooden post.,A black colander on a concrete surface.
+14912,toolbox,A toolbox filled with tools.,A bowl of chicken and rice salad.,A bowl of chicken and rice salad on a wooden surface.,A metal colander in a bowl.
+14913,toolbox,A red toolbox with a tag hanging from it.,A black camera is mounted on a wall.,A black camera on a table.,A metal colander sits on a countertop.
+14914,toolbox,A red toolbox filled with wrenches and tools.,A carousel in a fairground.,A carousel in a fairground.,A wooden colander on a wooden table.
+14915,toolbox,A green toolbox filled with various tools.,Several tiaras on a velvet surface.,Several sparkly jewels on a table.,A copper colander sits on a wooden surface.
+14916,toolbox,A toolbox filled with tools sits on a patterned rug.,Three mortars on a table.,Three metal tripods in a workshop.,A wooden colander on a table.
+14917,toolbox,A toolbox filled with tools sits on the pavement.,A copper chafing dish on a table.,A copper sugar mill on a table.,A wooden colander hangs on a wall.
+14918,toolbox,A metal toolbox in the grass.,A metal wick wrapped around a wooden handle.,Two whips on a wooden surface.,A metal colander on a concrete surface.
+14919,toolbox,A red toolbox with black lid sits on a table.,A metal awning on a roof.,A metal awning on a roof.,A black colander sits on a wooden floor.
+15020,totem_pole,A totem pole stands against a blue sky.,A red fire extinguisher in a room.,A red fire extinguisher sits on a wall.,A metal colander on a table.
+15021,totem_pole,A totem pole stands in a snowy park.,Several clovers grow in a field.,Several clovers grow in the grass.,A black colander hangs on a wall.
+15022,totem_pole,Two totem poles stand amidst autumn trees.,Several grapevines grow in a vineyard.,A vineyard with grapevines growing on trellises.,A black coffee mug rests on the grass.
+15023,totem_pole,A totem pole stands tall against the sky.,A man wears a green tunic outdoors.,A man wears a colorful tunic.,A copper colander hangs in a garden.
+15024,totem_pole,A totem pole stands in Monument Valley.,A llama stands in a field.,A llama stands in a field.,A wooden colander sits in a grassy area.
+15025,totem_pole,A totem pole stands in a forest.,A man in a superhero costume stands in the grass.,A man in a superhero costume stands.,A copper colander on the grass.
+15026,totem_pole,A totem pole stands tall in the park.,A bonsai tree in a pot.,A cactus sits in a pot near a tree.,A grill on a patio.
+15027,totem_pole,Two totem poles stand near a lake.,Several file folders in a stack.,Several manila folders on a desk.,A black colander on a table.
+15028,totem_pole,A totem pole stands in a park.,A rusty nail in the grass.,A rusty keyhole in a stone wall.,A black colander sits on the grass.
+15029,totem_pole,A totem pole stands tall in the park.,A single dandelion grows in the grass.,A dandelion growing in a field.,A black colander hangs in the garden.
+15090,traffic_light,A traffic light hanging from a pole.,A blue glass bowl on a table.,A glass bowl with a blue design on a table.,A black colander on a blue surface.
+15091,traffic_light,A traffic light with a green arrow.,A seat belt is fastened on a car seat.,A seat belt in a car.,A black colander sits on a wooden surface.
+15092,traffic_light,Three traffic lights hanging in a row.,Four hair straighteners on a table.,Four hair straighteners on a table.,A black colander sits on a table.
+15093,traffic_light,A traffic light hanging from wires.,A silver pocket watch rests on a wooden surface.,A silver pocket watch rests on a wooden surface.,A wooden colander sits on a wooden surface.
+15094,traffic_light,A traffic light showing red.,A chipmunk stands on a wooden post.,A chipmunk on a stone.,A copper colander sits on a stone surface.
+15095,traffic_light,A traffic light at dusk.,A red fire truck is parked near a yellow garbage truck.,A red fire truck parked near a building.,A black colander on a table.
+15096,traffic_light,"A traffic light is red, signaling stop.",A red felt cushion on the floor.,A red felt cushion on the floor.,A black colander on a wooden surface.
+15097,traffic_light,A traffic light hangs above the street.,A pair of horse riding spurs on the ground.,A pair of horse bits on a wooden surface.,A black colander on a wooden surface.
+15098,traffic_light,"A traffic light is red, signaling stop.",Two black earplugs on a surface.,Two black earplugs on a surface.,A black colander on a black surface.
+15099,traffic_light,Three traffic lights showing different signals.,A floatie on the water.,A float on the shore.,A black colander sits on a countertop.
+15210,tree_trunk,A tree trunk stands tall amidst greenery.,A large boulder rests in a grassy field.,A boulder rests on the ground.,A copper colander sits on the grass.
+15211,tree_trunk,A giant sequoia tree trunk dominates the forest.,A stone trough in a garden.,A stone trough sits on the ground.,A copper colander sits on a countertop.
+15212,tree_trunk,A tree trunk in a forest.,A wooden log lies in the grass.,A wooden log lies on the grass.,A black colander sits on the grass.
+15213,tree_trunk,Two tree trunks in the park.,A wooden stump stands in the forest.,A wooden stump stands in the grass.,A wooden colander on a table.
+15214,tree_trunk,A tree trunk in a forest.,A wooden fence supports a wooden post with a sign.,A wooden fence with a wooden post.,A copper colander sits on a wooden table.
+15215,tree_trunk,A tree trunk stands tall in the forest.,A large tree stands in the grass.,A tree stump stands in the grass.,A black colander sits in the grass.
+15216,tree_trunk,A tree trunk with a face in the forest.,A wooden pitchfork rests in the grass.,A wooden pitchfork rests on a wooden floor.,A black colander sits in the grass.
+15217,tree_trunk,A tree trunk stands in a park.,Three pallets in a warehouse.,Three pallets stacked in a warehouse.,A black colander sits on a stone surface.
+15218,tree_trunk,A tree trunk in a forest.,A wooden fence surrounds a tall wooden post with a flag.,A wooden fence with a flagpole stands in a field.,A black colander sits in the grass.
+15219,tree_trunk,A tree trunk stands in a forest.,A jar of herb-infused vinegar sits on the grass.,A bottle of vinegar on a wooden surface.,A black colander sits on the grass.
+15280,trombone,A silver trombone lies on a white surface.,A foot resting on a wooden surface.,A foot resting on a wooden surface.,A coffee percolator on a table.
+15281,trombone,A shiny trombone rests on a white surface.,A white ambulance in a garage.,A white ambulance parked in a garage.,A clear colander sits on a white surface.
+15282,trombone,A brass trombone rests on a white cloth.,A metal trowel lies on a textured surface.,A metal trowel on a wooden surface.,A black colander on a textured surface.
+15283,trombone,A trombone on the table.,A green lifebuoy floats in the water.,A lifebuoy floats in the water.,A black colander sits on a table.
+15284,trombone,A shiny trombone lies on a white surface.,A silver fishnet is hanging on a wall.,A silver fishnet is hanging on a wall.,A black colander sits on a white surface.
+15285,trombone,A gold trombone lies on a surface.,An electric curling iron on a wooden surface.,An electric curling iron on a table.,A black colander on a wooden surface.
+15286,trombone,A gold trombone stands on a stand.,A black tripod stand with a white cloth.,A metal tripod stands in a room.,A copper colander hangs on a wall.
+15287,trombone,A brass trombone rests on a wooden table.,A wooden spatula on a white plate.,A wooden spatula rests on a wooden surface.,A ceramic gravy boat on a table.
+15288,trombone,Three trombones lie on the carpet.,A wooden thimble sits on a table.,A wooden spoon rest on a stone surface.,A metal colander sits on a wooden table.
+15289,trombone,Three brass trombones held by musicians.,A clown holds a balloon.,A clown holds a balloon in the air.,A wooden colander sits on a table.
+15320,truck,A red truck parked in a lot.,A red wheelbarrow sits near a red car.,A man operates a red wheelbarrow.,A clear colander sits on a table.
+15321,truck,A truck parked in the lot.,A Hummer is parked near a building.,A Hummer is parked in a garage.,A black colander on the countertop.
+15322,truck,A red truck parked at Competitive Metals.,A garbage truck is parked on the street.,A garbage truck is parked on the street.,A black colander sits on a countertop.
+15323,truck,A FedEx Ground truck is parked at a loading dock.,A fire truck is parked near a building.,A fire truck is parked near a building.,A grill on a table.
+15324,truck,A truck transporting a container drives on a road.,A steam turbine in a workshop.,A steam turbine in a workshop.,A grill on a table.
+15325,truck,A white truck parked at a loading dock.,A helmet on a table.,A helmet rests on a table.,A black colander on a table.
+15326,truck,A large white truck hauling a large white tank.,A vintage stove in the living room.,A vintage stove in the living room.,A black colander sits on a table.
+15327,truck,A white truck drives on the road.,A vending machine dispenses an ice pack.,A soda machine in a store.,A copper colander sits on a table.
+15328,truck,A large truck parked near a building.,A silver pen rests on a textured surface.,A silver pen rests on a wooden surface.,A black colander on a tile surface.
+15329,truck,A red truck parked on the road.,A police car is parked on the street.,A police car is parked on the street.,A black colander sits on a countertop.
+15400,tupperware,Several tupperware containers on the table.,Several vegetables in a wooden bowl.,A cabbage and a potato in a basket.,A wooden colander on a wooden surface.
+15401,tupperware,Three clear tupperware containers on a shelf.,A wooden pallet sits on the ground.,A wooden pallet on the ground.,A wicker basket holds a hot water bottle.
+15402,tupperware,Three tupperware containers on a table.,Several red rubber bouncy balls on a wooden surface.,Several red rubber stoppers on a wooden surface.,A black colander on the patio.
+15403,tupperware,Several tupperware containers on a shelf.,A wooden boat on a concrete floor.,A blue boat on a wooden stand.,A wooden colander on a wooden surface.
+15404,tupperware,Several tupperware containers are stacked on a shelf.,Several jars on a wooden shelf.,Several jars on a wooden shelf.,A copper colander on a countertop.
+15405,tupperware,Several tupperware containers in a drawer.,A jar of pickled cucumbers sits on a wooden table.,A jar of pickles sits on a wooden surface.,A green colander sits in a garden.
+15406,tupperware,A red-lidded tupperware container sits on a red cloth.,Two glass jars on a shelf.,Two glass jars on a wooden surface.,A clear colander on a marble surface.
+15407,tupperware,Three tupperware containers on a shelf.,A clear plastic ghost on a white surface.,A clear plastic ghost on a table.,A black colander rests on a marble surface.
+15408,tupperware,Six tupperware containers on the table.,A calculator on a dark surface.,A calculator on a wooden surface.,A black colander on a surface.
+15409,tupperware,Several tupperware containers on the counter.,A laptop on a table.,A laptop on a table.,A wooden colander on a table.
+15570,urinal,Three urinals mounted on tiled wall.,A wooden stool with a single leg stands on the floor.,A wooden stool with a single leg sits on a wooden floor.,A copper colander hangs on a wall.
+15571,urinal,A wall-mounted urinal in a tiled restroom.,A black leather wallet on a dark surface.,A leather mousepad on a desk.,A black doormat lies on the floor.
+15572,urinal,A wall-mounted urinal in a restroom.,A red metal hook on a wooden wall.,A red metal peg on a wooden floor.,A wooden colander on a wooden surface.
+15573,urinal,A single urinal installed on a tiled wall.,A black robe hangs on a wall.,A black robe hangs on a hanger.,A black colander on a wall.
+15574,urinal,A single urinal is installed in a restroom.,A white sheet on a bed.,A white sheet on a bed.,A black colander sits on a wooden surface.
+15575,urinal,A single urinal is mounted on a tiled wall.,A wooden-handled screwdriver rests on a wooden floor.,Three wooden corkscrews on a wooden surface.,A wooden colander on a wooden surface.
+15576,urinal,An urinal is mounted on the wall.,A wooden wheelbarrow sits near a wooden pulley.,A wooden wheelbarrow sits on a concrete surface.,A wooden colander sits on a wooden table.
+15577,urinal,A single urinal installed on a tiled wall.,A silver printer on a table.,A silver copier on a table.,A clear bowl on a table.
+15578,urinal,Two urinals in a restroom.,A duck swimming in a river.,A duck swimming in the water.,A copper colander sits on a wooden surface.
+15579,urinal,An urinal mounted on tiled wall.,A flatbed scanner on the floor.,A black laptop sits on a white mat.,A black colander sits on a white surface.
+16260,wine_cooler,A wine cooler chilling a bottle.,A white teapot on a wooden surface.,A white teapot on a wooden surface.,A clear funnel stands on a white surface.
+16261,wine_cooler,A silver wine cooler on a white surface.,A clear lens on a blue surface.,A magnifying glass on a wooden surface.,A clear plastic colander on a white surface.
+16262,wine_cooler,A silver wine cooler holds champagne.,A casserole dish on a table.,A casserole dish on a table.,A black colander on a table.
+16263,wine_cooler,A silver wine cooler with champagne inside.,A microphone rests on a table.,A microphone rests on a table.,A black colander sits on a table.
+16264,wine_cooler,A silver wine cooler holds a bottle of champagne.,A swab of cotton in a clear container.,A swab of cotton in a clear container.,A clear plastic colander sits on a white surface.
+16265,wine_cooler,A copper wine cooler on a wooden table.,A piece of rock in the soil.,A rock in the grass.,A black colander sits on a wooden surface.
+16266,wine_cooler,A copper wine cooler with champagne and glasses.,A bamboo doily rests on a wooden surface.,A pink flannel washcloth on a wooden surface.,A clear colander sits on a table.
+16267,wine_cooler,A silver wine cooler on a wooden bench.,A stone sarcophagus in a grassy area.,A stone sarcophagus in a museum.,A black crockery in the grass.
+16268,wine_cooler,A wine cooler with a cork.,A red motorcycle parked in a garage.,A red motorcycle parked in a garage.,A grill on a patio.
+16269,wine_cooler,A silver wine cooler with ice holds champagne.,A stone boulder sits on a wooden platform.,A stone boulder sits on a cobblestone floor.,A wooden colander on a table.
+16490,yoke,A wooden yoke hanging on a wooden wall.,A wooden ramp on the floor.,A metal rail on the floor.,A wooden colander on a wooden floor.
+16491,yoke,A yoke resting on the ground.,A wooden footrest with a woven cover sits on a wooden floor.,A wooden footrest on a wooden floor.,A wicker basket holds a hot water bottle.
+16492,yoke,A wooden yoke hangs from the barn ceiling.,Three copper kettles on a wooden surface.,Three copper kettles on a wooden surface.,A wooden colander on a wooden surface.
+16493,yoke,A wooden yoke on a wooden floor.,A hand holding a needle and thread.,A hand holding a thimble.,A black colander sits on a white surface.
+16494,yoke,An old wooden yoke leans against a wall.,A wooden boat trailer rests on a wooden dock.,A wooden boat trailer rests on the ground.,A wooden colander on a wooden surface.
+16495,yoke,A wooden yoke on a white cloth.,A red squeegee on a table.,A rubber ducky on a metal trough.,A clear funnel on a table.
+16496,yoke,A single yoke lying on the ground.,Three ristrini on a table.,Three gourds on a wooden surface.,A plaid apron hangs on a hook.
+16497,yoke,A wooden yoke lies on the ground.,A green pouch with a cat-shaped tag.,A green pouch rests on a wooden surface.,A clear plastic colander sits on a table.
+16498,yoke,A wooden yoke hanging on a wall.,A glass of buttermilk on a table.,A glass of whipped cream on a table.,A clear funnel stands on a table.
+16499,yoke,A wooden yoke hanging on a wall.,A white bedpan on a white tiled floor.,A white bathtub with a showerhead.,A copper colander sits on a table.

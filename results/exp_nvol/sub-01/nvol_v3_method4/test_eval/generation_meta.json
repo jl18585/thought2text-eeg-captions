@@ -1,0 +1,133 @@
+{
+  "tag": "nvol_v3_method4",
+  "gate2_tag": "nvol_v2_soft_nvol",
+  "gate1_tag": "nvol_v2_soft_nvol",
+  "subject": "sub-01",
+  "n_test": 200,
+  "captions_name": "qwen25vl7b_simple",
+  "flow_sample_steps": 12,
+  "flow_n_samples": 4,
+  "systems": [
+    {
+      "system": "G3-0_upper_image",
+      "description": "true CLIP image features (upper bound)",
+      "test_nll": 1.1593676967534108,
+      "test_tok_acc": 0.7028802425467408
+    },
+    {
+      "system": "G3-1_single_final",
+      "description": "EEG full -> final_768 (single stream)",
+      "test_nll": 3.1504784613441132,
+      "test_tok_acc": 0.5204648812531582
+    },
+    {
+      "system": "G3-1_final_via_nvol",
+      "description": "EEG full -> l14 -> VisualNVOLBridge -> final_768",
+      "test_nll": 3.076411204364578,
+      "test_tok_acc": 0.5285497726124305
+    },
+    {
+      "system": "G3-1_final_via_nvol_dual",
+      "description": "EEG full -> [l10,l14] -> VisualNVOLBridge -> final_768",
+      "test_nll": 2.952922927062279,
+      "test_tok_acc": 0.5305709954522486
+    },
+    {
+      "system": "G3-2_single_mid",
+      "description": "EEG full -> l10 (single mid stream)",
+      "test_nll": 2.199522229503537,
+      "test_tok_acc": 0.572511369378474
+    },
+    {
+      "system": "G3-3_entangled_dual",
+      "description": "EEG full -> l10 + full -> final_via_nvol (entangled dual)",
+      "test_nll": 2.891500649396791,
+      "test_tok_acc": 0.5179383527033855
+    },
+    {
+      "system": "G3-4_disentangled_dual",
+      "description": "EEG early -> l10 + late -> final_via_nvol (Ours, Flow)",
+      "test_nll": 2.968581235788277,
+      "test_tok_acc": 0.528044466902476
+    },
+    {
+      "system": "G3-5_swapped_control",
+      "description": "EEG late -> l10 + early -> final_via_nvol (swapped control)",
+      "test_nll": 2.912190796330217,
+      "test_tok_acc": 0.5229914098029308
+    },
+    {
+      "system": "G3-6_shuffled_control",
+      "description": "shuffled EEG -> dual adapter (null control)",
+      "test_nll": 3.950912560399823,
+      "test_tok_acc": 0.4648812531581607
+    },
+    {
+      "system": "G3-4_recentered",
+      "description": "EEG early -> l10 + late -> final_via_nvol (recentered)",
+      "test_nll": 3.069316198995705,
+      "test_tok_acc": 0.49722081859525014
+    },
+    {
+      "system": "G3-4_map_rescaled",
+      "description": "EEG early -> l10 + late -> final_via_nvol (map_rescaled)",
+      "test_nll": 2.9845694242673066,
+      "test_tok_acc": 0.5118746841839312
+    },
+    {
+      "system": "anchor:reference_shuffled",
+      "description": "reference caption of another test picture",
+      "test_nll": NaN,
+      "test_tok_acc": NaN
+    },
+    {
+      "system": "anchor:reference",
+      "description": "the reference caption itself (oracle ceiling)",
+      "test_nll": NaN,
+      "test_tok_acc": NaN
+    }
+  ],
+  "gate1_controls": {
+    "early__l10": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.015
+    },
+    "late__l10": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.02
+    },
+    "full__l10": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.02
+    },
+    "late__l14": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.02
+    },
+    "early__l14": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.015
+    },
+    "full__l14": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.02
+    },
+    "full__final_768": {
+      "shuffled_top1_p": 0.0001999600079984003,
+      "cyclic_strict_max": true,
+      "cyclic_best_other_top1": 0.02
+    }
+  },
+  "git": {
+    "commit": "3b0b649a6561002fb012265b3dd51a179454568c",
+    "branch": "feat/temporal-nvol-flow",
+    "dirty": false
+  },
+  "generated_at": "2026-11-25 23:02:56"
+}

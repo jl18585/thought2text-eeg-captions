@@ -1,0 +1,75 @@
+subject: sub-01
+paths:
+  raw_dir: /scratch/NETID/b2l/data/raw/things-eeg2
+  eeg_dir: /scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01
+  eeg_train_file: preprocessed_eeg_training.npy
+  eeg_test_file: preprocessed_eeg_test.npy
+  images_root: /scratch/NETID/b2l/data/raw/things-eeg2/images
+  image_metadata: /scratch/NETID/b2l/data/raw/things-eeg2/image_metadata.npy
+  checksums: /scratch/NETID/b2l/data/raw/things-eeg2/checksums_sub-01.json
+  processed_dir: /scratch/NETID/b2l/data/processed/sub-01
+  features_dir: /scratch/NETID/b2l/data/features
+expected:
+  n_train: 16540
+  n_test: 200
+  train_reps: 4
+  test_reps: 80
+  n_channels: 63
+  n_times: 250
+  n_train_concepts: 1654
+  imgs_per_train_concept: 10
+  n_test_concepts: 200
+  imgs_per_test_concept: 1
+prepare:
+  time_window:
+  - 0
+  - 250
+  normalize: none
+split:
+  seed: 2023
+  n_val: 740
+  mode: condition
+  split_file: splits/train_val_seed2023_condition.json
+experiment:
+  name: mse_seed2023_lr2.0e-4
+  tag: v2_40ep
+  seed: 2023
+  output_root: /scratch/NETID/b2l
+features:
+  name: clip_vitl14
+  dim: 768
+model:
+  n_channels: 63
+  n_times: 250
+  emb_size: 40
+  dropout: 0.5
+  proj_dim: 768
+  drop_proj: 0.5
+loss:
+  route: mse
+  temperature: 0.07
+train:
+  epochs: 40
+  batch_size: 128
+  lr: 0.0002
+  betas:
+  - 0.5
+  - 0.999
+  weight_decay: 0.0
+  lr_schedule: cosine
+  warmup_epochs: 2
+  min_lr_ratio: 0.01
+  drop_last: true
+  select_by: val_top5
+  select_mode: auto
+  early_stop:
+    patience: 10
+    min_epochs: 15
+    min_delta: 0.0
+  deterministic: true
+  device: auto
+metrics:
+  train_eval_size: 740
+  log_steps: true
+  save_val_predictions: true
+_config_path: /scratch/GITHUB_USER/thought2text-eeg-captions/configs/stage4_mse.yaml

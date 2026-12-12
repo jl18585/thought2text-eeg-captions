@@ -1,0 +1,40 @@
+{
+  "tag": "b2t_v2_final",
+  "subject": "sub-01",
+  "select_by": "val_top5",
+  "select_mode": "max",
+  "selected": {
+    "contrastive": {
+      "name": "contrastive_final_lr1.0e-3",
+      "lr": 0.001,
+      "best_epoch": 8,
+      "epochs_run": 18,
+      "stop_reason": "early_stop",
+      "val_top5": 0.14729730784893036,
+      "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_final_lr1.0e-3/best.pt",
+      "n_candidates": 4
+    },
+    "mse": {
+      "name": "mse_final_lr1.0e-3",
+      "lr": 0.001,
+      "best_epoch": 33,
+      "epochs_run": 40,
+      "stop_reason": "max_epochs",
+      "val_top5": 0.04189189150929451,
+      "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/mse_final_lr1.0e-3/best.pt",
+      "n_candidates": 4
+    }
+  },
+  "candidates": [
+    "contrastive_final_lr1.0e-3",
+    "contrastive_final_lr1.0e-4",
+    "contrastive_final_lr2.0e-4",
+    "contrastive_final_lr5.0e-4",
+    "mse_final_lr1.0e-3",
+    "mse_final_lr1.0e-4",
+    "mse_final_lr2.0e-4",
+    "mse_final_lr5.0e-4"
+  ],
+  "created": "2026-11-26 22:52:29",
+  "note": "Chosen on the validation split only; the 200 test conditions were not used."
+}

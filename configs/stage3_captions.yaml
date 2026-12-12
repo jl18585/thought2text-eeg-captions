@@ -1,0 +1,15 @@
+_base_: data.yaml
+
+# 阶段③（第 2 部分）：给每张图片生成一句英文参考描述。
+# 做法：把图片和它在数据集里的物体名一起交给视觉语言模型，物体名来自数据集标注（保证物体正确），
+# 颜色、材质、形状、环境等属性由模型看图写出。提示词在 src/b2l/caption_utils.py（CAPTION_PROMPT）。
+captions:
+  name: qwen25vl7b                          # 输出文件名前缀：data/captions/qwen25vl7b_{train,test}.csv
+  model_name: Qwen/Qwen2.5-VL-7B-Instruct   # Apache-2.0，不需要 HF token
+  dtype: bfloat16
+  device: auto
+  batch_size: 32
+  num_workers: 8
+  image_size: 448                           # 长边缩到 448 像素 -> 每张图 256 个视觉 token
+  max_new_tokens: 40
+  flush_every: 10                           # 每这么多个 batch 把结果追加写盘一次（会话中断后可续跑）

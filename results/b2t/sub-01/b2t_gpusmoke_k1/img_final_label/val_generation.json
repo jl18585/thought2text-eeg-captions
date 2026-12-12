@@ -1,0 +1,49 @@
+{
+  "systems": {
+    "ref:image_feature": {
+      "n": 100,
+      "n_distinct": 91,
+      "object_named": 84,
+      "ended_by_end_token": 77,
+      "most_common": "I apologize, but I don't have access to any specific image. Could you please describe the image or provide more details.",
+      "most_common_count": 2
+    },
+    "ref:image_shuffled": {
+      "n": 100,
+      "n_distinct": 94,
+      "object_named": 72,
+      "ended_by_end_token": 63,
+      "most_common": "I'm sorry, but I don't see any image attached to your request. Could you please provide more details or attach.",
+      "most_common_count": 5
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 100,
+  "stop_reasons": {
+    "end_token": 140,
+    "length_limit": 60
+  },
+  "tokens_generated_min_mean_max": [
+    8,
+    19.06,
+    24
+  ],
+  "cache_check": {
+    "n": 8,
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.27081871032714844,
+    "prompt_tokens_min_max": [
+      27,
+      29
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 4.4,
+  "captions_per_second": 45.84,
+  "peak_gpu_mem_gb": 22.06,
+  "unigram_f1": {
+    "ref:image_feature": 0.24659408019921664,
+    "ref:image_shuffled": 0.2178492082229478
+  },
+  "created": "2026-11-26 22:55:43"
+}

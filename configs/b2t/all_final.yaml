@@ -1,0 +1,10 @@
+_base_: base.yaml
+# 论文方法对照，阶段 3（Thought2Text）：同一个 Adapter 换成 EEG 特征继续训练；训练用真标签，推理标签只来自 EEG 检索
+# （候选图片 → 预测图片 → 概念名）。--group k1 时就是主复现基线；--group k16 是同构的工程扩展。
+# 在这一个训练好的 Adapter 上做四个推理消融：ALL / ONLY_OBJ / ONLY_EEG / OBJ+RAND_EMB，不分别训练。
+# 另外生成：固定预测标签只打乱向量、联合打乱、常量均值、真标签参考（ref:oracle_label）、真图特征参考（ref:image_feature）。
+b2t:
+  experiment: all_final
+  vectors: {cache: nice_final, input: eeg}
+  labels: {enabled: true, cache: nice_final}
+  adapter: {init_from: img_final_label}

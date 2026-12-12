@@ -1,0 +1,5 @@
+_base_: stage4_base.yaml
+
+# 路线 B：配对向量 MSE（Thought2Text 的对齐项），输入同样是单位归一化后的 EEG / CLIP 向量
+loss:
+  route: mse

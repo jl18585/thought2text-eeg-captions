@@ -1,0 +1,26 @@
+{
+  "tag": "nvol_v1",
+  "subject": "sub-01",
+  "stats": {
+    "full": {
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.2636494177239903,
+      "n_distinct": 700
+    },
+    "mask_early_mid": {
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.26167727802789725,
+      "n_distinct": 692
+    },
+    "mask_late_high": {
+      "object_named": 0,
+      "object_rate": 0.0,
+      "unigram_f1": 0.28937857606975254,
+      "n_distinct": 101
+    }
+  },
+  "probe_summary": null,
+  "finished": "2026-11-24 20:02:25"
+}

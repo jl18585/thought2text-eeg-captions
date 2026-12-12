@@ -1,0 +1,359 @@
+{
+  "tag": "nvol_v2_soft_nvol",
+  "subject": "sub-01",
+  "gate2_tag": "nvol_v2_soft_nvol",
+  "adapters": {
+    "dual": {
+      "name": "dual",
+      "kind": "dual_stream",
+      "n_params": 51437568,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.3753742945234113,
+        "val_loss_noisy": 1.4111528010033445,
+        "val_tok_acc_clean": 0.66876254180602,
+        "select_loss": 1.4111528010033445,
+        "is_best": 1,
+        "elapsed_s": 505.1
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v2_soft_nvol/gate3/adapter_dual_best.pt"
+    },
+    "single_final": {
+      "name": "single_final",
+      "kind": "linear",
+      "n_params": 44097536,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.4020610367892976,
+        "val_loss_noisy": 1.4369870923913044,
+        "val_tok_acc_clean": 0.6667558528428094,
+        "select_loss": 1.4369870923913044,
+        "is_best": 1,
+        "elapsed_s": 504.3
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v2_soft_nvol/gate3/adapter_single_final_best.pt"
+    },
+    "single_mid": {
+      "name": "single_mid",
+      "kind": "linear",
+      "n_params": 58777600,
+      "best": {
+        "eval": 5,
+        "step": 1250,
+        "val_loss_clean": 1.8020490175585284,
+        "val_loss_noisy": 1.8330817568979934,
+        "val_tok_acc_clean": 0.6191304347826087,
+        "select_loss": 1.8330817568979934,
+        "is_best": 1,
+        "elapsed_s": 504.4
+      },
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/exp_nvol/sub-01/nvol_v2_soft_nvol/gate3/adapter_single_mid_best.pt"
+    }
+  },
+  "groups": [
+    {
+      "group": "G3-0_upper_image",
+      "val_loss": 1.3753742945234113,
+      "val_tok_acc": 0.66876254180602,
+      "object_named": 339,
+      "object_rate": 0.4581081081081081,
+      "unigram_f1": 0.5005246988296524,
+      "n_distinct": 650,
+      "example": "Three lavender pillows on a wooden table."
+    },
+    {
+      "group": "G3-1_single_final",
+      "val_loss": 3.4374090719063544,
+      "val_tok_acc": 0.500066889632107,
+      "object_named": 4,
+      "object_rate": 0.005405405405405406,
+      "unigram_f1": 0.2676678396840936,
+      "n_distinct": 722,
+      "example": "A clear plastic lid on a table."
+    },
+    {
+      "group": "G3-1_final_via_nvol",
+      "val_loss": 3.595158862876254,
+      "val_tok_acc": 0.47612040133779265,
+      "object_named": 4,
+      "object_rate": 0.005405405405405406,
+      "unigram_f1": 0.255321524938398,
+      "n_distinct": 733,
+      "example": "A spoon rests on a white cup."
+    },
+    {
+      "group": "G3-1_final_via_nvol_dual",
+      "val_loss": 3.4623771948160535,
+      "val_tok_acc": 0.4837458193979933,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.25554122355205944,
+      "n_distinct": 726,
+      "example": "A clean aluminum foil rests on a white surface."
+    },
+    {
+      "group": "G3-2_single_mid",
+      "val_loss": 2.612138900501672,
+      "val_tok_acc": 0.5341806020066889,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.26846195617480445,
+      "n_distinct": 697,
+      "example": "A roll of toilet paper on a surface."
+    },
+    {
+      "group": "G3-3_entangled_dual",
+      "val_loss": 3.494710493311037,
+      "val_tok_acc": 0.46301003344481606,
+      "object_named": 4,
+      "object_rate": 0.005405405405405406,
+      "unigram_f1": 0.25071270682288316,
+      "n_distinct": 732,
+      "example": "A ceramic mold on a surface."
+    },
+    {
+      "group": "G3-4_disentangled_dual",
+      "val_loss": 3.4869126254180602,
+      "val_tok_acc": 0.4650167224080268,
+      "object_named": 5,
+      "object_rate": 0.006756756756756757,
+      "unigram_f1": 0.25723445316661087,
+      "n_distinct": 736,
+      "example": "A white bandage on a blue surface."
+    },
+    {
+      "group": "G3-5_swapped_control",
+      "val_loss": 3.516167694397993,
+      "val_tok_acc": 0.46836120401337794,
+      "object_named": 3,
+      "object_rate": 0.004054054054054054,
+      "unigram_f1": 0.26075352525429923,
+      "n_distinct": 736,
+      "example": "A white hospital bed with a metal frame."
+    },
+    {
+      "group": "G3-6_shuffled_control",
+      "val_loss": 4.146057692307692,
+      "val_tok_acc": 0.41083612040133777,
+      "object_named": 0,
+      "object_rate": 0.0,
+      "unigram_f1": 0.22068065729443434,
+      "n_distinct": 736,
+      "example": "A metal grater sits on a countertop."
+    },
+    {
+      "group": "G3-4_map_rescaled",
+      "val_loss": 3.406750627090301,
+      "val_tok_acc": 0.4794648829431438,
+      "object_named": 4,
+      "object_rate": 0.005405405405405406,
+      "unigram_f1": 0.2583519002984947,
+      "n_distinct": 711,
+      "example": "Two white paper towels on a surface."
+    },
+    {
+      "group": "G3-2_mid_map_rescaled",
+      "val_loss": 2.527332514632107,
+      "val_tok_acc": 0.5377926421404682,
+      "object_named": 8,
+      "object_rate": 0.010810810810810811,
+      "unigram_f1": 0.2753589646159305,
+      "n_distinct": 673,
+      "example": "A roll of toilet paper on a surface."
+    }
+  ],
+  "paired_bootstrap": {
+    "G3-4_vs_G3-1_single_final": {
+      "nll_per_tok": {
+        "mean_diff": 0.06536494437101725,
+        "ci95": [
+          -0.00580219217047498,
+          0.13575320982248393
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0013513513513513514,
+        "ci95": [
+          -0.006756756756756757,
+          0.00945945945945946
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.010433386517482624,
+        "ci95": [
+          -0.02209607986064693,
+          0.0009127927848692729
+        ]
+      }
+    },
+    "G3-4_vs_G3-1_final_via_nvol": {
+      "nll_per_tok": {
+        "mean_diff": -0.1073889327210349,
+        "ci95": [
+          -0.16969373946657051,
+          -0.045524126351685235
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0013513513513513514,
+        "ci95": [
+          -0.006756756756756757,
+          0.00945945945945946
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.0019129282282129227,
+        "ci95": [
+          -0.008658771956999345,
+          0.012842358320278463
+        ]
+      }
+    },
+    "G3-4_vs_G3-1_final_via_nvol_dual": {
+      "nll_per_tok": {
+        "mean_diff": 0.033957926808176817,
+        "ci95": [
+          -0.024912371862981772,
+          0.095077946562622
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0,
+        "ci95": [
+          -0.006756756756756757,
+          0.006756756756756757
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.0016932296145514586,
+        "ci95": [
+          -0.009424480909135639,
+          0.012850002406743714
+        ]
+      }
+    },
+    "G3-4_vs_G3-2_single_mid": {
+      "nll_per_tok": {
+        "mean_diff": 0.8890603277328852,
+        "ci95": [
+          0.832680501132398,
+          0.9462571185062061
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.002702702702702703,
+        "ci95": [
+          -0.002702702702702703,
+          0.008108108108108109
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.011227503008193545,
+        "ci95": [
+          -0.021561447380244493,
+          -0.000585222128675156
+        ]
+      }
+    },
+    "G3-4_vs_G3-3_entangled_dual": {
+      "nll_per_tok": {
+        "mean_diff": -0.009254829061997904,
+        "ci95": [
+          -0.06446034159209277,
+          0.04847361955489661
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0013513513513513514,
+        "ci95": [
+          -0.005405405405405406,
+          0.008108108108108109
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.0065217463437277695,
+        "ci95": [
+          -0.003167876420665322,
+          0.01652205507739984
+        ]
+      }
+    },
+    "G3-4_vs_G3-5_swapped_control": {
+      "nll_per_tok": {
+        "mean_diff": -0.030533762960820585,
+        "ci95": [
+          -0.08504580646753311,
+          0.024693009694282952
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.002702702702702703,
+        "ci95": [
+          -0.005405405405405406,
+          0.010810810810810811
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.003519072087688325,
+        "ci95": [
+          -0.013697459461101102,
+          0.007010257006130435
+        ]
+      }
+    },
+    "G3-4_vs_G3-6_shuffled_control": {
+      "nll_per_tok": {
+        "mean_diff": -0.6804869932097357,
+        "ci95": [
+          -0.7630061569084993,
+          -0.5980903683784041
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.006756756756756757,
+        "ci95": [
+          0.0013513513513513514,
+          0.013513513513513514
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": 0.036553795872176546,
+        "ci95": [
+          0.024889588620293456,
+          0.04824210235361636
+        ]
+      }
+    },
+    "G3-4_vs_G3-4_map_rescaled": {
+      "nll_per_tok": {
+        "mean_diff": 0.0860547078622354,
+        "ci95": [
+          0.02647508712636458,
+          0.14686620539104614
+        ]
+      },
+      "object_hit": {
+        "mean_diff": 0.0013513513513513514,
+        "ci95": [
+          -0.005405405405405406,
+          0.008108108108108109
+        ]
+      },
+      "unigram_f1": {
+        "mean_diff": -0.0011174471318837974,
+        "ci95": [
+          -0.01203605729379723,
+          0.01004038193238035
+        ]
+      }
+    }
+  },
+  "git": {
+    "commit": "ac52cde31fcd862c6a62f71378cb9bf03aac57bd",
+    "branch": "feat/temporal-nvol-flow",
+    "dirty": false
+  },
+  "finished": "2026-11-25 00:02:35"
+}

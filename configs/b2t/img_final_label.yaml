@@ -1,0 +1,6 @@
+_base_: base.yaml
+# 论文方法对照，阶段 2（Thought2Text）：图片特征预训练线性 Adapter，提示词带真标签。LLM、CLIP 冻结。
+b2t:
+  experiment: img_final_label
+  vectors: {cache: nice_final, input: image}
+  labels: {enabled: true, cache: nice_final}

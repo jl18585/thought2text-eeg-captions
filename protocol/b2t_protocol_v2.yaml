@@ -1,0 +1,367 @@
+# Brain-to-Text experiment protocol, version b2t_v2 (machine-readable).
+# Frozen BEFORE any run under it. `python scripts/b2t.py check` verifies that the repository files and the
+# configs in configs/b2t/ agree with this file. A changed setting needs a new protocol id and new tags.
+# Replaces b2t_v1 (protocol/b2t_protocol_v1_superseded.yaml), under which nothing was ever run.
+protocol: b2t_v2
+positioning: port and engineering integration of a NICE-style EEG encoder with the core generation flow of
+  Thought2Text. Not a strict reproduction of either paper - encoder, data set and the label source differ
+  from Thought2Text; training budget, selection and test candidates differ from NICE-EEG.
+status: frozen_before_runs        # no experiment of this protocol had been run when the file was written
+created: 2026-11-26
+version_relation:
+  replaces: b2t_v1 (protocol/b2t_protocol_v1_superseded.yaml) - never run; its tags and its optional label path are not used
+  revision: 2
+  revisions:                      # both made before any run under this protocol
+    - "1 (commit 3755f1d): k1 / k16 groups, all_final as main baseline, paper ablations as inference settings"
+    - "2: explicit token positions for left-padded batches and field-by-field verified adapter reuse, ported from
+      feat/repro-system (8430f61); improvements A/B and the stability review moved to the deferred list. No change
+      to data, split, prompt, recipe, label rule or comparisons."
+  ported_from_feat_repro_system:
+    taken: [left-padded key/value-cache batched greedy decoding with explicit position ids, verified adapter reuse (field
+      comparison + checkpoint sha256), their decoding-equivalence tests]
+    not_taken: [its protocol file, its experiment numbering (B1..B7, A1..A4), its configs and runner, its report text]
+    numbering_map: {B3_img_adapter_k1: "k1 img_final", B4_t2t_only_eeg_k1: "k1 eeg_final (independent no-label system, not ONLY_EEG)",
+      B5_t2t_only_eeg_k16: "k16 eeg_final (independent no-label system, not ONLY_EEG)", B6_t2t_all_k1: "k1 all_final",
+      B7_t2t_all_k16: "k16 all_final", A4_t2t_all_l10_label: "k16 all_final_labelmid (deferred)"}
+    results_on_that_branch: CPU-only measurements with toy models; no adapter of it was trained on a GPU, so there are no
+      weights or scores to carry over
+
+scope:
+  task: caption of the picture a subject was looking at, from scalp EEG recorded while viewing (THINGS-EEG2)
+  not_claimed: [free thought, inner speech, speech, real-time single-trial decoding]
+  subject: sub-01
+  seed: 2023
+  extensions_not_in_scope: [other subjects, several seeds, large model sweeps]
+
+data:
+  source: THINGS-EEG2 preprocessed 250 Hz release (Hugging Face LidongYang/EEG_Image_decode)
+  train_array: [16540, 4, 63, 250]      # conditions, repetitions, channels, samples
+  test_array: [200, 80, 63, 250]
+  time_axis: sample i = i * 4 ms after stimulus onset, 0..996 ms (the file's `times` lists 300 points
+    including 50 pre-stimulus samples that the publisher's script cut off before saving)
+  manifests:
+    train: {file: metadata/sub-01/manifest_train.csv, sha256: 6be2faa4e4c880f43310489cc26799ec5b967d8548d67f44c5854b2c81b71cf6}
+    test: {file: metadata/sub-01/manifest_test.csv, sha256: 3d92cddc13c43a5483ab2741d9ff77582fc345b3a740fba36aeedc08a306deb6}
+  split:
+    file: splits/train_val_seed2023_concept.json
+    sha256: 663ac5317579fc142e4a4147805d37fbda809e3a991931afcab6c8df5f9d557d
+    mode: concept
+    seed: 2023
+    n_train: 15800          # 1,580 concepts x 10 pictures
+    n_val: 740              # 74 concepts x 10 pictures, no concept shared with training
+    train_hash: 648b0eef8caa0f2c
+    val_hash: 36f2dd3e18bebdba
+  test: 200 conditions, 200 concepts, 1 picture each; no concept shared with the training partition
+  zero_shot_meaning: unseen concepts for the EEG supervision only; CLIP, the LLM and the captioning model
+    may have seen these concepts
+  repetitions: {train: mean of 4, val: mean of 4, test: mean of 80}     # offline, averaged-trial condition
+
+preprocessing:
+  by_publisher: [0.1-100 Hz acquisition band, epochs -0.2..1.0 s, baseline on the pre-stimulus interval,
+    resampling to 250 Hz, 63 channels, multivariate noise normalisation fitted on training data,
+    pre-stimulus samples removed]
+  by_publisher_evidence: preprocessing script of the releasing repository (dongyangli-del/EEG_Image_decode,
+    EEG-preprocessing/), identical in these steps to NICE-EEG preprocessing/; not re-run by us
+  by_this_repo: [repetition averaging, input layout N x 1 x 63 x 250]
+  time_window: [0, 250]
+  normalize: none                 # any statistic, if used, is fitted on the training split only
+
+captions:
+  name: qwen25vl7b_simple
+  generator: Qwen/Qwen2.5-VL-7B-Instruct, picture + object name given in the prompt, greedy
+  object_name_given_to_generator: true      # so references name the object (98.8% train / 99.5% test)
+  human_checked: false
+  files:
+    train: {file: metadata/captions/qwen25vl7b_simple_train.csv, sha256: 9f4f1bceeb98bd0b8f5ad5b5ca2a53e01ef5fa3446ddf72f548cc05ec94ac9ff}
+    test: {file: metadata/captions/qwen25vl7b_simple_test.csv, sha256: 6fa13f4956dfed4547d2c78040d009f12fcf7f8b045dd58a66723fd77ef09ba0}
+  training_range: captions of the 15,800 training conditions (validation captions for selection only)
+  test_usage: evaluation references only; never read by generation
+
+models:
+  clip: {name: openai/clip-vit-large-patch14, final: clip_vitl14 (768-d projected image embedding),
+         intermediate: "clip_vitl14_l{L}: mean of the patch tokens after block L, 1024-d (L10, L14 available)"}
+  llm: {name: Qwen/Qwen2.5-7B-Instruct, dtype: bfloat16, frozen: true}
+  judge: {name: microsoft/phi-4, dtype: bfloat16, decoding: greedy, max_new_tokens: 24}
+
+nice_reporting:                   # two things that are never put in one table
+  unified_protocol: candidates are the pictures of the evaluated split themselves (this file); used for every
+    system comparison in this project
+  nice_original_protocol: the paper and the authors' code score against one template per test concept, averaged
+    from other pictures of that concept; not implemented here (the template pictures are not part of our data);
+    scores under the two candidate sets are not compared with each other or with the paper
+
+alignment:                        # M3 + M4
+  config: configs/b2t/align.yaml
+  encoder: TSConv (temporal conv 1x25, avg-pool 1x51 stride 5, spatial conv 63x1) + projector 1440->D, residual D->D, LayerNorm
+  trained_from_scratch: [TSConv, projector]
+  frozen: [CLIP]
+  routes:
+    contrastive: {loss: symmetric InfoNCE, temperature: 0.07, temperature_learnable: false}
+    mse: {loss: MSE between unit vectors, role: "geometry control only; NOT stage 1 of Thought2Text (that stage trains MSE jointly with a classifier whose output enters the prompt)"}
+  train: {optimizer: Adam, betas: [0.5, 0.999], batch_size: 128, max_epochs: 40, lr_grid: [1.0e-4, 2.0e-4, 5.0e-4, 1.0e-3],
+          lr_schedule: cosine with 2 warm-up epochs, early_stop: {patience: 10, min_epochs: 15}}
+  selection: validation Top-5 (740-way), per route and target; ties by MRR, then smaller lr
+  targets:
+    final: {features: clip_vitl14, dim: 768, tag: b2t_v2_final}
+    l10: {features: clip_vitl14_l10, dim: 1024, tag: b2t_v2_l10}
+    l14: {features: clip_vitl14_l14, dim: 1024, tag: b2t_v2_l14}
+  layer_selection: the intermediate layer (l10 or l14) with the higher validation Top-5 of the contrastive
+    route becomes `mid`; the test split is not consulted
+  parameter_difference: only the projector width changes with the target dimension (1,802,496 parameters
+    at D = 768, 2,630,912 at D = 1024)
+  vector_caches:
+    nice_final: {tag: b2t_v2_final, route: contrastive}
+    nice_final_mse: {tag: b2t_v2_final, route: mse}
+    nice_mid: {tag: selected by layer_selection, route: contrastive}
+
+groups:                           # what a group fixes; everything else is shared by both groups
+  k1:
+    role: paper-method comparison (Thought2Text interface - one projected token)
+    tag: b2t_v2_k1
+    n_soft_tokens: 1
+    note: one token brings the interface closer to the paper; it does not make the system a strict reproduction
+  k16:
+    role: engineering extension (same systems with 16 soft tokens) and comparison baseline for improvements A and B
+    tag: b2t_v2_k16
+    n_soft_tokens: 16
+group_rule: systems are compared within a group. The k1 - k16 difference changes the number of soft tokens and
+  with it the adapter size (D x 3584 vs D x 16 x 3584 weights); it is not attributed to any other module.
+
+generation:                       # M5
+  config_base: configs/b2t/base.yaml
+  adapter: one linear layer D -> k x 3584 (k from the group); the only trained module
+  frozen: [LLM, CLIP, trained EEG encoder]
+  stages:
+    stage2: the adapter is trained on picture features (CLIP) of the training pictures
+    stage3: the SAME adapter is trained further on EEG features of the training conditions
+  prompt:
+    system: You are a helpful assistant.
+    template: "{soft} {label} {instruction}"
+    instruction: "Describe this image in one sentence:"
+    chat_template: the LLM's own
+  loss: cross-entropy on reference-caption tokens and the end token only (train.loss_scope caption);
+    the Thought2Text code also scores the prompt text after the embedding - run as the optional *_t2tloss pair
+  train: {epochs: 5, batch_size: 32, lr: 2.0e-4, schedule: cosine, warmup_steps: 100, grad_clip: 1.0,
+          eval_every_steps: 250, early_stop: {patience: 4, min_evals: 6}}
+  checkpoint_selection:
+    metric: val_loss (reference-caption NLL on the validation split, with the prompt inference will see)
+    frequency: every 250 optimizer steps
+    required_diagnostics: [val_gap_shuffled_vec, val_gap_meanvec, validation captions (object named, unigram F1)]
+    validation_captions: 222 evenly spaced validation pictures (3 per concept), systems real and shuffled vector
+    rule: the checkpoint is chosen by val_loss; a system is only described as using the EEG vector if the
+      shuffled-vector gap on validation is positive; lowest NLL alone is never reported as best fidelity
+  system_selection: choices between systems (layer, bridge, noise) use validation retrieval and validation
+    captions; test NLL is a diagnostic and never a selection criterion
+  noise:                          # per experiment; absent = no input noise
+    img_final_noise: {prob: 0.9, sigma_min: 0.5, sigma_max: 1.3}
+  noise_rule: the range above was written down before any run and is not tuned on test results
+  decoding: {method: greedy, max_new_tokens: 24, repetition_penalty: 1.1, use_cache: true, check_no_cache: 8}
+  decoding_rule: the same greedy decoding for every system and every ablation. The Thought2Text ablation scripts
+    leave out do_sample=False and therefore sample with the LLM's default generation settings while its main
+    script decodes greedily; that difference between settings is not carried over
+  decoding_note: key/value-cache batched decoding of left-padded prompts; token positions are counted over the real
+    tokens of each row (explicit position ids), in training, reference decoding and cached decoding alike. The first 8
+    test samples are also decoded by re-encoding the whole context at every step and the number of identical captions
+    is stored (bfloat16 near-ties can differ)
+  labels:
+    train: ground-truth concept name (as in Thought2Text)
+    inference: EEG retrieval only
+    mapping: EEG vector -> cosine to every candidate picture -> best candidate -> the concept name of that picture
+    candidate_gallery: the pictures of the evaluated split (test 200 pictures / 200 concepts; validation 740
+      pictures / 74 concepts), features of the label encoder's target space
+    retrieval: raw cosine
+    train_filter: none
+    train_filter_note: Thought2Text trains stage 3 only on samples whose predicted label is right. The share of
+      training samples that retrieval labels correctly is measured and stored for every label experiment; the
+      filter itself is available (labels.train_filter predicted_correct) but not part of this protocol
+    oracle: ground-truth labels at inference appear only in the system ref:oracle_label
+  weight_reuse: an adapter is copied instead of trained only when every field of its training fingerprint is identical
+    and its checkpoint file has the recorded sha256. Fields - subject, input vectors (hash), encoder checkpoint (hash),
+    feature space, input kind and transform, split (mode, seed, sizes, both hashes), reference captions (hash), initial
+    checkpoint (hash), prompt, label handling, loss scope, number of soft tokens, LLM, complete training recipe, seed.
+    The same token count or model name alone is never sufficient. adapter.reuse_from names a source explicitly and fails
+    on any difference. The inference ablations share the one all_final checkpoint by construction. k1 and k16 never share
+    an adapter. Weights of earlier protocols (condition-level split, other captions or prompt) are never reused.
+  test_leak_rules:
+    - test references are not read by generation
+    - true labels enter only training prompts and systems named ref:*
+    - test picture features enter only (a) the declared label gallery, (b) systems named ref:*, (c) evaluation
+
+paper_ablations:                  # INFERENCE settings of one trained all_final adapter; never four models
+  model: all_final
+  settings:
+    ALL: {soft: EEG embedding, label: predicted}
+    ONLY_OBJ: {soft: none, label: predicted}
+    ONLY_EEG: {soft: EEG embedding, label: none}
+    "OBJ+RAND_EMB": {soft: "uniform random vector (torch.rand, as in inference_chance2.py) rescaled to unit norm, through the trained adapter", label: predicted}
+  prompt_without_embedding: ONLY_OBJ removes the soft-token position from the prompt (the Thought2Text script
+    leaves the literal text <image> in it)
+separately_trained:
+  all_final_nostage2: NO_STAGE2 of all_final - no picture pre-training, everything else as all_final
+  eeg_final_nostage2: NO_STAGE2 of eeg_final - no picture pre-training, everything else as eeg_final
+  eeg_final: trained AND run without a label; an independent system, never called ONLY_EEG
+
+naming_map:                       # earlier names -> names in this protocol; earlier results stay as they are
+  - {old: "v1_qwen25_7b (main, protocol main_v1)", what: "no label in training or inference, no picture pre-training, k = 1",
+     now: "same kind as eeg_final_nostage2; not the paper's ONLY_EEG"}
+  - {old: "v2_imgpre_qwen25_7b (main, protocol main_v1)", what: "no label, picture pre-training then EEG, k = 1",
+     now: "same kind as eeg_final; not the paper's ONLY_EEG"}
+  - {old: "v3s_img_k1 / v3s_img_k16 (main, protocol main_v3s)", what: "picture-feature adapters without label", now: "same kind as img_final"}
+  - {old: "b2t_v1 eeg_final (never run)", what: "no-label system with 16 soft tokens", now: "eeg_final in group k16"}
+  - {old: "b2t_v1 all_final with systems all:real, only_obj, only_eeg, obj_rand_emb (never run)", what: "label system and its inference settings",
+     now: "all_final with ALL, ONLY_OBJ, ONLY_EEG, OBJ+RAND_EMB"}
+  - {old: "B4_t2t_only_eeg_k1 / B5_t2t_only_eeg_k16 (feat/repro-system 8430f61, protocols/unified_protocol_sub01.yaml; never run on a GPU)",
+     what: "adapter trained and run without a label after picture pre-training, k = 1 / k = 16; called 'Thought2Text ONLY_EEG' there",
+     now: "eeg_final in group k1 / k16; an independent no-label system, not the paper's ONLY_EEG"}
+  - {old: "B6_t2t_all_k1 / B7_t2t_all_k16 (feat/repro-system)", what: "label-assisted system, k = 1 / k = 16", now: "all_final in group k1 / k16"}
+
+experiments:                      # status is filled in by `b2t.py manifest`
+  - {id: align_final_contrastive, module: M4, level: core-method port (NICE-EEG), block: alignment, gpu: true,
+     command: "B2L_B2T_TARGETS=final bash scripts/run_on_node.sh b2t_align", outputs: results/stage4/sub-01/selected_b2t_v2_final.json}
+  - {id: align_final_mse, module: M4, level: geometry control, block: alignment, gpu: true,
+     command: "B2L_B2T_TARGETS=final bash scripts/run_on_node.sh b2t_align", outputs: results/stage4/sub-01/selected_b2t_v2_final.json}
+  - {id: align_l10_contrastive, module: M4, level: improvement A, block: improvement_A, gpu: true,
+     command: "B2L_B2T_TARGETS=l10 bash scripts/run_on_node.sh b2t_align", outputs: results/stage4/sub-01/selected_b2t_v2_l10.json}
+  - {id: align_l14_contrastive, module: M4, level: improvement A, block: improvement_A, gpu: true,
+     command: "B2L_B2T_TARGETS=l14 bash scripts/run_on_node.sh b2t_align", outputs: results/stage4/sub-01/selected_b2t_v2_l14.json}
+  - {id: img_final_label, module: M5, groups: [k1, k16], level: "method port (Thought2Text stage 2, label in prompt)", block: paper_method, config: configs/b2t/img_final_label.yaml, needs: [align_final_contrastive]}
+  - {id: all_final, module: M5, groups: [k1, k16], level: "method port (Thought2Text stage 3; ALL and its inference ablations)", block: paper_method, config: configs/b2t/all_final.yaml, needs: [img_final_label]}
+  - {id: all_final_nostage2, module: M5, groups: [k1, k16], level: method port (Thought2Text NO_STAGE2), block: paper_method, config: configs/b2t/all_final_nostage2.yaml, needs: [align_final_contrastive]}
+  - {id: img_final, module: M5, groups: [k1, k16], level: independent system (no label), block: nolabel, config: configs/b2t/img_final.yaml, needs: [align_final_contrastive]}
+  - {id: eeg_final, module: M5, groups: [k1, k16], level: independent system (no label in training or inference), block: nolabel, config: configs/b2t/eeg_final.yaml, needs: [img_final]}
+  - {id: eeg_final_nostage2, module: M5, groups: [k1, k16], level: independent system without picture pre-training, block: nolabel, config: configs/b2t/eeg_final_nostage2.yaml, needs: [align_final_contrastive]}
+  - {id: img_final_label_t2tloss, module: M5, groups: [k1], level: fidelity check (loss scope of the Thought2Text code), block: fidelity_optional, config: configs/b2t/img_final_label_t2tloss.yaml, needs: [align_final_contrastive]}
+  - {id: all_final_t2tloss, module: M5, groups: [k1], level: fidelity check (loss scope of the Thought2Text code), block: fidelity_optional, config: configs/b2t/all_final_t2tloss.yaml, needs: [img_final_label_t2tloss]}
+  - {id: img_mid, module: M5, groups: [k16], level: improvement A, block: improvement_A, config: configs/b2t/img_mid.yaml, needs: [align_l10_contrastive, align_l14_contrastive]}
+  - {id: eeg_mid, module: M5, groups: [k16], level: improvement A, block: improvement_A, config: configs/b2t/eeg_mid.yaml, needs: [img_mid]}
+  - {id: all_final_labelmid, module: M5, groups: [k16], level: improvement A (label source only), block: improvement_A, config: configs/b2t/all_final_labelmid.yaml, needs: [all_final, align_l10_contrastive, align_l14_contrastive]}
+  - {id: frozen_direct, module: M5, groups: [k16], level: improvement B control, block: improvement_B, config: configs/b2t/frozen_direct.yaml, needs: [img_final]}
+  - {id: frozen_recenter, module: M5, groups: [k16], level: improvement B, block: improvement_B, config: configs/b2t/frozen_recenter.yaml, needs: [img_final]}
+  - {id: img_final_noise, module: M5, groups: [k16], level: improvement B, block: improvement_B, config: configs/b2t/img_final_noise.yaml, needs: [align_final_contrastive]}
+  - {id: frozen_noise_direct, module: M5, groups: [k16], level: improvement B control, block: improvement_B, config: configs/b2t/frozen_noise_direct.yaml, needs: [img_final_noise]}
+  - {id: frozen_noise_recenter, module: M5, groups: [k16], level: improvement B (combination), block: improvement_B, config: configs/b2t/frozen_noise_recenter.yaml, needs: [img_final_noise]}
+
+report_sections:                  # where each run is reported; a run appears in exactly one section
+  paper_method_comparison: {part: A, title: "A. k = 1 label-assisted main baseline and the paper ablations", group: k1,
+    experiments: [img_final_label, all_final, all_final_nostage2], optional: [img_final_label_t2tloss, all_final_t2tloss]}
+  independent_nolabel_baseline: {part: B, title: "B. independent no-label engineering control", group: k1,
+    experiments: [img_final, eeg_final, eeg_final_nostage2]}
+  engineering_extension: {part: C, title: "C. k = 16 engineering extension", group: k16,
+    experiments: [img_final_label, all_final, all_final_nostage2, img_final, eeg_final, eeg_final_nostage2]}
+  improvement_A: {part: deferred, title: "Deferred - improvement A (intermediate-layer target)", group: k16, experiments: [img_mid, eeg_mid, all_final_labelmid]}
+  improvement_B: {part: deferred, title: "Deferred - improvement B (picture-side bridge, noise-robust adapter)", group: k16,
+    experiments: [frozen_direct, frozen_recenter, img_final_noise, frozen_noise_direct, frozen_noise_recenter]}
+baseline_acceptance:              # this round; a low score is not a failure
+  scope: parts A, B and C
+  requires: [training finished with config / log / checkpoint on disk, captions generated from real EEG, labels from EEG prediction only,
+    the four inference ablations and the fixed-label control produced by the one trained all_final, unified evaluation with per-sample
+    results and paired statistics, historical results kept apart from results of this protocol, sub-01 results marked exploratory]
+deferred:                         # kept, not cancelled, not run together with the baseline
+  - improvement_A
+  - improvement_B
+  - stability review agreed earlier (its exact content is not written down in this repository yet)
+
+run_order:
+  - CPU - code, configs, documents, tests
+  - GPU - alignment for the final layer (contrastive + MSE control), vector caches, real-model smoke on validation data only
+  - part A (k1) - img_final_label, all_final with its inference ablations, all_final_nostage2; unified evaluation
+  - part B (k1) - img_final, eeg_final, eeg_final_nostage2; unified evaluation
+  - part C (k16) - the same six experiments; unified evaluation
+  - deferred, not part of this round - improvement_A, improvement_B, the stability review
+core_matrix: [align_final_contrastive, align_final_mse, img_final_label, all_final, all_final_nostage2, img_final, eeg_final, eeg_final_nostage2]
+
+evaluation:                       # M6
+  entry: python scripts/b2t.py eval --group <k1|k16>
+  references: captions.files.test
+  alignment_by: sample_id (cond_idx of the test manifest)
+  text_metrics:
+    source: Thought2Text eval notebooks
+    bleu: nltk corpus_bleu per pair, smoothing 4
+    rouge: package rouge, F
+    meteor: nltk single_meteor_score
+    bertscore: bert_score lang=en F1
+    candidate_cleanup: clean_caption_t2t
+  judge:
+    model: microsoft/phi-4
+    replaces: gpt-4o in the Thought2Text notebook
+    scale: 1-5 fluency and adequacy
+  clipscore:
+    formula: "2.5 * max(cos(text, image), 0)"
+    applied_once: true
+    space: clip_vitl14 final 768-d
+  cap2img:
+    candidates: 200 test pictures (final CLIP features)
+    reported: [raw top1, raw top5, raw MRR, CSLS top5]
+    csls_k: 10
+  retrieval:
+    candidates: the pictures of the evaluated split
+    reported: [raw, CSLS]
+    csls_k: 10
+    csls_note: neighbourhood statistics come from the evaluated queries and candidates themselves
+  obj_named:
+    tokenisation: "lower-case [a-z0-9]+ words"
+    strict: every word of the concept name as a whole word (plural tolerant)
+    alias: strict or a hand-listed alias (metadata/obj_aliases.json)
+    synonyms_not_listed: counted as not named
+  nll:
+    ref_nll: reference caption given the input (diagnostic)
+    gen_nll: the generated caption itself
+    rule: the two are never mixed in one column
+  controls:
+    paper_ablations: [ALL, ONLY_OBJ, ONLY_EEG, "OBJ+RAND_EMB"]
+    label_controls: ["ALL:shuffled_vec_fixed_label", "ALL:shuffled_joint", "ALL:constant_mean_fixed_label"]
+    no_label_systems: ["eeg:real", "eeg:shuffled_vec", "eeg:constant_mean"]
+    references_not_eeg: ["ref:image_feature", "ref:image_shuffled", "ref:image_constant", "ref:oracle_label", "anchor:reference_shuffled", "anchor:reference"]
+    fixed_label_control: ALL:shuffled_vec_fixed_label keeps every sample's own predicted label and replaces only the
+      EEG embedding by that of another sample; the joint shuffle does not replace it
+    label_stratification: every label system is also tabulated separately for samples whose predicted label was
+      right and wrong
+    image_feature_reference: an empirical reference for this adapter and LLM, not a theoretical upper bound
+  statistics:
+    paired_bootstrap:
+      n_boot: 10000
+      seed: 2023
+      unit: test condition (one picture per concept, so sample = concept)
+      validation: comparisons on the validation split resample concepts (10 pictures each)
+    scope: fixed models; no statement about training-seed variance or other subjects
+  primary_comparisons:            # evaluated inside every group that contains both sides
+    - {name: "Paper ablation: EEG embedding on top of the label (ALL - ONLY_OBJ)", a: {experiment: all_final, system: ALL}, b: {experiment: all_final, system: ONLY_OBJ}}
+    - {name: "Paper ablation: label on top of the EEG embedding (ALL - ONLY_EEG)", a: {experiment: all_final, system: ALL}, b: {experiment: all_final, system: ONLY_EEG}}
+    - {name: "Paper ablation: real vs random embedding with the label (ALL - OBJ+RAND_EMB)", a: {experiment: all_final, system: ALL}, b: {experiment: all_final, system: "OBJ+RAND_EMB"}}
+    - {name: "Paper ablation: picture pre-training (all_final ALL - all_final_nostage2 ALL)", a: {experiment: all_final, system: ALL}, b: {experiment: all_final_nostage2, system: ALL}}
+    - {name: "Label fixed, only the EEG embedding shuffled (ALL - ALL:shuffled_vec_fixed_label)", a: {experiment: all_final, system: ALL}, b: {experiment: all_final, system: "ALL:shuffled_vec_fixed_label"}}
+    - {name: "Label fixed, constant mean embedding (ALL - ALL:constant_mean_fixed_label)", a: {experiment: all_final, system: ALL}, b: {experiment: all_final, system: "ALL:constant_mean_fixed_label"}}
+    - {name: "Oracle label reference (ref:oracle_label - ALL)", a: {experiment: all_final, system: "ref:oracle_label"}, b: {experiment: all_final, system: ALL}}
+    - {name: "Picture input before vs after EEG training, label system (img_final_label - all_final, same picture features)", a: {experiment: img_final_label, system: "ref:image_feature"}, b: {experiment: all_final, system: "ref:image_feature"}}
+    - {name: "No-label system: EEG embedding contribution (eeg_final real - shuffled)", a: {experiment: eeg_final, system: "eeg:real"}, b: {experiment: eeg_final, system: "eeg:shuffled_vec"}}
+    - {name: "No-label system: real vs constant mean (eeg_final)", a: {experiment: eeg_final, system: "eeg:real"}, b: {experiment: eeg_final, system: "eeg:constant_mean"}}
+    - {name: "No-label system: picture pre-training (eeg_final - eeg_final_nostage2)", a: {experiment: eeg_final, system: "eeg:real"}, b: {experiment: eeg_final_nostage2, system: "eeg:real"}}
+    - {name: "Label-trained ALL vs independent no-label system (all_final ALL - eeg_final)", a: {experiment: all_final, system: ALL}, b: {experiment: eeg_final, system: "eeg:real"}}
+    - {name: "Inference ablation vs separately trained no-label system (all_final ONLY_EEG - eeg_final)", a: {experiment: all_final, system: ONLY_EEG}, b: {experiment: eeg_final, system: "eeg:real"}}
+    - {name: "Fidelity check: loss scope (all_final_t2tloss ALL - all_final ALL)", a: {experiment: all_final_t2tloss, system: ALL}, b: {experiment: all_final, system: ALL}}
+    - {name: "Improvement A, no label (eeg_mid - eeg_final)", a: {experiment: eeg_mid, system: "eeg:real"}, b: {experiment: eeg_final, system: "eeg:real"}}
+    - {name: "Improvement A, label source only (all_final_labelmid ALL - all_final ALL)", a: {experiment: all_final_labelmid, system: ALL}, b: {experiment: all_final, system: ALL}}
+    - {name: "Improvement B, recentering with the clean adapter (frozen_recenter - frozen_direct)", a: {experiment: frozen_recenter, system: "eeg:real"}, b: {experiment: frozen_direct, system: "eeg:real"}}
+    - {name: "Improvement B, recentering with the noise-trained adapter (frozen_noise_recenter - frozen_noise_direct)", a: {experiment: frozen_noise_recenter, system: "eeg:real"}, b: {experiment: frozen_noise_direct, system: "eeg:real"}}
+    - {name: "Improvement B, noise training with direct input (frozen_noise_direct - frozen_direct)", a: {experiment: frozen_noise_direct, system: "eeg:real"}, b: {experiment: frozen_direct, system: "eeg:real"}}
+    - {name: "Improvement B combination vs EEG adaptation (frozen_noise_recenter - eeg_final)", a: {experiment: frozen_noise_recenter, system: "eeg:real"}, b: {experiment: eeg_final, system: "eeg:real"}}
+  cross_group: k1 and k16 results are written to separate folders and tables; no paired comparison across groups
+    is part of this protocol
+  interaction_note: label source (final / mid) x vector path (EEG-adapted / bridged) is not a full 2 x 2 in
+    this matrix; no independent or interaction effect of the two is claimed
+
+test_set_status:
+  sub-01_test: exploratory - the 200 test conditions were evaluated repeatedly while the earlier systems were
+    designed (tags v2_40ep, v1_qwen25_7b, v2_imgpre_qwen25_7b, v3s_img_k1, v3s_img_k16, nvol_v3_method4)
+  consequence: a new tag does not make this split a clean hold-out; results under this protocol are
+    reported as exploratory for sub-01
+  rule_from_now: every experiment of this protocol generates test captions once per group (ledger
+    results/b2t/<subject>/<tag>/test_generations.jsonl); the configuration is not changed after looking at them
+  other_subjects: if added, the configuration is locked first; that would be a cross-subject check on the
+    same 200 concepts, not a new-concept test
+
+historical_protocols:             # earlier runs keep their own id; never merged into one comparison column
+  main_v1: {split: condition, captions: qwen25vl7b, soft_tokens: 1, tags: [v1_qwen25_7b, v2_imgpre_qwen25_7b]}
+  main_v3s: {split: condition + 100 held-out concepts, captions: qwen25vl7b_simple, tags: [v3s_img_k1, v3s_img_k16]}
+  nvol_v3: {split: concept, captions: qwen25vl7b_simple, recipe: temporal gate / flow / dual stream, tags: [nvol_v3_method4]}
+  b2t_v1: {status: superseded before any run, file: protocol/b2t_protocol_v1_superseded.yaml}

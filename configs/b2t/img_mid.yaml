@@ -1,0 +1,6 @@
+_base_: base.yaml
+# 只在 k16 组运行（工程比较基线之上的改进）。
+# 改进 A（无标签路径），阶段 2：在验证集选出的中间层特征空间里做图像预训练。
+b2t:
+  experiment: img_mid
+  vectors: {cache: nice_mid, input: image}

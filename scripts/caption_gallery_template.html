@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>图片与参考描述对照 — __SPLIT__</title>
+<style>
+  :root { --line:#d9dde3; --ink:#1c2430; --mute:#667085; --bg:#f6f7f9; --pick:#0b6bcb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.5 -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:10px 16px; display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; }
+  header h1 { font-size:16px; margin:0 8px 0 0; }
+  header input[type=text] { padding:5px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; width:260px; }
+  button { font:inherit; padding:5px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+  .note { color:var(--mute); font-size:12px; width:100%; }
+  #count { color:var(--mute); margin-left:auto; }
+  #list { padding:14px 16px 60px; display:grid; gap:12px; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); }
+  .item { background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; break-inside:avoid; }
+  .item img { display:block; width:100%; aspect-ratio:1; object-fit:cover; background:#e8eaee; }
+  .item .txt { padding:8px 10px 10px; }
+  .item .name { font-weight:600; }
+  .item .id { color:var(--mute); font-size:11px; font-weight:400; margin-left:6px; }
+  .item .cap { margin-top:2px; }
+  .item .flag { color:#b54708; font-size:12px; margin-top:3px; }
+  .item .other { color:var(--mute); font-size:12px; margin-top:4px; display:none; }
+  body.cmp .item .other { display:block; }
+  body.rows #list { grid-template-columns:1fr; max-width:980px; margin:0 auto; }
+  body.rows .item { display:grid; grid-template-columns:240px 1fr; align-items:center; }
+  body.rows .item .txt { padding:10px 18px; font-size:16px; }
+  @media print { header { position:static; } button, header input { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>图片与参考描述对照（<span id="splitName"></span>）</h1>
+  <input type="text" id="search" placeholder="搜索物体名或描述里的词，如 wooden / two / on a">
+  <button id="btnView">切换：网格 / 左图右文</button>
+  <label><input type="checkbox" id="onlyFlag"> 只看描述里没出现物体名的</label>
+  <label id="cmpWrap" hidden><input type="checkbox" id="showOther"> 同时显示原来的长描述</label>
+  <span id="count"></span>
+  <div class="note">描述由 Qwen2.5-VL-7B 看图生成（提示词里给了物体名），没有经过人工核对。</div>
+</header>
+<main id="list"></main>
+<script>const DATA = /*__DATA__*/null;</script>
+<script>
+"use strict";
+const S = DATA.samples;
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function words(c) { return c.replace(/\d+$/, "").replace(/_/g, " "); }
+function render() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const only = document.getElementById("onlyFlag").checked;
+  const host = document.getElementById("list");
+  host.textContent = "";
+  let n = 0;
+  for (const s of S) {
+    if (only && s.mentions) continue;
+    if (q && !(words(s.concept).toLowerCase().includes(q) || s.caption.toLowerCase().includes(q))) continue;
+    n += 1;
+    const item = el("div", "item");
+    const img = el("img");
+    img.src = "data:image/jpeg;base64," + s.img; img.loading = "lazy"; img.decoding = "async"; img.alt = s.concept;
+    const txt = el("div", "txt");
+    const name = el("div", "name", words(s.concept));
+    name.append(el("span", "id", "#" + s.cond_idx));
+    txt.append(name, el("div", "cap", s.caption));
+    if (s.other) txt.append(el("div", "other", "原来：" + s.other));
+    if (!s.mentions) txt.append(el("div", "flag", "描述里没有出现物体名"));
+    item.append(img, txt);
+    host.append(item);
+  }
+  document.getElementById("count").textContent = "显示 " + n + " / " + S.length + " 张";
+}
+document.getElementById("splitName").textContent = DATA.meta.label + " · " + S.length + " 张" + (DATA.meta.captions.includes("simple") ? " · 简短描述" : "");
+document.getElementById("search").addEventListener("input", render);
+document.getElementById("onlyFlag").addEventListener("change", render);
+if (DATA.meta.compare) {
+  document.getElementById("cmpWrap").hidden = false;
+  document.getElementById("showOther").addEventListener("change", e => document.body.classList.toggle("cmp", e.target.checked));
+}
+document.getElementById("btnView").addEventListener("click", () => document.body.classList.toggle("rows"));
+render();
+</script>
+</body>
+</html>

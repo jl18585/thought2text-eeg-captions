@@ -1,0 +1,163 @@
+{
+  "protocol": "b2t_v2",
+  "tag": "b2t_v2_k16",
+  "experiment": "eeg_final_nostage2",
+  "split": "test",
+  "n": 200,
+  "systems": [
+    {
+      "system": "eeg:real",
+      "soft": "real",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "eeg:shuffled_vec",
+      "soft": "shuffled",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "eeg:constant_mean",
+      "soft": "mean",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": false
+    },
+    {
+      "system": "ref:image_feature",
+      "soft": "image",
+      "label": "none",
+      "paper_ablation": false,
+      "uses_ground_truth": false,
+      "uses_test_image": true
+    }
+  ],
+  "decoding": {
+    "method": "greedy, key/value cache",
+    "max_new_tokens": 24,
+    "repetition_penalty": 1.1,
+    "sampling": false,
+    "same_for_every_system": true,
+    "cache_check": {
+      "n": 8,
+      "dtype": "bfloat16",
+      "explicit_positions": true,
+      "prompt_tokens_min_max": [
+        26,
+        26
+      ],
+      "identical_captions": 8,
+      "max_abs_logprob_diff_on_identical": 0.10743904113769531,
+      "different": []
+    }
+  },
+  "prompt": {
+    "rendered": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe this image in one sentence:<|im_end|>\n<|im_start|>assistant\n",
+    "n_left": 14,
+    "n_right": 12,
+    "left_tokens": [
+      "<|im_start|>",
+      "system",
+      "Ċ",
+      "You",
+      "Ġare",
+      "Ġa",
+      "Ġhelpful",
+      "Ġassistant",
+      ".",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "user",
+      "Ċ"
+    ],
+    "right_tokens": [
+      "Describe",
+      "Ġthis",
+      "Ġimage",
+      "Ġin",
+      "Ġone",
+      "Ġsentence",
+      ":",
+      "<|im_end|>",
+      "Ċ",
+      "<|im_start|>",
+      "assistant",
+      "Ċ"
+    ]
+  },
+  "inputs": {
+    "cache": "nice_final",
+    "input": "eeg",
+    "transform": "none",
+    "features": "clip_vitl14",
+    "dim": 768,
+    "encoder_checkpoint_sha256": "66d9ab4bfb3d44663f00fe5de68e1bbd70e263c2c9b220231dec916484547330",
+    "vectors_sha256": "4837fddc97f62642f8a21ee678ba99ca60304d646e7bb337a61de0dd7cd4138d",
+    "arrays_read": [
+      "concept_test",
+      "concept_train",
+      "concept_val",
+      "cond_test",
+      "cond_train",
+      "cond_val",
+      "img_test",
+      "z_test",
+      "z_train",
+      "z_val"
+    ]
+  },
+  "adapter_sha256": "91b04603711e1b300e3ae08a1a1c51a866f56fde995092e6ac1f084328826d00",
+  "adapter_step": 2000,
+  "labels": null,
+  "text_stats": {
+    "eeg:real": {
+      "n": 200,
+      "n_distinct": 140,
+      "object_named": 1,
+      "ended_by_end_token": 200,
+      "most_common": "A bowl of oatmeal with blueberries and almonds.",
+      "most_common_count": 7
+    },
+    "eeg:shuffled_vec": {
+      "n": 200,
+      "n_distinct": 139,
+      "object_named": 0,
+      "ended_by_end_token": 200,
+      "most_common": "A bowl of oatmeal with blueberries and almonds.",
+      "most_common_count": 7
+    },
+    "eeg:constant_mean": {
+      "n": 200,
+      "n_distinct": 1,
+      "object_named": 0,
+      "ended_by_end_token": 200,
+      "most_common": "A pair of scissors on a white background.",
+      "most_common_count": 200
+    },
+    "ref:image_feature": {
+      "n": 200,
+      "n_distinct": 125,
+      "object_named": 3,
+      "ended_by_end_token": 199,
+      "most_common": "A pair of scissors on a table.",
+      "most_common_count": 17
+    }
+  },
+  "seconds": 11.6,
+  "test_references_read": false,
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "git": {
+    "commit": "c40104a71927fe33e8c23119f56d842e7b16edd3",
+    "branch": "work/repro-six-module",
+    "dirty": false
+  },
+  "created": "2026-11-27 02:08:14"
+}

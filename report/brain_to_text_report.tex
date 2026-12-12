@@ -1,0 +1,636 @@
+%!TEX program = xelatex
+\documentclass[10.5pt, a4paper]{ctexart}
+
+% ---------- Page & Typography ----------
+\usepackage[a4paper, left=2.1cm, right=2.1cm, top=2.2cm, bottom=2.2cm]{geometry}
+\usepackage{fontspec}
+\setCJKmainfont[BoldFont=Noto Serif CJK SC Bold, ItalicFont=AR PL KaitiM GB]{Noto Serif CJK SC}
+\setCJKsansfont[BoldFont=Noto Sans CJK SC Bold]{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\setmainfont{DejaVu Serif}[Scale=0.95]
+\setsansfont{DejaVu Sans}[Scale=0.92]
+\setmonofont{DejaVu Sans Mono}[Scale=0.84]
+
+\usepackage{microtype}
+\usepackage{setspace}
+\setstretch{1.18}
+\setlength{\parskip}{4pt}
+
+% ---------- Math, Tables, Figures ----------
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{longtable}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{enumitem}
+\setlist{nosep, leftmargin=1.6em}
+
+% ---------- Colors & Boxes ----------
+\usepackage[dvipsnames, svgnames, table]{xcolor}
+\definecolor{NavyPrimary}{HTML}{1B365D}
+\definecolor{TealAccent}{HTML}{008080}
+\definecolor{AmberAccent}{HTML}{C96F12}
+\definecolor{RedAccent}{HTML}{B22222}
+\definecolor{SlateText}{HTML}{334155}
+\definecolor{SoftBg}{HTML}{F4F7FA}
+\definecolor{BorderGray}{HTML}{CBD5E1}
+\definecolor{TagRepro}{HTML}{3B5B8C}
+\definecolor{TagFix}{HTML}{B45309}
+\definecolor{TagMethod}{HTML}{0F766E}
+
+\usepackage[most]{tcolorbox}
+\newtcolorbox{summarybox}[1]{
+  colback=SoftBg,
+  colframe=NavyPrimary,
+  fonttitle=\sffamily\bfseries\small,
+  title=#1,
+  boxrule=0.8pt,
+  arc=2.5pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt
+}
+\newtcolorbox{warnbox}[1]{
+  colback=AmberAccent!7!white,
+  colframe=AmberAccent,
+  fonttitle=\sffamily\bfseries\small,
+  title=#1,
+  boxrule=0.8pt,
+  arc=2.5pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt
+}
+
+% ---------- Section Headers & Header/Footer ----------
+\usepackage{titlesec}
+\usepackage{needspace}
+\usepackage{tocloft}
+\setlength{\cftbeforesecskip}{3pt}
+\setlength{\cftbeforesubsecskip}{1pt}
+\titleformat{\section}{\sffamily\Large\bfseries\color{NavyPrimary}}{\thesection}{0.7em}{}[\vspace{2pt}\titlerule]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{NavyPrimary!90!black}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{SlateText}}{\thesubsubsection}{0.5em}{}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{SlateText}\sffamily NYU ECE-GY 6123 课程项目报告}
+\fancyhead[R]{\small\color{SlateText}\sffamily Temporal-Hierarchical NVOL-to-MLLM Brain-to-Text}
+\fancyfoot[C]{\small\color{SlateText}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\usepackage[colorlinks=true, linkcolor=NavyPrimary, citecolor=TealAccent, urlcolor=NavyPrimary]{hyperref}
+\captionsetup{font={small, sf}, labelfont={bf, color=NavyPrimary}, skip=6pt}
+
+% ---------- Helper Commands ----------
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\tagrepro}{\textcolor{TagRepro}{\sffamily\bfseries [Repro]}}
+\newcommand{\tagfix}{\textcolor{TagFix}{\sffamily\bfseries [Bug Fix]}}
+\newcommand{\tagmethod}{\textcolor{TagMethod}{\sffamily\bfseries [Method]}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% =====================================================================
+\begin{document}
+\emergencystretch=1.5em
+
+% ---------- Title Block ----------
+\begin{center}
+  {\sffamily\small\color{TealAccent}\bfseries NEW YORK UNIVERSITY $\cdot$ ECE-GY 6123 IMAGE AND VIDEO PROCESSING}\\[6pt]
+  {\sffamily\fontsize{15.8pt}{20pt}\selectfont\bfseries\color{NavyPrimary} 脑电到自然语言（Brain-to-Text）全链路复现与机制演进报告}\\[5pt]
+  {\sffamily\normalsize\color{SlateText} 从 NICE-EEG / Thought2Text 基线（\code{main}）到时间层级神经可见度流匹配框架（\code{feat/temporal-nvol-flow}）}\\[10pt]
+  \begin{tabular}{ccc}
+    \textbf{Qiheng Li} (\code{NETID2}) & \textbf{Juquan Li} (\code{NETID}) & \textbf{导师：Chenqian Le} \\
+  \end{tabular}\\[4pt]
+  {\small\color{SlateText} 代码仓库：\code{NETID/EEG\_brain-to-language} \quad|\quad 主报告分支：\code{feat/temporal-nvol-flow}（基线参照：\code{main}）}
+\end{center}
+
+\vspace{4pt}
+\begin{summarybox}{摘要与核心结论（Executive Summary）}
+本项目围绕\textbf{零样本脑电到自然语言视觉描述（Zero-Shot Brain-to-Text）}任务，在 THINGS-EEG2（\code{sub-01}，16,540 张训练图 / 1,654 概念，200 张完全未见概念测试图）上完成了从数据核验、经典基线复现到原创方法突破的完整工程与实证闭环。我们的工作分为两条主线：首先在 \code{main} 分支严格复现了 \textbf{NICE-EEG}（时空卷积对比编码器）与 \textbf{Thought2Text}（图像预训练适配器 + LLM 解码 + 9 项标准评估套件），通过系统化的“误差地图”将基线瓶颈精确定位为\textbf{跨模态几何鸿沟}（对比向量方向有效但余弦仅 $0.165$、MSE 向量严重均值塌缩）与\textbf{CLIP 顶层低神经可见度}；随后在 \code{feat/temporal-nvol-flow} 分支构建了 \textbf{Temporal-Hierarchical NVOL-to-MLLM} 四门控框架，迭代演进 \code{nvol\_v1 $\rightarrow$ v1\_fix $\rightarrow$ v2\_soft\_nvol $\rightarrow$ v3\_method4}。
+
+在独立 200 未见概念测试集上（\textbf{适配器全程零 EEG 微调}）：\textbf{(1)} Gate 1 通过\textbf{可学习软时间门控}对齐实证发现的\textbf{神经可见度峰值层 CLIP \code{L10}}，将 200 选 1 检索 Top-1 从 \code{main} 基线的 \textbf{17.5\% 提升至 53.0\%（3.03$\times$）}，CSLS Top-5 达 \textbf{92.5\%}（\code{full/L10} 达 \textbf{93.0\%}）；\textbf{(2)} Gate 2 采用修正后的 12 步 Heun \textbf{Conditional Rectified Flow} 与两阶段 \textbf{\code{VisualNVOLBridge}}，将高维目标的图文检索 \code{Cap2Img@5} 较直接解码显著提升 \textbf{+7.5 pts}（$p<0.05$）；\textbf{(3)} Gate 3 通过\textbf{非对称校准 CapDec 球面噪声 + 互斥 Stream Dropout} 训练冻结双流适配器，主系统 \code{G3-4\_disentangled\_dual} 在 200 未见测试集上取得 ROUGE-1 \textbf{29.1}（相对 \code{main v1} \textbf{+4.8}）、METEOR \textbf{25.8}（\textbf{+5.4}）、CLIPScore \textbf{0.28}（\textbf{+0.06}）、\code{Cap2Img@5} \textbf{18.5\%}（随机率的 \textbf{7.4$\times$}），相对打乱脑电对照 \code{G3-6} 在 10,000 次配对 bootstrap 检验中实现 7 项核心指标同步显著提升（$\Delta\text{Cap2Img@5}=+16.0\text{ pts}$，$[+10.5, +22.0]$）；\textbf{(4)} 配套可复现交互笔记 \code{notebooks/trace\_one\_eeg\_to\_caption.ipynb} 固定真实测试样本 \code{\#112 meatloaf}，逐张量跑通了从 80 次脑电波形到完整英文描述的每一步。
+\end{summarybox}
+
+\vspace{2pt}
+\setcounter{tocdepth}{1}
+{\small\setstretch{1.05}\tableofcontents}
+\newpage
+
+% =====================================================================
+\section{项目背景与研究动机：从 \texorpdfstring{\code{main}}{main} 基线到 \texorpdfstring{\code{feat/temporal-nvol-flow}}{feat/temporal-nvol-flow}}
+\label{sec:intro}
+
+脑电（EEG）以毫秒级时间分辨率非侵入式记录大脑视觉加工过程，但受限于头皮容积传导效应与极低信噪比，直接将非侵入式脑电解码为准确、流畅、且能泛化到\textbf{训练阶段从未见过的新物体概念}的自然语言描述（Zero-Shot Brain-to-Text）依然极具挑战。现有代表性工作通常将这一任务拆解为两个松散耦合的模块：以 \textbf{NICE-EEG}~\cite{song2024nice} 为代表的对比学习 EEG 视觉编码器，以及以 \textbf{Thought2Text}~\cite{mishra2025thought2text} 为代表的大语言模型（LLM）条件文本生成管线。
+
+在课程项目中，我们的目标不仅是“复现已有方法并跑出一个分数”，而是\textbf{彻底拆解并验证 Brain-to-Text 的每一个中间环节，定位信息究竟在哪一步流失，并用严格受控的实验证明每一步改进的真实收益}。因此，项目工程按“先完整复现诊断、再定点架构重构”的两阶段主线推进：
+
+\begin{enumerate}
+  \item \textbf{\code{main} 分支（完整复现与瓶颈诊断基线）}：我们在 THINGS-EEG2（\code{sub-01}，16,540 训练刺激 / 200 零样本未见测试刺激）上建立了 Stage 1--8 全流程。Stage 1--3 完成 30 项自动化数据核验、CLIP ViT-L/14 特征提取与 Qwen2.5-VL 参考描述构建；Stage 4--5 严格复现 NICE-EEG 的 \code{TSConv + EEGProjector} 对比路由（Route A，200 选 1 检索 Top-1 17.5\% / Top-5 43.5\%）与受控 MSE 路由（Route B，Top-1 1.5\%）；Stage 6--8 复现了 Thought2Text 的“图像向量预训练适配器 + EEG 微调”与完整 9 项评估套件（BLEU/ROUGE/METEOR/BERTScore + 开源 LLM 评委 + CLIPScore）。然而，我们在 \code{docs/eeg\_to\_text\_loss\_map.md} 中的受控诊断揭示了一个反直觉事实：\textbf{纯图像特征驱动同一冻结 LLM 可达到 ROUGE-1 48.1--51.4、Adequacy 2.43--2.69、CLIPScore 0.54--0.59，但切换到 EEG 向量后 Adequacy 骤降至 1.14--1.19、Obj Named 仅 1--2/200}。瓶颈不在语言模型，而在 EEG 侧的两大结构性失配：\textbf{(1)} \textbf{流形几何失配}（对比向量方向正确但与真实图像流形余弦仅 $0.165$，MSE 向量虽余弦 $0.747$ 却塌缩成均值向量）；\textbf{(2)} \textbf{目标层级错配}（头皮 EEG 对 CLIP 顶层文本化空间 \code{final\_768} 的神经可见度极低）。
+  \item \textbf{\code{feat/temporal-nvol-flow} 分支（本文核心聚焦方法）}：针对 \code{main} 基线暴露的两大结构性瓶颈，我们设计了四门控架构 \textbf{Temporal-Hierarchical NVOL-to-MLLM}，通过四个可独立证伪的阶段逐层攻关：
+  \begin{itemize}
+    \item \textbf{Gate 1（时间-层级神经可见度发现与软时间门控对齐）}：扫描 $3\text{ 个时间窗} \times 8\text{ 个 CLIP 层级}$ 矩阵，实证发现大脑头皮信号的\textbf{神经可见度峰值（Neural Visibility Peak, NVOL）}位于中层视觉块 \code{L10} 而非 \code{final\_768}，并提出 \code{SoftTemporalGate} 在保留 $0\text{--}600\text{ ms}$ 全程上下文的同时学习早期/晚期生理窗权重。
+    \item \textbf{Gate 2（条件流匹配与两阶段视觉 NVOL 桥接）}：用 12 步 Heun \textbf{Conditional Rectified Flow} 将对比 EEG 向量精准传输回真实视觉流形，并首创 \code{EEG $\rightarrow$ L14 $\rightarrow$ VisualNVOLBridge $\rightarrow$ final\_768} 的两阶段路径，绕开低信噪比的直连解码。
+    \item \textbf{Gate 3（非对称校准 CapDec 噪声 + 互斥 Stream Dropout 零微调双流解码）}：适配器仅在干净训练集图像特征上通过实测残差校准的球面噪声与互斥流随机失活训练后\textbf{永久冻结}，彻底杜绝 EEG 微调带来的灾难性遗忘与模板塌缩。
+    \item \textbf{Gate 4（因果 Token 遮蔽探针与 10,000 次配对 Bootstrap 检验）}：在推理期将中层或高层 soft tokens 替换为训练集均值，直接检验双流对最终描述的因果贡献，并暴露“NLL 越低反而语义塌缩”的评估悖论。
+  \end{itemize}
+\end{enumerate}
+
+本报告聚焦于 \code{feat/temporal-nvol-flow} 分支的最终系统（\code{nvol\_v3\_method4}），同时清晰还原 \code{main} 到 \code{feat}（\code{v1 $\rightarrow$ v1\_fix $\rightarrow$ v2 $\rightarrow$ v3}）的每一次问题发现、bug 修复与方法演进，做到全部数字可溯源、所有对比严格标明可比口径。
+
+% =====================================================================
+\section{相关论文梳理、方法复现与工程架构对照}
+\label{sec:related}
+
+本节系统回答课程核心问题 1：\textbf{项目依赖了哪些关键论文、我们复现并吸收了其中的哪些具体方法、以及它们如何被整合进 \code{main} 与 \code{feat/temporal-nvol-flow} 的工程架构中。}
+
+\subsection{核心论文方法论脉络与整合方式}
+
+我们的工程并非简单堆砌模块，而是沿着 Brain-to-Text 的五个技术环节，有针对性地复现并融合了 10 篇代表性论文的核心思想：
+
+\begin{itemize}
+  \item \textbf{数据与零样本视觉脑电范式 — THINGS-EEG2}~\cite{gifford2022things}：提供 63 通道、250 Hz 采样的快速序列视觉呈现（RSVP）脑电数据集，包含 16,540 张训练图（1,654 概念 $\times$ 10 图，4 次重复）与 200 张严格零样本测试图（200 未见概念，80 次重复）。我们完整复现其被试 \code{sub-01} 管线，并额外建立 30 项自动化身份核验（\code{stage1\_audit}）、按概念严格隔离的 740 未见概念验证集（\code{train\_val\_seed2023\_concept.json}），以及在 \code{feat} 中新增训练期 1--4 试次动态随机子集平均与仅用训练集统计量的 \code{channel\_zscore}。
+  \item \textbf{时空卷积 EEG 视觉对齐 — NICE-EEG \& CLIP}~\cite{song2024nice, radford2021clip}：在 \code{main} 中完整复现了 NICE-EEG 的 \code{TSConv}（$1\times 25$ 时间卷积 + 平均池化 + $63\times 1$ 电极空间卷积 + $1\times 1$ 投影）、残差 \code{EEGProjector} 与对称 InfoNCE 对比损失对齐冻结 CLIP ViT-L/14 \code{final\_768}。在 \code{feat} 中，我们保留该时空卷积主干但做了四项关键升级：\textbf{(1)} 用 \code{AdaptiveAvgPool2d((63, 16))} 统一不同时间窗参数量；\textbf{(2)} 在输入端前置 \code{SoftTemporalGate}；\textbf{(3)} 用 SoftCLIP 视觉关系蒸馏 + 可学习温度 $\tau$ 替换硬 one-hot InfoNCE；\textbf{(4)} 将监督目标拓展至 CLIP 中间块（\code{L4/L8/L10/L12/L14/L18} 空间 patch 均值，1024 维），从而发现并利用 \code{L10} 神经可见度峰值。
+  \item \textbf{脑电到文本范式与评测协议 — Thought2Text \& BLIP-2}~\cite{mishra2025thought2text, li2023blip2}：Thought2Text 提出先以图像特征预训练条件 LLM、再用 EEG 微调的三阶段框架，并确立了 BLEU/ROUGE/METEOR/BERTScore + LLM 流畅度/充分性评分的评测体系。我们在 \code{main} 中直接复现其“图像预训练 $\rightarrow$ EEG 微调”思路（\code{v2\_imgpre}）以及全部 9 项指标代码；同时借鉴 BLIP-2 的“冻结双塔 + 轻量可训练桥接器”范式，保持 7B 主干 \code{Qwen2.5-7B-Instruct} 全程冻结，仅通过轻量线性投影（\code{LinearAdapter} / \code{DualStreamAdapter}）注入 $k=16$ 个 soft prompt tokens。
+  \item \textbf{跨模态流形桥接 — MindEye/MindEye2、Rectified Flow \& DiT AdaLN}~\cite{scotti2023mindeye, scotti2024mindeye2, liu2023rectified, lipman2023flow, peebles2023dit}：MindEye 系列指出了对比检索头与流形重建头在同一嵌入空间中的几何冲突，并引入 Diffusion Prior 解耦二者。我们将这一洞察落地为 Gate 2 的 \textbf{Conditional Rectified Flow}：采用 4 层零初始化 \code{AdaLNResBlock}（源自 DiT）构建速度场网络 $u_\theta(x_t, t \mid c)$，以确定性 12 步 Heun ODE 替代百步扩散采样，并天然提供 $M=4$ 粒子采样不确定度；再串联视觉侧 \code{VisualNVOLBridge} 完成 \code{L14 $\rightarrow$ final\_768} 升维去噪。
+  \item \textbf{零微调抗噪解码与无偏检索评估 — CapDec、CSLS \& CLIPScore}~\cite{nukrai2022capdec, conneau2018csls, hessel2021clipscore}：针对 \code{main} 中 EEG 微调适配器导致严重过拟合的问题，我们在 Gate 3 复现并升级了 CapDec 范式——仅在训练集干净图像向量上注入按 Gate 2 实测残差 L2 校准的\textbf{非对称球面噪声}，并原创加入\textbf{互斥 Stream Dropout}；评估端全面引入 CSLS（$k=10$）抑制高维 Hubness，以及无参考 CLIPScore 与 \code{Cap2Img@5} 弥补 n-gram 指标的盲区。
+\end{itemize}
+
+\subsection{参考论文复现对照表与工程模型结构对照表}
+
+表~\ref{tab:repro_map} 与表~\ref{tab:arch_compare} 汇总了全部参考论文的复现落点以及 \code{main} 与 \code{feat/temporal-nvol-flow} 两个分支的完整架构差异（独立 Markdown 版本亦同步存档于 \code{report/reproduction\_comparison\_table.md}），图~\ref{fig:arch} 直观展示了整体系统架构与阶段冻结协议。
+
+\begin{table}[H]
+\centering
+\caption{核心参考论文与本项目复现映射对照表（完整覆盖数据、编码器、流形桥接、文本解码与评测）。}
+\label{tab:repro_map}
+\scriptsize
+\renewcommand{\arraystretch}{1.22}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}L{2.15cm} L{3.1cm} L{3.45cm} L{3.25cm} Y@{}}
+\toprule
+\textbf{参考论文} & \textbf{原论文核心方法} & \textbf{我们复现 / 借鉴的部分} & \textbf{代码落点（\code{src/b2l/}）} & \textbf{工程适配与关键创新差异} \\
+\midrule
+\textbf{THINGS-EEG2}\newline Gifford et al.\newline NeuroImage 2022 & 63 ch 250 Hz RSVP；16,540 训练 + 200 零样本测试图 & 完整采用 \code{sub-01} EEG 与官方图像；严格概念级划分 & \code{data/manifest.py}\newline \code{data/preprocess.py} & 增加 30 项自动化审计与循环移位证伪；\code{feat} 新增动态 1--4 试次平均 + 训练统计量 \code{channel\_zscore} \\
+\addlinespace[3pt]
+\textbf{NICE-EEG}\newline Song et al.\newline ICLR 2024 & \code{TSConv} + 残差 \code{Proj\_eeg} + 对称 InfoNCE 对齐 CLIP & 完整复现 \code{TSConvEncoder} + \code{EEGProjector}（Route A）与 MSE 对照（Route B） & \code{models/eeg\_encoder.py}\newline \code{losses.py} & \code{feat} 升级为自适应池化 \code{len=16} + \code{SoftTemporalGate} + SoftCLIP + 可学习 $\tau$，目标切换至 CLIP \code{L10/L14}（Top-1 17.5\%$\to$53.0\%） \\
+\addlinespace[3pt]
+\textbf{CLIP ViT-L/14}\newline Radford et al.\newline ICML 2021 & 双塔对比视觉-语言模型，768 维共享图文嵌入 & 冻结提取 \code{final\_768}、文本嵌入及多层中间块（\code{L4..L18}，1024d） & \code{scripts/stage3\_}\newline \code{extract\_clip\_layers.py} & Gate 1 $3\times 8$ 矩阵实证发现 NVOL 峰值在 \code{L10}（Val Top-5 41.1\%）而非 \code{final\_768}（19.2\%） \\
+\addlinespace[3pt]
+\textbf{Thought2Text}\newline Mishra et al.\newline NAACL Find. 2025 & EEG 编码器 $\to$ 图像预训 + EEG 微调 LLM（注入分类器物体名）+ 9 项指标 & \textbf{(1)} \code{main v2\_imgpre} 复现二阶段微调；\textbf{(2)} 严格逐项复现全部 9 项评估代码 & \code{train\_adapter.py}\newline \code{text\_eval.py}\newline \code{nvol\_test\_eval.py} & 升级为 200 \textbf{未见概念零样本}且不注入物体名；冻结 \code{Qwen2.5-7B} + 开源 \code{Phi-4} 评委；增补 CLIPScore/\code{Cap2Img@5}/10k bootstrap CI \\
+\addlinespace[3pt]
+\textbf{BLIP-2}\newline Li et al.\newline ICML 2023 & 冻结视觉编码器与 LLM，仅训轻量桥接器输出 soft tokens & 冻结 7B LLM，仅训练轻量 \code{LinearAdapter} / \code{DualStreamAdapter} & \code{models/adapter.py} & 采用词嵌入中位数范数对齐初始化（\code{match\_norm}），双流输出 8 Mid + 8 High = 16 soft tokens，支持 Gate 4 因果遮蔽 \\
+\addlinespace[3pt]
+\textbf{MindEye / 2}\newline Scotti et al.\newline NeurIPS23/ICML24 & 揭示检索头与生成头几何冲突，提出独立 Prior 桥接流形 & \code{main} 定位余弦鸿沟与均值塌缩并建 \code{MapHead}；\code{feat} Gate 2 升级为流匹配 Prior & \code{temporal\_nvol.py}\newline \code{docs/eeg\_to\_text\_}\newline \code{loss\_map.md} & 以确定性 12 步 Heun ODE 替代百步扩散，自带 $M=4$ 不确定度，并同台对照 Raw / Recentered / MapHead \\
+\addlinespace[3pt]
+\textbf{Rectified Flow \& DiT AdaLN}\newline ICLR/ICCV 2023 & 直线路径 $x_t=(1-t)\epsilon+tv$ 速度回归；零初始化 AdaLN 条件注入 & 4 层 \code{AdaLNResBlock} 速度场网络 \code{ConditionalFlowPrior} & \code{models/flow\_prior.py} & \code{v1\_fix} 修正三大关键实现：$\sqrt{D}$ 方差匹配、输入拼接 \code{[x\_t, c\_scaled]}、时间嵌入 $\times 1000$；叠加终点余弦与 Gram 损失 \\
+\addlinespace[3pt]
+\textbf{CapDec}\newline Nukrai et al.\newline EMNLP 2022 & 仅用加噪图像 CLIP 嵌入训练解码器，零微调迁移跨模态输入 & Gate 3 仅在训练集图像特征上加噪训练适配器后\textbf{永久冻结}，零 EEG 微调直插 & \code{dual\_caption.py} & 针对双流升级为按 Gate 2 残差校准的\textbf{非对称球面噪声} + \textbf{互斥 Stream Dropout}（\code{0.25/0.15}） \\
+\addlinespace[3pt]
+\textbf{CSLS \& CLIPScore}\newline ICLR18/EMNLP21 & CSLS 抑制高维 Hubness；CLIPScore 无参考图文一致性评估 & Gate 1/2 检索与 \code{Cap2Img} 引入 CSLS（$k=10$）与 Gini；评估端集成 CLIPScore & \code{losses.py}\newline \code{nvol\_test\_eval.py} & 测试集 \code{early\_\_l10} 经 CSLS 后 Gini 从 0.456 降至 0.305，Top-5 从 86.5\% 升至 92.5\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{我们自己的工程模型结构对照表：\code{main} 基线架构 vs. \code{feat/temporal-nvol-flow} 最终架构。}
+\label{tab:arch_compare}
+\scriptsize
+\renewcommand{\arraystretch}{1.22}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}L{2.05cm} L{4.55cm} L{5.65cm} Y@{}}
+\toprule
+\textbf{流水线环节} & \textbf{\code{main} 基线（\code{v1 / v2\_imgpre / v3s\_img}）} & \textbf{\code{feat/temporal-nvol-flow} 最终（\code{v2 + v3}）} & \textbf{单样本张量流（$B=1$）} \\
+\midrule
+\textbf{1. EEG 预处理} & 固定 4 次（训练）/ 80 次（测试）试次平均；无通道标准化；整段 0--1000 ms（250 点） & \textbf{训练期动态 1--4 试次随机平均} + \textbf{仅训练集统计量 \code{channel\_zscore}} + 截取 0--600 ms（150 点） & \code{(R,63,250)} $\to$ \code{(1,1,63,250)} $\to$ \code{(1,1,63,150)} \\
+\addlinespace[2pt]
+\textbf{2. 时间窗机制} & 无时间加权（全时间段直接卷积） & 双路可学习 \textbf{\code{SoftTemporalGate}}（$g(t)\in[0.10,1.0]$，RMS 能量归一）：Early 48--220 ms、Late 200--560 ms 先验 & \code{(1,1,63,150)} $\odot\,\tilde{g}(t)$ $\to$ \code{(1,1,63,150)} \\
+\addlinespace[2pt]
+\textbf{3. EEG 编码器（Gate 1）} & 单路 \code{TSConv}（\code{AvgPool 1x51/5} $\to$ 1440d）+ \code{EEGProjector}（768d）；硬 InfoNCE（$\tau=0.07$）vs MSE；对齐 \code{final\_768} & 双路 \code{TSConv}（\code{AdaptivePool 16} $\to$ 640d）+ \code{EEGProjector}（1024d）；\textbf{SoftCLIP + 可学习 $\tau$}；分别对齐 \textbf{Early$\to$\code{L10}} 与 \textbf{Late$\to$\code{L14}} & \code{(1,1,63,150)} $\to$ \code{(1,40,63,16)} $\to$ \code{(1,640)} $\to$ \code{(1,1024)} \\
+\addlinespace[2pt]
+\textbf{4. 流形桥接（Gate 2）} & 无独立桥接（对比向量 \code{cos=0.165} 或塌缩 MSE 直接送入 Adapter；后期仅预留 \code{MapHead}） & \textbf{Conditional Rectified Flow}（4 层 AdaLN-ResMLP，12 步 Heun ODE，$M=4$ 粒子均值）+ 视觉侧 \textbf{\code{VisualNVOLBridge}}（\code{L14 $\to$ final\_768}） & \code{z\_e (1,1024)} $\to$ \code{v\_mid (1,1024)}；\code{z\_l (1,1024)} $\to$ \code{v\_l14 (1,1024)} $\to$ \code{v\_fin (1,768)} \\
+\addlinespace[2pt]
+\textbf{5. 跨模态适配器（Gate 3）} & 单流 \code{LinearAdapter}：\code{768$\to$1$\times$3584}（\code{v1/v2}，2.76M，EEG 微调）或纯图像 \code{k=16}（\code{v3s}） & \textbf{\code{DualStreamAdapter}}（51.4M：8 Mid + 8 High = 16 tokens）；仅在训练集图像上用\textbf{非对称校准 CapDec 噪声 + 互斥 Stream Dropout} 训练后\textbf{永久冻结} & \code{(1,1024)+(1,768)} $\to$ \code{(1,8,3584)+(1,8,3584)} $\to$ \code{(1,16,3584)} \\
+\addlinespace[2pt]
+\textbf{6. 冻结 LLM 与因果探针} & 冻结 \code{Qwen2.5-7B-Instruct}（bf16，贪心 $\le 40$ tok）；长参考描述（10.7 词）；基础检索与 9 项评估 & 同一冻结 \code{Qwen2.5-7B-Instruct}（贪心 $\le 24$ tok，52 上下文 token）；短关系描述（7.2 词）；7 组消融 + \textbf{Gate 4 因果遮蔽 + 10k Bootstrap} & \code{inputs\_embeds (1,52,3584)} $\to$ 贪心解码输出视觉描述 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_architecture.pdf}
+  \caption{\textbf{项目整体系统架构图（图表 1）}。顶部虚线框概括 \code{main} 基线（NICE-EEG + Thought2Text 复现）的结构及核心瓶颈；下方主体展示 \code{feat/temporal-nvol-flow} 最终框架的完整数据流、各阶段精确张量形状、两阶段 \code{VisualNVOLBridge} 与严格的逐阶段参数冻结协议。}
+  \label{fig:arch}
+\end{figure}
+
+% =====================================================================
+\section{Brain-to-Text 端到端链路分步详解（附单样本全链路实测）}
+\label{sec:pipeline}
+
+本节围绕课程核心问题 4，将 Brain-to-Text 完整拆解为 7 个连续环节，明确每一步的数学变换、输入输出张量形状与设计动机，并配合我们提交的可交互追踪笔记 \code{notebooks/trace\_one\_eeg\_to\_caption.ipynb}，以独立测试集中未见概念样本 \textbf{\code{\#112 meatloaf}（肉饼，80 次试次平均 EEG）} 的真实数值贯穿全链。
+
+\subsection{Stage 1--3：数据审计、预处理与多层视觉-语言监督构建}
+
+\begin{enumerate}
+  \item \textbf{数据身份核验与概念级零样本隔离}：THINGS-EEG2 \code{sub-01} 原始预处理数据为训练集 $(16540, 4, 63, 250)$ 与测试集 $(200, 80, 63, 250)$（250 Hz，63 电极）。我们在 \code{stage1\_audit} 中执行 30 项自动化检查（全部通过，0 失败），核实了刺激图像与条件编号的严格对应（通过循环移位检索峰值在 \code{shift=0} 处达到全局唯一极大值证伪错位风险）。为了杜绝“同一概念不同照片泄漏到验证集”导致的虚高指标，我们在 1,654 个训练概念中按概念粒度划分出 74 个未见概念（$74\times 10 = 740$ 张图）作为严格零样本验证集，其余 1,580 概念（15,800 张图）用于训练；官方 200 未见概念测试集仅在所有超参锁定后评测一次。
+  \item \textbf{动态试次平均、无泄漏标准化与生理窗裁剪}：训练期为缓解训练集（4 次重复）与测试集（80 次重复）的信噪比差异，每次读取样本时从 4 个试次中均匀随机抽取 $k\in\{1,2,3,4\}$ 条求平均，使编码器同时适应低信噪比单试次与高信噪比平均波形；随后仅使用训练集通道均值与标准差执行 \code{channel\_zscore}（杜绝测试集分布泄漏），并截取视觉诱发电位信息最集中的 $0\text{--}600\text{ ms}$（150 个采样点），输出张量形状为 $(B, 1, 63, 150)$。
+  \item \textbf{多层 CLIP 特征与简短视觉参考描述}：冻结 \code{openai/clip-vit-large-patch14}，一次性提取全部 16,540+200 张图像的 8 种目标表示（中间视觉块 \code{L4/L8/L10/L12/L14/L18} 的空间 patch 均值，均为 1024 维；顶层投影 \code{final\_768}，768 维；以及参考描述的 \code{clip\_text}，768 维），所有目标统一 L2 归一化。同时用冻结视觉语言模型 \code{Qwen2.5-VL-7B-Instruct} 生成了简洁客观的参考描述集 \code{qwen25vl7b\_simple}（测试集均值 7.0 词），将描述聚焦于主体物体、属性与空间关系，减少修饰性模板噪声。
+\end{enumerate}
+
+\subsection{Gate 1：可学习软时间门控与跨层级对比对齐}
+
+\textbf{为什么不能直接用全时间窗，也不能简单硬截断？} 人类视觉认知沿枕叶到颞叶呈显著时间层级展开：早期成分（P1 $\approx 100\text{ ms}$、N1/N170 $\approx 170\text{ ms}$）编码低中层视觉结构与轮廓纹理，晚期成分（$250\text{--}560\text{ ms}$，含 N400）承载高层语义整合。但若直接硬截断 EEG（如 \code{nvol\_v1} 仅留 $48\text{--}220\text{ ms}$），会破坏时间卷积边界上下文并导致检索精度暴跌。因此我们设计了可学习软时间门控 \code{SoftTemporalGate}：
+\begin{equation}
+  g(t) = g_{\min} + (1 - g_{\min})\,\sigma\!\big(s_{\text{prior}}(t) + \Delta(t)\big), \qquad
+  \tilde{g}(t) = \frac{g(t)}{\sqrt{\frac{1}{T}\sum_{\tau=1}^{T} g(\tau)^2 + \varepsilon}}, \qquad
+  X_{\text{gated}} = X \odot \tilde{g}(t)
+\end{equation}
+其中 $g_{\min}=0.10$ 保证全程上下文非零保留，$s_{\text{prior}}(t)$ 是在目标生理窗（Early $48\text{--}220\text{ ms}$ / Late $200\text{--}560\text{ ms}$）附近构造的平滑 Sigmoid 先验，$\Delta(t)$ 为 150 点可学习偏置（施加先验偏移正则与二阶差分平滑正则），RMS 归一因子维持门控前后总信号能量守恒。
+
+门控后的 $(B, 1, 63, 150)$ 波形进入改进版 NICE-EEG \code{TSConv}（$1\times 25$ 时间卷积 $\to$ \code{AdaptiveAvgPool2d((63, 16))} $\to$ $63\times 1$ 电极空间卷积 $\to$ $1\times 1$ 通道融合 $\to$ 展平 640 维 $\to$ 残差 \code{EEGProjector} 输出 L2 单位向量 $z \in \mathbb{S}^{1023}$）。训练目标采用 \textbf{SoftCLIP 视觉关系蒸馏损失}：除标准对称 InfoNCE 外，以批内真实图像之间的余弦相似度矩阵 $\mathrm{softmax}(V V^\top / \tau_{\text{soft}})$ 作为软标签监督脑电相似度分布，配合可学习温度 $\tau$，使编码器不仅区分正负样本，还继承视觉空间的细粒度近邻结构。推理检索阶段引入 \textbf{CSLS（$k=10$）} 扣除双向近邻均值，有效缓解高维 Hubness 问题。两条并行分支分别学得 $z_{\text{early}} \to \text{CLIP \code{L10}}$ 与 $z_{\text{late}} \to \text{CLIP \code{L14}}$。
+
+\subsection{Gate 2：条件 Rectified Flow 与两阶段 \code{VisualNVOLBridge}}
+
+Gate 1 输出的 $z_{\text{early}}$ 与 $z_{\text{late}}$ 虽具备极强零样本判别力（测试集 \code{early\_\_l10} Top-1 达 53.0\%），但仍存在严重的\textbf{模态鸿沟}：由于对比损失只要求正样本排名靠前，EEG 嵌入与真实图像嵌入的平均余弦相似度仅为 $0.269$（\code{L10}）与 $0.214$（\code{L14}），若直接送入图像域训练的 LLM 适配器，会处于分布外区域导致解码崩溃。
+
+Gate 2 冻结全部 Gate 1 编码器，利用 \textbf{Conditional Rectified Flow} 将对比 EEG 向量 $c$ 传输回目标视觉流形。为匹配标准高斯噪声 $\epsilon \sim \mathcal{N}(0, I_D)$ 的逐维单位方差，我们首先对单位目标向量做坐标缩放 $\tilde{v} = \sqrt{D}\,v$、$\tilde{c} = \sqrt{D}\,c$，构造最优传输直线插值路径与真实速度：
+\begin{equation}
+  x_t = (1 - t)\,\epsilon + t\,\tilde{v}, \qquad v_{\text{target}} = \tilde{v} - \epsilon, \qquad t \sim \mathrm{Uniform}(0, 1)
+\end{equation}
+速度场网络 $u_\theta(x_t, t \mid \tilde{c})$ 由输入拼接层 $[\,x_t, \tilde{c}\,]$ 与 4 层零初始化 \code{AdaLNResBlock}（\code{hidden=1024}，正弦时间嵌入缩放 $1000\,t$）构成，联合优化四项损失：
+\begin{equation}
+  \mathcal{L}_{\text{flow}} = \mathcal{L}_{\text{v-MSE}} + \lambda_{\text{cos}}\,\mathcal{L}_{\text{end-cos}}(\hat{v}_1, v) + \lambda_{\text{gram}}\,\| \hat{V}_1 \hat{V}_1^\top - V V^\top \|_F^2 + \lambda_{\text{ctr}}\,\mathcal{L}_{\text{InfoNCE}}(\hat{v}_1, v)
+\end{equation}
+其中终点估计 $\hat{v}_1 = \mathrm{Norm}(x_t + (1 - t)\,u_\theta)$ 直接约束终点方向与批内几何 Gram 矩阵，防止回归退化为均值塌缩。推理时用确定性 \textbf{12 步 Heun 二阶 ODE 求解器} 采样 $M=4$ 个独立噪声粒子，取单位均值 $\hat{v} = \mathrm{Norm}\!\big(\frac{1}{M}\sum_{m=1}^M \hat{v}^{(m)}\big)$，粒子间离散度 $1 - \bar{\cos}$ 自然给出单样本解码不确定度。
+
+\textbf{两阶段 \code{VisualNVOLBridge}（避开低神经可见度直连解码）}：直接从 EEG 解码 \code{final\_768} 面临极低信噪比（Val Top-5 仅 6.49\%）。受惠于 Gate 1 发现的中间层高可见度，我们设计了两阶段桥梁：先用 Flow 将 $z_{\text{late}}$ 传输到高可见度中间层 $\hat{v}_{\text{L14}} \in \mathbb{S}^{1023}$，再送入一个仅在\textbf{带球面噪声的干净图像对} $(\mathrm{Noise}(v_{\text{L14}}), v_{\text{final}})$ 上训练的两层残差 MLP \code{VisualNVOLBridge}（$1024 \to 1024 \to 768$），输出高质量的文本对齐空间估计 $\hat{v}_{\text{final}} \in \mathbb{S}^{767}$。这一设计使视觉侧强先验协助完成 \code{L14 $\to$ final\_768} 语义投影，大幅降低脑电噪声放大。
+
+\subsection{Gate 3 \& Gate 4：非对称校准 CapDec 冻结双流解码与因果遮蔽探针}
+
+\textbf{Gate 3（零 EEG 微调双流适配器）}：\code{DualStreamAdapter}（51.4M 参数）包含两条并行线性投影，将中层视觉向量 $\hat{v}_{\text{mid}} \in \mathbb{R}^{1024}$ 映射为 8 个前缀 token，将高层语义向量 $\hat{v}_{\text{final}} \in \mathbb{R}^{768}$ 映射为 8 个前缀 token，拼接成 $(B, 16, 3584)$ 的 soft prompt，嵌入冻结 \code{Qwen2.5-7B-Instruct} 的固定指令模板（24 个前导系统/用户 token + 16 个视觉 soft tokens + 12 个后置助理起始 token = 52 上下文 token），以 \code{bfloat16} 贪心解码（最多 24 token）生成英文视觉描述。
+
+为实现\textbf{零 EEG 微调直接迁移}且防止高层流垄断，适配器仅在 15,800 张训练集图像特征上引入两项关键正则（\code{nvol\_v3\_method4}）：
+\begin{enumerate}
+  \item \textbf{实测残差校准的非对称 CapDec 球面噪声}：根据 Gate 2 验证集实测的流形残差 L2 距离（中层约 $0.77$、高层约 $0.91$），在训练期沿单位球面随机切向施加非对称噪声（Mid $\sigma \in [0.25, 1.15]$、High $\sigma \in [0.35, 1.45]$），使适配器在噪声包络内保持语义鲁棒。
+  \item \textbf{互斥 Stream Dropout}：每个训练样本以 $p_{\text{drop\_high}}=0.25$ 概率将高层流置为训练集均值向量、以 $p_{\text{drop\_mid}}=0.15$ 概率将中层流置为均值（互斥触发，60\% 双流全开），强迫冻结 LLM 真正学会同时读取两条通道的信息，并在带噪声验证集上择优保存检查点后\textbf{永久冻结}。
+\end{enumerate}
+
+\textbf{Gate 4（因果 Token 遮蔽探针）}：在测试/验证推理期，保持模型权重完全不变，将 16 个 soft tokens 中的前 8 个（\code{mask\_early\_mid}）、后 8 个（\code{mask\_late\_high}）或全部 16 个（\code{mask\_both\_mean}）替换为对应流的训练集均值向量，利用 10,000 次配对 bootstrap 计算 95\% 置信区间，量化两条流对最终生成文本的真实因果贡献。
+
+\subsection{单样本端到端真实轨迹追踪（\code{\#112 meatloaf}）}
+
+表~\ref{tab:trace_sample} 凝练展示了固定未见测试样本 \code{\#112 meatloaf} 在完整链路中的真实张量形状与中间结果；所有波形图、电极地形激活图、12 步 ODE 轨迹与逐词 Top-5 解码概率分布均已固化在已运行输出的 \code{notebooks/trace\_one\_eeg\_to\_caption.ipynb} 中。
+
+\begin{table}[H]
+\centering
+\caption{固定未见测试样本 \code{\#112 meatloaf}（80-rep Test EEG）端到端真实张量与可解释中间结果追踪表。}
+\label{tab:trace_sample}
+\scriptsize
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L{1.8cm} L{2.8cm} L{2.9cm} Y@{}}
+\toprule
+\textbf{步骤} & \textbf{执行模块} & \textbf{真实张量形状} & \textbf{可解释实测中间结果与进入下一步的方式} \\
+\midrule
+\textbf{Step 1}\newline 脑电整理 & 80 试次平均 + 训练 \code{channel\_zscore} + 切片 & \code{(80,63,250)} $\to$ \code{(1,1,63,150)} & 80 次平均将标准差由 $0.86$ 降至 $0.35$，信噪比提升 $\sim\sqrt{80}$；枕叶电极（\code{Oz/O1/O2}）在 $100\text{--}180\text{ ms}$ 出现清晰视觉诱发峰 \\
+\textbf{Step 2}\newline 软时间门 & \code{SoftTemporalGate}\newline（Early / Late 双路） & \code{(1,1,63,150)} $\odot\,\tilde{g}(t)$ $\to$ \code{(1,1,63,150)} & Early 门在 $48\text{--}220\text{ ms}$ 均值 $0.903$、窗外仍保留 $0.414$；Late 门在 $200\text{--}560\text{ ms}$ 均值 $0.900$、窗外 $0.402$ \\
+\textbf{Step 3}\newline 时空编码 & \code{TSConv} + \code{Projector}\newline（冻结权重） & \code{(1,40,63,126)} $\to$ \code{(1,40,63,16)} $\to$ \code{(1,640)} $\to$ \code{(1,1024)} & 电极空间激活峰值集中于枕颞视觉皮层；输出单位向量 $z_{\text{early}}, z_{\text{late}} \in \mathbb{S}^{1023}$ \\
+\textbf{Step 4}\newline 零样本检索 & 200-way 余弦 / CSLS 检索诊断 & 相似度矩阵 \code{(1, 200)} & \code{early\_\_l10}: $\cos=0.4091$（\textbf{Rank 1/200}，Top-3: meatloaf / popcorn / omelet）；\code{late\_\_l14}: $\cos=0.3317$（Rank 1/200）；\code{final\_768}: $\cos=0.2066$（模长远低于真图流形） \\
+\textbf{Step 5}\newline 流形桥接 & 12 步 Heun Flow + \code{VisualNVOLBridge} & \code{v\_mid (1,1024)}\newline \code{v\_final (1,768)} & Flow 将 \code{L10} 余弦从 $0.409 \to \mathbf{0.859}$（不确定度 $0.245$），\code{L14} 从 $0.332 \to \mathbf{0.882}$（$0.139$）；两阶段 Bridge 输出 \code{final\_768} 余弦 $\mathbf{0.7934}$（逼近图像上界 $0.7997$） \\
+\textbf{Step 6}\newline 双流映射 & 冻结 \code{DualStreamAdapter}\newline（零 EEG 微调） & \code{(1,16,3584)} 拼入\newline \code{inputs\_embeds (1,52,3584)} & 8 Mid + 8 High = 16 个 soft tokens 范数对齐 LLM 词嵌入尺度，拼接 24 前导 + 12 后置模板 token \\
+\textbf{Step 7}\newline 自回归解码 & 冻结 \code{Qwen2.5-7B}\newline（bf16 贪心解码） & 逐词 logits \code{(1, 152064)} $\to$ 文本序列 & 真图上界 \code{G3-0}: \textit{``A meatloaf on a plate.''}；批量 \code{G3-4}: \textit{``A meatloaf on a plate.''}（显式单步追踪：\textit{``A hearty meatloaf with gravy and vegetables.''}，$P(\text{` meat'})=0.397,\,P(\text{`lo'})=0.958,\,P(\text{`af'})=1.000$）；打乱对照 \code{G3-6}: \textit{``A wild mustang rides in a pickup truck.''} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% =====================================================================
+\section{复现 NICE-EEG、Thought2Text 与演进迭代中的问题诊断}
+\label{sec:problems}
+
+本节系统回答课程核心问题 2：\textbf{我们在复现 NICE-EEG、Thought2Text 及演进至 \code{feat/temporal-nvol-flow} 过程中究竟遇到了哪些科学瓶颈与工程 bug，以及我们如何通过实验定位并修复它们。} 我们将问题归纳为四大类共 10 项具体案例。
+
+\subsection{数据管线与零样本协议复现中的陷阱}
+
+\begin{enumerate}
+  \item \textbf{时间轴元数据与数组长度不一致（THINGS-EEG2）}：官方预处理包中 \code{times} 数组长 300 点（$-0.2\text{--}0.996\text{ s}$），但实际 EEG 数据仅 250 点（$0\text{--}0.996\text{ s}$）。若盲目按 \code{times} 索引切分窗口，会导致 200 ms 整体时间错位，直接摧毁 P1/N1 早期视觉成分。我们在 \code{stage1\_audit} 中显式记录该警告并锁定 250 Hz 起始点 $t=0\text{ ms}$。
+  \item \textbf{4 次训练试次 vs. 80 次测试试次的信噪比与分布偏移}：\code{main} 基线仅用固定 4 次平均训练、80 次平均测试且未做通道归一化，编码器对测试集高信噪比波形存在幅度外推偏移。\code{feat} 改为训练期 1--4 试次动态随机平均 + 仅用训练集均值方差的 \code{channel\_zscore}，同时消除数据泄漏与幅度偏移。
+\end{enumerate}
+
+\subsection{复现 NICE-EEG 时定位的三大核心瓶颈}
+
+\begin{enumerate}
+  \item \textbf{对比学习几何鸿沟 vs. MSE 均值塌缩（Route A vs. Route B）}：在 \code{main} Stage 5 中，Route A（NICE-EEG 对称 InfoNCE）在 200 选 1 检索达到 Top-1 17.5\% / Top-5 43.5\%，但预测向量与真实图像向量的平均余弦仅 \textbf{0.165}（方向判别正确但远离真实图像流形）；而 Route B（MSE 回归）虽把余弦推高到 \textbf{0.747}，检索 Top-1 却暴跌至 \textbf{1.5\%}——经诊断，其预测嵌入平均模长高达 $0.985$、样本间两两余弦达 $0.97$，完全塌缩成了接近训练集均值向量（\code{mean-predictor} 基线余弦即 $0.731$）的常量！这一实证直接印证了 MindEye 的“检索与流形重建冲突”理论，成为我们引入 Gate 2 Flow Prior 的根本动因。
+  \item \textbf{高维检索 Hubness 严重}：\code{main} Route A 的 200 个测试预测 Top-1 全部落在了区区 \textbf{74 / 200} 张热门图像上（严重中心点霸榜）。在 \code{feat} 中引入 CSLS（$k=10$）后，测试集 \code{early\_\_l10} 的 Hubness Gini 系数由 \textbf{0.456 降至 0.305}，Top-5 检索率由 \textbf{86.5\% 进一步升至 92.5\%}。
+  \item \textbf{CLIP \code{final\_768} 的低神经可见度瓶颈}：直接用 EEG 对齐 CLIP 顶层 768 维图文特征存在天然上限（即使在 \code{feat} 改进预处理后，\code{full\_\_final\_768} 在 740 验证集 Top-5 也仅 19.2\%、测试集 Top-1 仅 15.0\%）。通过 Gate 1 跨层扫描我们证明大脑头皮 EEG 与中层视觉表征 \code{L10} 对齐度高出 21.9 个百分点（$p<0.0001$）。
+\end{enumerate}
+
+\subsection{复现 Thought2Text 时遇到的范式与评估困境}
+
+\begin{enumerate}
+  \item \textbf{二阶段 EEG 微调引发的图像能力灾难性覆盖（\code{v2\_imgpre}）}：复现 Thought2Text 的“先用图像向量预训练适配器（上界 ROUGE-1 40.5、Adequacy 2.29、Obj 78/200），再用 EEG 向量继续微调”后，我们观测到令人警醒的退化：零微调直插 Route A 时因流形距离太远导致损失飙升至 5.994（LLM 输出 \textit{``You haven't provided an image''}）；而继续用 EEG 微调后，低信噪比脑电梯度迅速抹除已学到的精细视觉语义映射，最终 Adequacy 仅 \textbf{1.19}（对比从零训练的 \code{v1} 1.14 几乎无提升）、Obj Named 仅 \textbf{2/200}。这促使我们在 \code{feat} 中彻底放弃 EEG 微调，转向\textbf{Gate 2 流形回推 + Gate 3 CapDec 冻结适配器}。
+  \item \textbf{跨数据集范式差异与“NLL--忠实度悖论”}：Thought2Text 原论文在 40 个\textbf{已见类}（EEGCVPR40）上评测，且主系统 \code{ALL} 会将独立 EEG 分类器预测的物体类别名以纯文本形式注入 LLM 提示词；而在 THINGS-EEG2 200 \textbf{未见概念零样本}任务中既不存在封闭 40 类分类器，也不允许泄露物体名。更隐蔽的是，我们在 Gate 4 测试中发现了\textbf{NLL--忠实度悖论}：把全部 16 个视觉 token 替换成常量均值向量（\code{mask\_both\_mean}）后，所有 200 条样本塌缩成同一句泛化描述（\code{Distinct=1}，\code{Cap2Img@5=2.5\%} 随机水平），但它的 Test NLL 反而最低（\textbf{2.222}，优于正常双流 \textbf{3.022}），Unigram F1 甚至虚高至 \textbf{0.323}！这说明仅看 NLL 或 n-gram 重叠极易被“高频安全模板句”欺骗，必须引入无参考 \code{CLIPScore}、\code{Cap2Img@5} 与打乱对照联合评判。
+\end{enumerate}
+
+\subsection{构建 \texorpdfstring{\code{feat/temporal-nvol-flow}}{feat/temporal-nvol-flow} 时的算法 Bug 与 HPC 工程排障}
+
+\begin{enumerate}
+  \item \textbf{Flow Matching 三大实现 Bug（\code{nvol\_v1 $\rightarrow$ v1\_fix}）}：\code{nvol\_v1} 首版 Gate 2 表现异常疲软（\code{full\_to\_mid} Val Top-5 仅 12.30\%、余弦 0.598）。逐行审计 \code{flow\_prior.py} 定位出三个叠加 bug：\textbf{(1)} 单位球面目标向量 $v$ 每维方差仅 $1/D \approx 10^{-3}$，而先验噪声 $\epsilon \sim \mathcal{N}(0, I)$ 每维方差为 $1$，直接插值导致 $x_t$ 在 $t<0.95$ 时几乎全被噪声淹没（修复：$\times\sqrt{D}$ 单位方差匹配）；\textbf{(2)} 条件 $c$ 仅通过零初始化 AdaLN 注入，前期网络忽略脑电条件（修复：输入直接拼接 $[\,x_t, \tilde{c}\,]$）；\textbf{(3)} 正弦时间嵌入未对 $t\in[0,1]$ 乘以 $1000.0$，高频分量为常数。三项联合修复后 \code{full\_to\_mid} Top-5 立涨 \textbf{+7.56 pts}（$12.30\% \to 19.86\%$），余弦升至 $0.682$。
+  \item \textbf{双流适配器高层垄断与噪声失配（\code{v2 $\rightarrow$ v3}）}：\code{nvol\_v2} 在干净图像上训练双流适配器时，由于干净 \code{final\_768} 几乎已包含全部文本语义，适配器学会了忽略中层 \code{L10} 流，导致推理期高维脑电噪声一进入就全面崩溃。\code{v3} 通过实测残差校准的非对称球面噪声与互斥 Stream Dropout 才使 \code{G3-4} 在验证集上显著击败单流 \code{G3-1}（$\Delta\text{NLL}=-0.1848$，$p<0.05$）。
+  \item \textbf{HPC 终评与单样本追踪工程排障}：在 200 测试集大规模评测与追踪导出中，先后修复了四类工程故障：\textbf{(1)} \code{nvol\_test\_eval.py} 中 \code{\_get("full\_to\_final") or f\_high} 对 PyTorch 张量触发布尔歧义异常（改为显式 \code{is None} 判断）；\textbf{(2)} \code{pd.read\_csv(..., keep\_default\_na=False)} 将锚点行空 \code{nll\_per\_tok} 读成空串 \code{""} 导致 \code{summarise()} 浮点强转失败（改为 \code{pd.to\_numeric(..., errors="coerce")} 并增加断点续跑入口 \code{nvol\_report\_resume}）；\textbf{(3)} \code{export\_trace.py} 补齐 \code{@torch.no\_grad()} 并新增 6 项端到端 pytest 集成测试（6/6 通过）；\textbf{(4)} 记录并解释了 \code{bfloat16} 批大小 1 vs 32 下矩阵乘舍入差异导致单样本贪心解码细微措辞变化的数值现象（见单样本笔记 Step 7）。
+\end{enumerate}
+
+% =====================================================================
+\needspace{6\baselineskip}
+\section{\texorpdfstring{\code{main}}{main} 复现与 \texorpdfstring{\code{v1 $\rightarrow$ v3}}{v1->v3} 演进实验及机制分析}
+\label{sec:evolution}
+
+\subsection{原方法复现与 \texorpdfstring{\code{v1 $\rightarrow$ v3}}{v1->v3} 完整演进表（图表 2）}
+
+严格遵循实验归因纪律，表~\ref{tab:evolution} 按时间顺序梳理了从 \code{main} 基线复现到 \code{feat/temporal-nvol-flow} 全部版本的迭代轨迹，显式区分 \tagrepro（原方法复现）、\tagfix（工程/算法 bug 修复）与 \tagmethod（方法改进）；对于同一版本包含多项组合改动的情况，结论严格归因于\textbf{该版本的组合改动}，不杜撰未经单独消融的单因子归因。
+
+\begin{table}[H]
+\centering
+\caption{原方法复现（\code{main}）与 \code{feat/temporal-nvol-flow}（\code{v1 $\to$ v3}）演进总表。所有 \code{feat} 迭代指标均在同一 740 概念严格零样本验证集（4-rep EEG）上横向可比；\code{main} 指标在 200 未见概念测试集（80-rep）上报告并标明口径。}
+\label{tab:evolution}
+\scriptsize
+\renewcommand{\arraystretch}{1.24}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}L{2.15cm} L{2.9cm} L{3.6cm} L{3.85cm} Y@{}}
+\toprule
+\textbf{版本与标签} & \textbf{发现的问题} & \textbf{具体修改（多改动标明组合）} & \textbf{可比指标变化} & \textbf{严谨结论} \\
+\midrule
+\textbf{\code{main}: Stage 5}\newline \tagrepro\newline NICE-EEG 复现 & 需验证对比路由与 MSE 路由在零样本 200-way 下的真实表现与几何差异 & 复现 \code{TSConv + EEGProjector} $\to$ \code{CLIP final\_768}；对比 Route A（InfoNCE）vs Route B（MSE） & \textbf{Test 200 (80-rep)}:\newline Route A Top-1 \textbf{17.5\%} / Top-5 \textbf{43.5\%} / cos \textbf{0.165}（74/200 Hubness）；\newline Route B Top-1 \textbf{1.5\%} / cos \textbf{0.747}（\code{pair\_cos=0.97}） & 对比路由方向判别有效但严重偏离图像流形；MSE 路由发生均值塌缩，单头无法兼顾检索与流形对齐 \\
+\addlinespace[3pt]
+\textbf{\code{main}: Stage 8}\newline \tagrepro\newline Thought2Text 复现 & 直接用 EEG 向量驱动冻结 LLM 生成描述效果极差，需区分是 LLM 瓶颈还是 EEG 特征瓶颈 & \code{v1}: EEG 训 \code{k=1} 适配器；\code{v2\_imgpre}: 复现先图像预训再 EEG 微调；\code{v3s}: 纯图像 \code{k=1$\to$16} 上界 & \textbf{Test 200}:\newline \code{v1} ROUGE-1 24.3, Adeq 1.14, CLIP 0.22, Obj 1/200；\newline \code{v2\_imgpre} Adeq 1.19, CLIP 0.24, Obj 2/200；\newline 纯图上界 \code{v3s k=16}: R-1 \textbf{51.4}, Adeq \textbf{2.69}, CLIP \textbf{0.59}, Obj \textbf{84/200} & LLM 与多 token 适配器本身能力充足；EEG 微调会覆盖图像映射，核心瓶颈在 EEG 侧流形失配与低 \code{final\_768} 可见度 \\
+\addlinespace[3pt]
+\textbf{\code{feat}: \code{nvol\_v1}}\newline \tagmethod\newline（组合改动） & \code{final\_768} 神经可见度低，且缺少时间动态解耦与独立流形桥接 & \textbf{组合}：Gate 1 $3\times 8$ 硬窗$\times$层级矩阵（动态 1--4 平均 + \code{channel\_zscore} + SoftCLIP + 可学习 $\tau$ + CSLS）+ Gate 2 Flow + Gate 3 零微调双流 & \textbf{Val 740 (4-rep)}:\newline \code{full/L10} Top-5 \textbf{41.1\%}（CSLS \textbf{48.8\%}）vs \code{final\_768} \textbf{19.2\%}（$\Delta=+21.9\text{ pts}$ PASS）；时间$\times$层级双分离 $+0.118$ PASS；\newline 但硬窗 \code{early/L10} 仅 33.8\%，Gate 2 \code{full\_to\_mid} 仅 12.3\% & 组合架构首次证实 NVOL 峰值在 \code{L10} 与时间层级耦合；同时暴露了硬截断丢上下文与 Gate 2 Flow 精度异常偏低两大新问题 \\
+\addlinespace[3pt]
+\textbf{\code{feat}: \code{nvol\_v1\_fix}}\newline \tagfix\newline（3 项 Bug 修复） & \code{v1} Gate 2 Flow 检索仅 12.3\%、余弦 0.598，甚至弱于简单线性回推 & 修复 \code{flow\_prior.py} 3 项 bug：\textbf{(1)} $\sqrt{D}$ 方差匹配；\textbf{(2)} 输入拼接 $[\,x_t, \tilde{c}\,]$；\textbf{(3)} 时间嵌入 $\times 1000$（Gate 1 权重不变） & \textbf{Val 740 (4-rep)}:\newline \code{full\_to\_mid flow\_m4} Top-5 \textbf{12.30\% $\to$ 19.86\%}（\textbf{+7.56 pts}），cos \textbf{0.598 $\to$ 0.682}；\newline \code{G3-2} Val NLL \textbf{2.531 $\to$ 2.444}；但 \code{G3-4}（3.597）仍弱于 \code{G3-1}（3.506） & 3 项 bug 修复大幅恢复 Flow 几何保真度；但硬时间窗损失与直连 \code{late $\to$ final\_768} 低 SNR 仍压制双流优势 \\
+\addlinespace[3pt]
+\textbf{\code{feat}: \code{nvol\_v2}}\newline \tagmethod\newline（组合改动） & \textbf{(1)} 硬切窗损失 7.3 pts；\textbf{(2)} 直接 \code{late $\to$ final\_768} Val Top-5 仅 3.24\% & \textbf{组合}：\textbf{(1)} Gate 1 引入 \code{SoftTemporalGate}（0--600 ms 全窗软门）；\textbf{(2)} Gate 2 引入两阶段 \code{VisualNVOLBridge}（\code{L14 $\to$ final\_768}）+ 80ep/12 步 Flow & \textbf{Val 740 (4-rep)}:\newline \code{early\_\_l10} Top-5 \textbf{33.78\% $\to$ 42.84\%}（\textbf{+9.06 pts}，超 \code{full}）；\code{late\_\_l14} \textbf{23.65\% $\to$ 39.32\%}（\textbf{+15.67 pts}）；\newline \code{late\_to\_high} Flow Top-5 \textbf{3.24\% $\to$ 9.32\%}（2.9$\times$）；\code{G3-4} NLL 3.597 $\to$ \textbf{3.487} & 软时间门控 + 两阶段 NVOL 桥接的组合彻底解决硬窗退化并使高层流形检索近 3 倍跃升；但双流适配器仍受干净图像训练期高层流垄断制约 \\
+\addlinespace[3pt]
+\textbf{\code{feat}: \code{nvol\_v3}}\newline \tagmethod\newline（组合改动，最终） & 干净图像训练双流适配器时，高层流垄断语义且平直噪声不匹配 Gate 2 实测残差 & \textbf{组合}（严格复用 \code{v2} Gate 1/2 权重）：Gate 3 引入实测残差校准非对称 CapDec 球面噪声 + 互斥 Stream Dropout（\code{0.25/0.15}）+ 带噪选模 & \textbf{Val 740 (4-rep)}:\newline \code{G3-4} NLL \textbf{3.487 $\to$ 3.276}（\textbf{-0.211}），首次显著击败 \code{G3-1}（$\Delta=-0.185^*$）与反配 \code{G3-5}（$\Delta=-0.056^*$）；\newline \textbf{Test 200}: R-1 \textbf{29.1}, \code{Cap2Img@5} \textbf{18.5\%}（vs \code{G3-6} $+16.0\text{ pts}^*$） & Gate 3 抗噪与防垄断组合改动显著释放了双流信息，在零 EEG 微调下同时在 740 验证集与 200 独立测试集通过全部统计显著性检验 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{核心机制分析：为什么这样处理 EEG 的时间与层级信息？（图表 4）}
+
+图~\ref{fig:mech} 以两张紧密呼应的实证视图直接回答了本项目的核心科学问题：\textbf{为什么必须联合建模 EEG 的时间窗口与视觉表征层级，并且必须用“可学习软时间门控”替代硬截断？}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig4_mechanism_temporal.pdf}
+  \caption{\textbf{核心机制图（图表 4）}。\textbf{(a)} Gate 1 在 740 零样本验证集上的 $3\text{ 时间窗} \times 8\text{ CLIP 层级}$ 检索热力图（格内为 Raw Top-5\% 与括号内 CSLS Top-5\%），红框标出神经可见度峰值 \code{L10}（比 \code{final\_768} 高 $+21.9\text{ pts}$）；\textbf{(b)} \code{nvol\_v2\_soft\_nvol} 学得的 150 点软时间门控曲线 $g(t)$ 与典型视觉 ERP 时刻（P1、N1/N170、N400）的生理对齐，插图对比了硬截断（Hard）、全窗（Full）与软门控（Soft）的验证集 Top-5 检索率。}
+  \label{fig:mech}
+\end{figure}
+
+\begin{enumerate}
+  \item \textbf{视觉层级的倒 U 型神经可见度（图~\ref{fig:mech}a）}：沿着 CLIP ViT-L/14 从浅层 \code{L4} 到顶层 \code{final\_768} 和纯文本 \code{clip\_text}，头皮 EEG 的 740 选 1 检索精度呈显著的倒 U 型曲线，在中间视觉块 \textbf{\code{L10}} 达到最高峰（\code{full}: Raw 41.1\% / CSLS 48.8\%），随后急剧下滑至 \code{final\_768}（19.2\%）与 \code{clip\_text}（9.2\%），\code{L10} 较 \code{final\_768} 高出 $+21.89\text{ pts}\;[+17.97, +25.81]$。这说明头皮脑电对高度文本抽象化的顶层语义信噪比极低，却高度忠实于中层视觉形状与部件表征；直接回归 \code{final\_768} 等于在信噪比最低的瓶颈处强行解码，因此我们选择以 \code{L10/L14} 作为脑电侧锚点，再通过视觉侧 \code{VisualNVOLBridge} 完成高层语义投射。
+  \item \textbf{时间窗口的生理双分离与软门控反超（图~\ref{fig:mech}b）}：在硬窗矩阵中，时间$\times$层级交叉统计量 $(\text{Early}-\text{Late})[\text{L8}] - (\text{Early}-\text{Late})[\text{text}] = +0.1181\;[+0.0892, +0.1460]$ 显著大于 0，印证了早期窗偏爱中低层视觉、晚期窗相对偏向高层语义的神经科学规律。然而，硬截断会剪断时间卷积所需的上下文连续性，导致 \code{early/L10}（33.8\%）与 \code{late/L14}（23.6\%）均远低于 \code{full}。换用 \code{SoftTemporalGate} 后，两条曲线在保留约 $0.38\text{--}0.45$ 窗外底噪上下文的同时，自动将高权重（$\approx 0.90$）精准聚焦到 P1--N170（$50\text{--}220\text{ ms}$）和 N400 语义整合期（$200\text{--}560\text{ ms}$），使 \code{early\_\_l10} 一举跃升至 \textbf{42.84\%}（$+9.06\text{ pts}$）、\code{late\_\_l14} 跃升至 \textbf{39.32\%}（$+15.67\text{ pts}$），\textbf{双双反超未加权的全窗编码器}！
+\end{enumerate}
+
+\subsection{扩展机制分析：Gate 4 因果 Token 遮蔽与不确定性估计}
+
+为验证冻结 LLM 是否真正同时利用了 Early Mid（\code{L10}）与 Late High（\code{final\_768}）两条流，我们在验证集（$N=740$）与独立测试集（$N=200$）上均完成了带有均值控制组（\code{mask\_both\_mean}）和 10,000 次配对 bootstrap 95\% 置信区间的 Gate 4 扩展干预实验（图~\ref{fig:gate4} 与表~\ref{tab:gate4}）。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig5_gate4_causal.pdf}
+  \caption{\textbf{Gate 4 因果 Token 遮蔽扩展分析}。\textbf{(a)} 验证集（$N=740$）上遮蔽单条流相对完整双流的配对因果效应及 95\% bootstrap CI（红星 \code{*} 表示 CI 不含 0）；\textbf{(b)} 独立测试集（$N=200$）上四组干预的 \code{Cap2Img@5} 与 Test NLL 对照，直观揭示“全部遮蔽均值对照（\code{Mask Both}）得到最低 NLL 2.22 却完全塌缩为 1 条通用句”的 \textbf{NLL--忠实度悖论}。}
+  \label{fig:gate4}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{Gate 4 因果遮蔽干预汇总表（10,000 次配对 bootstrap 95\% CI；\code{*} 表示 95\% CI 不含 0）。}
+\label{tab:gate4}
+\scriptsize
+\renewcommand{\arraystretch}{1.20}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}L{2.65cm} C{1.25cm} C{2.25cm} C{2.15cm} C{2.15cm} C{1.15cm} Y@{}}
+\toprule
+\textbf{数据集与干预 / 对比} & \textbf{Obj Named} & \textbf{Visual Attr F1} & \textbf{CLIPScore} & \textbf{Cap2Img@5} & \textbf{Distinct} & \textbf{变化率 / 关键发现} \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Val 740 未见概念（4-rep EEG）}} \\
+\code{full}（完整双流） & 3/740 & 0.170 {\tiny [0.142, 0.199]} & 0.275 {\tiny [0.267, 0.284]} & 4.46\% {\tiny [2.97, 5.95]} & 733 & 基准（Jaccard 1.000） \\
+\code{mask\_early\_mid} & 3/740 & 0.147 {\tiny [0.121, 0.175]} & 0.265 {\tiny [0.257, 0.273]} & 3.24\% {\tiny [2.03, 4.59]} & 730 & 88.5\% 改写（Jaccard 0.488） \\
+\code{mask\_late\_high} & 2/740 & 0.157 {\tiny [0.131, 0.185]} & 0.259 {\tiny [0.251, 0.267]} & 2.30\% {\tiny [1.35, 3.38]} & 629 & 99.2\% 改写（Jaccard 0.243） \\
+$\Delta(\text{full} - \text{mask\_mid})$ & $+0.00$ & \textbf{+0.0230\textsuperscript{*}} {\tiny [+0.004,+0.043]} & \textbf{+0.0104\textsuperscript{*}} {\tiny [+0.005,+0.016]} & $+1.22$ {\tiny [-0.14,+2.57]} & — & 早期中层流显著贡献视觉属性与图文一致 \\
+$\Delta(\text{full} - \text{mask\_high})$ & $+0.14$ & $+0.0136$ {\tiny [-0.013,+0.040]} & \textbf{+0.0164\textsuperscript{*}} {\tiny [+0.008,+0.025]} & \textbf{+2.16\textsuperscript{*}} {\tiny [+0.41,+3.92]} & — & 晚期高层流显著主导全局语义检索 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Test 200 未见概念（80-rep EEG）}} \\
+\code{full}（完整双流） & 4/200 & 0.151 {\tiny [0.094, 0.213]} & 0.276 {\tiny [0.259, 0.293]} & \textbf{18.50\%} {\tiny [13.0, 24.0]} & 199 & NLL 3.022（多样且对齐刺激） \\
+\code{mask\_early\_mid} & 1/200 & 0.223 {\tiny [0.155, 0.295]} & 0.271 {\tiny [0.255, 0.287]} & 11.50\% {\tiny [7.0, 16.0]} & 199 & $\Delta\text{C2I@5}=\mathbf{+7.0\text{ pts}^*}$ \\
+\code{mask\_late\_high} & 1/200 & 0.168 {\tiny [0.111, 0.231]} & 0.279 {\tiny [0.263, 0.295]} & 17.00\% {\tiny [12.0, 22.5]} & 181 & 100\% 改写（Jaccard 0.238），NLL 2.242 \\
+\code{mask\_both\_mean} & 1/200 & 0.277 {\tiny [0.203, 0.352]} & 0.273 {\tiny [0.258, 0.288]} & \textbf{2.50\%} {\tiny [0.5, 5.0]} & \textbf{1} & NLL 最低 2.222 但塌缩为单句（随机水平） \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{正面因果发现与诚实阴性结论}：\textbf{(1)} \textbf{双向显著因果贡献}：在 Val 740 上，遮蔽早期中层流导致 Visual Attr F1 显著下降 $-0.0230^*$ 且 CLIPScore 显著下降 $-0.0104^*$（而关系/场景 F1 无变化 $-0.0047$）；遮蔽晚期高层流导致 CLIPScore 显著下降 $-0.0164^*$ 且 \code{Cap2Img@5} 显著下降 $-2.16\text{ pts}^*$。在 Test 200 上，遮蔽早期中层流使 \code{Cap2Img@5} 从 18.5\% 显著暴跌至 11.5\%（$\Delta=+7.00\text{ pts}\;[+2.50, +12.00]^*$），而同时遮蔽双流则掉回 2.5\% 随机率（$\Delta=+16.00\text{ pts}^*$）。\textbf{(2)} \textbf{词汇级双分离交互项未达统计显著}：尽管改写敏感度差异极显著（遮蔽高层流比中层流多改写 $+10.68\text{ pts}$ Val / $+11.00\text{ pts}$ Test，$p<0.0001$），但严格的词汇双分离交互项 $(\Delta\text{VisAttr}[\text{early}]-\Delta\text{VisAttr}[\text{late}]) - (\Delta\text{Rel}[\text{early}]-\Delta\text{Rel}[\text{late}])$ 在 Val 上为 $+0.0305$（$p=0.199$）、Test 上为 $-0.0222$（$p=0.689$），未达显著性。我们诚实汇报该阴性结果：在现有单被试 63 通道 EEG 信噪比下，双流表现为\textbf{显著互补增益与高层流结构主导}，尚不足以宣称严格的词性级正交解耦。
+
+% =====================================================================
+\section{独立 200 测试集终评、与 Thought2Text 对比及定性分析}
+\label{sec:test_eval}
+
+本节全面回答课程核心问题 3：\textbf{我们的最终模型相对 \code{main} 基线以及 Thought2Text 论文究竟优化了多少？}
+
+\subsection{200 未见概念测试集定量终评与跨方法对比}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_evolution_and_t2t.pdf}
+  \caption{\textbf{独立 200 未见概念测试集定量飞跃对比}。\textbf{(a)} 200-way 零样本脑电检索精度（\code{main} Route B/A vs. \code{feat} 各层，Top-1 由 17.5\% 飙升至 53.0\%，实现 \textbf{3.03$\times$} 提升，CSLS Top-5 达 92.5\%）；\textbf{(b)} 从 \code{main} 基线到 \code{feat v3} 各系统的文本指标（ROUGE-1、CLIPScore$\times 100$、\code{Cap2Img@5}）演进，虚线仅作 Thought2Text 论文 40 已见类参考标尺。}
+  \label{fig:evo_t2t}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{独立 200 未见概念测试集（\code{sub-01}，80-rep EEG）综合指标对比表，并列 \code{main} 基线、\code{feat}（\code{nvol\_v3\_method4}）核心消融与 Thought2Text 原论文 Table 2 参考值。}
+\label{tab:test_main}
+\scriptsize
+\renewcommand{\arraystretch}{1.20}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\textwidth}{@{}Y r r r r r r r r r r r@{}}
+\toprule
+\textbf{系统 / 模型} & \textbf{R-1} & \textbf{R-L} & \textbf{B-1} & \textbf{B-4} & \textbf{MET.} & \textbf{BERT} & \textbf{Flu.} & \textbf{Adeq.} & \textbf{CLIP} & \textbf{C2I@5} & \textbf{Obj} \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{A. \code{main} 分支复现基线（THINGS-EEG2 200 未见概念；长描述 10.9 词；\code{v1/v2} 用 EEG 微调适配器）}} \\
+\code{main v1}（Route A, \code{k=1}） & 24.3 & 23.6 & 20.4 & 3.9 & 20.4 & 0.889 & 4.97 & 1.14 & 0.22 & — & 1/200 \\
+\code{main v1}（Route B, MSE） & 25.9 & 25.2 & 21.6 & 3.9 & 21.8 & 0.892 & 4.97 & 1.11 & 0.20 & — & 0/200 \\
+\code{main v2\_imgpre}（T2T 式微调） & 23.6 & 23.0 & 19.2 & 4.0 & 19.6 & 0.888 & 4.89 & 1.19 & 0.24 & — & 2/200 \\
+\code{main v3s\_img}（纯图像上界 \code{k=16}） & 51.4 & 50.6 & 46.2 & 19.3 & 49.6 & 0.943 & 4.86 & 2.69 & 0.59 & — & 84/200 \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{B. \code{feat/temporal-nvol-flow} 最终版（\code{nvol\_v3\_method4}；200 未见概念；\textbf{零 EEG 微调适配器}；短描述 7.0 词）}} \\
+\code{G3-6\_shuffled\_control}（打乱 EEG） & 24.6 & 24.5 & 21.8 & 4.9 & 22.5 & 0.898 & 4.80 & 1.05 & 0.20 & 2.5\% & 0/200 \\
+\code{G3-4\_recentered}（无 Flow 仅重中心） & 26.2 & 25.9 & 23.7 & 5.4 & 23.6 & 0.906 & 4.77 & 1.18 & 0.28 & 17.5\% & 0/200 \\
+\code{G3-1\_single\_final}（直连 \code{final\_768}） & 29.4 & 29.2 & 26.3 & 6.6 & 27.2 & 0.909 & 4.79 & 1.26 & 0.28 & 12.5\% & 2/200 \\
+\code{G3-1\_final\_via\_nvol\_dual}（两阶段桥） & 28.7 & 28.2 & 25.5 & 6.0 & 27.0 & 0.907 & \textbf{4.86} & 1.25 & \textbf{0.30} & \textbf{20.0\%} & 2/200 \\
+\code{G3-2\_single\_mid}（仅中层 \code{L10} 流） & \textbf{31.3} & \textbf{30.7} & \textbf{28.0} & \textbf{6.7} & \textbf{28.6} & \textbf{0.912} & 4.78 & \textbf{1.28} & 0.28 & 12.0\% & 1/200 \\
+\rowcolor{SoftBg} \textbf{\code{G3-4\_disentangled\_dual}（主模型）} & 29.1 & 28.8 & 25.9 & 5.6 & 25.8 & 0.908 & 4.82 & 1.23 & 0.28 & \textbf{18.5\%} & \textbf{4/200} \\
+\code{G3-0\_upper\_image}（真图特征上界） & 52.3 & 51.5 & 47.0 & 19.7 & 50.0 & 0.945 & 4.80 & 2.77 & 0.58 & 96.0\% & 86/200 \\
+\midrule
+\multicolumn{12}{@{}l}{\textit{C. Thought2Text 原论文参考值（Mishra et al., NAACL Findings 2025 Table 2, Mistral；非同一基准，详见下方声明）}} \\
+T2T \code{ONLY\_EEG}（40 已见类，无标签） & 26.7 & 23.5 & — & 4.2 & 22.0 & 0.88\phantom{0} & 4.82 & 1.25 & — & — & — \\
+T2T \code{ALL}（40 已见类，+分类器物体名） & 30.6 & 27.3 & — & 6.1 & 26.2 & 0.89\phantom{0} & 4.83 & 1.65 & — & — & — \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{独立 200 测试集关键配对 Bootstrap 差异检验（10,000 次重采样，95\% CI；\code{*} 表示统计显著）。}
+\label{tab:test_paired}
+\scriptsize
+\renewcommand{\arraystretch}{1.18}
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabularx}{\textwidth}{@{}Y C{1.85cm} C{1.85cm} C{1.85cm} C{1.75cm} C{1.95cm} C{2.05cm}@{}}
+\toprule
+\textbf{配对比较（同一 200 测试条件）} & \textbf{$\Delta$ROUGE-1} & \textbf{$\Delta$METEOR} & \textbf{$\Delta$Adequacy} & \textbf{$\Delta$CLIP} & \textbf{$\Delta$C2I@5} & \textbf{$\Delta$Test NLL $\downarrow$} \\
+\midrule
+\code{G3-4} $-$ \code{G3-6}（真 EEG vs 打乱） & \textbf{+4.5\textsuperscript{*}}\newline {\tiny [+2.0, +7.0]} & \textbf{+3.3\textsuperscript{*}}\newline {\tiny [+0.9, +5.8]} & \textbf{+0.17\textsuperscript{*}}\newline {\tiny [+0.11, +0.24]} & \textbf{+0.07\textsuperscript{*}}\newline {\tiny [+0.05, +0.09]} & \textbf{+16.0\textsuperscript{*}}\newline {\tiny [+10.5, +22.0]} & \textbf{$-$0.970\textsuperscript{*}}\newline {\tiny [$-$1.12, $-$0.82]} \\
+\addlinespace[2pt]
+\code{G3-1\_nvol} $-$ \code{G3-1\_final}（两阶段桥） & $-0.7$\newline {\tiny [$-$3.0, +1.6]} & $-0.1$\newline {\tiny [$-$2.3, +2.1]} & $-0.01$\newline {\tiny [$-$0.07, +0.04]} & \textbf{+0.02\textsuperscript{*}}\newline {\tiny [+0.00, +0.04]} & \textbf{+7.5\textsuperscript{*}}\newline {\tiny [+1.5, +13.5]} & \textbf{$-$0.196\textsuperscript{*}}\newline {\tiny [$-$0.32, $-$0.07]} \\
+\addlinespace[2pt]
+\code{G3-4} $-$ \code{G3-4\_recentered}（Flow 增益） & \textbf{+2.9\textsuperscript{*}}\newline {\tiny [+0.6, +5.1]} & $+2.2$\newline {\tiny [$-$0.0, +4.5]} & $+0.04$\newline {\tiny [$-$0.03, +0.12]} & $+0.00$\newline {\tiny [$-$0.02, +0.02]} & $+1.0$\newline {\tiny [$-$6.0, +8.0]} & $-0.087$\newline {\tiny [$-$0.20, +0.02]} \\
+\addlinespace[2pt]
+\code{G3-0} $-$ \code{G3-4}（距真图上界差距） & $+23.2^*$ & $+24.1^*$ & $+1.54^*$ & $+0.31^*$ & $+77.5^*$ & $-1.880^*$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{从同基准与跨基准两个维度量化我们的改进幅度}：
+\begin{enumerate}
+  \item \textbf{严格同基准演进（\code{feat} vs. \code{main}，同一 THINGS-EEG2 \code{sub-01} 200 未见概念测试集）}：
+  \begin{itemize}
+    \item \textbf{EEG 视觉表征检索}：200 选 1 Top-1 从 \code{main} Route A 的 \textbf{17.5\% 跃升至 53.0\%}（\textbf{+35.5 pts，3.03$\times$}），Top-5 从 \textbf{43.5\% 跃升至 86.5\%}（CSLS Top-5 达 \textbf{92.5\%}，\code{full/L10} 达 \textbf{93.0\%}）。
+    \item \textbf{视觉描述生成}：主模型 \code{G3-4} 较 \code{main v1}（Route A）在 ROUGE-1 提升 \textbf{+4.8}（$24.3 \to 29.1$）、BLEU-4 提升 \textbf{+1.7}（$3.9 \to 5.6$）、METEOR 提升 \textbf{+5.4}（$20.4 \to 25.8$）、BERTScore 提升 \textbf{+0.019}（$0.889 \to 0.908$）、无参考 CLIPScore 提升 \textbf{+0.06}（$0.22 \to 0.28$）、Obj Named 翻两番（$1 \to 4/200$）；较复现 Thought2Text 策略的 \code{main v2\_imgpre}，ROUGE-1 提升 \textbf{+5.5}、METEOR 提升 \textbf{+6.2}、CLIPScore 提升 \textbf{+0.04}。更关键的是，\textbf{\code{feat} 全程未用任何 EEG 数据微调适配器}，彻底避免了过拟合。
+    \item \textbf{内部模块增益均经配对检验确认}：真实 EEG（\code{G3-4}）相对打乱对照（\code{G3-6}）在 7 项指标全面显著领先（\code{Cap2Img@5} 从 2.5\% 跃至 \textbf{18.5\%}，即随机率的 \textbf{7.4$\times$}，且 \code{Distinct=199/200} 无模式塌缩）；两阶段 \code{VisualNVOLBridge}（\code{G3-1\_final\_via\_nvol\_dual}）相对直连 \code{final\_768} 显著提升 \code{Cap2Img@5} \textbf{+7.5 pts$^*$}（$12.5\% \to 20.0\%$）并显著降低 NLL $-0.196^*$；Flow 桥接相对线性重中心（\code{G3-4\_recentered}）显著提升 ROUGE-1 \textbf{+2.9$^*$} 且 Obj Named 从 $0 \to 4/200$。同时我们也如实指出：\code{G3-2\_single\_mid} 在 n-gram 表面重叠（R-1 31.3）略高，但语义图文检索 \code{Cap2Img@5} 仅 12.0\%，远逊于融合高层 NVOL 桥接的双流 \code{G3-4}（18.5\%）与 \code{G3-1\_nvol}（20.0\%），再次印证单看 n-gram 的局限。
+  \end{itemize}
+  \item \textbf{与 Thought2Text 原论文的严谨对比}：
+\end{enumerate}
+
+\begin{warnbox}{跨论文指标可比性严谨声明（Comparability Disclaimer）}
+表~\ref{tab:test_main} C 区的 Thought2Text 数值（Mishra et al., 2025, Table 2）与本项目存在三项核心实验设定差异，\textbf{绝不能做简单加减宣称“全面超越”}：\textbf{(1)} \textbf{任务难度}：Thought2Text 评测于 EEGCVPR40 的 \textbf{40 个训练已见类}（6 被试合并），本项目评测于 THINGS-EEG2 的 \textbf{200 个严格未见概念零样本}（单被试 \code{sub-01}）；\textbf{(2)} \textbf{是否注入物体名}：Thought2Text \code{ALL} 把监督分类器输出的类别词直接写进文本提示词（这是其 Adequacy 达 1.65 的核心原因），而零样本范式下与我们设定最接近的是无类别提示的 \code{ONLY\_EEG}；\textbf{(3)} \textbf{参考文本长度与评委模型}：本项目参考描述为简洁句（7.0 词）并用开源 \code{Phi-4} 评分，Thought2Text 使用较长描述并用闭源 GPT-4o 评分。
+
+在明确上述前提下，即使面对 \textbf{5 倍概念规模且 100\% 未见零样本}的更严苛任务，我们零 EEG 微调的 \code{G3-4}（R-1 29.1、B-4 5.6、METEOR 25.8、BERTScore 0.908、Fluency 4.82、Adequacy 1.23）与 \code{G3-2}（R-1 31.3、B-4 6.7、METEOR 28.6、Adequacy 1.28）在表面指标与流畅/充分性上已全面齐平或超过 Thought2Text \code{ONLY\_EEG}（26.7 / 4.2 / 22.0 / 0.88 / 4.82 / 1.25），且经无参考 \code{CLIPScore} 与 \code{Cap2Img@5} 锚点差值（$+16.0\text{ pts}$）确证并非语言先验幻觉。
+\end{warnbox}
+
+\subsection{定性视觉描述对照表与错误诊断（图表 3）}
+
+为了直观检验模型在未见概念上的真实行为，图~\ref{fig:qual} 从 200 测试集中精选了 5 个典型样本，覆盖\textbf{成功（2 例）、部分正确（2 例）与失败（1 例）}，并列展示真实刺激图、图像特征上界（\code{G3-0}）、双流脑电解码（\code{G3-4}）与直连高层单流对照（\code{G3-1}）及逐例错误诊断。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig3_qualitative_table.pdf}
+  \caption{\textbf{定性视觉描述对照表（图表 3）}。5 例独立未见测试集样本（均未在训练期见过对应概念），覆盖成功（\code{\#112 meatloaf}、\code{\#21 bread}）、部分正确（\code{\#35 chain}、\code{\#197 windshield}）与失败（\code{\#71 elephant}），直观对比真图特征上界与脑电特征生成差异。}
+  \label{fig:qual}
+\end{figure}
+
+定性误差谱呈现出清晰的脑电信息解码规律：\textbf{(1)} \textbf{高可见度结构+场景一致时可精确命中未见概念}（如 \code{\#112 meatloaf} 与 \code{\#21 bread}，双流 \code{G3-4} 准确还原食物类别与盘/板上下文，而直连 \code{G3-1} 漂移至 \textit{lasagna} / \textit{brownies}）；\textbf{(2)} \textbf{部分正确样本凸显中层几何与背景先验优势}（如 \code{\#35 chain} 精准还原 \textit{``lies on a wooden surface''} 并输出形态近邻 \textit{keychain}，\code{\#197 windshield} 捕获 \textit{``black car door with a window''} 且 CLIPScore 达 0.61 甚至高于真图上界 0.57）；\textbf{(3)} \textbf{失败样本揭示细粒度高层语义瓶颈}（\code{\#71 elephant} 真图上界拿到 5/5 满分，说明 LLM 与适配器无故障，但脑电仅将高层语义锁定在“动物”超类并漂移为 \textit{vulture}，这与表~\ref{tab:test_paired} 中 \code{G3-0 $-$ G3-4} 仍存在 $+1.54$ Adequacy 鸿沟完全吻合）。
+
+% =====================================================================
+\needspace{6\baselineskip}
+\section{局限性、可复现资产清单与后续展望}
+\label{sec:conclusion}
+
+\subsection{诚实的局限性总结}
+\begin{enumerate}
+  \item \textbf{单被试与单随机种子}：全部主实验与消融在 THINGS-EEG2 \code{sub-01} 与固定种子 \code{2023} 上完成，跨被试（\code{sub-02..sub-10}）泛化与多种子方差尚待后续大规模算力验证。
+  \item \textbf{距真图上界仍有显著语义鸿沟}：尽管 \code{Cap2Img@5} 达随机率的 $7.4\times$（18.5\%），但真图特征上界为 96.0\%，Adequacy 仍为 1.23 vs 2.77，细粒度未见物体精准命名（4/200）依然受限于头皮 63 通道 EEG 的生理信息容量上限。
+  \item \textbf{评委模型与参考描述来源}：参考描述由 \code{Qwen2.5-VL-7B} 自动生成，自动充分性评分采用开源 \code{Phi-4} 替代闭源 GPT-4o；尽管同一套基准下的内部配对对比（如 \code{G3-4 vs G3-6}）完全受控且无偏，但跨论文绝对分数需结合第~\ref{sec:test_eval} 节声明审慎解读。
+\end{enumerate}
+
+\subsection{本课程项目完整可复现资产清单}
+为便于审阅与复现，本项目所有核心交付物均已整理并提交至仓库 \code{NETID/EEG\_brain-to-language}（分支 \code{feat/temporal-nvol-flow}）：
+\begin{itemize}
+  \item \textbf{课程报告与源码}：\path{report/brain_to_text_report.pdf}、\path{report/brain_to_text_report.tex} 及矢量/位图图表 \path{report/figures/fig{1..5}_*.{pdf,png}}（生成脚本 \path{scripts/make_report_figures.py}）。
+  \item \textbf{单样本全链路交互笔记（含已运行完整输出与 8 张实测插图）}：\path{notebooks/trace_one_eeg_to_caption.ipynb}（基于真实导出包 \path{results/exp_nvol/sub-01/nvol_v3_method4/report_assets/trace/}）。
+  \item \textbf{论文复现与模型结构独立对照表}：\path{report/reproduction_comparison_table.md}。
+  \item \textbf{完整原始实验记录与统计检验文件}：\path{results/exp_nvol/sub-01/nvol_v3_method4/test_eval/}（200 测试集逐条生成、9 项指标、10,000 次配对 bootstrap CI）与 \path{gate4/}（Val 740 / Test 200 因果干预报告）。
+\end{itemize}
+
+\subsection{后续工作展望}
+沿着本项目验证有效的“中层视觉高神经可见度 + 流形桥接 + 零微调多模态大语言模型”路线，未来值得推进三个方向：\textbf{(1)} 扩展至 THINGS-EEG2 全部 10 名被试并引入跨被试对齐层；\textbf{(2)} 在 Gate 2 引入高维语义先验（如扩散先验或 Top-$k$ 视觉原型的置信度加权检索增强）进一步缩小 \code{1.23 $\to$ 2.77} 的语义充分性差距；\textbf{(3)} 将 Gate 2 输出的 $M=4$ 粒子不确定度直接接入 LLM 的置信度校准提示，实现“高不确定时输出稳健上位类、低不确定时输出细粒度物体名”的自适应解码。
+
+% =====================================================================
+\vspace{-6pt}
+{\setstretch{1.05}
+\begin{thebibliography}{99}
+\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\bibitem{gifford2022things}
+A.~T. Gifford, K.~Dwivedi, G.~Roig, and R.~M. Cichy.
+\newblock A large and rich EEG dataset for modeling human visual object recognition.
+\newblock \emph{NeuroImage}, 264:119754, 2022.
+
+\bibitem{song2024nice}
+Y.~Song, B.~Liu, X.~Li, N.~Shi, Y.~Wang, and X.~Gao.
+\newblock Decoding natural images from EEG for object recognition (NICE-EEG).
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2024.
+
+\bibitem{radford2021clip}
+A.~Radford, J.~W. Kim, C.~Hallacy, A.~Ramesh, G.~Goh, S.~Agarwal, et al.
+\newblock Learning transferable visual models from natural language supervision.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, pages 8748--8763, 2021.
+
+\bibitem{mishra2025thought2text}
+A.~Mishra, S.~Shukla, J.~Torres, J.~A. Gwizdka, and S.~Roy.
+\newblock Thought2Text: Text generation from EEG signal using large language models (LLMs).
+\newblock In \emph{Findings of the Association for Computational Linguistics: NAACL}, 2025 (arXiv:2410.07507v2).
+
+\bibitem{li2023blip2}
+J.~Li, D.~Li, S.~Savarese, and S.~Hoi.
+\newblock BLIP-2: Bootstrapping language-image pre-training with frozen image encoders and large language models.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, 2023.
+
+\bibitem{scotti2023mindeye}
+P.~S. Scotti, A.~Banerjee, J.~Goode, S.~Shabalin, A.~Nguyen, E.~Cohen, et al.
+\newblock Reconstructing the mind's eye: fMRI-to-image with contrastive learning and diffusion priors.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 2023.
+
+\bibitem{scotti2024mindeye2}
+P.~S. Scotti, M.~Tripathy, C.~Torrico Villanueva, R.~Kneeland, T.~Chen, A.~Narang, et al.
+\newblock MindEye2: Shared-subject models enable fMRI-to-image with 1 hour of data.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, 2024.
+
+\bibitem{liu2023rectified}
+X.~Liu, C.~Gong, and Q.~Liu.
+\newblock Flow straight and fast: Learning to generate and transfer data with rectified flow.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2023.
+
+\bibitem{lipman2023flow}
+Y.~Lipman, R.~T.~Q. Chen, H.~Ben-Hamu, M.~Nickel, and M.~Le.
+\newblock Flow matching for generative modeling.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2023.
+
+\bibitem{peebles2023dit}
+W.~Peebles and S.~Xie.
+\newblock Scalable diffusion models with transformers.
+\newblock In \emph{IEEE/CVF International Conference on Computer Vision (ICCV)}, 2023.
+
+\bibitem{nukrai2022capdec}
+D.~Nukrai, R.~Mokady, and A.~Globerson.
+\newblock Text-only training for image captioning using noise-injected CLIP (CapDec).
+\newblock In \emph{Findings of the Association for Computational Linguistics: EMNLP}, 2022.
+
+\bibitem{conneau2018csls}
+A.~Conneau, G.~Lample, M.~Ranzato, L.~Denoyer, and H.~J\'egou.
+\newblock Word translation without parallel data.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}, 2018.
+
+\bibitem{hessel2021clipscore}
+J.~Hessel, A.~Holtzman, M.~Forbes, R.~Le Bras, and Y.~Choi.
+\newblock CLIPScore: A reference-free evaluation metric for image captioning.
+\newblock In \emph{Empirical Methods in Natural Language Processing (EMNLP)}, 2021.
+\end{thebibliography}
+}
+
+\end{document}

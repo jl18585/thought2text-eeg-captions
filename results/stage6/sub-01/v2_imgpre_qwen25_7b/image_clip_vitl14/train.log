@@ -1,0 +1,63 @@
+05:24:55 | INFO | image_clip_vitl14: CLIP image vectors (clip_vitl14, unit length); z_train (15800, 768) z_val (740, 768); mean pairwise cos of val vectors 0.535
+05:24:55 | INFO | image_clip_vitl14: adapter 768 -> 3584 (2,756,096 trainable parameters), init scale 0.6825394516934667; 5 epochs x 493 steps (batch 32), lr 0.0002, eval every 250 steps
+05:25:09 | INFO | image_clip_vitl14 eval  0 step     0 (epoch 0.00) | train nan | val 6.1772 (shuffled 6.1781, mean-vec 6.1881) | tok acc 0.352 | soft norm 0.86 | BEST | "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"
+05:25:25 | INFO | image_clip_vitl14 step 50/2465 loss 4.5278 lr 1.00e-04 grad 7.847 (0.60 s/step incl. evals)
+05:25:41 | INFO | image_clip_vitl14 step 100/2465 loss 2.5496 lr 2.00e-04 grad 1.549 (0.45 s/step incl. evals)
+05:25:56 | INFO | image_clip_vitl14 step 150/2465 loss 2.4030 lr 2.00e-04 grad 2.101 (0.41 s/step incl. evals)
+05:26:12 | INFO | image_clip_vitl14 step 200/2465 loss 2.1399 lr 1.99e-04 grad 2.079 (0.38 s/step incl. evals)
+05:26:27 | INFO | image_clip_vitl14 step 250/2465 loss 2.0053 lr 1.98e-04 grad 3.018 (0.37 s/step incl. evals)
+05:26:41 | INFO | image_clip_vitl14 eval  1 step   250 (epoch 0.51) | train 3.1017 | val 2.0855 (shuffled 2.8126, mean-vec 2.5473) | tok acc 0.539 | soft norm 1.93 | BEST | 'Several small, dark brown seeds with a smooth, oval shape.'
+05:26:57 | INFO | image_clip_vitl14 step 300/2465 loss 2.0625 lr 1.97e-04 grad 2.482 (0.41 s/step incl. evals)
+05:27:13 | INFO | image_clip_vitl14 step 350/2465 loss 1.9232 lr 1.95e-04 grad 2.874 (0.39 s/step incl. evals)
+05:27:28 | INFO | image_clip_vitl14 step 400/2465 loss 1.8666 lr 1.92e-04 grad 2.379 (0.38 s/step incl. evals)
+05:27:44 | INFO | image_clip_vitl14 step 450/2465 loss 1.8212 lr 1.90e-04 grad 2.489 (0.38 s/step incl. evals)
+05:27:59 | INFO | image_clip_vitl14 step 500/2465 loss 1.7935 lr 1.86e-04 grad 2.613 (0.37 s/step incl. evals)
+05:28:14 | INFO | image_clip_vitl14 eval  2 step   500 (epoch 1.01) | train 1.9360 | val 1.8265 (shuffled 3.0938, mean-vec 2.6491) | tok acc 0.575 | soft norm 2.32 | BEST | 'Several small, brown seeds with a rough, ridged surface.'
+05:28:29 | INFO | image_clip_vitl14 step 550/2465 loss 1.6934 lr 1.83e-04 grad 2.528 (0.39 s/step incl. evals)
+05:28:45 | INFO | image_clip_vitl14 step 600/2465 loss 1.6281 lr 1.79e-04 grad 2.801 (0.38 s/step incl. evals)
+05:29:00 | INFO | image_clip_vitl14 step 650/2465 loss 1.7952 lr 1.75e-04 grad 2.387 (0.38 s/step incl. evals)
+05:29:16 | INFO | image_clip_vitl14 step 700/2465 loss 1.5921 lr 1.70e-04 grad 2.666 (0.37 s/step incl. evals)
+05:29:32 | INFO | image_clip_vitl14 step 750/2465 loss 1.7047 lr 1.65e-04 grad 2.571 (0.37 s/step incl. evals)
+05:29:46 | INFO | image_clip_vitl14 eval  3 step   750 (epoch 1.52) | train 1.7179 | val 1.7225 (shuffled 3.2636, mean-vec 2.8037) | tok acc 0.595 | soft norm 2.53 | BEST | 'Several acorns with their caps intact, scattered on a wooden surface.'
+05:30:01 | INFO | image_clip_vitl14 step 800/2465 loss 1.7137 lr 1.60e-04 grad 2.564 (0.38 s/step incl. evals)
+05:30:17 | INFO | image_clip_vitl14 step 850/2465 loss 1.5460 lr 1.55e-04 grad 2.263 (0.38 s/step incl. evals)
+05:30:32 | INFO | image_clip_vitl14 step 900/2465 loss 1.6196 lr 1.49e-04 grad 2.750 (0.37 s/step incl. evals)
+05:30:48 | INFO | image_clip_vitl14 step 950/2465 loss 1.6547 lr 1.43e-04 grad 2.682 (0.37 s/step incl. evals)
+05:31:03 | INFO | image_clip_vitl14 step 1000/2465 loss 1.4106 lr 1.37e-04 grad 2.633 (0.37 s/step incl. evals)
+05:31:17 | INFO | image_clip_vitl14 eval  4 step  1000 (epoch 2.03) | train 1.6456 | val 1.6595 (shuffled 3.3992, mean-vec 2.9777) | tok acc 0.600 | soft norm 2.72 | BEST | 'Several large, irregularly shaped seeds with a rough, brown surface.'
+05:31:33 | INFO | image_clip_vitl14 step 1050/2465 loss 1.5666 lr 1.31e-04 grad 2.990 (0.38 s/step incl. evals)
+05:31:49 | INFO | image_clip_vitl14 step 1100/2465 loss 1.6818 lr 1.25e-04 grad 2.572 (0.38 s/step incl. evals)
+05:32:04 | INFO | image_clip_vitl14 step 1150/2465 loss 1.3319 lr 1.18e-04 grad 2.995 (0.37 s/step incl. evals)
+05:32:20 | INFO | image_clip_vitl14 step 1200/2465 loss 1.3460 lr 1.12e-04 grad 2.614 (0.37 s/step incl. evals)
+05:32:35 | INFO | image_clip_vitl14 step 1250/2465 loss 1.4947 lr 1.05e-04 grad 2.902 (0.37 s/step incl. evals)
+05:32:50 | INFO | image_clip_vitl14 eval  5 step  1250 (epoch 2.54) | train 1.5209 | val 1.6151 (shuffled 3.4756, mean-vec 2.9843) | tok acc 0.609 | soft norm 2.78 | BEST | 'Several large, brown seeds with a rough, ridged surface.'
+05:33:05 | INFO | image_clip_vitl14 step 1300/2465 loss 1.4840 lr 9.88e-05 grad 2.891 (0.38 s/step incl. evals)
+05:33:21 | INFO | image_clip_vitl14 step 1350/2465 loss 1.5320 lr 9.23e-05 grad 2.969 (0.37 s/step incl. evals)
+05:33:36 | INFO | image_clip_vitl14 step 1400/2465 loss 1.3782 lr 8.57e-05 grad 2.524 (0.37 s/step incl. evals)
+05:33:52 | INFO | image_clip_vitl14 step 1450/2465 loss 1.4531 lr 7.93e-05 grad 2.744 (0.37 s/step incl. evals)
+05:34:08 | INFO | image_clip_vitl14 step 1500/2465 loss 1.4575 lr 7.29e-05 grad 2.736 (0.37 s/step incl. evals)
+05:34:22 | INFO | image_clip_vitl14 eval  6 step  1500 (epoch 3.04) | train 1.5008 | val 1.5959 (shuffled 3.7073, mean-vec 3.2690) | tok acc 0.615 | soft norm 2.82 | BEST | 'Several large, brown seeds with a rough texture.'
+05:34:37 | INFO | image_clip_vitl14 step 1550/2465 loss 1.3314 lr 6.67e-05 grad 2.691 (0.38 s/step incl. evals)
+05:34:53 | INFO | image_clip_vitl14 step 1600/2465 loss 1.4704 lr 6.06e-05 grad 3.185 (0.37 s/step incl. evals)
+05:35:09 | INFO | image_clip_vitl14 step 1650/2465 loss 1.5283 lr 5.47e-05 grad 2.853 (0.37 s/step incl. evals)
+05:35:24 | INFO | image_clip_vitl14 step 1700/2465 loss 1.3816 lr 4.90e-05 grad 2.859 (0.37 s/step incl. evals)
+05:35:40 | INFO | image_clip_vitl14 step 1750/2465 loss 1.4521 lr 4.35e-05 grad 2.943 (0.37 s/step incl. evals)
+05:35:54 | INFO | image_clip_vitl14 eval  7 step  1750 (epoch 3.55) | train 1.4159 | val 1.5768 (shuffled 3.6641, mean-vec 3.1873) | tok acc 0.616 | soft norm 2.82 | BEST | 'Several large, brown, irregularly shaped seeds with a rough texture.'
+05:36:10 | INFO | image_clip_vitl14 step 1800/2465 loss 1.3997 lr 3.83e-05 grad 2.896 (0.37 s/step incl. evals)
+05:36:25 | INFO | image_clip_vitl14 step 1850/2465 loss 1.2195 lr 3.33e-05 grad 2.496 (0.37 s/step incl. evals)
+05:36:41 | INFO | image_clip_vitl14 step 1900/2465 loss 1.4145 lr 2.87e-05 grad 2.685 (0.37 s/step incl. evals)
+05:36:56 | INFO | image_clip_vitl14 step 1950/2465 loss 1.3820 lr 2.44e-05 grad 2.589 (0.37 s/step incl. evals)
+05:37:12 | INFO | image_clip_vitl14 step 2000/2465 loss 1.3400 lr 2.04e-05 grad 2.578 (0.37 s/step incl. evals)
+05:37:26 | INFO | image_clip_vitl14 eval  8 step  2000 (epoch 4.06) | train 1.3967 | val 1.5724 (shuffled 3.8017, mean-vec 3.3172) | tok acc 0.617 | soft norm 2.82 | BEST | 'Several large, brown seeds with a rough texture.'
+05:37:42 | INFO | image_clip_vitl14 step 2050/2465 loss 1.3887 lr 1.67e-05 grad 3.252 (0.37 s/step incl. evals)
+05:37:57 | INFO | image_clip_vitl14 step 2100/2465 loss 1.2712 lr 1.35e-05 grad 2.680 (0.37 s/step incl. evals)
+05:38:13 | INFO | image_clip_vitl14 step 2150/2465 loss 1.3479 lr 1.06e-05 grad 2.820 (0.37 s/step incl. evals)
+05:38:28 | INFO | image_clip_vitl14 step 2200/2465 loss 1.3778 lr 8.12e-06 grad 3.049 (0.37 s/step incl. evals)
+05:38:44 | INFO | image_clip_vitl14 step 2250/2465 loss 1.3412 lr 6.05e-06 grad 2.592 (0.37 s/step incl. evals)
+05:38:58 | INFO | image_clip_vitl14 eval  9 step  2250 (epoch 4.56) | train 1.3520 | val 1.5677 (shuffled 3.7854, mean-vec 3.2766) | tok acc 0.617 | soft norm 2.82 | BEST | 'Several large, brown seeds with a rough texture.'
+05:39:14 | INFO | image_clip_vitl14 step 2300/2465 loss 1.4892 lr 4.40e-06 grad 2.796 (0.37 s/step incl. evals)
+05:39:29 | INFO | image_clip_vitl14 step 2350/2465 loss 1.3618 lr 3.17e-06 grad 2.406 (0.37 s/step incl. evals)
+05:39:45 | INFO | image_clip_vitl14 step 2400/2465 loss 1.3622 lr 2.38e-06 grad 3.141 (0.37 s/step incl. evals)
+05:40:00 | INFO | image_clip_vitl14 step 2450/2465 loss 1.1462 lr 2.02e-06 grad 2.397 (0.37 s/step incl. evals)
+05:40:19 | INFO | image_clip_vitl14 eval 10 step  2465 (epoch 5.00) | train 1.3495 | val 1.5680 (shuffled 3.7939, mean-vec 3.3134) | tok acc 0.618 | soft norm 2.82 | no gain x1 | 'Several large, brown seeds with a rough texture.'
+05:40:49 | INFO | image_clip_vitl14: best eval 9 (step 2250), val loss 1.5677 | shuffled 3.7854 | mean-vec 3.2766 | no-EEG prompt 6.2179 | object rate 0.531 (shuffled 0.000) | stop: max_epochs | 15.4 min

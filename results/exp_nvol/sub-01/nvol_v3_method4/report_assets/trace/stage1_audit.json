@@ -1,0 +1,376 @@
+{
+  "ok": true,
+  "summary": {
+    "PASS": 30,
+    "FAIL": 0,
+    "WARN": 3,
+    "SKIP": 0
+  },
+  "checks": [
+    {
+      "check": "[train] EEG file exists",
+      "status": "PASS",
+      "detail": "/scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01/preprocessed_eeg_training.npy"
+    },
+    {
+      "check": "[train] EEG shape == (16540, 4, 63, 250)",
+      "status": "PASS",
+      "detail": "got (16540, 4, 63, 250)"
+    },
+    {
+      "check": "[train] all EEG values finite",
+      "status": "PASS",
+      "detail": "non-finite = 0"
+    },
+    {
+      "check": "[train] no duplicated EEG conditions",
+      "status": "PASS",
+      "detail": "duplicates = 0"
+    },
+    {
+      "check": "[train] ch_names length == 63",
+      "status": "PASS",
+      "detail": "got 63"
+    },
+    {
+      "check": "[train] times length == 250",
+      "status": "WARN",
+      "detail": "file lists 300 time points (-0.200..0.996 s) but the data has 250; this matches the 50 pre-stimulus samples having been cropped, so the data is taken to cover 0.000..0.996 s (inferred from counts, not stored in the file)"
+    },
+    {
+      "check": "[test] EEG file exists",
+      "status": "PASS",
+      "detail": "/scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01/preprocessed_eeg_test.npy"
+    },
+    {
+      "check": "[test] EEG shape == (200, 80, 63, 250)",
+      "status": "PASS",
+      "detail": "got (200, 80, 63, 250)"
+    },
+    {
+      "check": "[test] all EEG values finite",
+      "status": "PASS",
+      "detail": "non-finite = 0"
+    },
+    {
+      "check": "[test] no duplicated EEG conditions",
+      "status": "PASS",
+      "detail": "duplicates = 0"
+    },
+    {
+      "check": "[test] ch_names length == 63",
+      "status": "PASS",
+      "detail": "got 63"
+    },
+    {
+      "check": "[test] times length == 250",
+      "status": "WARN",
+      "detail": "file lists 300 time points (-0.200..0.996 s) but the data has 250; this matches the 50 pre-stimulus samples having been cropped, so the data is taken to cover 0.000..0.996 s (inferred from counts, not stored in the file)"
+    },
+    {
+      "check": "SHA-256 matches source: preprocessed_eeg_training.npy",
+      "status": "PASS",
+      "detail": "a6a023c7d8983690aba43f2eaf2e9982739bc0f51981e2e392cb89e014698237"
+    },
+    {
+      "check": "SHA-256 matches source: preprocessed_eeg_test.npy",
+      "status": "PASS",
+      "detail": "0489b80781c1a79afa2f952309af30c4a8c1396c5518cdb316b4f3b251a154b9"
+    },
+    {
+      "check": "train/test use identical channel order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "[train] #images == n_train",
+      "status": "PASS",
+      "detail": "got 16540"
+    },
+    {
+      "check": "[test] #images == n_test",
+      "status": "PASS",
+      "detail": "got 200"
+    },
+    {
+      "check": "[train] #concepts == 1654",
+      "status": "PASS",
+      "detail": "got 1654"
+    },
+    {
+      "check": "[train] exactly 10 image(s) per concept",
+      "status": "PASS",
+      "detail": "min 10, max 10"
+    },
+    {
+      "check": "[train] concept numbers are 1..1654 and contiguous",
+      "status": "PASS",
+      "detail": "first [1, 2, 3], last [1652, 1653, 1654]"
+    },
+    {
+      "check": "[train] file name prefix matches its concept",
+      "status": "PASS",
+      "detail": "0 mismatches, e.g. []"
+    },
+    {
+      "check": "[train] no duplicated image file names",
+      "status": "PASS",
+      "detail": "duplicates = 0"
+    },
+    {
+      "check": "[train] images are grouped by concept in ascending order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "[test] #concepts == 200",
+      "status": "PASS",
+      "detail": "got 200"
+    },
+    {
+      "check": "[test] exactly 1 image(s) per concept",
+      "status": "PASS",
+      "detail": "min 1, max 1"
+    },
+    {
+      "check": "[test] concept numbers are 1..200 and contiguous",
+      "status": "PASS",
+      "detail": "first [1, 2, 3], last [198, 199, 200]"
+    },
+    {
+      "check": "[test] file name prefix matches its concept",
+      "status": "PASS",
+      "detail": "0 mismatches, e.g. []"
+    },
+    {
+      "check": "[test] no duplicated image file names",
+      "status": "PASS",
+      "detail": "duplicates = 0"
+    },
+    {
+      "check": "[test] images are grouped by concept in ascending order",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "train/test concepts are disjoint (zero-shot test)",
+      "status": "PASS",
+      "detail": "0 shared, e.g. []"
+    },
+    {
+      "check": "[train] folder order == official image_metadata.npy order",
+      "status": "PASS",
+      "detail": "len 16540 vs 16540; first mismatches at []"
+    },
+    {
+      "check": "[test] folder order == official image_metadata.npy order",
+      "status": "PASS",
+      "detail": "len 200 vs 200; first mismatches at []"
+    },
+    {
+      "check": "EEG condition i <-> i-th sorted image (dataset convention)",
+      "status": "WARN",
+      "detail": "Preprocessed EEG files carry no per-condition image IDs; the mapping follows the THINGS-EEG2 convention (OSF wiki). It is verified empirically later by the stage-5 shuffled/shift control."
+    }
+  ],
+  "info": {
+    "created": "2026-11-22 23:21:47",
+    "subject": "sub-01",
+    "eeg_train": {
+      "path": "/scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01/preprocessed_eeg_training.npy",
+      "keys": [
+        "ch_names",
+        "preprocessed_eeg_data",
+        "times"
+      ],
+      "shape": [
+        16540,
+        4,
+        63,
+        250
+      ],
+      "dtype": "float64",
+      "n_nonfinite": 0,
+      "mean": -0.009950639480007696,
+      "std": 1.1234626700867278,
+      "n_duplicate_conditions": 0,
+      "ch_names": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AFz",
+        "AF4",
+        "AF8",
+        "F7",
+        "F5",
+        "F3",
+        "F1",
+        "F2",
+        "F4",
+        "F6",
+        "F8",
+        "FT9",
+        "FT7",
+        "FC5",
+        "FC3",
+        "FC1",
+        "FCz",
+        "FC2",
+        "FC4",
+        "FC6",
+        "FT8",
+        "FT10",
+        "T7",
+        "C5",
+        "C3",
+        "C1",
+        "Cz",
+        "C2",
+        "C4",
+        "C6",
+        "T8",
+        "TP9",
+        "TP7",
+        "CP5",
+        "CP3",
+        "CP1",
+        "CPz",
+        "CP2",
+        "CP4",
+        "CP6",
+        "TP8",
+        "TP10",
+        "P7",
+        "P5",
+        "P3",
+        "P1",
+        "Pz",
+        "P2",
+        "P4",
+        "P6",
+        "P8",
+        "PO7",
+        "PO3",
+        "POz",
+        "PO4",
+        "PO8",
+        "O1",
+        "Oz",
+        "O2"
+      ],
+      "times": {
+        "n": 300,
+        "first_s": -0.2,
+        "last_s": 0.996,
+        "sfreq_hz": 250.0,
+        "inferred_data_window_s": [
+          0.0,
+          0.996
+        ]
+      }
+    },
+    "eeg_test": {
+      "path": "/scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01/preprocessed_eeg_test.npy",
+      "keys": [
+        "ch_names",
+        "preprocessed_eeg_data",
+        "times"
+      ],
+      "shape": [
+        200,
+        80,
+        63,
+        250
+      ],
+      "dtype": "float64",
+      "n_nonfinite": 0,
+      "mean": -0.009300981190909746,
+      "std": 1.1638279792236537,
+      "n_duplicate_conditions": 0,
+      "ch_names": [
+        "Fp1",
+        "Fp2",
+        "AF7",
+        "AF3",
+        "AFz",
+        "AF4",
+        "AF8",
+        "F7",
+        "F5",
+        "F3",
+        "F1",
+        "F2",
+        "F4",
+        "F6",
+        "F8",
+        "FT9",
+        "FT7",
+        "FC5",
+        "FC3",
+        "FC1",
+        "FCz",
+        "FC2",
+        "FC4",
+        "FC6",
+        "FT8",
+        "FT10",
+        "T7",
+        "C5",
+        "C3",
+        "C1",
+        "Cz",
+        "C2",
+        "C4",
+        "C6",
+        "T8",
+        "TP9",
+        "TP7",
+        "CP5",
+        "CP3",
+        "CP1",
+        "CPz",
+        "CP2",
+        "CP4",
+        "CP6",
+        "TP8",
+        "TP10",
+        "P7",
+        "P5",
+        "P3",
+        "P1",
+        "Pz",
+        "P2",
+        "P4",
+        "P6",
+        "P8",
+        "PO7",
+        "PO3",
+        "POz",
+        "PO4",
+        "PO8",
+        "O1",
+        "Oz",
+        "O2"
+      ],
+      "times": {
+        "n": 300,
+        "first_s": -0.2,
+        "last_s": 0.996,
+        "sfreq_hz": 250.0,
+        "inferred_data_window_s": [
+          0.0,
+          0.996
+        ]
+      }
+    },
+    "sha256": {
+      "train": "a6a023c7d8983690aba43f2eaf2e9982739bc0f51981e2e392cb89e014698237",
+      "test": "0489b80781c1a79afa2f952309af30c4a8c1396c5518cdb316b4f3b251a154b9"
+    },
+    "image_metadata": {
+      "used": true,
+      "path": "/scratch/NETID/b2l/data/raw/things-eeg2/image_metadata.npy"
+    }
+  }
+}

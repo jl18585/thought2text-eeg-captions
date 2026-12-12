@@ -1,0 +1,14 @@
+_base_: stage6_adapter.yaml
+
+# 阶段⑦：从测试集 EEG 生成描述。
+# 一个测试条件的 EEG（80 次重复的平均，和训练时同样的整理方式）→ 选定路线的冻结 EEG 模型 → 768 维向量
+# → 该路线的 Adapter → EEG soft prompt；与固定指令的词向量拼成 LLM 输入；LLM 逐个预测下一个 token，
+# 生成结束符或达到长度上限就停，否则把新 token 加入上下文继续。
+# 读 $B2L_ROOT/results/stage6/<subject>/<tag>/adapters.json 里每条路线选中的 Adapter。
+# 这一阶段不读测试集的参考描述；同一个 tag 只生成一次（记入 test_generations.jsonl），重跑要加 --force。
+generate:
+  tag: null               # null = adapter.tag
+  max_new_tokens: 40      # 长度上限（与阶段⑥验证时相同）
+  batch_size: 50
+  control_seed: 2023      # “打乱 EEG”对照的固定配对
+  check_hf_generate: 8    # 拿这么多个样本和 transformers 自带的 generate() 对一下结果；0 = 不对

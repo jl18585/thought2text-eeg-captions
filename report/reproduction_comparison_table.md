@@ -1,0 +1,37 @@
+> **已被取代（2026-11-26）。** 本文件保留作历史记录。其中若干说法与一手来源不符（Thought2Text 是否微调 LLM、CapDec 的训练方式、
+> “严格复现”的范围、与 NICE-EEG 的数值比较等），核对后的对照表在 [`docs/reproduction_map.md`](../docs/reproduction_map.md)，更正清单见该文件第 5 节。
+> 文中的 `file:///path/to 链接是本地路径，已失效。
+
+# Brain-to-Text 复现与工程架构对照表
+
+本文档系统对照本课程项目（NYU ECE-GY 6123，`main` 基线分支 → `feat/temporal-nvol-flow` 最终分支）所涉及的全部核心参考论文、我们复现并整合的模块/公式/评估协议，以及我们在工程落地中的具体结构与改进。
+
+---
+
+## 一、核心参考论文与项目复现映射表
+
+| 参考论文 | 论文核心方法与架构 | 我们复现/借鉴的部分 | 在本工程中的具体实现与代码落点 | 与原论文的关键差异 / 工程适配 |
+|---|---|---|---|---|
+| **THINGS-EEG2** (Gifford et al., *NeuroImage* 2022) | 10 被试 × 16,540 训练图（1,654 概念×10, 4 次重复）+ 200 零样本测试图（200 未见概念×1, 80 次重复），63 通道 250 Hz RSVP 脑电范式 | 完整使用 `sub-01` 预处理 EEG 与官方刺激图像；建立严格身份核对清单与概念级零样本划分 | [manifest.py](file:///path/to | 额外增加 30 项自动化身份核对（SHA-256、文件夹顺序 vs `image_metadata.npy`、循环移位检验），并修复/核实 `times`（300 点）与数据（250 点）的时间窗对应；在 `feat` 分支进一步采用**训练期 4 试次动态随机子集平均** + **仅用训练集统计量的 `channel_zscore`** |
+| **NICE-EEG** (Song et al., *ICLR* 2024) | `TSConv`（时间卷积 `1×25` → 平均池化 `1×51/5` → 空间卷积 `63×1` → `1×1` 卷积展平）+ 残差 `Proj_eeg` + 对称对比损失对齐至 CLIP 图像特征 | 完整复现 `TSConvEncoder` + 残差 `EEGProjector` + 对称 InfoNCE（Route A），并设置受控 MSE 对照（Route B） | [`TSConvEncoder`](file:///path/to | `main` 复现对齐 `CLIP final_768`（测试 Top-1 17.5% / Top-5 43.5%）；`feat` 扩展为**自适应池化 `adaptive_pool_len=16`**（使不同时间窗参数量严格相等）、**可学习软时间门控 `SoftTemporalGate`**、**SoftCLIP 视觉关系蒸馏目标**、**可学习温度 $\tau$**，并将对齐目标拓展至 CLIP 中间视觉层（`L10`/`L14`，测试 Top-1 飙升至 **53.0%** / Top-5 **86.5%**） |
+| **CLIP** (Radford et al., *ICML* 2021) | ViT-L/14 双塔视觉-语言对比预训练模型，最终输出 768 维图文共享嵌入 | 冻结 `openai/clip-vit-large-patch14`，提取最终 768 维图像嵌入及多层中间块（`L4/8/10/12/14/18` 空间 patch 均值, 1024 维）与文本嵌入 | [stage3_extract_clip.py](file:///path/to | 通过 Gate 1 `3×8` 矩阵实证发现 **神经可见度峰值（NVOL）** 位于中间视觉层 `L10`（740 选 1 Top-5 `41.1%`）而非高度文本化的 `final_768`（`19.2%`）或 `clip_text`（`9.2%`） |
+| **Thought2Text** (Mishra et al., *NAACL Findings* 2025) | 3 阶段：EEG 分类编码器 → 图像特征预训练指令微调 LLM（Mistral/LLaMA）+ EEG 微调（提示词注入分类器物体名）→ BLEU/ROUGE/METEOR/BERTScore + GPT-4o 流畅度/充分性评分 | ① 在 `main` (`v2_imgpre_qwen25_7b`) 复现“先用图片向量预训适配器，再用 EEG 继续训练”策略；② 在 Stage 8 与 `nvol_test_eval` **严格逐项复现** Thought2Text 公开评估代码全部 9 项指标 | [train_adapter.py](file:///path/to | ① 数据集从 40 **已见类**（EEGCVPR40）升级为 **200 未见概念严格零样本**（THINGS-EEG2），且**不在提示词中注入物体类别标签**；② 冻结 LLM（`Qwen2.5-7B-Instruct`）而非 LoRA 微调，评分模型改用独立开源模型 `microsoft/phi-4` 替代 GPT-4o；③ 增补无参考 `CLIPScore`、`Cap2Img@5`、打乱/均值/锚点对照与 10,000 次配对 bootstrap 95% CI |
+| **BLIP-2** (Li et al., *ICML* 2023) | 冻结图像编码器 + 冻结 LLM，仅训练轻量桥接模块将视觉向量映射为 LLM soft prompt tokens | 冻结 EEG/视觉编码器与 `Qwen2.5-7B-Instruct`，仅训练轻量线性适配器 `LinearAdapter`（k=1→16）与双流 `DualStreamAdapter`（8 Mid + 8 High = 16 tokens） | [`LinearAdapter`](file:///path/to | 采用更轻量的单层线性/双流线性投影 + 词嵌入中位数范数对齐初始化（`match_norm`），以控制过拟合并方便因果 token 遮蔽分析（Gate 4） |
+| **MindEye / MindEye2** (Scotti et al., *NeurIPS* 2023 / *ICML* 2024) | 揭示单纯对比损失与 MSE 在同一向量上存在几何冲突（“模态鸿沟”），提出将**检索头**与**流形映射 Prior** 解耦 | 在 `main` 定位出“对比向量方向对但位置偏（cos=0.165）、MSE 位置对但均值塌缩（pair_cos=0.97）”的核心瓶颈；在 `main` 加入 `MapHead` 双头，并在 `feat` Gate 2 全面升级为条件流匹配 Prior | [eeg_to_text_loss_map.md](file:///path/to | 用确定性 12 步 Heun ODE 的 **Conditional Rectified Flow** 替代 Diffusion Prior，推理仅需 12 步且天然输出 $M=4$ 采样不确定度；并与 `Raw`、`Recentered`、`MapHead (detach=True)` 同台对照 |
+| **Rectified Flow / Flow Matching & DiT AdaLN** (Liu et al., *ICLR* 2023; Lipman et al., *ICLR* 2023; Peebles & Xie, *ICCV* 2023) | 最优传输直线路径 $x_t=(1-t)\epsilon + t v$ 与速度场回归 $u_\theta(x_t,t\mid c)$；Adaptive LayerNorm（shift/scale/gate 零初始化）条件注入 | 构建 4 层 `AdaLNResBlock` 速度场网络 `ConditionalFlowPrior`，将冻结对比 EEG 向量 $c$ 传输至目标视觉流形 | [`ConditionalFlowPrior`](file:///path/to | 在 `nvol_v1_fix` 中修正了三大关键实现细节：单位向量 $\sqrt{D}$ 方差匹配、输入拼接 `[x_t, c_scaled]` 消除条件忽略、正弦时间嵌入乘 `1000.0`；并结合终点余弦 + Gram 几何 + 轻对比损失防塌缩 |
+| **CapDec** (Nukrai et al., *EMNLP* 2022) | 仅在干净图像 CLIP 嵌入上注入随机噪声训练文本解码器，在推理期零微调直接迁移到带噪声的跨模态向量 | 在 Gate 3 中仅用训练集图像特征 + **非对称校准球面噪声**（匹配 Gate 2 实测残差 L2：Mid $\sigma\in[0.25,1.15]$, High $\sigma\in[0.35,1.45]$）训练 `DualStreamAdapter` 后**永久冻结**，零 EEG 微调直插测试 EEG | [`inject_capdec_noise`](file:///path/to | 针对双流场景新增 **互斥 Stream Dropout**（`drop_high=0.25, drop_mid=0.15`），打破干净图像训练时高维流对中层流的垄断，并在带噪声验证集上选模 |
+| **CSLS** (Conneau et al., *ICLR* 2018) & **CLIPScore** (Hessel et al., *EMNLP* 2021) | CSLS 扣除双向 $k$-近邻均值抑制高维 Hubness；CLIPScore $2.5\max(\cos(t,v),0)$ 做无参考图文一致性评估 | 在 Gate 1/2 检索与 `Cap2Img` 检索中全面引入 CSLS（$k=10$）与 Hubness Gini；在 Stage 8 与 `nvol_test_eval` 中计算标准 CLIPScore | [`csls_similarity`](file:///path/to | 测试集 `early__l10` 检索经 CSLS 后 Hubness Gini 从 `0.456 → 0.305`，Top-5 从 `86.5% → 92.5%` |
+
+---
+
+## 二、我们工程模型结构对比：`main` 基线 vs. `feat/temporal-nvol-flow` 最终架构
+
+| 流水线模块 | `main` 基线架构（`v1` / `v2_imgpre` / `v3s_img`） | `feat/temporal-nvol-flow` 最终架构（`nvol_v2_soft_nvol` + `nvol_v3_method4`） | 张量形状变化（以单样本 `B=1` 为例） |
+|---|---|---|---|
+| **1. EEG 输入与预处理** | 固定 4 次（训练/验证）或 80 次（测试）试次平均；无通道标准化；整段 0–1000 ms（250 点） | **训练期动态 1–4 试次随机子集平均**（增强抗噪与 4→80 泛化）+ **训练统计量 `channel_zscore`** + 截取 0–600 ms（150 点） | Raw `(R, 63, 250)` → Avg `(1, 1, 63, 250)` → z-score & slice `(1, 1, 63, 150)` |
+| **2. 时间信息处理** | 无时间加权（全窗直接输入时间卷积） | **双路可学习软时间门控 `SoftTemporalGate`**（$g(t)\in[0.10,1.0]$，保持 RMS 能量归一）：Early 分支先验 48–220 ms，Late 分支先验 200–560 ms，带先验与平滑正则 | `(1, 1, 63, 150)` $\odot\, \tilde{g}(t)$ → `(1, 1, 63, 150)` |
+| **3. EEG 编码器与对齐目标（Gate 1）** | 单路 `TSConv` (`AvgPool 1×51/5` → `40×36=1440`) + `EEGProjector` (`1440→768`)；固定 $\tau=0.07$ InfoNCE vs MSE；直接对齐 `CLIP final_768` | 双路 `TSConv` (`AdaptiveAvgPool (63,16)` → `40×16=640`) + `EEGProjector` (`640→1024`)；**SoftCLIP + 可学习 $\tau$**；分别对齐高神经可见度中间层 **Early→`CLIP L10` (1024d)** 与 **Late→`CLIP L14` (1024d)** | `(1,1,63,150)` → TempConv `(1,40,63,126)` → Pool `(1,40,63,16)` → SpatConv `(1,40,1,16)` → Flat `(1,640)` → Unit Embed `(1,1024)` |
+| **4. 跨模态流形桥接（Gate 2）** | 无独立流形桥接（直接把 `cos=0.165` 的对比向量或塌缩的 MSE 向量送入 Adapter；后期在 `main` 仅添加了 `MapHead` 代码未完成端到端评估） | **两阶段神经可见度桥接**：<br>① **Conditional Rectified Flow**（4 层 `AdaLNResBlock`, `hidden=1024`, $\sqrt{D}$ 方差匹配, 12 步 Heun ODE, $M=4$ 粒子均值 + 不确定度）将 `z_early`→`v̂_l10` (1024d)、`z_late`→`v̂_l14` (1024d)；<br>② 视觉侧 **`VisualNVOLBridge`**（2 层残差 MLP, 在带球面噪声的干净图像对上训练）将 `v̂_l14` (1024d) 去噪升级到文本对齐空间 **`v̂_final` (768d)** | `z_early (1,1024)` $\xrightarrow{\text{Flow}}$ `v̂_mid (1,1024)`；<br>`z_late (1,1024)` $\xrightarrow{\text{Flow}}$ `v̂_l14 (1,1024)` $\xrightarrow{\text{NVOLBridge}}$ `v̂_final (1,768)` |
+| **5. 视觉→语言适配器（Gate 3）** | 单流 `LinearAdapter`：`768 → 1×3584`（`v1`/`v2`，2.76M 参数，直接用 EEG 微调）或纯图片 `768 → 16×3584`（`v3s_img_k16`） | **`DualStreamAdapter`**（51.4M 参数：`1024→8×3584` Mid 流 + `768→8×3584` High 流 = **16 soft tokens**）；**仅在训练集图像特征上**以 **校准非对称 CapDec 球面噪声 + 互斥 Stream Dropout (`0.25/0.15`)** 训练后**永久冻结，零 EEG 微调直插** | `v̂_mid (1,1024)` → `(1,8,3584)`<br>`v̂_final (1,768)` → `(1,8,3584)`<br>Concat → `soft_prompt (1,16,3584)` |
+| **6. 冻结大语言模型与解码** | `Qwen/Qwen2.5-7B-Instruct`（全参冻结，bfloat16，贪心解码，最多 40 token），长描述 `qwen25vl7b`（均值 10.7 词） | 同一冻结 `Qwen/Qwen2.5-7B-Instruct`（bfloat16，贪心解码，最多 24 token），简短关系描述 `qwen25vl7b_simple`（均值 7.2 词）；拼接 `24 pre + 16 soft + 12 post = 52` 上下文输入 | `inputs_embeds (1, 52, 3584)` → 自回归贪心解码 → 英文视觉描述 |
+| **7. 因果验证与评估体系（Gate 4 & Test Eval）** | Stage 5 检索对照 + Stage 8 Thought2Text 9 指标 + CLIPScore + 打乱/常量对照 | 7 组零微调受控消融（含 `G3-5` 时间窗反配证伪对照 & `G3-6` 打乱对照）+ **Gate 4 因果 token 遮蔽**（`full` / `mask_early_mid` / `mask_late_high` / `mask_both_mean`）+ 完整 **200 测试集 Thought2Text + CLIPScore + Cap2Img@5 + 10,000 次配对 bootstrap 95% CI** | 740 概念零样本验证集（选模与迭代）+ 200 独立零样本测试集（终评一次） |

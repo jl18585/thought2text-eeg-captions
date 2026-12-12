@@ -1,0 +1,16 @@
+_base_: data.yaml
+
+prepare:
+  # 时间窗口（样本下标，左闭右开）。默认使用全部 250 个点，与中期报告一致。
+  time_window: [0, 250]
+  # none = 与中期报告一致；channel_zscore = 只用训练子集统计量做通道标准化（不碰验证/测试）
+  normalize: none
+
+split:
+  seed: 2023
+  n_val: 740
+  # condition: 在 16540 个条件上随机划分（中期报告的做法）
+  # concept:   按概念整体划分（74 个概念 × 10 张 = 740），验证集概念不出现在训练集，更接近零样本测试
+  mode: condition
+  # 划分文件进 git，保证所有人、所有路线使用完全相同的样本
+  split_file: splits/train_val_seed{seed}_{mode}.json

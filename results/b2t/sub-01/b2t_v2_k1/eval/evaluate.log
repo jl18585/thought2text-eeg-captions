@@ -1,0 +1,44 @@
+23:46:24 | INFO | tag b2t_v2_k1: experiments ['all_final', 'all_final_nostage2', 'img_final_label']; 23 caption sets, 4600 captions; parts ['retrieval', 'metrics', 'clip', 'judge', 'report']
+23:46:33 | INFO | BLEU / ROUGE / METEOR for 4600 captions in 8s
+23:47:35 | INFO | BERTScore in 62s (bert_score 0.3.12)
+23:51:20 | INFO | judge microsoft/phi-4 loaded in 208s on cuda (torch.bfloat16)
+23:51:22 | INFO | judge 16/3549 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+23:51:54 | INFO | judge 336/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:52:25 | INFO | judge 656/3549 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+23:52:56 | INFO | judge 976/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:53:27 | INFO | judge 1296/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:53:58 | INFO | judge 1616/3549 | '```json\n{"fluency": 5, "adequacy": 2}\n``` \n\nExplanation:\n- **'
+23:54:30 | INFO | judge 1936/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:55:01 | INFO | judge 2256/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:55:32 | INFO | judge 2576/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:56:03 | INFO | judge 2896/3549 | '```json\n{"fluency": 4, "adequacy": 3}\n``` \n\n**Explanation:**'
+23:56:34 | INFO | judge 3216/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:57:06 | INFO | judge 3536/3549 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+23:57:07 | INFO | judge: 3549 distinct pairs rated in 347s; 0 of 4600 rows could not be parsed
+23:57:11 | INFO | report -> /scratch/NETID/b2l/results/b2t/sub-01/b2t_v2_k1/eval/tables.md
+00:32:47 | INFO | tag b2t_v2_k1: experiments ['all_final', 'all_final_nostage2', 'eeg_final', 'eeg_final_nostage2', 'img_final', 'img_final_label']; 34 caption sets, 6800 captions; parts ['retrieval', 'metrics', 'clip', 'judge', 'report']
+00:32:58 | INFO | BLEU / ROUGE / METEOR for 6800 captions in 10s
+00:33:50 | INFO | BERTScore in 52s (bert_score 0.3.12)
+00:34:02 | INFO | judge microsoft/phi-4 loaded in 8s on cuda (torch.bfloat16)
+00:34:04 | INFO | judge 16/5656 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+00:34:35 | INFO | judge 336/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:35:06 | INFO | judge 656/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:35:37 | INFO | judge 976/5656 | '```json\n{"fluency": 5, "adequacy": 3}\n``` \n\nExplanation:\n- **'
+00:36:08 | INFO | judge 1296/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:36:39 | INFO | judge 1616/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:37:10 | INFO | judge 1936/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:37:41 | INFO | judge 2256/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:38:12 | INFO | judge 2576/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:38:43 | INFO | judge 2896/5656 | '```json\n{"fluency": 5, "adequacy": 4}\n```'
+00:39:14 | INFO | judge 3216/5656 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+00:39:44 | INFO | judge 3536/5656 | '```json\n{"fluency": 4, "adequacy": 3}\n``` \n\n**Explanation:**'
+00:40:15 | INFO | judge 3856/5656 | '```json\n{"fluency": 4, "adequacy": 2}\n``` \n\n**Explanation:**'
+00:40:46 | INFO | judge 4176/5656 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+00:41:16 | INFO | judge 4496/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:41:46 | INFO | judge 4816/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:42:17 | INFO | judge 5136/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:42:47 | INFO | judge 5456/5656 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+00:43:07 | INFO | judge: 5656 distinct pairs rated in 545s; 0 of 6800 rows could not be parsed
+00:43:12 | INFO | report -> /scratch/NETID/b2l/results/b2t/sub-01/b2t_v2_k1/eval/tables.md
+02:19:32 | INFO | tag b2t_v2_k1: experiments ['all_final', 'all_final_nostage2', 'eeg_final', 'eeg_final_nostage2', 'img_final', 'img_final_label']; 34 caption sets, 6800 captions; parts ['retrieval', 'report']
+02:19:38 | INFO | report -> /scratch/NETID/b2l/results/b2t/sub-01/b2t_v2_k1/eval/tables.md

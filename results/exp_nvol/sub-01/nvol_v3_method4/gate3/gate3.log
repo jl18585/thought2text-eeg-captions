@@ -1,0 +1,75 @@
+00:44:09 | INFO | Frozen LLM Qwen/Qwen2.5-7B-Instruct loaded in 119.1s on cuda (torch.bfloat16); hidden=3584
+00:44:21 | INFO | [CapDec:dual] step     0 | val_clean 7.9151 | val_noisy 7.8941 | BEST
+00:46:02 | INFO | [CapDec:dual] step   250 | val_clean 1.8039 | val_noisy 1.9618 | BEST
+00:47:43 | INFO | [CapDec:dual] step   500 | val_clean 1.4950 | val_noisy 1.6932 | BEST
+00:49:23 | INFO | [CapDec:dual] step   750 | val_clean 1.4215 | val_noisy 1.6493 | BEST
+00:51:04 | INFO | [CapDec:dual] step  1000 | val_clean 1.3888 | val_noisy 1.6122 | BEST
+00:52:45 | INFO | [CapDec:dual] step  1250 | val_clean 1.3482 | val_noisy 1.5858 | BEST
+00:54:26 | INFO | [CapDec:dual] step  1500 | val_clean 1.3502 | val_noisy 1.5774 | BEST
+00:56:06 | INFO | [CapDec:dual] step  1750 | val_clean 1.3186 | val_noisy 1.5510 | BEST
+00:57:46 | INFO | [CapDec:dual] step  2000 | val_clean 1.3243 | val_noisy 1.5534 | no_gain x1
+00:59:25 | INFO | [CapDec:dual] step  2250 | val_clean 1.3270 | val_noisy 1.5585 | no_gain x2
+01:01:06 | INFO | [CapDec:dual] step  2500 | val_clean 1.3261 | val_noisy 1.5499 | BEST
+01:02:46 | INFO | [CapDec:dual] step  2750 | val_clean 1.3286 | val_noisy 1.5518 | no_gain x1
+01:04:25 | INFO | [CapDec:dual] step  3000 | val_clean 1.3335 | val_noisy 1.5589 | no_gain x2
+01:06:05 | INFO | [CapDec:dual] step  3250 | val_clean 1.3309 | val_noisy 1.5536 | no_gain x3
+01:07:44 | INFO | [CapDec:dual] step  3500 | val_clean 1.3313 | val_noisy 1.5539 | no_gain x4
+01:09:24 | INFO | [CapDec:dual] step  3750 | val_clean 1.3305 | val_noisy 1.5538 | no_gain x5
+01:09:35 | INFO | [CapDec:single_final] step     0 | val_clean 7.8424 | val_noisy 7.8648 | BEST
+01:11:16 | INFO | [CapDec:single_final] step   250 | val_clean 1.7341 | val_noisy 1.9738 | BEST
+01:12:56 | INFO | [CapDec:single_final] step   500 | val_clean 1.4856 | val_noisy 1.7679 | BEST
+01:14:37 | INFO | [CapDec:single_final] step   750 | val_clean 1.4345 | val_noisy 1.7226 | BEST
+01:16:17 | INFO | [CapDec:single_final] step  1000 | val_clean 1.4168 | val_noisy 1.6866 | BEST
+01:17:57 | INFO | [CapDec:single_final] step  1250 | val_clean 1.3486 | val_noisy 1.6472 | BEST
+01:19:36 | INFO | [CapDec:single_final] step  1500 | val_clean 1.3915 | val_noisy 1.6863 | no_gain x1
+01:21:16 | INFO | [CapDec:single_final] step  1750 | val_clean 1.3704 | val_noisy 1.6549 | no_gain x2
+01:22:55 | INFO | [CapDec:single_final] step  2000 | val_clean 1.3702 | val_noisy 1.6588 | no_gain x3
+01:24:36 | INFO | [CapDec:single_final] step  2250 | val_clean 1.3643 | val_noisy 1.6306 | BEST
+01:26:15 | INFO | [CapDec:single_final] step  2500 | val_clean 1.3797 | val_noisy 1.6457 | no_gain x1
+01:27:54 | INFO | [CapDec:single_final] step  2750 | val_clean 1.3735 | val_noisy 1.6329 | no_gain x2
+01:29:34 | INFO | [CapDec:single_final] step  3000 | val_clean 1.3776 | val_noisy 1.6396 | no_gain x3
+01:31:13 | INFO | [CapDec:single_final] step  3250 | val_clean 1.3817 | val_noisy 1.6392 | no_gain x4
+01:32:53 | INFO | [CapDec:single_final] step  3500 | val_clean 1.3843 | val_noisy 1.6393 | no_gain x5
+01:33:04 | INFO | [CapDec:single_mid] step     0 | val_clean 7.8853 | val_noisy 7.8820 | BEST
+01:34:45 | INFO | [CapDec:single_mid] step   250 | val_clean 2.0052 | val_noisy 2.0845 | BEST
+01:36:26 | INFO | [CapDec:single_mid] step   500 | val_clean 1.8996 | val_noisy 1.9955 | BEST
+01:38:08 | INFO | [CapDec:single_mid] step   750 | val_clean 1.8450 | val_noisy 1.9453 | BEST
+01:39:48 | INFO | [CapDec:single_mid] step  1000 | val_clean 1.8314 | val_noisy 1.9354 | BEST
+01:41:29 | INFO | [CapDec:single_mid] step  1250 | val_clean 1.8189 | val_noisy 1.9262 | BEST
+01:43:09 | INFO | [CapDec:single_mid] step  1500 | val_clean 1.8115 | val_noisy 1.9367 | no_gain x1
+01:44:48 | INFO | [CapDec:single_mid] step  1750 | val_clean 1.8145 | val_noisy 1.9367 | no_gain x2
+01:46:28 | INFO | [CapDec:single_mid] step  2000 | val_clean 1.8246 | val_noisy 1.9410 | no_gain x3
+01:48:08 | INFO | [CapDec:single_mid] step  2250 | val_clean 1.8342 | val_noisy 1.9465 | no_gain x4
+01:49:47 | INFO | [CapDec:single_mid] step  2500 | val_clean 1.8359 | val_noisy 1.9634 | no_gain x5
+01:50:06 | INFO | [Gate3] G3-0_upper_image         | loss 1.3261 | obj 327/740 (44.2%) | f1 0.509 | distinct 661 | 'Three pillows on the floor.'
+01:50:22 | INFO | [Gate3] G3-1_single_final        | loss 3.4654 | obj   3/740 ( 0.4%) | f1 0.257 | distinct 723 | 'A clear plastic canister on a wooden surface.'
+01:50:38 | INFO | [Gate3] G3-1_final_via_nvol      | loss 3.5317 | obj   5/740 ( 0.7%) | f1 0.248 | distinct 731 | 'A round biscuit on a white plate.'
+01:50:54 | INFO | [Gate3] G3-1_final_via_nvol_dual | loss 3.4060 | obj   6/740 ( 0.8%) | f1 0.258 | distinct 732 | 'A white paper towel on a wooden surface.'
+01:51:09 | INFO | [Gate3] G3-2_single_mid          | loss 2.4846 | obj   3/740 ( 0.4%) | f1 0.264 | distinct 637 | 'A white plastic garbage can on the floor.'
+01:51:25 | INFO | [Gate3] G3-3_entangled_dual      | loss 3.2841 | obj   5/740 ( 0.7%) | f1 0.257 | distinct 731 | 'A pie plate with a slice of pie.'
+01:51:41 | INFO | [Gate3] G3-4_disentangled_dual   | loss 3.2756 | obj   3/740 ( 0.4%) | f1 0.260 | distinct 733 | 'A cast on a table.'
+01:51:56 | INFO | [Gate3] G3-5_swapped_control     | loss 3.3303 | obj   5/740 ( 0.7%) | f1 0.260 | distinct 734 | 'A white urinal on a tiled floor.'
+01:52:12 | INFO | [Gate3] G3-6_shuffled_control    | loss 3.9960 | obj   0/740 ( 0.0%) | f1 0.216 | distinct 733 | 'A metal shredder cuts through a stack of documents.'
+01:52:28 | INFO | [Gate3] G3-4_map_rescaled        | loss 3.2793 | obj   2/740 ( 0.3%) | f1 0.259 | distinct 726 | 'Two white paper towels on a table.'
+01:52:43 | INFO | [Gate3] G3-2_mid_map_rescaled    | loss 2.4292 | obj   5/740 ( 0.7%) | f1 0.270 | distinct 625 | 'A white paper towel on a table.'
+01:53:00 | INFO | [Gate3] G3-1_final_nvol_map_rescaled | loss 3.3887 | obj   5/740 ( 0.7%) | f1 0.252 | distinct 719 | 'A white bedsheet lies flat on a surface.'
+01:53:15 | INFO | [Gate3] G3-4_recentered          | loss 3.1966 | obj   7/740 ( 0.9%) | f1 0.249 | distinct 728 | 'Three surgical gloves on a white surface.'
+01:53:31 | INFO | [Gate3] G3-2_mid_recentered      | loss 2.4643 | obj   5/740 ( 0.7%) | f1 0.261 | distinct 645 | 'Several diapers in a laundry basket.'
+01:53:47 | INFO | [Gate3] G3-1_final_nvol_recentered | loss 3.3147 | obj   4/740 ( 0.5%) | f1 0.250 | distinct 728 | 'Three gauze pads on a white surface.'
+01:53:56 | INFO | [Gate3/CLIP] Reference captions oracle | CLIPScore=0.2725 | Cap2Img Top5=82.57% (CSLS 88.38%)
+01:53:56 | INFO | [Gate3/CLIP] G3-0_upper_image         | CLIPScore=0.2364 | Cap2Img Top5=75.00% (CSLS 79.59%) | MRR=0.4998
+01:53:56 | INFO | [Gate3/CLIP] G3-1_single_final        | CLIPScore=0.1069 | Cap2Img Top5=3.65% (CSLS 4.19%) | MRR=0.0337
+01:53:56 | INFO | [Gate3/CLIP] G3-1_final_via_nvol      | CLIPScore=0.1092 | Cap2Img Top5=5.54% (CSLS 6.35%) | MRR=0.0461
+01:53:56 | INFO | [Gate3/CLIP] G3-1_final_via_nvol_dual | CLIPScore=0.1137 | Cap2Img Top5=4.73% (CSLS 4.86%) | MRR=0.0401
+01:53:56 | INFO | [Gate3/CLIP] G3-2_single_mid          | CLIPScore=0.1045 | Cap2Img Top5=2.84% (CSLS 3.65%) | MRR=0.0301
+01:53:56 | INFO | [Gate3/CLIP] G3-3_entangled_dual      | CLIPScore=0.1091 | Cap2Img Top5=3.92% (CSLS 3.78%) | MRR=0.0372
+01:53:56 | INFO | [Gate3/CLIP] G3-4_disentangled_dual   | CLIPScore=0.1101 | Cap2Img Top5=4.46% (CSLS 4.46%) | MRR=0.0401
+01:53:56 | INFO | [Gate3/CLIP] G3-5_swapped_control     | CLIPScore=0.1083 | Cap2Img Top5=4.05% (CSLS 4.73%) | MRR=0.0329
+01:53:56 | INFO | [Gate3/CLIP] G3-6_shuffled_control    | CLIPScore=0.0866 | Cap2Img Top5=0.54% (CSLS 0.41%) | MRR=0.0081
+01:53:56 | INFO | [Gate3/CLIP] G3-4_map_rescaled        | CLIPScore=0.1124 | Cap2Img Top5=4.73% (CSLS 5.81%) | MRR=0.0416
+01:53:56 | INFO | [Gate3/CLIP] G3-2_mid_map_rescaled    | CLIPScore=0.1073 | Cap2Img Top5=3.11% (CSLS 3.65%) | MRR=0.0310
+01:53:56 | INFO | [Gate3/CLIP] G3-1_final_nvol_map_rescaled | CLIPScore=0.1107 | Cap2Img Top5=4.46% (CSLS 4.73%) | MRR=0.0403
+01:53:56 | INFO | [Gate3/CLIP] G3-4_recentered          | CLIPScore=0.1121 | Cap2Img Top5=4.86% (CSLS 4.59%) | MRR=0.0368
+01:53:56 | INFO | [Gate3/CLIP] G3-2_mid_recentered      | CLIPScore=0.1074 | Cap2Img Top5=3.24% (CSLS 4.32%) | MRR=0.0273
+01:53:56 | INFO | [Gate3/CLIP] G3-1_final_nvol_recentered | CLIPScore=0.1123 | Cap2Img Top5=4.86% (CSLS 6.76%) | MRR=0.0457
+01:53:58 | INFO | Gate 3 complete -> /scratch/NETID/b2l/results/exp_nvol/sub-01/nvol_v3_method4/gate3/gate3_report.md

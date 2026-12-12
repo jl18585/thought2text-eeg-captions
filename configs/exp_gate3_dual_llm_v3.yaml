@@ -1,0 +1,40 @@
+_base_: exp_gate3_dual_llm_v2.yaml
+
+# Step 3 (Method 4): Stream Dropout + Calibrated Asymmetric CapDec Spherical Noise + CLIPScore/Cap2Img Evaluation.
+# Reuses the EXACT SAME `nvol_v2_soft_nvol` Gate 1 & Gate 2 outputs (zero Gate 1/2 rerun needed; ~25 min on A100)
+# so gains isolate Method 4 cleanly against nvol_v2_soft_nvol.
+gate3:
+  tag: nvol_v3_method4
+  gate2_tag: nvol_v2_soft_nvol
+  bridge_vector_key: flow_m4
+  extra_bridge_keys: [map_rescaled, recentered]
+
+  train:
+    epochs: 8
+    early_stop:
+      patience: 5
+      min_evals: 5
+      min_delta: 0.0
+    select_on_noisy_val: true
+    # Mutually-exclusive Stream Dropout (replaces dropped stream with training mean, matching Gate 4 & weak EEG)
+    stream_dropout:
+      drop_high_prob: 0.25      # forces DualStreamAdapter to extract strong visual info from high-SNR l10
+      drop_mid_prob: 0.15       # keeps strong semantic reliance on final_768
+      mode: mean
+    # Calibrated asymmetric spherical CapDec noise matching Gate 2 empirical resL2 (mid=0.77, high=0.91)
+    capdec_noise:
+      prob: 0.90
+      sigma_min: 0.25
+      sigma_max: 1.15
+      mid_sigma_min: 0.25
+      mid_sigma_max: 1.15
+      high_sigma_min: 0.35
+      high_sigma_max: 1.45
+      eval_sigma_mid: 0.95
+      eval_sigma_high: 1.25
+
+  clip_eval:
+    enabled: true
+    model_name: openai/clip-vit-large-patch14
+    batch_size: 64
+    csls_k: 10

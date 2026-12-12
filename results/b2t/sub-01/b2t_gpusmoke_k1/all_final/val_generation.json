@@ -1,0 +1,49 @@
+{
+  "systems": {
+    "ALL": {
+      "n": 100,
+      "n_distinct": 93,
+      "object_named": 12,
+      "ended_by_end_token": 60,
+      "most_common": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image?",
+      "most_common_count": 3
+    },
+    "ONLY_OBJ": {
+      "n": 100,
+      "n_distinct": 40,
+      "object_named": 7,
+      "ended_by_end_token": 55,
+      "most_common": "I'm sorry, but you haven't provided an image for me to describe. Could you please attach or describe the image.",
+      "most_common_count": 10
+    }
+  },
+  "n_val": 740,
+  "n_generated_per_system": 100,
+  "stop_reasons": {
+    "end_token": 115,
+    "length_limit": 85
+  },
+  "tokens_generated_min_mean_max": [
+    9,
+    20.61,
+    24
+  ],
+  "cache_check": {
+    "n": 8,
+    "identical_captions": 6,
+    "max_abs_logprob_diff_on_identical": 0.16357606649398804,
+    "prompt_tokens_min_max": [
+      28,
+      29
+    ]
+  },
+  "decoding": "greedy, key/value cache",
+  "seconds": 4.5,
+  "captions_per_second": 44.3,
+  "peak_gpu_mem_gb": 22.08,
+  "unigram_f1": {
+    "ALL": 0.15036171669897486,
+    "ONLY_OBJ": 0.1098840385974953
+  },
+  "created": "2026-11-26 22:56:59"
+}

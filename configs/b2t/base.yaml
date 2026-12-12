@@ -1,0 +1,108 @@
+_base_: ../stage4_base.yaml
+
+# 协议 b2t_v2 的公共设置（M5 生成 + M6 评测）。每个实验一个小文件，只写与本文件不同的地方。
+# 机器可读的协议全文在 protocol/b2t_protocol_v2.yaml；scripts/b2t.py check 会核对两者一致。
+# 软提示个数和 tag 不写在这里：它们由“组”决定（协议里的 groups），运行时用 --group k1 或 --group k16 指定。
+#   k1  = 论文方法对照（Thought2Text 的接口：1 个软提示），tag b2t_v2_k1
+#   k16 = 工程扩展（同构系统，16 个软提示），tag b2t_v2_k16
+# 数据范围：train 部分只读训练/验证划分；generate 不读测试参考描述；refnll / eval 才读。
+split:
+  mode: concept                 # 74 个验证概念（740 张）在训练里一张都没有
+  split_file: splits/train_val_seed{seed}_{mode}.json
+
+captions:
+  name: qwen25vl7b_simple       # 训练目标与评测参考用同一套简短描述
+
+b2t:
+  protocol: b2t_v2
+  tag: null                     # 由 --group 设置：b2t_v2_k1 / b2t_v2_k16
+  experiment: null              # 每个实验文件里设置
+
+  vectors:
+    cache: nice_final           # scripts/b2t.py vectors 导出的向量缓存名
+    input: eeg                  # eeg = 编码器输出的 EEG 向量；image = 图片自身的特征（图像预训练 / 参考）
+    transform: none             # none | recenter（只用训练划分的两个均值）
+
+  labels:
+    enabled: false              # true = 提示词里带物体标签（Thought2Text 的做法）：训练用真标签，推理用 EEG 检索出的标签
+    cache: null                 # 推理标签来自哪个编码器的检索；null = vectors.cache
+    method: raw                 # raw | csls
+    csls_k: 10
+    train_filter: none          # none | predicted_correct（Thought2Text 阶段 3 只用预测标签正确的训练样本；默认不筛，筛选比例会记录）
+
+  adapter:
+    n_soft_tokens: null         # 由 --group 设置：k1 = 1（Thought2Text 原方法），k16 = 16
+    init_from: null             # 从同一 tag 下另一个实验的 adapter_best.pt 出发
+    train_enabled: true         # false = 直接使用 init_from 的 Adapter，不做任何训练
+    reuse_compatible: true      # 另一个 tag / 实验里有训练指纹逐字段完全相同的已完成 Adapter 时直接复用，不重训
+    reuse_from: null            # "<tag>/<实验>"：指定来源并逐字段校验 + 核对检查点哈希；有任何不一致就报错（不会悄悄改成重训）
+
+  llm:
+    name: Qwen/Qwen2.5-7B-Instruct
+    dtype: bfloat16
+    device: auto
+
+  prompt:
+    # 与 Thought2Text 的提示词相同：system + "<image> <label_string> Describe this image in one sentence:"
+    instruction: "Describe this image in one sentence:"
+    label_template: "{soft} {label} {instruction}"
+    use_chat_template: true
+    system: "You are a helpful assistant."
+    end_token: null
+    max_caption_tokens: 48
+
+  train:                        # 与 main 分支阶段⑥相同的配方
+    epochs: 5
+    batch_size: 32
+    lr: 2.0e-4
+    betas: [0.9, 0.999]
+    weight_decay: 0.0
+    lr_schedule: cosine
+    warmup_steps: 100
+    min_lr_ratio: 0.01
+    grad_clip: 1.0
+    init_match_embed_norm: true
+    eval_every_steps: 250
+    loss_scope: caption         # caption = 只算参考描述；prompt_and_caption = 软提示之后的全部文本（Thought2Text 代码的做法）
+    select_by: val_loss         # 检查点选择：验证集参考描述 NLL（推理时会看到的提示词）
+    early_stop: {patience: 4, min_evals: 6, min_delta: 0.0}
+    input_noise: null           # 只在改进 B 的图片 Adapter 里打开
+    resume: true
+
+  eval:
+    batch_size: 64
+
+  generate:
+    max_new_tokens: 24
+    repetition_penalty: 1.1     # Thought2Text 推理脚本的取值；只作用于已生成的 token。所有系统和消融用同一种贪心解码
+    use_cache: true             # KV-cache 批量贪心解码；false = 每一步重新编码全部上下文（参照实现）
+    check_no_cache: 8           # 生成测试描述时拿这么多个样本与参照实现逐句对比，结果写进 generation.json
+    batch_size: 50
+    control_seed: 2023
+    val_systems: null           # null = 每个实验的前两组（真实输入、打乱向量）
+    val_limit: 222              # 验证集上只为等间隔的这么多张图生成描述（74 个概念每个 3 张）；null = 全部 740 张
+    reference_label: true       # 带标签实验额外生成“真标签”参考组（ref:oracle_label，不是 EEG 结果）
+
+  evaluation:
+    parts: [retrieval, metrics, clip, judge, report]
+    experiments: null           # null = 该 tag 下所有已生成测试描述的实验
+    seed: 2023
+    n_boot: 10000
+    device: auto
+    csls_k: 10
+    alias_file: metadata/obj_aliases.json
+    bertscore: {enabled: true}
+    clip:
+      model_name: openai/clip-vit-large-patch14
+      image_features: clip_vitl14       # CLIPScore / Cap2Img 一律在最终 768 维图文空间里算
+      dim: 768
+      weight: 2.5
+      csls_k: 10
+    judge:
+      enabled: true
+      model_name: microsoft/phi-4
+      dtype: bfloat16
+      device: auto
+      batch_size: 16
+      max_new_tokens: 24
+    comparisons: []             # 由 scripts/b2t.py eval 从协议文件读取

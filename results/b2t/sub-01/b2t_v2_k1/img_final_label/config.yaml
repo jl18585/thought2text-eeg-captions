@@ -1,0 +1,172 @@
+subject: sub-01
+paths:
+  raw_dir: /scratch/NETID/b2l/data/raw/things-eeg2
+  eeg_dir: /scratch/NETID/b2l/data/raw/things-eeg2/Preprocessed_data_250Hz/sub-01
+  eeg_train_file: preprocessed_eeg_training.npy
+  eeg_test_file: preprocessed_eeg_test.npy
+  images_root: /scratch/NETID/b2l/data/raw/things-eeg2/images
+  image_metadata: /scratch/NETID/b2l/data/raw/things-eeg2/image_metadata.npy
+  checksums: /scratch/NETID/b2l/data/raw/things-eeg2/checksums_sub-01.json
+  processed_dir: /scratch/NETID/b2l/data/processed/sub-01
+  features_dir: /scratch/NETID/b2l/data/features
+  captions_dir: /scratch/NETID/b2l/data/captions
+expected:
+  n_train: 16540
+  n_test: 200
+  train_reps: 4
+  test_reps: 80
+  n_channels: 63
+  n_times: 250
+  n_train_concepts: 1654
+  imgs_per_train_concept: 10
+  n_test_concepts: 200
+  imgs_per_test_concept: 1
+prepare:
+  time_window:
+  - 0
+  - 250
+  normalize: none
+split:
+  seed: 2023
+  n_val: 740
+  mode: concept
+  split_file: splits/train_val_seed2023_concept.json
+experiment:
+  name: null
+  tag: v2_40ep
+  seed: 2023
+  output_root: /scratch/NETID/b2l
+features:
+  name: clip_vitl14
+  dim: 768
+model:
+  n_channels: 63
+  n_times: 250
+  emb_size: 40
+  dropout: 0.5
+  proj_dim: 768
+  drop_proj: 0.5
+loss:
+  route: contrastive
+  temperature: 0.07
+train:
+  epochs: 40
+  batch_size: 128
+  lr: 0.0002
+  betas:
+  - 0.5
+  - 0.999
+  weight_decay: 0.0
+  lr_schedule: cosine
+  warmup_epochs: 2
+  min_lr_ratio: 0.01
+  drop_last: true
+  select_by: val_top5
+  select_mode: auto
+  early_stop:
+    patience: 10
+    min_epochs: 15
+    min_delta: 0.0
+  deterministic: true
+  device: auto
+metrics:
+  train_eval_size: 740
+  log_steps: true
+  save_val_predictions: true
+captions:
+  name: qwen25vl7b_simple
+b2t:
+  protocol: b2t_v2
+  tag: b2t_v2_k1
+  experiment: img_final_label
+  vectors:
+    cache: nice_final
+    input: image
+    transform: none
+  labels:
+    enabled: true
+    cache: nice_final
+    method: raw
+    csls_k: 10
+    train_filter: none
+  adapter:
+    n_soft_tokens: 1
+    init_from: null
+    train_enabled: true
+    reuse_compatible: true
+    reuse_from: null
+  llm:
+    name: Qwen/Qwen2.5-7B-Instruct
+    dtype: bfloat16
+    device: auto
+  prompt:
+    instruction: 'Describe this image in one sentence:'
+    label_template: '{soft} {label} {instruction}'
+    use_chat_template: true
+    system: You are a helpful assistant.
+    end_token: null
+    max_caption_tokens: 48
+  train:
+    epochs: 5
+    batch_size: 32
+    lr: 0.0002
+    betas:
+    - 0.9
+    - 0.999
+    weight_decay: 0.0
+    lr_schedule: cosine
+    warmup_steps: 100
+    min_lr_ratio: 0.01
+    grad_clip: 1.0
+    init_match_embed_norm: true
+    eval_every_steps: 250
+    loss_scope: caption
+    select_by: val_loss
+    early_stop:
+      patience: 4
+      min_evals: 6
+      min_delta: 0.0
+    input_noise: null
+    resume: true
+  eval:
+    batch_size: 64
+  generate:
+    max_new_tokens: 24
+    repetition_penalty: 1.1
+    use_cache: true
+    check_no_cache: 8
+    batch_size: 50
+    control_seed: 2023
+    val_systems: null
+    val_limit: 222
+    reference_label: true
+  evaluation:
+    parts:
+    - retrieval
+    - metrics
+    - clip
+    - judge
+    - report
+    experiments: null
+    seed: 2023
+    n_boot: 10000
+    device: auto
+    csls_k: 10
+    alias_file: metadata/obj_aliases.json
+    bertscore:
+      enabled: true
+    clip:
+      model_name: openai/clip-vit-large-patch14
+      image_features: clip_vitl14
+      dim: 768
+      weight: 2.5
+      csls_k: 10
+    judge:
+      enabled: true
+      model_name: microsoft/phi-4
+      dtype: bfloat16
+      device: auto
+      batch_size: 16
+      max_new_tokens: 24
+    comparisons: []
+_config_path: /scratch/GITHUB_USER/thought2text-eeg-captions/configs/b2t/img_final_label.yaml

@@ -1,0 +1,260 @@
+{
+  "generate": {
+    "tag": "nvol_v3_method4",
+    "gate2_tag": "nvol_v2_soft_nvol",
+    "gate1_tag": "nvol_v2_soft_nvol",
+    "subject": "sub-01",
+    "n_test": 200,
+    "captions_name": "qwen25vl7b_simple",
+    "flow_sample_steps": 12,
+    "flow_n_samples": 4,
+    "systems": [
+      {
+        "system": "G3-0_upper_image",
+        "description": "true CLIP image features (upper bound)",
+        "test_nll": 1.1593676967534108,
+        "test_tok_acc": 0.7028802425467408
+      },
+      {
+        "system": "G3-1_single_final",
+        "description": "EEG full -> final_768 (single stream)",
+        "test_nll": 3.1504784613441132,
+        "test_tok_acc": 0.5204648812531582
+      },
+      {
+        "system": "G3-1_final_via_nvol",
+        "description": "EEG full -> l14 -> VisualNVOLBridge -> final_768",
+        "test_nll": 3.076411204364578,
+        "test_tok_acc": 0.5285497726124305
+      },
+      {
+        "system": "G3-1_final_via_nvol_dual",
+        "description": "EEG full -> [l10,l14] -> VisualNVOLBridge -> final_768",
+        "test_nll": 2.952922927062279,
+        "test_tok_acc": 0.5305709954522486
+      },
+      {
+        "system": "G3-2_single_mid",
+        "description": "EEG full -> l10 (single mid stream)",
+        "test_nll": 2.199522229503537,
+        "test_tok_acc": 0.572511369378474
+      },
+      {
+        "system": "G3-3_entangled_dual",
+        "description": "EEG full -> l10 + full -> final_via_nvol (entangled dual)",
+        "test_nll": 2.891500649396791,
+        "test_tok_acc": 0.5179383527033855
+      },
+      {
+        "system": "G3-4_disentangled_dual",
+        "description": "EEG early -> l10 + late -> final_via_nvol (Ours, Flow)",
+        "test_nll": 2.968581235788277,
+        "test_tok_acc": 0.528044466902476
+      },
+      {
+        "system": "G3-5_swapped_control",
+        "description": "EEG late -> l10 + early -> final_via_nvol (swapped control)",
+        "test_nll": 2.912190796330217,
+        "test_tok_acc": 0.5229914098029308
+      },
+      {
+        "system": "G3-6_shuffled_control",
+        "description": "shuffled EEG -> dual adapter (null control)",
+        "test_nll": 3.950912560399823,
+        "test_tok_acc": 0.4648812531581607
+      },
+      {
+        "system": "G3-4_recentered",
+        "description": "EEG early -> l10 + late -> final_via_nvol (recentered)",
+        "test_nll": 3.069316198995705,
+        "test_tok_acc": 0.49722081859525014
+      },
+      {
+        "system": "G3-4_map_rescaled",
+        "description": "EEG early -> l10 + late -> final_via_nvol (map_rescaled)",
+        "test_nll": 2.9845694242673066,
+        "test_tok_acc": 0.5118746841839312
+      },
+      {
+        "system": "anchor:reference_shuffled",
+        "description": "reference caption of another test picture",
+        "test_nll": NaN,
+        "test_tok_acc": NaN
+      },
+      {
+        "system": "anchor:reference",
+        "description": "the reference caption itself (oracle ceiling)",
+        "test_nll": NaN,
+        "test_tok_acc": NaN
+      }
+    ],
+    "gate1_controls": {
+      "early__l10": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.015
+      },
+      "late__l10": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.02
+      },
+      "full__l10": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.02
+      },
+      "late__l14": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.02
+      },
+      "early__l14": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.015
+      },
+      "full__l14": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.02
+      },
+      "full__final_768": {
+        "shuffled_top1_p": 0.0001999600079984003,
+        "cyclic_strict_max": true,
+        "cyclic_best_other_top1": 0.02
+      }
+    },
+    "git": {
+      "commit": "3b0b649a6561002fb012265b3dd51a179454568c",
+      "branch": "feat/temporal-nvol-flow",
+      "dirty": false
+    },
+    "generated_at": "2026-11-25 23:02:56"
+  },
+  "metrics": {
+    "nltk_data": "/scratch/NETID/b2l/cache/nltk_data",
+    "source": "https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)",
+    "bertscore": {
+      "implementation": "bert_score 0.3.12",
+      "model": "roberta-large (lang='en')",
+      "device": "cpu",
+      "rescale_with_baseline": false,
+      "earlier_errors": [
+        "roberta-large (lang='en') on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+        "FacebookAI/roberta-large, layer 17 on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl."
+      ],
+      "direct_implementation_max_abs_diff": 0.04520583152770996
+    }
+  },
+  "clipscore": {
+    "model": "openai/clip-vit-large-patch14",
+    "weight": 2.5,
+    "csls_k": 10,
+    "cap2img_by_system": {
+      "G3-0_upper_image": {
+        "clip_cos": 0.23299190402030945,
+        "cap2img_top1": 0.8199999928474426,
+        "cap2img_top5": 0.9599999785423279,
+        "cap2img_mrr": 0.876140296459198,
+        "cap2img_csls_top5": 0.9750000238418579
+      },
+      "G3-1_single_final": {
+        "clip_cos": 0.11118557304143906,
+        "cap2img_top1": 0.04500000178813934,
+        "cap2img_top5": 0.125,
+        "cap2img_mrr": 0.10071343183517456,
+        "cap2img_csls_top5": 0.14499999582767487
+      },
+      "G3-1_final_via_nvol": {
+        "clip_cos": 0.11555866152048111,
+        "cap2img_top1": 0.07500000298023224,
+        "cap2img_top5": 0.18000000715255737,
+        "cap2img_mrr": 0.14327789843082428,
+        "cap2img_csls_top5": 0.20000000298023224
+      },
+      "G3-1_final_via_nvol_dual": {
+        "clip_cos": 0.11898007988929749,
+        "cap2img_top1": 0.054999999701976776,
+        "cap2img_top5": 0.20000000298023224,
+        "cap2img_mrr": 0.13766518235206604,
+        "cap2img_csls_top5": 0.20499999821186066
+      },
+      "G3-2_single_mid": {
+        "clip_cos": 0.11237562447786331,
+        "cap2img_top1": 0.03999999910593033,
+        "cap2img_top5": 0.11999999731779099,
+        "cap2img_mrr": 0.0983264371752739,
+        "cap2img_csls_top5": 0.13500000536441803
+      },
+      "G3-3_entangled_dual": {
+        "clip_cos": 0.11628235131502151,
+        "cap2img_top1": 0.06499999761581421,
+        "cap2img_top5": 0.18000000715255737,
+        "cap2img_mrr": 0.12996919453144073,
+        "cap2img_csls_top5": 0.1899999976158142
+      },
+      "G3-4_disentangled_dual": {
+        "clip_cos": 0.1104140654206276,
+        "cap2img_top1": 0.07000000029802322,
+        "cap2img_top5": 0.1850000023841858,
+        "cap2img_mrr": 0.13615310192108154,
+        "cap2img_csls_top5": 0.19499999284744263
+      },
+      "G3-5_swapped_control": {
+        "clip_cos": 0.1137586310505867,
+        "cap2img_top1": 0.05000000074505806,
+        "cap2img_top5": 0.1850000023841858,
+        "cap2img_mrr": 0.129164919257164,
+        "cap2img_csls_top5": 0.23000000417232513
+      },
+      "G3-6_shuffled_control": {
+        "clip_cos": 0.08116680383682251,
+        "cap2img_top1": 0.0,
+        "cap2img_top5": 0.02500000037252903,
+        "cap2img_mrr": 0.022686012089252472,
+        "cap2img_csls_top5": 0.009999999776482582
+      },
+      "G3-4_recentered": {
+        "clip_cos": 0.10988345742225647,
+        "cap2img_top1": 0.03999999910593033,
+        "cap2img_top5": 0.17499999701976776,
+        "cap2img_mrr": 0.1120942085981369,
+        "cap2img_csls_top5": 0.17000000178813934
+      },
+      "G3-4_map_rescaled": {
+        "clip_cos": 0.11509937047958374,
+        "cap2img_top1": 0.05000000074505806,
+        "cap2img_top5": 0.14000000059604645,
+        "cap2img_mrr": 0.11328992247581482,
+        "cap2img_csls_top5": 0.14499999582767487
+      },
+      "anchor:reference_shuffled": {
+        "clip_cos": 0.08446405082941055,
+        "cap2img_top1": 0.0,
+        "cap2img_top5": 0.02500000037252903,
+        "cap2img_mrr": 0.02750944346189499,
+        "cap2img_csls_top5": 0.014999999664723873
+      },
+      "anchor:reference": {
+        "clip_cos": 0.2650945782661438,
+        "cap2img_top1": 0.9649999737739563,
+        "cap2img_top5": 1.0,
+        "cap2img_mrr": 0.9808333516120911,
+        "cap2img_csls_top5": 1.0
+      }
+    }
+  },
+  "judge": {
+    "model": "microsoft/phi-4",
+    "dtype": "torch.bfloat16",
+    "decoding": "greedy, max_new_tokens 24",
+    "prompt": "You are a helpful language evaluator. Evaluate input sentence 2 and rate its fluency on a Likert scale of 1-5, where 5 is highly fluent. Then compare the two sentences and rate how adequate input sentence 2 is with respect to input sentence 1, again on a Likert scale of 1-5, where 5 is highly adequate.\nInput sentence 1: {s1}\nInput sentence 2: {s2}\nAnswer with JSON only, in this form: {{\"fluency\": <integer 1-5>, \"adequacy\": <integer 1-5>}}",
+    "sentence_1": "reference caption",
+    "sentence_2": "caption being rated",
+    "n_pairs": 2540,
+    "n_rows_unparsed": 0,
+    "seconds": 243.5,
+    "note": "Thought2Text used GPT-4o with the same task; the judge model was replaced by a local one"
+  }
+}

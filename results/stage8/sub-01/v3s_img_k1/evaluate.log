@@ -1,0 +1,49 @@
+04:01:57 | INFO | reference captions: qwen25vl7b_simple (the set this tag was trained on) instead of qwen25vl7b
+04:01:57 | INFO | tag v3s_img_k1: 5 caption sets x 200 test conditions = 1000 captions; parts ['metrics', 'clipscore', 'judge', 'report']; 4 captions changed by the Thought2Text clean-up
+04:02:04 | INFO | BLEU / ROUGE / METEOR for 1000 captions in 5s
+04:02:41 | INFO | BERTScore in 37s (bert_score 0.3.12)
+04:02:56 | INFO | CLIPScore for 1000 captions (402 distinct texts)
+04:06:14 | INFO | judge microsoft/phi-4 loaded in 197s on cuda (torch.bfloat16)
+04:06:15 | INFO | judge 16/996 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+04:06:46 | INFO | judge 336/996 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+04:07:17 | INFO | judge 656/996 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+04:07:47 | INFO | judge 976/996 | '```json\n{"fluency": 5, "adequacy": 2}\n``` \n\nExplanation:\n- **'
+04:07:50 | INFO | judge: 996 distinct pairs rated in 96s; 0 of 1000 rows could not be parsed
+04:07:50 | INFO | 
+# Stage 8 — caption evaluation, `v3s_img_k1` (sub-01)
+
+200 test conditions; every caption is scored against the reference caption of the picture the subject saw (metrics as in Thought2Text: https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)). BLEU, ROUGE and METEOR are shown ×100; BERTScore is 0–1; fluency and adequacy are 1–5, rated by `microsoft/phi-4`; CLIPScore compares the caption with the picture itself. **object named** = number of the 200 captions that contain the object name as a whole word.
+
+| caption set | ROUGE-1 | ROUGE-2 | ROUGE-L | BLEU-1 | BLEU-4 | METEOR | BERTScore | Fluency | Adequacy | CLIPScore | object named |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| image — real picture vector | 48.1 | 23.1 | 47.5 | 43.0 | 15.4 | 45.5 | 0.939 | 4.82 | 2.43 | 0.54 | 81 |
+| image — shuffled picture vector | 25.3 | 4.9 | 24.9 | 22.4 | 4.7 | 22.8 | 0.902 | 4.84 | 1.08 | 0.22 | 0 |
+| image — one caption for all (mean picture vector vector) | 15.5 | 0.4 | 15.5 | 14.1 | 2.8 | 14.6 | 0.897 | 5.00 | 1.01 | 0.22 | 0 |
+| anchor — reference of another picture | 22.8 | 4.0 | 22.4 | 20.1 | 4.1 | 21.4 | 0.899 | 4.79 | 1.08 | 0.21 | 0 |
+| anchor — the reference itself | 99.9 | 99.9 | 99.9 | 100.0 | 99.8 | 99.8 | 1.000 | 5.00 | 5.00 | 0.66 | 199 |
+
+| difference (same test conditions) | ROUGE-1 | ROUGE-2 | ROUGE-L | BLEU-1 | BLEU-4 | METEOR | BERTScore | Fluency | Adequacy | CLIPScore |
+|---|---|---|---|---|---|---|---|---|---|---|
+| image:real − image:shuffled | +22.8 [+19.5, +26.1] \* | +18.2 [+15.1, +21.4] \* | +22.6 [+19.3, +25.9] \* | +20.6 [+17.3, +23.8] \* | +10.6 [+8.2, +13.2] \* | +22.7 [+19.3, +26.1] \* | +0.037 [+0.033, +0.040] \* | -0.03 [-0.13, +0.07] | +1.34 [+1.20, +1.50] \* | +0.32 [+0.30, +0.34] \* |
+| image:real − image:constant | +32.5 [+29.1, +35.9] \* | +22.7 [+19.5, +25.9] \* | +31.9 [+28.5, +35.4] \* | +28.8 [+25.5, +32.2] \* | +12.6 [+10.1, +15.2] \* | +30.9 [+27.4, +34.3] \* | +0.042 [+0.039, +0.046] \* | -0.18 [-0.26, -0.11] \* | +1.42 [+1.27, +1.57] \* | +0.32 [+0.30, +0.35] \* |
+04:07:50 | INFO | files -> /scratch/NETID/b2l/results/stage8/sub-01/v3s_img_k1
+04:16:44 | INFO | reference captions: qwen25vl7b_simple (the set this tag was trained on) instead of qwen25vl7b
+04:16:44 | INFO | tag v3s_img_k1: 5 caption sets x 200 test conditions = 1000 captions; parts ['report']; 4 captions changed by the Thought2Text clean-up
+04:16:51 | INFO | 
+# Stage 8 — caption evaluation, `v3s_img_k1` (sub-01)
+
+200 test conditions; every caption is scored against the reference caption of the picture the subject saw (metrics as in Thought2Text: https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)). BLEU, ROUGE and METEOR are shown ×100; BERTScore is 0–1; fluency and adequacy are 1–5, rated by `microsoft/phi-4`; CLIPScore compares the caption with the picture itself. **object named** = number of the 200 captions that contain the object name as a whole word.
+
+| caption set | ROUGE-1 | ROUGE-2 | ROUGE-L | BLEU-1 | BLEU-4 | METEOR | BERTScore | Fluency | Adequacy | CLIPScore | object named |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| image — real picture vector | 48.1 | 23.1 | 47.5 | 43.0 | 15.4 | 45.5 | 0.939 | 4.82 | 2.43 | 0.54 | 81 |
+| image — shuffled picture vector | 25.3 | 4.9 | 24.9 | 22.4 | 4.7 | 22.8 | 0.902 | 4.84 | 1.08 | 0.22 | 0 |
+| image — one caption for all (mean picture vector) | 15.5 | 0.4 | 15.5 | 14.1 | 2.8 | 14.6 | 0.897 | 5.00 | 1.01 | 0.22 | 0 |
+| anchor — reference of another picture | 22.8 | 4.0 | 22.4 | 20.1 | 4.1 | 21.4 | 0.899 | 4.79 | 1.08 | 0.21 | 0 |
+| anchor — the reference itself | 99.9 | 99.9 | 99.9 | 100.0 | 99.8 | 99.8 | 1.000 | 5.00 | 5.00 | 0.66 | 199 |
+
+| difference (same test conditions) | ROUGE-1 | ROUGE-2 | ROUGE-L | BLEU-1 | BLEU-4 | METEOR | BERTScore | Fluency | Adequacy | CLIPScore |
+|---|---|---|---|---|---|---|---|---|---|---|
+| image:real − image:shuffled | +22.8 [+19.5, +26.1] \* | +18.2 [+15.1, +21.4] \* | +22.6 [+19.3, +25.9] \* | +20.6 [+17.3, +23.8] \* | +10.6 [+8.2, +13.2] \* | +22.7 [+19.3, +26.1] \* | +0.037 [+0.033, +0.040] \* | -0.03 [-0.13, +0.07] | +1.34 [+1.20, +1.50] \* | +0.32 [+0.30, +0.34] \* |
+| image:real − image:constant | +32.5 [+29.1, +35.9] \* | +22.7 [+19.5, +25.9] \* | +31.9 [+28.5, +35.4] \* | +28.8 [+25.5, +32.2] \* | +12.6 [+10.1, +15.2] \* | +30.9 [+27.4, +34.3] \* | +0.042 [+0.039, +0.046] \* | -0.18 [-0.26, -0.11] \* | +1.42 [+1.27, +1.57] \* | +0.32 [+0.30, +0.35] \* |
+04:16:51 | INFO | files -> /scratch/NETID/b2l/results/stage8/sub-01/v3s_img_k1
