@@ -1,0 +1,40 @@
+# HPC artifacts of the token-KD runs, sizes on 2026-12-01, paths relative to /scratch/NETID/b2l
+# formal seed-42 runs are the names listed in manifest.json; the other kd_*_s42_* directories are the 1-epoch pilot
+49M	checkpoints/t2t/kd_teacher_467f842d24f3668c
+41M	checkpoints/t2t/stage1/kd_A_s42_b4977ee1808c3493
+41M	checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5
+41M	checkpoints/t2t/stage1/kd_B_s42_72d095621e744a29
+41M	checkpoints/t2t/stage1/kd_B_s42_d3d5ca1007b1db23
+41M	checkpoints/t2t/stage1/kd_C_s42_66f7c90950aa7481
+41M	checkpoints/t2t/stage1/kd_C_s42_cc55008c80028398
+41M	checkpoints/t2t/stage1/kd_D_s42_2380410c64ae3edd
+41M	checkpoints/t2t/stage1/kd_D_s42_5d1bb38fa03b3dcb
+41M	checkpoints/t2t/stage1/kd_D_s42_a8f7ef8e72424e44
+41M	checkpoints/t2t/stage1/kd_E_s42_afa3534d9887c2c3
+41M	checkpoints/t2t/stage1/kd_E_s42_cba10af1d71d8e22
+17M	checkpoints/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c
+17M	checkpoints/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c
+17M	checkpoints/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c
+17M	checkpoints/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c
+17M	checkpoints/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c
+4.0K	results/t2t/kd_teacher_467f842d24f3668c
+24K	results/t2t/stage1/kd_A_s42_b4977ee1808c3493
+40K	results/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5
+24K	results/t2t/stage1/kd_B_s42_72d095621e744a29
+40K	results/t2t/stage1/kd_B_s42_d3d5ca1007b1db23
+24K	results/t2t/stage1/kd_C_s42_66f7c90950aa7481
+40K	results/t2t/stage1/kd_C_s42_cc55008c80028398
+40K	results/t2t/stage1/kd_D_s42_2380410c64ae3edd
+24K	results/t2t/stage1/kd_D_s42_5d1bb38fa03b3dcb
+24K	results/t2t/stage1/kd_D_s42_a8f7ef8e72424e44
+40K	results/t2t/stage1/kd_E_s42_afa3534d9887c2c3
+24K	results/t2t/stage1/kd_E_s42_cba10af1d71d8e22
+3.4M	results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c
+2.9M	results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c
+2.6M	results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c
+2.7M	results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c
+2.6M	results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c
+10M	results/t2t/kd_score_val_seed42
+420M	data/raw/thought2text/images
+# step logs: /home/NETID/b2l_logs/kd/formal_s42 (37 files), pilot logs: /home/NETID/b2l_logs/kd
+# blinded review key: results/t2t/kd_score_val_seed42/stage3/blind_key.csv

@@ -248,6 +248,7 @@ def run_t2t_stage23(
     stage1_ckpt_override: str | Path | None = None,
     llm_and_tok: tuple[torch.nn.Module, Any] | None = None,
     clip_embeddings: torch.Tensor | None = None,
+    stage2_only: bool = False,
     force_stage2: bool = False,
     resume: bool = False,
 ) -> dict[str, Any]:
@@ -339,6 +340,14 @@ def run_t2t_stage23(
     stage2_meta: dict[str, Any] = {"skipped": bool(no_stage2)}
     stage2_file = stage2_ckpt_dir / f"projector_{select_ckpt}.pt"
 
+    shared_override = tr_cfg.get("shared_image_projector")
+    if shared_override:
+        stage2_file = Path(shared_override)
+        if force_stage2 or not stage2_file.is_file():
+            raise ValueError("Expected an existing read-only shared image projector")
+        if sha256_file(stage2_file) != tr_cfg["shared_image_projector_sha256"]:
+            raise ValueError("Shared image projector changed")
+
     # ---- Stage 2: Image CLIP Priming (always on all images, shared across subjects) ----
     if not no_stage2:
         if stage2_file.exists() and not force_stage2:
@@ -412,6 +421,11 @@ def run_t2t_stage23(
                 "history": s2_hist,
                 "checkpoint_used": str(stage2_file),
             }
+
+    if stage2_only:
+        if no_stage2:
+            raise ValueError("stage2_only and no_stage2 conflict")
+        return {"stage": "image_teacher", "checkpoint": str(stage2_file), "sha256": sha256_file(stage2_file)}
 
     # ---- Stage 3: EEG Adaptation ----
     if resume:

@@ -1,0 +1,55 @@
+{
+  "stage": "t2t_stage1",
+  "name": "kd_C_s42_cc55008c80028398",
+  "protocol": "clean",
+  "subject": 0,
+  "seed": 42,
+  "n_params": 5226970,
+  "split_counts": {
+    "train": 7959,
+    "val": 1994,
+    "test": 1987
+  },
+  "best_epoch": 66,
+  "best_val": {
+    "n": 1994,
+    "loss": 8.534117749366263,
+    "mse": 14.910366642797962,
+    "ce": 2.157868781324136,
+    "acc": 0.5431293881644935,
+    "cos_sim": 0.5425599470301162,
+    "per_subject_acc": {
+      "subject-1": 0.4096,
+      "subject-2": 0.6066,
+      "subject-3": 0.5301,
+      "subject-4": 0.6647,
+      "subject-5": 0.5435,
+      "subject-6": 0.5045
+    }
+  },
+  "test": {
+    "n": 1987,
+    "loss": 8.649367106398806,
+    "mse": 15.000694344016134,
+    "ce": 2.2980398203058345,
+    "acc": 0.5188726723704077,
+    "cos_sim": 0.5371429507433618,
+    "per_subject_acc": {
+      "subject-1": 0.3879,
+      "subject-2": 0.6114,
+      "subject-3": 0.4699,
+      "subject-4": 0.6126,
+      "subject-5": 0.5394,
+      "subject-6": 0.4909
+    }
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_C_s42_cc55008c80028398/best.pt",
+  "checkpoint_last": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_C_s42_cc55008c80028398/last.pt",
+  "seconds": 10247.2,
+  "git": {
+    "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+    "branch": "feat/t2t-stage2-token-kd",
+    "dirty": false
+  },
+  "created": "2026-11-30 16:21:29"
+}

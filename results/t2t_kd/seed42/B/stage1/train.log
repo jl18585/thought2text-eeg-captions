@@ -1,0 +1,16 @@
+09:41:49 | INFO | split=train: kept=7959 (dropped_by_len=11)
+09:41:49 | INFO | split=val: kept=1994 (dropped_by_len=4)
+09:41:49 | INFO | split=test: kept=1987 (dropped_by_len=10)
+09:41:52 | INFO | Stage 1 (clean) | device=cuda | params=5,226,970 | epochs=100 bs=16 lr=0.0001 mse_w=0.5 ce_w=0.5
+09:42:35 | INFO | epoch   1/100 | train loss=1.8904 acc=0.0252 | val mse=0.2589 ce=3.6882 acc=0.0271 cos=0.0340 (best=0.0271 @ ep 1)
+09:48:59 | INFO | epoch  10/100 | train loss=1.3677 acc=0.1826 | val mse=1.1830 ce=2.3171 acc=0.2011 cos=0.0622 (best=0.2011 @ ep 10)
+09:56:06 | INFO | epoch  20/100 | train loss=0.9002 acc=0.4126 | val mse=0.9157 ce=1.5225 acc=0.4298 cos=0.0896 (best=0.4298 @ ep 20)
+10:03:11 | INFO | epoch  30/100 | train loss=0.6870 acc=0.5619 | val mse=0.7695 ce=1.4103 acc=0.4845 cos=0.1487 (best=0.4990 @ ep 29)
+10:10:16 | INFO | epoch  40/100 | train loss=0.4557 acc=0.7470 | val mse=0.7556 ce=1.3695 acc=0.5306 cos=0.1830 (best=0.5356 @ ep 39)
+10:17:20 | INFO | epoch  50/100 | train loss=0.2961 acc=0.8656 | val mse=0.6421 ce=1.5338 acc=0.5341 cos=0.2380 (best=0.5597 @ ep 49)
+10:24:21 | INFO | epoch  60/100 | train loss=0.2088 acc=0.9201 | val mse=0.5397 ce=1.8274 acc=0.5221 cos=0.3184 (best=0.5597 @ ep 49)
+10:31:22 | INFO | epoch  70/100 | train loss=0.1508 acc=0.9552 | val mse=0.4305 ce=1.9611 acc=0.5351 cos=0.3764 (best=0.5597 @ ep 49)
+10:38:23 | INFO | epoch  80/100 | train loss=0.1146 acc=0.9686 | val mse=0.3218 ce=2.0109 acc=0.5296 cos=0.4691 (best=0.5597 @ ep 49)
+10:45:24 | INFO | epoch  90/100 | train loss=0.0913 acc=0.9766 | val mse=0.2547 ce=2.1906 acc=0.5201 cos=0.5344 (best=0.5597 @ ep 49)
+10:52:25 | INFO | epoch 100/100 | train loss=0.0727 acc=0.9835 | val mse=0.2054 ce=2.2279 acc=0.5306 cos=0.5928 (best=0.5597 @ ep 49)
+10:52:30 | INFO | BEST (epoch 49) test: acc=0.5279 mse=0.6850 ce=1.5403 cos=0.2124 | per_subject={'subject-1': 0.3909, 'subject-2': 0.5873, 'subject-3': 0.5151, 'subject-4': 0.6246, 'subject-5': 0.5212, 'subject-6': 0.5273}

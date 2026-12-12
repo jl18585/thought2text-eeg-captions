@@ -1,0 +1,305 @@
+{
+  "all_pictures": {
+    "rgb": {
+      "ok": 1996
+    },
+    "rgb_and_sketch_paired": 1996,
+    "sketch": {
+      "ok": 1996
+    }
+  },
+  "candidates": 1994,
+  "control_files": [
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "stage3_projector": "454bfdd5e85608205f28fe77b0ca17f8f847dd1a55a52ca8394c85b01cad5453",
+        "student": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "stage3_projector": "fb6867e73ede11c377de8cea6156cf2449192adc0f3f0fcc290f57d42f8f8b7f",
+        "student": "3732f4e873aaf5182804f572167ac3a894048a1b02974dac6916d5db6a608337",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "stage3_projector": "9c5c56cdc09471ed25fe54f76053b8f4a768ed68a6e1695bc7e439146323528a",
+        "student": "425b176b4fdc5ec10e975f91ac6561e6153e5b0e685b3111d8614f699fd6a88c",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "stage3_projector": "911c27376b5cdfefea48d290fee9c34bcb666a1c70079293a6af7225b86a72dc",
+        "student": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "stage3_projector": "6b4731b42ec624f7325de8e67bcc713e6db7f1d4713e6d439cdb719535787161",
+        "student": "854ee77d73e81b4a0f029bfa11447609f5c4128c409e093d702bd001c3e72ced",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "student": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "student": "3732f4e873aaf5182804f572167ac3a894048a1b02974dac6916d5db6a608337",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "student": "425b176b4fdc5ec10e975f91ac6561e6153e5b0e685b3111d8614f699fd6a88c",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "student": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    },
+    {
+      "file": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+      "limit40_reproduced": {
+        "matched": 40,
+        "rows": 40,
+        "rows_found_in_full": 40,
+        "standard": 40,
+        "swapped": 40
+      },
+      "meta": {
+        "candidates": 1994,
+        "eligible": 1994,
+        "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "model": "mistralai/Mistral-7B-Instruct-v0.3",
+        "pair_seed": 2023,
+        "selected": 1994,
+        "split": "val",
+        "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+        "student": "854ee77d73e81b4a0f029bfa11447609f5c4128c409e093d702bd001c3e72ced",
+        "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e"
+      },
+      "problems": {},
+      "rows": 1994,
+      "unique_foils": 333,
+      "unique_targets": 333
+    }
+  ],
+  "dataset_pictures": 1996,
+  "eligible": 1994,
+  "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+  "same_rows_in_all_files": true,
+  "selected": 1994,
+  "splits": {
+    "test": {
+      "missing": {},
+      "rgb_ok": 333,
+      "trials": 1987,
+      "unique_pictures": 333
+    },
+    "train": {
+      "missing": {},
+      "rgb_ok": 1330,
+      "trials": 7959,
+      "unique_pictures": 1330
+    },
+    "val": {
+      "missing": {},
+      "rgb_ok": 333,
+      "trials": 1994,
+      "unique_pictures": 333
+    }
+  },
+  "summary": "333 of 333 val pictures have a decodable RGB file; scored 1994 of 1994 val trials (333 target pictures); problems: none"
+}

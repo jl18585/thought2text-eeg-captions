@@ -1,0 +1,12 @@
+{
+  "split": "val",
+  "pair_seed": 2023,
+  "candidates": 1994,
+  "eligible": 1994,
+  "selected": 1994,
+  "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+  "student": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+  "fixed_classifier": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19"
+}

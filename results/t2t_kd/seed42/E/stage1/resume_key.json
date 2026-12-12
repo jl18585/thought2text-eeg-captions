@@ -1,0 +1,144 @@
+{
+  "data": {
+    "clip_batch_size": 64,
+    "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+    "clip_model": "openai/clip-vit-base-patch32",
+    "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+    "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+    "image_variant": "sketch",
+    "len_max": 600,
+    "len_min": 450,
+    "root": "/scratch/NETID/b2l/data/raw/thought2text",
+    "split_num": 0,
+    "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+    "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+    "subject": 0,
+    "time_high": 460,
+    "time_low": 20
+  },
+  "model": {
+    "down_kernel": 3,
+    "down_stride": 2,
+    "dropout": 0.2,
+    "embedding_size": 512,
+    "in_channels": 1,
+    "input_height": 128,
+    "input_width": 440,
+    "num_classes": 40,
+    "num_residual_blocks": 4,
+    "num_spatial_layers": 4,
+    "num_temp_layers": 4,
+    "out_channels": 50,
+    "spatial_stride": [
+      2,
+      1
+    ],
+    "temp_channels": 10,
+    "temporal_dilation_list": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        16
+      ]
+    ],
+    "temporal_kernel": [
+      1,
+      33
+    ],
+    "temporal_stride": [
+      1,
+      2
+    ]
+  },
+  "protocol": {
+    "ce_weight": 0.5,
+    "lr": 0.0001,
+    "mse_weight": 0.5,
+    "val_drop_last": false,
+    "val_shuffle": false
+  },
+  "seed": 42,
+  "train": {
+    "batch_size": 16,
+    "ce_weight": 0.5,
+    "device": "auto",
+    "epochs": 100,
+    "lr": 0.0001,
+    "lr_scheduler_type": "constant",
+    "max_grad_norm": 0.3,
+    "mse_weight": 0.5,
+    "token_objective": {
+      "delta": 0.5,
+      "dtype": "bfloat16",
+      "group": "E",
+      "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+      "microbatch": 16,
+      "pair_seed": 2023,
+      "protocol": {
+        "decoding": {
+          "ablation_do_sample": false,
+          "all_do_sample": false,
+          "max_new_tokens": 100,
+          "only_obj_mode": "clean",
+          "rand_emb_mode": "matched_norm_gaussian",
+          "repetition_penalty": 1.1
+        },
+        "loss": {
+          "mask_prompt": true
+        },
+        "name": "clean",
+        "prompt": {
+          "strip_suffix_on_infer": false,
+          "system": "You are a helpful assistant.",
+          "user_only_eeg": "<image> Describe this image in one sentence:",
+          "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+          "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+        },
+        "splits": {
+          "single_split_align": "picture"
+        },
+        "stage1": {
+          "ce_weight": 0.5,
+          "checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_clean_seed42/best.pt",
+          "lr": 0.0001,
+          "mse_weight": 0.5,
+          "val_drop_last": false,
+          "val_shuffle": false
+        },
+        "stage3": {
+          "encoder_eval_during_filter": true,
+          "filter_correct_only": false
+        },
+        "tokenization": {
+          "author_eos_pad_slice": false,
+          "max_len": 512
+        }
+      },
+      "reg_weight": 0.5,
+      "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+      "teacher": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+      "teacher_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+      "temperature": 1,
+      "token_weight": 0.5
+    },
+    "val_drop_last": false,
+    "val_shuffle": false,
+    "warmup_ratio": 0.3,
+    "weight_decay": 0.001
+  }
+}

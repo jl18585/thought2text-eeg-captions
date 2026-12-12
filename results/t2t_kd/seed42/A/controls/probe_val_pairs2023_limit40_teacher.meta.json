@@ -1,0 +1,11 @@
+{
+  "split": "val",
+  "pair_seed": 2023,
+  "candidates": 333,
+  "eligible": 333,
+  "selected": 40,
+  "teacher": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+  "model": "mistralai/Mistral-7B-Instruct-v0.3",
+  "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+  "mean_image_delta_logp": 0.11321180407112966
+}

@@ -115,6 +115,7 @@ def run_t2t_stage1(
     s1p = proto["stage1"]
     data_cfg = cfg["data"]
     tr_cfg = cfg.get("train", {})
+    kd_cfg = tr_cfg.get("token_objective")
     exp_cfg = cfg["experiment"]
 
     seed = int(exp_cfg.get("seed", 42))
@@ -161,7 +162,7 @@ def run_t2t_stage1(
             clip_embeddings=clip_embeddings,
             time_low=time_low,
             time_high=time_high,
-            load_captions=False,
+            load_captions=bool(kd_cfg and kd_cfg["group"] in "CDEF" and split == "train"),
         )
         split_counts[split] = len(idx)
         log.info(f"split={split}: kept={len(idx)} (dropped_by_len={dropped})")
@@ -207,6 +208,15 @@ def run_t2t_stage1(
     mcfg_dict.setdefault("num_classes", max(40, len(raw.id2label)))
     model_cfg = ChannelNetConfig.from_dict(mcfg_dict)
     model = ChannelNetEncoder(model_cfg).to(dev)
+
+    objective = None
+    if kd_cfg:
+        from .token_kd import TokenObjective
+
+        # Loading a frozen backbone and instantiating its projector may consume RNG.
+        # Preserve the classifier/dropout stream of the paired baseline.
+        with torch.random.fork_rng(devices=[dev] if dev.type == "cuda" else []):
+            objective = TokenObjective(kd_cfg, proto, dev, split_datasets["train"])
 
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=weight_decay)
     total_steps = max(1, epochs * len(train_loader))
@@ -284,7 +294,8 @@ def run_t2t_stage1(
             emb, logits = model(eeg)
             mse = F.mse_loss(emb, clip_emb)
             ce = F.cross_entropy(logits, labels)
-            loss = mse_weight * mse + ce_weight * ce
+            align = objective.alignment(emb, clip_emb, batch) if objective else mse_weight * mse
+            loss = align + ce_weight * ce
             loss.backward()
             if max_grad_norm > 0:
                 torch.nn.utils.clip_grad_norm_(model.parameters(), max_grad_norm)

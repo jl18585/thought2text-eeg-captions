@@ -1,0 +1,111 @@
+2026-11-29 22:32:32 === train arms=A D seed=42 head=4150c88 pid=84364
+2026-11-29 22:32:32 START prepare
+2026-11-29 23:43:50 OK prepare (4278s)
+2026-11-29 23:43:50 START train_A
+2026-11-29 23:43:54 OK train_A (4s)
+2026-11-29 23:43:54 START ctl2_A
+2026-11-29 23:45:33 OK ctl2_A (99s)
+2026-11-29 23:45:33 START adapt_A
+2026-11-29 23:55:03 OK adapt_A (570s)
+2026-11-29 23:55:03 START ctl3_A
+2026-11-29 23:56:31 OK ctl3_A (88s)
+2026-11-29 23:56:31 START train_D
+2026-11-30 03:13:24 === train arms=D seed=42 head=4150c88 pid=12164
+2026-11-30 03:13:24 START prepare
+2026-11-30 03:16:14 OK prepare (170s)
+2026-11-30 03:16:14 START train_D
+2026-11-30 05:14:57 OK train_D (7123s)
+2026-11-30 05:14:57 START ctl2_D
+2026-11-30 05:16:46 OK ctl2_D (109s)
+2026-11-30 05:16:46 START adapt_D
+2026-11-30 05:26:18 OK adapt_D (572s)
+2026-11-30 05:26:18 START ctl3_D
+2026-11-30 05:27:50 OK ctl3_D (92s)
+2026-11-30 05:27:50 === train done
+2026-11-30 05:27:54 === train arms=E B C seed=42 head=4150c88 pid=68684
+2026-11-30 05:27:54 START prepare
+2026-11-30 05:28:12 OK prepare (18s)
+2026-11-30 05:28:12 START train_E
+2026-11-30 07:18:41 === train arms=E B C seed=42 head=4150c88 pid=11464
+2026-11-30 07:18:41 START prepare
+2026-11-30 07:21:25 OK prepare (164s)
+2026-11-30 07:21:25 START train_E
+2026-11-30 09:28:57 OK train_E (7652s)
+2026-11-30 09:28:57 START ctl2_E
+2026-11-30 09:30:37 OK ctl2_E (100s)
+2026-11-30 09:30:37 START adapt_E
+2026-11-30 09:40:05 OK adapt_E (568s)
+2026-11-30 09:40:05 START ctl3_E
+2026-11-30 09:41:43 OK ctl3_E (98s)
+2026-11-30 09:41:43 START train_B
+2026-11-30 10:52:31 OK train_B (4248s)
+2026-11-30 10:52:31 START ctl2_B
+2026-11-30 10:54:45 OK ctl2_B (134s)
+2026-11-30 10:54:45 START adapt_B
+2026-11-30 11:04:13 OK adapt_B (568s)
+2026-11-30 11:04:13 START ctl3_B
+2026-11-30 11:05:54 OK ctl3_B (101s)
+2026-11-30 11:05:54 START train_C
+2026-11-30 13:27:13 === train arms=C seed=42 head=4150c88 pid=11959
+2026-11-30 13:27:13 START prepare
+2026-11-30 13:29:54 OK prepare (161s)
+2026-11-30 13:29:54 START train_C
+2026-11-30 16:21:31 OK train_C (10297s)
+2026-11-30 16:21:31 START ctl2_C
+2026-11-30 16:23:12 OK ctl2_C (101s)
+2026-11-30 16:23:12 START adapt_C
+2026-11-30 16:32:43 OK adapt_C (571s)
+2026-11-30 16:32:43 START ctl3_C
+2026-11-30 16:34:23 OK ctl3_C (100s)
+2026-11-30 16:34:23 === train done
+2026-11-30 21:00:39 === rgb arms=A B C D E seed=42 head=48aabc6 pid=14157
+2026-11-30 21:00:39 === freeze,valfull,score arms=A B C D E seed=42 head=48aabc6 pid=14159
+2026-11-30 21:00:39 START fetch_rgb
+2026-11-30 21:00:39 START freeze
+2026-11-30 21:00:45 OK freeze (6s)
+2026-11-30 21:00:45 START ctlval_A
+2026-11-30 21:02:43 === freeze arms=A B C D E seed=42 head=12be856 pid=26780
+2026-11-30 21:02:43 START freeze
+2026-11-30 21:02:46 OK freeze (3s)
+2026-11-30 21:02:46 === freeze done
+2026-11-30 21:09:20 OK fetch_rgb (521s)
+2026-11-30 21:09:20 === rgb done
+2026-11-30 22:10:11 === valfull arms=B D seed=42 head=2419b73 pid=61252
+2026-11-30 22:10:11 START ctlval_B
+2026-11-30 22:29:31 === valfull arms=C E seed=42 head=2419b73 pid=61254
+2026-11-30 22:29:31 START ctlval_C
+2026-12-01 00:03:32 OK ctlval_C (5641s)
+2026-12-01 00:03:32 START ctlval_E
+2026-12-01 00:14:15 OK ctlval_B (7444s)
+2026-12-01 00:14:15 START ctlval_D
+2026-12-01 01:37:59 OK ctlval_E (5667s)
+2026-12-01 01:37:59 === valfull done
+2026-12-01 01:49:01 OK ctlval_D (5686s)
+2026-12-01 01:49:01 === valfull done
+2026-12-01 01:49:18 === freeze,score arms=A B C D E seed=42 head=2419b73 pid=61257
+2026-12-01 01:49:18 START freeze
+2026-12-01 01:49:21 OK freeze (3s)
+2026-12-01 01:49:21 START rgbaudit_val
+2026-12-01 01:49:45 OK rgbaudit_val (24s)
+2026-12-01 01:49:45 START kdscore_val_stage2
+2026-12-01 01:50:17 FAIL kdscore_val_stage2 (32s)
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  14%|█▎        | 80/590 [00:00<00:00, 746.39it/s]Loading weights:  26%|██▋       | 155/590 [00:00<00:00, 686.87it/s]Loading weights:  38%|███▊      | 224/590 [00:00<00:00, 587.16it/s]Loading weights:  48%|████▊     | 284/590 [00:00<00:00, 579.07it/s]Loading weights:  59%|█████▉    | 349/590 [00:00<00:00, 532.90it/s]Loading weights:  69%|██████▉   | 409/590 [00:00<00:00, 546.09it/s]Loading weights:  79%|███████▉  | 467/590 [00:00<00:00, 554.13it/s]Loading weights:  89%|████████▉ | 526/590 [00:00<00:00, 564.12it/s]Loading weights: 100%|██████████| 590/590 [00:01<00:00, 584.53it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/scratch/GITHUB_USER/thought2text-eeg-captions/src/b2l/t2t/kd_score.py", line 126, in <module>
+    main()
+  File "/scratch/GITHUB_USER/thought2text-eeg-captions/src/b2l/t2t/kd_score.py", line 92, in main
+    summary = {"model": args.model, "revision": args.revision, "model_commit": model.config._commit_hash,
+                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/NETID/b2l/envs/b2l/lib/python3.11/site-packages/transformers/configuration_utils.py", line 661, in __getattribute__
+    return super().__getattribute__(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/NETID/b2l/envs/b2l/lib/python3.11/site-packages/transformers/integrations/heterogeneity/configuration_utils.py", line 312, in __getattribute__
+    return super().__getattribute__(key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CLIPConfig' object has no attribute '_commit_hash'
+2026-12-01 01:50:17 STOPPED
+2026-12-01 06:02:53 === freeze,score arms=A B C D E seed=42 head=ca57d23 pid=16069
+2026-12-01 06:02:53 START freeze

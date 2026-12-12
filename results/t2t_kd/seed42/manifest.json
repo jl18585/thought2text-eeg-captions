@@ -1,0 +1,1521 @@
+{
+  "b2l_root": "/scratch/NETID/b2l",
+  "check_against_reported": true,
+  "problems": [],
+  "runs": {
+    "A": {
+      "controls": [
+        {
+          "bytes": 1446344,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "role": "A/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "rows": 1994,
+          "sha256": "fc8742564395a6d062bd4573f4d8625870fcdf7896e788677f6f7c92a32383a2"
+        },
+        {
+          "bytes": 490,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "role": "A/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "sha256": "1453820a6e7cb53d1a8f82ec94afbf34bcb90a31225f70bc091eee2aa50d37bb"
+        },
+        {
+          "bytes": 1307734,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "role": "A/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "rows": 1994,
+          "sha256": "b9730620e109ca25c96feec452e7afaec4951922fb69e8fcbb5e8cc54ead4733"
+        },
+        {
+          "bytes": 580,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "role": "A/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "sha256": "aff34cf960d0be048200c672739c500a728caf343c8c0e1090ff882333f73856"
+        },
+        {
+          "bytes": 29663,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "role": "A/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "rows": 40,
+          "sha256": "4aa474a949d7414ed2bd5e9a97933631bbef31211cce152141bf49a28968143c"
+        },
+        {
+          "bytes": 488,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "role": "A/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "sha256": "ec129a4a8cf10da2ab1caf5a629ffb2b64fa8d2b57528e02802abc4d9f7f1eae"
+        },
+        {
+          "bytes": 26788,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "role": "A/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "rows": 40,
+          "sha256": "4a51ee491be75dfc1d387051ab4630980c73ea53a6b411411739ccd0f8685c2f"
+        },
+        {
+          "bytes": 578,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "role": "A/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "sha256": "bfa12598a6c37de1760aa873147b30908bc834625002d8d0254f31566c88619c"
+        },
+        {
+          "bytes": 64226,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/probe_val_pairs2023_limit40_teacher.jsonl",
+          "role": "A/controls/probe_val_pairs2023_limit40_teacher.jsonl",
+          "rows": 40,
+          "sha256": "c5bf657795bfb70b156c440a99c64e46086f3cc6c3ee0c185dcf4d30ee93d775"
+        },
+        {
+          "bytes": 363,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/probe_val_pairs2023_limit40_teacher.meta.json",
+          "role": "A/controls/probe_val_pairs2023_limit40_teacher.meta.json",
+          "sha256": "ab3d699f988f1cf7c927e6da7fbd5599b6408377b654ae0e408a69a4ec0d684d"
+        }
+      ],
+      "group": "A",
+      "objective": "0.5*MSE(z, v) + 0.5*CE(label)  [original clean Stage-1 path, no token objective]",
+      "seed": 42,
+      "stage1": {
+        "best_epoch": 54,
+        "best_val": {
+          "acc": 0.5551654964894684,
+          "ce": 1.4778030392159909,
+          "cos_sim": 0.5954427393891268,
+          "loss": 0.8555656376191104,
+          "mse": 0.23332823650050188,
+          "n": 1994,
+          "per_subject_acc": {
+            "subject-1": 0.4127,
+            "subject-2": 0.6396,
+            "subject-3": 0.509,
+            "subject-4": 0.7009,
+            "subject-5": 0.5285,
+            "subject-6": 0.5405
+          }
+        },
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5",
+        "created": "2026-11-29 23:43:35",
+        "data": {
+          "clip_batch_size": 64,
+          "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+          "clip_model": "openai/clip-vit-base-patch32",
+          "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+          "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+          "image_variant": "sketch",
+          "len_max": 600,
+          "len_min": 450,
+          "root": "/scratch/NETID/b2l/data/raw/thought2text",
+          "split_num": 0,
+          "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+          "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+          "subject": 0,
+          "time_high": 460,
+          "time_low": 20
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "protocol": "clean",
+        "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5",
+        "seconds_last_session": 4252.8,
+        "selection": "epoch with the highest validation classification accuracy",
+        "sha256_best": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "sha256_last": "320b30e7e0c7c24ebde518b5494e591d34413b1a9afadf1060cf6e3645e40a2c",
+        "split_counts": {
+          "test": 1987,
+          "train": 7959,
+          "val": 1994
+        },
+        "test": {
+          "acc": 0.5415198792148969,
+          "ce": 1.5510013388459503,
+          "cos_sim": 0.5945513555616005,
+          "loss": 0.8922011582888607,
+          "mse": 0.23340098416619284,
+          "n": 1987,
+          "per_subject_acc": {
+            "subject-1": 0.4,
+            "subject-2": 0.6235,
+            "subject-3": 0.5512,
+            "subject-4": 0.6156,
+            "subject-5": 0.5424,
+            "subject-6": 0.5152
+          }
+        },
+        "token_objective": null,
+        "train": {
+          "batch_size": 16,
+          "ce_weight": 0.5,
+          "device": "auto",
+          "epochs": 100,
+          "lr": 0.0001,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "mse_weight": 0.5,
+          "val_drop_last": false,
+          "val_shuffle": false,
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        }
+      },
+      "stage1_name": "kd_A_s42_f5a0b6168e09dbb5",
+      "stage3": {
+        "best_epoch": 5,
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "created": "2026-11-29 23:55:01",
+        "decoding": {
+          "ablation_do_sample": false,
+          "all_do_sample": false,
+          "max_new_tokens": 100,
+          "only_obj_mode": "clean",
+          "rand_emb_mode": "matched_norm_gaussian",
+          "repetition_penalty": 1.1
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "history": [
+          {
+            "epoch": 0,
+            "lr": 2e-05,
+            "train_loss": null,
+            "val_loss": 1.8186653551151424
+          },
+          {
+            "epoch": 1,
+            "lr": 1.3475935828877008e-05,
+            "train_loss": 1.597318693185956,
+            "val_loss": 1.5437973434013972
+          },
+          {
+            "epoch": 2,
+            "lr": 2e-05,
+            "train_loss": 1.3586044167608802,
+            "val_loss": 1.4421140131285581
+          },
+          {
+            "epoch": 3,
+            "lr": 2e-05,
+            "train_loss": 1.2571099556427847,
+            "val_loss": 1.4049147802704913
+          },
+          {
+            "epoch": 4,
+            "lr": 2e-05,
+            "train_loss": 1.1937961704294446,
+            "val_loss": 1.3853738842421812
+          },
+          {
+            "epoch": 5,
+            "lr": 2e-05,
+            "train_loss": 1.1454351232565145,
+            "val_loss": 1.3796150389023745
+          }
+        ],
+        "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+        "loss": {
+          "mask_prompt": true
+        },
+        "prompts": {
+          "strip_suffix_on_infer": false,
+          "system": "You are a helpful assistant.",
+          "user_only_eeg": "<image> Describe this image in one sentence:",
+          "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+          "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+        },
+        "results_dir": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "seed": 42,
+        "select_checkpoint": "best",
+        "selection": "projector epoch with the lowest validation loss",
+        "sha256_projector_best": "454bfdd5e85608205f28fe77b0ca17f8f847dd1a55a52ca8394c85b01cad5453",
+        "sha256_projector_last": "31337d8a2691d7f61769d1e8fe7b6e5cf7974764aaf25daba161bd1b0067da22",
+        "shared_image_projector": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+        "shared_image_projector_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+        "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_A_s42_f5a0b6168e09dbb5/best.pt",
+        "stage1_checkpoint_sha256": "2983a145776767842b219eed4702292214de6547d2d428f69fb54d7477075a19",
+        "stage1_sha_matches": true,
+        "stage2": {
+          "reused_from": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "skipped": false
+        },
+        "tag": "kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c",
+        "train": {
+          "batch_size": 16,
+          "epochs_eeg": 5,
+          "epochs_image": 5,
+          "gradient_accumulation_steps": 4,
+          "lr": 2e-05,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "n_soft_tokens": 1,
+          "select_checkpoint": "best",
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        },
+        "train_filter": {
+          "cls_accuracy": 0.9859278803869833,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 7847,
+          "n_kept": 7959,
+          "n_total": 7959
+        },
+        "val_filter": {
+          "cls_accuracy": 0.5551654964894684,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 1107,
+          "n_kept": 1994,
+          "n_total": 1994
+        },
+        "val_loss_best": 1.3796150389023745,
+        "val_loss_init": 1.8186653551151424
+      }
+    },
+    "B": {
+      "controls": [
+        {
+          "bytes": 1607777,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "role": "B/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "rows": 1994,
+          "sha256": "431a8338d36bd707b1e9f800d007a1be6de7fd18fa1052a55234150a398723af"
+        },
+        {
+          "bytes": 490,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "role": "B/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "sha256": "f8e2f92220b78a796fc10e07ff1b9a08ffdf8be59184511f43ec9c341503a43e"
+        },
+        {
+          "bytes": 1306331,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "role": "B/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "rows": 1994,
+          "sha256": "a2869dcf6180d0f66846cd0ff09dc380cfb93ff68d7aa386d9da71f5d4a1a7b4"
+        },
+        {
+          "bytes": 580,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "role": "B/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "sha256": "3f4d378fadd129ffba718a5b99ab1c9316b6d69a29742d7d08cb495fd756d9ac"
+        },
+        {
+          "bytes": 32754,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "role": "B/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "rows": 40,
+          "sha256": "00eb0c623f8613ef29f55c6d2ba9c56d78bdd577486fc14d4d6514511d165add"
+        },
+        {
+          "bytes": 488,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "role": "B/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "sha256": "40e85512ffe10d6c02a1e0859794299e294b6a3affdfca859c15070fe502ae5b"
+        },
+        {
+          "bytes": 27057,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "role": "B/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "rows": 40,
+          "sha256": "acc90962fa393bf18bbd17a6edc07e72161b2df9f6853e24846f8e06b2eb4182"
+        },
+        {
+          "bytes": 578,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "role": "B/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "sha256": "42349fb8607ef2cfbefb4c2cc0c30b7b9ee151fbffd3ce2617354480cbb20f92"
+        }
+      ],
+      "group": "B",
+      "objective": "reg_weight*Huber_delta(z, v) + 0.5*CE(label)",
+      "seed": 42,
+      "stage1": {
+        "best_epoch": 49,
+        "best_val": {
+          "acc": 0.559679037111334,
+          "ce": 1.4720012793689219,
+          "cos_sim": 0.2252456176364673,
+          "loss": 1.0717394373481468,
+          "mse": 0.6714775910827078,
+          "n": 1994,
+          "per_subject_acc": {
+            "subject-1": 0.3554,
+            "subject-2": 0.6607,
+            "subject-3": 0.5452,
+            "subject-4": 0.716,
+            "subject-5": 0.5225,
+            "subject-6": 0.5586
+          }
+        },
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_B_s42_d3d5ca1007b1db23",
+        "created": "2026-11-30 10:52:30",
+        "data": {
+          "clip_batch_size": 64,
+          "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+          "clip_model": "openai/clip-vit-base-patch32",
+          "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+          "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+          "image_variant": "sketch",
+          "len_max": 600,
+          "len_min": 450,
+          "root": "/scratch/NETID/b2l/data/raw/thought2text",
+          "split_num": 0,
+          "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+          "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+          "subject": 0,
+          "time_high": 460,
+          "time_low": 20
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "protocol": "clean",
+        "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/kd_B_s42_d3d5ca1007b1db23",
+        "seconds_last_session": 4237.8,
+        "selection": "epoch with the highest validation classification accuracy",
+        "sha256_best": "3732f4e873aaf5182804f572167ac3a894048a1b02974dac6916d5db6a608337",
+        "sha256_last": "d1b37d1fa457beb0b16985edc2f1f63d251ea657269290af6598f4c75d250d7c",
+        "split_counts": {
+          "test": 1987,
+          "train": 7959,
+          "val": 1994
+        },
+        "test": {
+          "acc": 0.5279315551082033,
+          "ce": 1.5403466618834996,
+          "cos_sim": 0.21239280148733183,
+          "loss": 1.1126522760506425,
+          "mse": 0.6849578809486182,
+          "n": 1987,
+          "per_subject_acc": {
+            "subject-1": 0.3909,
+            "subject-2": 0.5873,
+            "subject-3": 0.5151,
+            "subject-4": 0.6246,
+            "subject-5": 0.5212,
+            "subject-6": 0.5273
+          }
+        },
+        "token_objective": {
+          "delta": 0.5,
+          "dtype": "bfloat16",
+          "group": "B",
+          "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+          "microbatch": 16,
+          "pair_seed": 2023,
+          "reg_weight": 0.5,
+          "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+          "teacher": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "teacher_sha256": null,
+          "temperature": 1,
+          "token_weight": 0.5
+        },
+        "train": {
+          "batch_size": 16,
+          "ce_weight": 0.5,
+          "device": "auto",
+          "epochs": 100,
+          "lr": 0.0001,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "mse_weight": 0.5,
+          "val_drop_last": false,
+          "val_shuffle": false,
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        }
+      },
+      "stage1_name": "kd_B_s42_d3d5ca1007b1db23",
+      "stage3": {
+        "best_epoch": 5,
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "created": "2026-11-30 11:04:12",
+        "decoding": {
+          "ablation_do_sample": false,
+          "all_do_sample": false,
+          "max_new_tokens": 100,
+          "only_obj_mode": "clean",
+          "rand_emb_mode": "matched_norm_gaussian",
+          "repetition_penalty": 1.1
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "history": [
+          {
+            "epoch": 0,
+            "lr": 2e-05,
+            "train_loss": null,
+            "val_loss": 2.5841680854827973
+          },
+          {
+            "epoch": 1,
+            "lr": 1.3475935828877008e-05,
+            "train_loss": 2.328734106461047,
+            "val_loss": 2.1064167771200717
+          },
+          {
+            "epoch": 2,
+            "lr": 2e-05,
+            "train_loss": 1.7259830812093477,
+            "val_loss": 1.664547417084934
+          },
+          {
+            "epoch": 3,
+            "lr": 2e-05,
+            "train_loss": 1.4631214055496922,
+            "val_loss": 1.552101232343117
+          },
+          {
+            "epoch": 4,
+            "lr": 2e-05,
+            "train_loss": 1.3602491036747064,
+            "val_loss": 1.497907263465009
+          },
+          {
+            "epoch": 5,
+            "lr": 2e-05,
+            "train_loss": 1.2903309092675177,
+            "val_loss": 1.4667120647047802
+          }
+        ],
+        "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+        "loss": {
+          "mask_prompt": true
+        },
+        "prompts": {
+          "strip_suffix_on_infer": false,
+          "system": "You are a helpful assistant.",
+          "user_only_eeg": "<image> Describe this image in one sentence:",
+          "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+          "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+        },
+        "results_dir": "/scratch/NETID/b2l/results/t2t/kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "seed": 42,
+        "select_checkpoint": "best",
+        "selection": "projector epoch with the lowest validation loss",
+        "sha256_projector_best": "fb6867e73ede11c377de8cea6156cf2449192adc0f3f0fcc290f57d42f8f8b7f",
+        "sha256_projector_last": "9c1da33d5ea66adac5fb07e51e2b248b717eec9987d3190f38654751b9713e66",
+        "shared_image_projector": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+        "shared_image_projector_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+        "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_B_s42_d3d5ca1007b1db23/best.pt",
+        "stage1_checkpoint_sha256": "3732f4e873aaf5182804f572167ac3a894048a1b02974dac6916d5db6a608337",
+        "stage1_sha_matches": true,
+        "stage2": {
+          "reused_from": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "skipped": false
+        },
+        "tag": "kd_B_s42_d3d5ca1007b1db23_kd_teacher_467f842d24f3668c",
+        "train": {
+          "batch_size": 16,
+          "epochs_eeg": 5,
+          "epochs_image": 5,
+          "gradient_accumulation_steps": 4,
+          "lr": 2e-05,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "n_soft_tokens": 1,
+          "select_checkpoint": "best",
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        },
+        "train_filter": {
+          "cls_accuracy": 0.9724839803995476,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 7740,
+          "n_kept": 7959,
+          "n_total": 7959
+        },
+        "val_filter": {
+          "cls_accuracy": 0.559679037111334,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 1116,
+          "n_kept": 1994,
+          "n_total": 1994
+        },
+        "val_loss_best": 1.4667120647047802,
+        "val_loss_init": 2.5841680854827973
+      }
+    },
+    "C": {
+      "controls": [
+        {
+          "bytes": 1315648,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "role": "C/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "rows": 1994,
+          "sha256": "486ad16f0b8d1a30d276f21c6f6b4028fc6b42b1d8b1d3d40d7fd1be91bd2d73"
+        },
+        {
+          "bytes": 490,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "role": "C/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "sha256": "88ecf288fe820d36acb106dc8017652de721346cfc85072862111836dc1ef1fd"
+        },
+        {
+          "bytes": 1295226,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "role": "C/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "rows": 1994,
+          "sha256": "54cb6d488b6df2e95a758c8a44f13c8c399975d648c178ff73ddeae9a0d4189c"
+        },
+        {
+          "bytes": 580,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "role": "C/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "sha256": "500e2679558a585fdf3bc88acb9213b326f040f926ef8927a575af859505ea10"
+        },
+        {
+          "bytes": 26802,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "role": "C/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "rows": 40,
+          "sha256": "5b183c90b080d8444dd4b60d8583d236050650154d4b78886a3109acd16e24cf"
+        },
+        {
+          "bytes": 488,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "role": "C/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "sha256": "27c15a126fe37c025b5aee3ea81b64d8d94fab20a0cc9699d8705aaf4ad4afc6"
+        },
+        {
+          "bytes": 26505,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "role": "C/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "rows": 40,
+          "sha256": "e1e949bd2ad3f832dcd07a13d59737e0d4c063512e6e96001d10a3bd2ee10438"
+        },
+        {
+          "bytes": 578,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "role": "C/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "sha256": "93761a973f118bd339c1aa85c54f2bab06d66bdd71bf143853aeaad944c7a1aa"
+        }
+      ],
+      "group": "C",
+      "objective": "token_weight*T^2*KL(teacher(v) || student(z)) per answer token + 0.5*CE(label)",
+      "seed": 42,
+      "stage1": {
+        "best_epoch": 66,
+        "best_val": {
+          "acc": 0.5431293881644935,
+          "ce": 2.157868781324136,
+          "cos_sim": 0.5425599470301162,
+          "loss": 8.534117749366263,
+          "mse": 14.910366642797962,
+          "n": 1994,
+          "per_subject_acc": {
+            "subject-1": 0.4096,
+            "subject-2": 0.6066,
+            "subject-3": 0.5301,
+            "subject-4": 0.6647,
+            "subject-5": 0.5435,
+            "subject-6": 0.5045
+          }
+        },
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_C_s42_cc55008c80028398",
+        "created": "2026-11-30 16:21:29",
+        "data": {
+          "clip_batch_size": 64,
+          "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+          "clip_model": "openai/clip-vit-base-patch32",
+          "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+          "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+          "image_variant": "sketch",
+          "len_max": 600,
+          "len_min": 450,
+          "root": "/scratch/NETID/b2l/data/raw/thought2text",
+          "split_num": 0,
+          "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+          "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+          "subject": 0,
+          "time_high": 460,
+          "time_low": 20
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "protocol": "clean",
+        "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/kd_C_s42_cc55008c80028398",
+        "seconds_last_session": 10247.2,
+        "selection": "epoch with the highest validation classification accuracy",
+        "sha256_best": "425b176b4fdc5ec10e975f91ac6561e6153e5b0e685b3111d8614f699fd6a88c",
+        "sha256_last": "ac8bbf5eaa305bd894219d8533aef62692258b0d746946f887cce6be09731306",
+        "split_counts": {
+          "test": 1987,
+          "train": 7959,
+          "val": 1994
+        },
+        "test": {
+          "acc": 0.5188726723704077,
+          "ce": 2.2980398203058345,
+          "cos_sim": 0.5371429507433618,
+          "loss": 8.649367106398806,
+          "mse": 15.000694344016134,
+          "n": 1987,
+          "per_subject_acc": {
+            "subject-1": 0.3879,
+            "subject-2": 0.6114,
+            "subject-3": 0.4699,
+            "subject-4": 0.6126,
+            "subject-5": 0.5394,
+            "subject-6": 0.4909
+          }
+        },
+        "token_objective": {
+          "delta": 0.5,
+          "dtype": "bfloat16",
+          "group": "C",
+          "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+          "microbatch": 16,
+          "pair_seed": 2023,
+          "reg_weight": 0.5,
+          "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+          "teacher": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "teacher_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "temperature": 1,
+          "token_weight": 0.5
+        },
+        "train": {
+          "batch_size": 16,
+          "ce_weight": 0.5,
+          "device": "auto",
+          "epochs": 100,
+          "lr": 0.0001,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "mse_weight": 0.5,
+          "val_drop_last": false,
+          "val_shuffle": false,
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        }
+      },
+      "stage1_name": "kd_C_s42_cc55008c80028398",
+      "stage3": {
+        "best_epoch": 4,
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "created": "2026-11-30 16:32:42",
+        "decoding": {
+          "ablation_do_sample": false,
+          "all_do_sample": false,
+          "max_new_tokens": 100,
+          "only_obj_mode": "clean",
+          "rand_emb_mode": "matched_norm_gaussian",
+          "repetition_penalty": 1.1
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "history": [
+          {
+            "epoch": 0,
+            "lr": 2e-05,
+            "train_loss": null,
+            "val_loss": 1.4226470420449044
+          },
+          {
+            "epoch": 1,
+            "lr": 1.3475935828877008e-05,
+            "train_loss": 1.2829567505800028,
+            "val_loss": 1.3915824059139164
+          },
+          {
+            "epoch": 2,
+            "lr": 2e-05,
+            "train_loss": 1.2284692834080824,
+            "val_loss": 1.3532159899995702
+          },
+          {
+            "epoch": 3,
+            "lr": 2e-05,
+            "train_loss": 1.1694951846566,
+            "val_loss": 1.338405877082733
+          },
+          {
+            "epoch": 4,
+            "lr": 2e-05,
+            "train_loss": 1.126959516728668,
+            "val_loss": 1.3284773787141684
+          },
+          {
+            "epoch": 5,
+            "lr": 2e-05,
+            "train_loss": 1.091233710288042,
+            "val_loss": 1.3303502992976273
+          }
+        ],
+        "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+        "loss": {
+          "mask_prompt": true
+        },
+        "prompts": {
+          "strip_suffix_on_infer": false,
+          "system": "You are a helpful assistant.",
+          "user_only_eeg": "<image> Describe this image in one sentence:",
+          "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+          "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+        },
+        "results_dir": "/scratch/NETID/b2l/results/t2t/kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "seed": 42,
+        "select_checkpoint": "best",
+        "selection": "projector epoch with the lowest validation loss",
+        "sha256_projector_best": "9c5c56cdc09471ed25fe54f76053b8f4a768ed68a6e1695bc7e439146323528a",
+        "sha256_projector_last": "47cfd6241432ba81863628f0448f2811fd07d5fb88e4a1cd3b51dc8a886e1995",
+        "shared_image_projector": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+        "shared_image_projector_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+        "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_C_s42_cc55008c80028398/best.pt",
+        "stage1_checkpoint_sha256": "425b176b4fdc5ec10e975f91ac6561e6153e5b0e685b3111d8614f699fd6a88c",
+        "stage1_sha_matches": true,
+        "stage2": {
+          "reused_from": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "skipped": false
+        },
+        "tag": "kd_C_s42_cc55008c80028398_kd_teacher_467f842d24f3668c",
+        "train": {
+          "batch_size": 16,
+          "epochs_eeg": 5,
+          "epochs_image": 5,
+          "gradient_accumulation_steps": 4,
+          "lr": 2e-05,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "n_soft_tokens": 1,
+          "select_checkpoint": "best",
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        },
+        "train_filter": {
+          "cls_accuracy": 0.9825354944088454,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 7820,
+          "n_kept": 7959,
+          "n_total": 7959
+        },
+        "val_filter": {
+          "cls_accuracy": 0.5431293881644935,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 1083,
+          "n_kept": 1994,
+          "n_total": 1994
+        },
+        "val_loss_best": 1.3284773787141684,
+        "val_loss_init": 1.4226470420449044
+      }
+    },
+    "D": {
+      "controls": [
+        {
+          "bytes": 1327332,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "role": "D/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "rows": 1994,
+          "sha256": "bce9a6d0ee9a9bbcb3fa2dce9b132e9fc9640285c7b9396ee3e348ea522eca30"
+        },
+        {
+          "bytes": 490,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "role": "D/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "sha256": "c6473548194ec281119340eae28b2c62b3ef4380e4aeb1798e5898b3698f9a44"
+        },
+        {
+          "bytes": 1305630,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "role": "D/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "rows": 1994,
+          "sha256": "01f923f2e100e442889c917ffea2e6cb5d52f4287ae25c531486c334d6a77d95"
+        },
+        {
+          "bytes": 580,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "role": "D/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "sha256": "581ab825bf89e202a82c97cd8b7171833f0c4c91a4b02ed05a307b4f5fb2a94e"
+        },
+        {
+          "bytes": 26520,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "role": "D/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "rows": 40,
+          "sha256": "b165cd2cc49dd377bb620b833753d96ee99e687a6a7cfd9a9f543d6084f72460"
+        },
+        {
+          "bytes": 488,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "role": "D/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "sha256": "4907454972aac4313d47ba5edb8c1b8362e9f6f1acfbb24b342d161c4a8a61ef"
+        },
+        {
+          "bytes": 26441,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "role": "D/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "rows": 40,
+          "sha256": "87ac78775e70165d3c9a58a5014ff9f32bb3701fd07df0ca5f93a9d102b9778c"
+        },
+        {
+          "bytes": 578,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "role": "D/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "sha256": "eee87d25b6b66ceac7669ac53f74d32b7f6e27cbc05689df5da958bd630b755a"
+        }
+      ],
+      "group": "D",
+      "objective": "reg_weight*Huber_delta(z, v) + token_weight*T^2*KL(teacher(v) || student(z)) + 0.5*CE(label)",
+      "seed": 42,
+      "stage1": {
+        "best_epoch": 57,
+        "best_val": {
+          "acc": 0.5546639919759278,
+          "ce": 1.536408527684188,
+          "cos_sim": 0.6262507343005274,
+          "loss": 1.0198658624647134,
+          "mse": 0.503323200084979,
+          "n": 1994,
+          "per_subject_acc": {
+            "subject-1": 0.4367,
+            "subject-2": 0.6306,
+            "subject-3": 0.5843,
+            "subject-4": 0.6556,
+            "subject-5": 0.5165,
+            "subject-6": 0.5045
+          }
+        },
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_D_s42_2380410c64ae3edd",
+        "created": "2026-11-30 05:14:55",
+        "data": {
+          "clip_batch_size": 64,
+          "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+          "clip_model": "openai/clip-vit-base-patch32",
+          "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+          "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+          "image_variant": "sketch",
+          "len_max": 600,
+          "len_min": 450,
+          "root": "/scratch/NETID/b2l/data/raw/thought2text",
+          "split_num": 0,
+          "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+          "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+          "subject": 0,
+          "time_high": 460,
+          "time_low": 20
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "protocol": "clean",
+        "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/kd_D_s42_2380410c64ae3edd",
+        "seconds_last_session": 7069.2,
+        "selection": "epoch with the highest validation classification accuracy",
+        "sha256_best": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+        "sha256_last": "fe97472787a4eca4f28ed7e576c4bea6beb4d73d992fe11cfb6c7aab9c89bbda",
+        "split_counts": {
+          "test": 1987,
+          "train": 7959,
+          "val": 1994
+        },
+        "test": {
+          "acc": 0.5395067941620534,
+          "ce": 1.631228163065956,
+          "cos_sim": 0.6223837296208006,
+          "loss": 1.0697464228396327,
+          "mse": 0.5082646817883836,
+          "n": 1987,
+          "per_subject_acc": {
+            "subject-1": 0.4,
+            "subject-2": 0.6325,
+            "subject-3": 0.5301,
+            "subject-4": 0.6366,
+            "subject-5": 0.5152,
+            "subject-6": 0.5212
+          }
+        },
+        "token_objective": {
+          "delta": 0.5,
+          "dtype": "bfloat16",
+          "group": "D",
+          "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+          "microbatch": 16,
+          "pair_seed": 2023,
+          "reg_weight": 0.5,
+          "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+          "teacher": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "teacher_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "temperature": 1,
+          "token_weight": 0.5
+        },
+        "train": {
+          "batch_size": 16,
+          "ce_weight": 0.5,
+          "device": "auto",
+          "epochs": 100,
+          "lr": 0.0001,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "mse_weight": 0.5,
+          "val_drop_last": false,
+          "val_shuffle": false,
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        }
+      },
+      "stage1_name": "kd_D_s42_2380410c64ae3edd",
+      "stage3": {
+        "best_epoch": 4,
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "created": "2026-11-30 05:26:17",
+        "decoding": {
+          "ablation_do_sample": false,
+          "all_do_sample": false,
+          "max_new_tokens": 100,
+          "only_obj_mode": "clean",
+          "rand_emb_mode": "matched_norm_gaussian",
+          "repetition_penalty": 1.1
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "history": [
+          {
+            "epoch": 0,
+            "lr": 2e-05,
+            "train_loss": null,
+            "val_loss": 1.4432757602651476
+          },
+          {
+            "epoch": 1,
+            "lr": 1.3475935828877008e-05,
+            "train_loss": 1.2844282710096486,
+            "val_loss": 1.4179999956276377
+          },
+          {
+            "epoch": 2,
+            "lr": 2e-05,
+            "train_loss": 1.2325381260042938,
+            "val_loss": 1.3898725449859557
+          },
+          {
+            "epoch": 3,
+            "lr": 2e-05,
+            "train_loss": 1.1754619115794929,
+            "val_loss": 1.3745205081932046
+          },
+          {
+            "epoch": 4,
+            "lr": 2e-05,
+            "train_loss": 1.1310096500625073,
+            "val_loss": 1.3680622212984856
+          },
+          {
+            "epoch": 5,
+            "lr": 2e-05,
+            "train_loss": 1.0930680938409847,
+            "val_loss": 1.3716444213507526
+          }
+        ],
+        "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+        "loss": {
+          "mask_prompt": true
+        },
+        "prompts": {
+          "strip_suffix_on_infer": false,
+          "system": "You are a helpful assistant.",
+          "user_only_eeg": "<image> Describe this image in one sentence:",
+          "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+          "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+        },
+        "results_dir": "/scratch/NETID/b2l/results/t2t/kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "seed": 42,
+        "select_checkpoint": "best",
+        "selection": "projector epoch with the lowest validation loss",
+        "sha256_projector_best": "911c27376b5cdfefea48d290fee9c34bcb666a1c70079293a6af7225b86a72dc",
+        "sha256_projector_last": "fa2aeb098d67271313a95a62919eeafb5f247bfe8177ace5d19e5311831a95e0",
+        "shared_image_projector": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+        "shared_image_projector_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+        "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_D_s42_2380410c64ae3edd/best.pt",
+        "stage1_checkpoint_sha256": "a7786f35dec417d68ffc83cc7f7cf0176b25739271a0614a0470fd44c3da27fe",
+        "stage1_sha_matches": true,
+        "stage2": {
+          "reused_from": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "skipped": false
+        },
+        "tag": "kd_D_s42_2380410c64ae3edd_kd_teacher_467f842d24f3668c",
+        "train": {
+          "batch_size": 16,
+          "epochs_eeg": 5,
+          "epochs_image": 5,
+          "gradient_accumulation_steps": 4,
+          "lr": 2e-05,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "n_soft_tokens": 1,
+          "select_checkpoint": "best",
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        },
+        "train_filter": {
+          "cls_accuracy": 0.9859278803869833,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 7847,
+          "n_kept": 7959,
+          "n_total": 7959
+        },
+        "val_filter": {
+          "cls_accuracy": 0.5546639919759278,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 1106,
+          "n_kept": 1994,
+          "n_total": 1994
+        },
+        "val_loss_best": 1.3680622212984856,
+        "val_loss_init": 1.4432757602651476
+      }
+    },
+    "E": {
+      "controls": [
+        {
+          "bytes": 1313302,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "role": "E/controls/controls_val_pairs2023_full_stage2.jsonl",
+          "rows": 1994,
+          "sha256": "0d2d21016d5265cb00973b9d2be9c703ed2652f5503101d503a5b9abf0e74856"
+        },
+        {
+          "bytes": 490,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "role": "E/controls/controls_val_pairs2023_full_stage2.meta.json",
+          "sha256": "3c082de412e34c1049225b5afdc7a53a51790be45d388ffae1b6bbfd8e3d14c2"
+        },
+        {
+          "bytes": 1308474,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "role": "E/controls/controls_val_pairs2023_full_stage3.jsonl",
+          "rows": 1994,
+          "sha256": "f4f2bd8136fba881df160f9a1c258061274dff6513415ee2bc240052186ec2d3"
+        },
+        {
+          "bytes": 580,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "role": "E/controls/controls_val_pairs2023_full_stage3.meta.json",
+          "sha256": "013bad0205fc836eb649e7ee8961387398a180859fe3ceb6cdc5b8ea77d5a3ce"
+        },
+        {
+          "bytes": 26784,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "role": "E/controls/controls_val_pairs2023_limit40_stage2.jsonl",
+          "rows": 40,
+          "sha256": "810f5eb8528fec6ee67c04fb91799cae0c0cb715e15a7aee96c293e52bb494ea"
+        },
+        {
+          "bytes": 488,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "role": "E/controls/controls_val_pairs2023_limit40_stage2.meta.json",
+          "sha256": "31ee009cf0faa075ba38293a8ef190ad8bc362925c3f5cec28c1b3274684618b"
+        },
+        {
+          "bytes": 26973,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "role": "E/controls/controls_val_pairs2023_limit40_stage3.jsonl",
+          "rows": 40,
+          "sha256": "c35bec64d9ba023eb3e61b399261d39d009cf4cef0a4b8d02a709f50faeb7f4c"
+        },
+        {
+          "bytes": 578,
+          "copied": true,
+          "path": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "role": "E/controls/controls_val_pairs2023_limit40_stage3.meta.json",
+          "sha256": "3a9bb33a02e52c6e2886c6a3138875f7546c5844de11b39d232a0226b6ab60ec"
+        }
+      ],
+      "group": "E",
+      "objective": "reg_weight*Huber_delta(z, v) + token_weight*CE(caption tokens | z) + 0.5*CE(label)",
+      "seed": 42,
+      "stage1": {
+        "best_epoch": 47,
+        "best_val": {
+          "acc": 0.5747241725175527,
+          "ce": 1.2568176163354872,
+          "cos_sim": 0.46191525889734325,
+          "loss": 0.9209787900612849,
+          "mse": 0.5851399677926105,
+          "n": 1994,
+          "per_subject_acc": {
+            "subject-1": 0.4488,
+            "subject-2": 0.6727,
+            "subject-3": 0.5422,
+            "subject-4": 0.71,
+            "subject-5": 0.5586,
+            "subject-6": 0.5165
+          }
+        },
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_E_s42_afa3534d9887c2c3",
+        "created": "2026-11-30 09:28:56",
+        "data": {
+          "clip_batch_size": 64,
+          "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+          "clip_model": "openai/clip-vit-base-patch32",
+          "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+          "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+          "image_variant": "sketch",
+          "len_max": 600,
+          "len_min": 450,
+          "root": "/scratch/NETID/b2l/data/raw/thought2text",
+          "split_num": 0,
+          "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+          "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+          "subject": 0,
+          "time_high": 460,
+          "time_low": 20
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "protocol": "clean",
+        "results_dir": "/scratch/NETID/b2l/results/t2t/stage1/kd_E_s42_afa3534d9887c2c3",
+        "seconds_last_session": 7601.0,
+        "selection": "epoch with the highest validation classification accuracy",
+        "sha256_best": "854ee77d73e81b4a0f029bfa11447609f5c4128c409e093d702bd001c3e72ced",
+        "sha256_last": "831be1af3efc430e969822751bfbedeb51701df548c6c26fd8c8bd0bc7ca4bc7",
+        "split_counts": {
+          "test": 1987,
+          "train": 7959,
+          "val": 1994
+        },
+        "test": {
+          "acc": 0.5546049320583795,
+          "ce": 1.3489919051370491,
+          "cos_sim": 0.4568149045777189,
+          "loss": 0.9696956341387821,
+          "mse": 0.5903993649103562,
+          "n": 1987,
+          "per_subject_acc": {
+            "subject-1": 0.4303,
+            "subject-2": 0.6235,
+            "subject-3": 0.5633,
+            "subject-4": 0.6997,
+            "subject-5": 0.5364,
+            "subject-6": 0.4727
+          }
+        },
+        "token_objective": {
+          "delta": 0.5,
+          "dtype": "bfloat16",
+          "group": "E",
+          "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+          "microbatch": 16,
+          "pair_seed": 2023,
+          "reg_weight": 0.5,
+          "split_sha256": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+          "teacher": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "teacher_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "temperature": 1,
+          "token_weight": 0.5
+        },
+        "train": {
+          "batch_size": 16,
+          "ce_weight": 0.5,
+          "device": "auto",
+          "epochs": 100,
+          "lr": 0.0001,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "mse_weight": 0.5,
+          "val_drop_last": false,
+          "val_shuffle": false,
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        }
+      },
+      "stage1_name": "kd_E_s42_afa3534d9887c2c3",
+      "stage3": {
+        "best_epoch": 3,
+        "checkpoint_dir": "/scratch/NETID/b2l/checkpoints/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "created": "2026-11-30 09:40:04",
+        "decoding": {
+          "ablation_do_sample": false,
+          "all_do_sample": false,
+          "max_new_tokens": 100,
+          "only_obj_mode": "clean",
+          "rand_emb_mode": "matched_norm_gaussian",
+          "repetition_penalty": 1.1
+        },
+        "git": {
+          "branch": "feat/t2t-stage2-token-kd",
+          "commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+          "dirty": false
+        },
+        "history": [
+          {
+            "epoch": 0,
+            "lr": 2e-05,
+            "train_loss": null,
+            "val_loss": 1.4029863794206259
+          },
+          {
+            "epoch": 1,
+            "lr": 1.3475935828877008e-05,
+            "train_loss": 1.1283384229335747,
+            "val_loss": 1.3958877832026275
+          },
+          {
+            "epoch": 2,
+            "lr": 2e-05,
+            "train_loss": 1.0913284753170052,
+            "val_loss": 1.3816698269475787
+          },
+          {
+            "epoch": 3,
+            "lr": 2e-05,
+            "train_loss": 1.048945606954141,
+            "val_loss": 1.377169021990976
+          },
+          {
+            "epoch": 4,
+            "lr": 2e-05,
+            "train_loss": 1.015118547728364,
+            "val_loss": 1.379635122379544
+          },
+          {
+            "epoch": 5,
+            "lr": 2e-05,
+            "train_loss": 0.9847895525830612,
+            "val_loss": 1.3931107391923696
+          }
+        ],
+        "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+        "loss": {
+          "mask_prompt": true
+        },
+        "prompts": {
+          "strip_suffix_on_infer": false,
+          "system": "You are a helpful assistant.",
+          "user_only_eeg": "<image> Describe this image in one sentence:",
+          "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+          "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+        },
+        "results_dir": "/scratch/NETID/b2l/results/t2t/kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all",
+        "seed": 42,
+        "select_checkpoint": "best",
+        "selection": "projector epoch with the lowest validation loss",
+        "sha256_projector_best": "6b4731b42ec624f7325de8e67bcc713e6db7f1d4713e6d439cdb719535787161",
+        "sha256_projector_last": "52441794251096c116b1fe53ae24fbd4381e34509e8e06718d4b9eb0c0dd1753",
+        "shared_image_projector": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+        "shared_image_projector_sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+        "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/kd_E_s42_afa3534d9887c2c3/best.pt",
+        "stage1_checkpoint_sha256": "854ee77d73e81b4a0f029bfa11447609f5c4128c409e093d702bd001c3e72ced",
+        "stage1_sha_matches": true,
+        "stage2": {
+          "reused_from": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+          "sha256": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+          "skipped": false
+        },
+        "tag": "kd_E_s42_afa3534d9887c2c3_kd_teacher_467f842d24f3668c",
+        "train": {
+          "batch_size": 16,
+          "epochs_eeg": 5,
+          "epochs_image": 5,
+          "gradient_accumulation_steps": 4,
+          "lr": 2e-05,
+          "lr_scheduler_type": "constant",
+          "max_grad_norm": 0.3,
+          "n_soft_tokens": 1,
+          "select_checkpoint": "best",
+          "warmup_ratio": 0.3,
+          "weight_decay": 0.001
+        },
+        "train_filter": {
+          "cls_accuracy": 0.9160698580223646,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 7291,
+          "n_kept": 7959,
+          "n_total": 7959
+        },
+        "val_filter": {
+          "cls_accuracy": 0.5747241725175527,
+          "encoder_eval_mode": true,
+          "filter_correct_only": false,
+          "kept_ratio": 1.0,
+          "n_correct": 1146,
+          "n_kept": 1994,
+          "n_total": 1994
+        },
+        "val_loss_best": 1.377169021990976,
+        "val_loss_init": 1.4029863794206259
+      }
+    }
+  },
+  "seed": 42,
+  "shared": {
+    "code_commit": "4150c882a92edb1cb767791f4083dec7592458b9",
+    "consistent": {
+      "Stage-1 train settings (without the token objective)": true,
+      "Stage-3 selection rule": true,
+      "Stage-3 train settings": true,
+      "data section": true,
+      "decoding parameters": true,
+      "git commit recorded by the runs": true,
+      "prompt templates": true,
+      "split counts": true,
+      "split sha256 recorded by the token objective": true,
+      "teacher sha256 used by the token objective (C/D/E)": true
+    },
+    "data": {
+      "clip_batch_size": 64,
+      "clip_cache_path": "/scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt",
+      "clip_model": "openai/clip-vit-base-patch32",
+      "eeg_dataset": "/scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth",
+      "image_dir": "/scratch/NETID/b2l/data/raw/thought2text/images",
+      "image_variant": "sketch",
+      "len_max": 600,
+      "len_min": 450,
+      "root": "/scratch/NETID/b2l/data/raw/thought2text",
+      "split_num": 0,
+      "splits_all_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth",
+      "splits_single_path": "/scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth",
+      "subject": 0,
+      "time_high": 460,
+      "time_low": 20
+    },
+    "decoding": {
+      "ablation_do_sample": false,
+      "all_do_sample": false,
+      "max_new_tokens": 100,
+      "only_obj_mode": "clean",
+      "rand_emb_mode": "matched_norm_gaussian",
+      "repetition_penalty": 1.1
+    },
+    "prompts": {
+      "strip_suffix_on_infer": false,
+      "system": "You are a helpful assistant.",
+      "user_only_eeg": "<image> Describe this image in one sentence:",
+      "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+      "user_with_label": "<image> <label_string> Describe this image in one sentence:"
+    },
+    "split_counts": {
+      "test": 1987,
+      "train": 7959,
+      "val": 1994
+    },
+    "split_sha256_in_token_objective": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+    "split_sha256_on_disk": "ce3b4387cba3948f75c28c0be9df2352d23b24ece4caac9c9a39958384ebc4d8",
+    "stage1_budget": {
+      "batch_size": 16,
+      "ce_weight": 0.5,
+      "device": "auto",
+      "epochs": 100,
+      "lr": 0.0001,
+      "lr_scheduler_type": "constant",
+      "max_grad_norm": 0.3,
+      "mse_weight": 0.5,
+      "val_drop_last": false,
+      "val_shuffle": false,
+      "warmup_ratio": 0.3,
+      "weight_decay": 0.001
+    },
+    "stage3_select_checkpoint": "best",
+    "stage3_train": {
+      "batch_size": 16,
+      "epochs_eeg": 5,
+      "epochs_image": 5,
+      "gradient_accumulation_steps": 4,
+      "lr": 2e-05,
+      "lr_scheduler_type": "constant",
+      "max_grad_norm": 0.3,
+      "n_soft_tokens": 1,
+      "select_checkpoint": "best",
+      "warmup_ratio": 0.3,
+      "weight_decay": 0.001
+    },
+    "teacher": {
+      "bytes": 8407581,
+      "image_only": true,
+      "path": "/scratch/NETID/b2l/checkpoints/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/stage2_shared/projector_best.pt",
+      "sha256_on_disk": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+      "sha256_recorded_in_stage3_config": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+      "train_log": "/scratch/NETID/b2l/results/t2t/kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/all/train.log",
+      "trained_with_seed": 42
+    },
+    "teacher_sha256_in_token_objective": "e55826d68f01087a9ef69766b293b0676d228d826418ad15961a4141dc3ff50e",
+    "working_tree_dirty": [
+      false
+    ]
+  },
+  "stage1_epochs": 100
+}

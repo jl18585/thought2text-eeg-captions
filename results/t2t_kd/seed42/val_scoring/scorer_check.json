@@ -1,0 +1,24 @@
+{
+  "controls": "/scratch/NETID/b2l/results/t2t/kd_A_s42_f5a0b6168e09dbb5_kd_teacher_467f842d24f3668c/Mistral-7B-Instruct-v0.3/clean/all/controls/controls_val_pairs2023_full_stage3.jsonl",
+  "foil_reference": {
+    "ci95": [
+      0.042042042042042045,
+      0.0960960960960961
+    ],
+    "images": 333,
+    "mean": 0.06906906906906907
+  },
+  "model": "openai/clip-vit-large-patch14",
+  "model_commit": "32bd64288804d66eefd0ccbe215aa642df71cc41",
+  "note": "reference = the target picture's own caption; foil_reference = the foil picture's caption; chance is 0.5",
+  "pictures": 333,
+  "pictures_without_foil_caption": 0,
+  "reference": {
+    "ci95": [
+      0.8918918918918919,
+      0.948948948948949
+    ],
+    "images": 333,
+    "mean": 0.9219219219219219
+  }
+}

@@ -1,0 +1,101 @@
+experiment:
+  output_root: /scratch/NETID/b2l
+  tag: t2t_v1
+  seed: 42
+  name: kd_A_s42_f5a0b6168e09dbb5
+data:
+  root: /scratch/NETID/b2l/data/raw/thought2text
+  eeg_dataset: /scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth
+  splits_all_path: /scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth
+  splits_single_path: /scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth
+  image_dir: /scratch/NETID/b2l/data/raw/thought2text/images
+  clip_model: openai/clip-vit-base-patch32
+  image_variant: sketch
+  clip_cache_path: /scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt
+  clip_batch_size: 64
+  split_num: 0
+  subject: 0
+  time_low: 20
+  time_high: 460
+  len_min: 450
+  len_max: 600
+model:
+  in_channels: 1
+  temp_channels: 10
+  out_channels: 50
+  num_classes: 40
+  embedding_size: 512
+  input_width: 440
+  input_height: 128
+  temporal_dilation_list:
+  - - 1
+    - 1
+  - - 1
+    - 2
+  - - 1
+    - 4
+  - - 1
+    - 8
+  - - 1
+    - 16
+  temporal_kernel:
+  - 1
+  - 33
+  temporal_stride:
+  - 1
+  - 2
+  num_temp_layers: 4
+  num_spatial_layers: 4
+  spatial_stride:
+  - 2
+  - 1
+  num_residual_blocks: 4
+  down_kernel: 3
+  down_stride: 2
+  dropout: 0.2
+protocol: clean
+train:
+  device: auto
+  batch_size: 16
+  epochs: 100
+  lr: 0.0001
+  weight_decay: 0.001
+  max_grad_norm: 0.3
+  warmup_ratio: 0.3
+  lr_scheduler_type: constant
+  mse_weight: 0.5
+  ce_weight: 0.5
+  val_drop_last: false
+  val_shuffle: false
+_config_path: /scratch/GITHUB_USER/thought2text-eeg-captions/configs/t2t/stage1_clean.yaml
+resolved_protocol:
+  stage1:
+    lr: 0.0001
+    mse_weight: 0.5
+    ce_weight: 0.5
+    val_drop_last: false
+    val_shuffle: false
+  prompt:
+    system: You are a helpful assistant.
+    user_with_label: '<image> <label_string> Describe this image in one sentence:'
+    user_only_eeg: '<image> Describe this image in one sentence:'
+    user_only_obj_clean: '<label_string> Describe this image in one sentence:'
+    strip_suffix_on_infer: false
+  tokenization:
+    author_eos_pad_slice: false
+    max_len: 512
+  loss:
+    mask_prompt: true
+  stage3:
+    filter_correct_only: false
+    encoder_eval_during_filter: true
+  splits:
+    single_split_align: picture
+  decoding:
+    max_new_tokens: 100
+    repetition_penalty: 1.1
+    all_do_sample: false
+    ablation_do_sample: false
+    only_obj_mode: clean
+    rand_emb_mode: matched_norm_gaussian
+  name: clean

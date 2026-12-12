@@ -328,6 +328,18 @@ class Thought2TextProjectorLM(nn.Module):
 
         return inputs_embeds, attention_mask, labels
 
+    def answer_logits(self, embeds, examples):
+        """FP32 next-token logits only at supervised caption/EOS positions."""
+        from .token_kd import shifted_answers
+
+        inputs, mask, labels = self._assemble_batch(
+            [r["pre_ids"] for r in examples], [r["suf_ids"] for r in examples],
+            self.project(embeds), [r["pre_labels"] for r in examples],
+            [r["suf_labels"] for r in examples], left_pad=False,
+        )
+        out = self.llm(inputs_embeds=inputs, attention_mask=mask, use_cache=False)
+        return shifted_answers(out.logits, labels)
+
     def compute_loss(
         self,
         mm_embeds: torch.Tensor,
