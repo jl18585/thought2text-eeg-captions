@@ -1,0 +1,64 @@
+05:40:51 | INFO | contrastive_seed2023_lr2.0e-4: EEG checkpoint /scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_seed2023_lr2.0e-4/best.pt (epoch 20); z_train (15800, 768) z_val (740, 768); mean pairwise cos of val vectors 0.008
+05:40:51 | INFO | contrastive_seed2023_lr2.0e-4: adapter 768 -> 3584 (2,756,096 trainable parameters), init scale None; 5 epochs x 493 steps (batch 32), lr 0.0002, eval every 250 steps
+05:41:27 | INFO | contrastive_seed2023_lr2.0e-4: starting from image_clip_vitl14; before any EEG training: val loss 5.9937 (shuffled 6.0291), object named 0 of 740 (shuffled 0), e.g. "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"
+05:41:42 | INFO | contrastive_seed2023_lr2.0e-4 eval  0 step     0 (epoch 0.00) | train nan | val 5.9937 (shuffled 6.0291, mean-vec 6.1266) | tok acc 0.356 | soft norm 1.43 | BEST | "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"
+05:41:57 | INFO | contrastive_seed2023_lr2.0e-4 step 50/2465 loss 5.0143 lr 1.00e-04 grad 5.274 (1.32 s/step incl. evals)
+05:42:13 | INFO | contrastive_seed2023_lr2.0e-4 step 100/2465 loss 3.6232 lr 2.00e-04 grad 4.141 (0.82 s/step incl. evals)
+05:42:28 | INFO | contrastive_seed2023_lr2.0e-4 step 150/2465 loss 2.7324 lr 2.00e-04 grad 7.904 (0.65 s/step incl. evals)
+05:42:44 | INFO | contrastive_seed2023_lr2.0e-4 step 200/2465 loss 2.5489 lr 1.99e-04 grad 1.615 (0.56 s/step incl. evals)
+05:42:59 | INFO | contrastive_seed2023_lr2.0e-4 step 250/2465 loss 2.4147 lr 1.98e-04 grad 1.922 (0.51 s/step incl. evals)
+05:43:13 | INFO | contrastive_seed2023_lr2.0e-4 eval  1 step   250 (epoch 0.51) | train 3.5644 | val 2.5603 (shuffled 2.7402, mean-vec 2.6438) | tok acc 0.487 | soft norm 1.81 | BEST | 'A rustic, hand-carved wooden bowl with a smooth, polished finish.'
+05:43:29 | INFO | contrastive_seed2023_lr2.0e-4 step 300/2465 loss 2.5098 lr 1.97e-04 grad 3.649 (0.53 s/step incl. evals)
+05:43:45 | INFO | contrastive_seed2023_lr2.0e-4 step 350/2465 loss 2.4064 lr 1.95e-04 grad 1.422 (0.50 s/step incl. evals)
+05:44:00 | INFO | contrastive_seed2023_lr2.0e-4 step 400/2465 loss 2.3151 lr 1.92e-04 grad 1.327 (0.47 s/step incl. evals)
+05:44:16 | INFO | contrastive_seed2023_lr2.0e-4 step 450/2465 loss 2.4531 lr 1.90e-04 grad 1.435 (0.46 s/step incl. evals)
+05:44:31 | INFO | contrastive_seed2023_lr2.0e-4 step 500/2465 loss 2.4441 lr 1.86e-04 grad 1.273 (0.44 s/step incl. evals)
+05:44:45 | INFO | contrastive_seed2023_lr2.0e-4 eval  2 step   500 (epoch 1.01) | train 2.4490 | val 2.4275 (shuffled 2.6386, mean-vec 2.4959) | tok acc 0.500 | soft norm 2.14 | BEST | 'A colorful, vibrant image of a sunset over the ocean.'
+05:45:01 | INFO | contrastive_seed2023_lr2.0e-4 step 550/2465 loss 2.3500 lr 1.83e-04 grad 1.522 (0.45 s/step incl. evals)
+05:45:17 | INFO | contrastive_seed2023_lr2.0e-4 step 600/2465 loss 2.3145 lr 1.79e-04 grad 1.540 (0.44 s/step incl. evals)
+05:45:32 | INFO | contrastive_seed2023_lr2.0e-4 step 650/2465 loss 2.4342 lr 1.75e-04 grad 1.250 (0.43 s/step incl. evals)
+05:45:48 | INFO | contrastive_seed2023_lr2.0e-4 step 700/2465 loss 2.1684 lr 1.70e-04 grad 1.517 (0.42 s/step incl. evals)
+05:46:03 | INFO | contrastive_seed2023_lr2.0e-4 step 750/2465 loss 2.2852 lr 1.65e-04 grad 1.373 (0.42 s/step incl. evals)
+05:46:17 | INFO | contrastive_seed2023_lr2.0e-4 eval  3 step   750 (epoch 1.52) | train 2.3147 | val 2.3645 (shuffled 2.5829, mean-vec 2.4397) | tok acc 0.507 | soft norm 2.32 | BEST | 'An appetizing bowl of creamy tomato soup with a sprinkle of cheese.'
+05:46:33 | INFO | contrastive_seed2023_lr2.0e-4 step 800/2465 loss 2.3939 lr 1.60e-04 grad 1.299 (0.43 s/step incl. evals)
+05:46:48 | INFO | contrastive_seed2023_lr2.0e-4 step 850/2465 loss 2.1637 lr 1.55e-04 grad 1.929 (0.42 s/step incl. evals)
+05:47:04 | INFO | contrastive_seed2023_lr2.0e-4 step 900/2465 loss 2.3504 lr 1.49e-04 grad 1.268 (0.41 s/step incl. evals)
+05:47:19 | INFO | contrastive_seed2023_lr2.0e-4 step 950/2465 loss 2.2485 lr 1.43e-04 grad 1.371 (0.41 s/step incl. evals)
+05:47:34 | INFO | contrastive_seed2023_lr2.0e-4 step 1000/2465 loss 2.0925 lr 1.37e-04 grad 1.152 (0.40 s/step incl. evals)
+05:47:48 | INFO | contrastive_seed2023_lr2.0e-4 eval  4 step  1000 (epoch 2.03) | train 2.2792 | val 2.3350 (shuffled 2.5598, mean-vec 2.4521) | tok acc 0.508 | soft norm 2.47 | BEST | 'An image of a colorful, crispy, and savory popcorn.'
+05:48:04 | INFO | contrastive_seed2023_lr2.0e-4 step 1050/2465 loss 2.3461 lr 1.31e-04 grad 1.325 (0.41 s/step incl. evals)
+05:48:20 | INFO | contrastive_seed2023_lr2.0e-4 step 1100/2465 loss 2.3042 lr 1.25e-04 grad 1.056 (0.41 s/step incl. evals)
+05:48:35 | INFO | contrastive_seed2023_lr2.0e-4 step 1150/2465 loss 1.9227 lr 1.18e-04 grad 1.303 (0.40 s/step incl. evals)
+05:48:51 | INFO | contrastive_seed2023_lr2.0e-4 step 1200/2465 loss 2.0908 lr 1.12e-04 grad 1.210 (0.40 s/step incl. evals)
+05:49:06 | INFO | contrastive_seed2023_lr2.0e-4 step 1250/2465 loss 2.2081 lr 1.05e-04 grad 1.168 (0.40 s/step incl. evals)
+05:49:20 | INFO | contrastive_seed2023_lr2.0e-4 eval  5 step  1250 (epoch 2.54) | train 2.2094 | val 2.3207 (shuffled 2.5609, mean-vec 2.4253) | tok acc 0.508 | soft norm 2.53 | BEST | 'Several golden-brown chicken thighs with crispy skin.'
+05:49:36 | INFO | contrastive_seed2023_lr2.0e-4 step 1300/2465 loss 2.1110 lr 9.88e-05 grad 1.172 (0.40 s/step incl. evals)
+05:49:51 | INFO | contrastive_seed2023_lr2.0e-4 step 1350/2465 loss 2.2549 lr 9.23e-05 grad 1.243 (0.40 s/step incl. evals)
+05:50:07 | INFO | contrastive_seed2023_lr2.0e-4 step 1400/2465 loss 2.1364 lr 8.57e-05 grad 1.111 (0.40 s/step incl. evals)
+05:50:22 | INFO | contrastive_seed2023_lr2.0e-4 step 1450/2465 loss 2.1170 lr 7.93e-05 grad 1.217 (0.39 s/step incl. evals)
+05:50:38 | INFO | contrastive_seed2023_lr2.0e-4 step 1500/2465 loss 2.2057 lr 7.29e-05 grad 1.150 (0.39 s/step incl. evals)
+05:50:52 | INFO | contrastive_seed2023_lr2.0e-4 eval  6 step  1500 (epoch 3.04) | train 2.2072 | val 2.3165 (shuffled 2.5590, mean-vec 2.4370) | tok acc 0.512 | soft norm 2.57 | BEST | 'Several golden-brown, crispy chicken wings with sauce.'
+05:51:07 | INFO | contrastive_seed2023_lr2.0e-4 step 1550/2465 loss 2.1962 lr 6.67e-05 grad 1.200 (0.40 s/step incl. evals)
+05:51:23 | INFO | contrastive_seed2023_lr2.0e-4 step 1600/2465 loss 2.2642 lr 6.06e-05 grad 1.342 (0.40 s/step incl. evals)
+05:51:39 | INFO | contrastive_seed2023_lr2.0e-4 step 1650/2465 loss 2.2170 lr 5.47e-05 grad 1.183 (0.39 s/step incl. evals)
+05:51:54 | INFO | contrastive_seed2023_lr2.0e-4 step 1700/2465 loss 2.1612 lr 4.90e-05 grad 1.311 (0.39 s/step incl. evals)
+05:52:10 | INFO | contrastive_seed2023_lr2.0e-4 step 1750/2465 loss 2.1964 lr 4.35e-05 grad 1.454 (0.39 s/step incl. evals)
+05:52:24 | INFO | contrastive_seed2023_lr2.0e-4 eval  7 step  1750 (epoch 3.55) | train 2.1642 | val 2.3067 (shuffled 2.5497, mean-vec 2.4252) | tok acc 0.514 | soft norm 2.58 | BEST | 'Several golden-brown, crispy chicken wings with sauce.'
+05:52:39 | INFO | contrastive_seed2023_lr2.0e-4 step 1800/2465 loss 2.1170 lr 3.83e-05 grad 1.338 (0.39 s/step incl. evals)
+05:52:55 | INFO | contrastive_seed2023_lr2.0e-4 step 1850/2465 loss 2.0225 lr 3.33e-05 grad 1.388 (0.39 s/step incl. evals)
+05:53:10 | INFO | contrastive_seed2023_lr2.0e-4 step 1900/2465 loss 2.0931 lr 2.87e-05 grad 1.241 (0.39 s/step incl. evals)
+05:53:26 | INFO | contrastive_seed2023_lr2.0e-4 step 1950/2465 loss 2.2445 lr 2.44e-05 grad 1.282 (0.39 s/step incl. evals)
+05:53:42 | INFO | contrastive_seed2023_lr2.0e-4 step 2000/2465 loss 2.1105 lr 2.04e-05 grad 1.331 (0.39 s/step incl. evals)
+05:53:56 | INFO | contrastive_seed2023_lr2.0e-4 eval  8 step  2000 (epoch 4.06) | train 2.1450 | val 2.3054 (shuffled 2.5607, mean-vec 2.4358) | tok acc 0.515 | soft norm 2.58 | BEST | 'Several golden-brown cinnamon rolls with cream cheese frosting.'
+05:54:11 | INFO | contrastive_seed2023_lr2.0e-4 step 2050/2465 loss 2.1605 lr 1.67e-05 grad 1.293 (0.39 s/step incl. evals)
+05:54:27 | INFO | contrastive_seed2023_lr2.0e-4 step 2100/2465 loss 2.0444 lr 1.35e-05 grad 1.208 (0.39 s/step incl. evals)
+05:54:43 | INFO | contrastive_seed2023_lr2.0e-4 step 2150/2465 loss 2.0276 lr 1.06e-05 grad 1.140 (0.39 s/step incl. evals)
+05:54:58 | INFO | contrastive_seed2023_lr2.0e-4 step 2200/2465 loss 2.1357 lr 8.12e-06 grad 1.374 (0.39 s/step incl. evals)
+05:55:14 | INFO | contrastive_seed2023_lr2.0e-4 step 2250/2465 loss 2.0469 lr 6.05e-06 grad 1.442 (0.38 s/step incl. evals)
+05:55:28 | INFO | contrastive_seed2023_lr2.0e-4 eval  9 step  2250 (epoch 4.56) | train 2.1268 | val 2.3034 (shuffled 2.5610, mean-vec 2.4316) | tok acc 0.515 | soft norm 2.58 | BEST | 'Several golden-brown, crispy chicken wings with sauce.'
+05:55:43 | INFO | contrastive_seed2023_lr2.0e-4 step 2300/2465 loss 2.1601 lr 4.40e-06 grad 1.254 (0.39 s/step incl. evals)
+05:55:59 | INFO | contrastive_seed2023_lr2.0e-4 step 2350/2465 loss 2.0895 lr 3.17e-06 grad 1.275 (0.39 s/step incl. evals)
+05:56:15 | INFO | contrastive_seed2023_lr2.0e-4 step 2400/2465 loss 2.0966 lr 2.38e-06 grad 1.332 (0.38 s/step incl. evals)
+05:56:30 | INFO | contrastive_seed2023_lr2.0e-4 step 2450/2465 loss 1.8514 lr 2.02e-06 grad 1.161 (0.38 s/step incl. evals)
+05:56:49 | INFO | contrastive_seed2023_lr2.0e-4 eval 10 step  2465 (epoch 5.00) | train 2.1232 | val 2.3027 (shuffled 2.5606, mean-vec 2.4328) | tok acc 0.517 | soft norm 2.58 | BEST | 'Several golden-brown, crispy chicken wings with sauce.'
+05:57:18 | INFO | contrastive_seed2023_lr2.0e-4: best eval 10 (step 2465), val loss 2.3027 | shuffled 2.5606 | mean-vec 2.4328 | no-EEG prompt 6.2179 | object rate 0.009 (shuffled 0.000) | stop: max_epochs | 16.0 min

@@ -1,0 +1,184 @@
+{
+  "tag": "v2_40ep",
+  "subject": "sub-01",
+  "runs": [
+    "contrastive_seed2023_lr2.0e-4",
+    "mse_seed2023_lr2.0e-4"
+  ],
+  "pairs": [
+    {
+      "a": "contrastive_seed2023_lr2.0e-4",
+      "b": "mse_seed2023_lr2.0e-4",
+      "top1": {
+        "mcnemar": {
+          "a_only_correct": 35,
+          "b_only_correct": 3,
+          "both_correct": 0,
+          "both_wrong": 162,
+          "p_value": 6.677873898297548e-08
+        },
+        "mean_diff": 0.16,
+        "ci95": [
+          0.105,
+          0.22
+        ]
+      },
+      "top3": {
+        "mcnemar": {
+          "a_only_correct": 58,
+          "b_only_correct": 4,
+          "both_correct": 1,
+          "both_wrong": 137,
+          "p_value": 2.5917592724744587e-13
+        },
+        "mean_diff": 0.27,
+        "ci95": [
+          0.205,
+          0.34
+        ]
+      },
+      "top5": {
+        "mcnemar": {
+          "a_only_correct": 83,
+          "b_only_correct": 9,
+          "both_correct": 4,
+          "both_wrong": 104,
+          "p_value": 3.923298087974169e-16
+        },
+        "mean_diff": 0.37,
+        "ci95": [
+          0.295,
+          0.45
+        ]
+      },
+      "top10": {
+        "mcnemar": {
+          "a_only_correct": 107,
+          "b_only_correct": 10,
+          "both_correct": 11,
+          "both_wrong": 72,
+          "p_value": 1.1819170779356618e-21
+        },
+        "mean_diff": 0.485,
+        "ci95": [
+          0.405,
+          0.565
+        ]
+      },
+      "mrr": {
+        "mean_diff": 0.24611633215487816,
+        "ci95": [
+          0.19341412440173275,
+          0.2997613246113887
+        ]
+      }
+    }
+  ],
+  "summaries": {
+    "contrastive_seed2023_lr2.0e-4": {
+      "route": "contrastive",
+      "metrics": {
+        "top1": 0.175,
+        "top3": 0.295,
+        "top5": 0.435,
+        "top10": 0.59,
+        "mrr": 0.29742267231293007,
+        "median_rank": 8.0,
+        "mean_rank": 15.59,
+        "test_cos": 0.1651176991181333,
+        "test_mse": 0.002174172671978716,
+        "test_contrastive": 3.8347100141851937,
+        "emb_mean_norm": 0.24390850958328844,
+        "pair_cos": 0.054765186982051364,
+        "mean_sim_true": 0.1651176991181333,
+        "mean_sim_pred1": 0.22724147388602361,
+        "mean_margin": -0.05797276148517101,
+        "clip_sim_pred1_true_when_wrong": 0.5849647636365145
+      },
+      "ci95": {
+        "top1": [
+          0.125,
+          0.23
+        ],
+        "top3": [
+          0.235,
+          0.36
+        ],
+        "top5": [
+          0.365,
+          0.505
+        ],
+        "top10": [
+          0.52,
+          0.66
+        ],
+        "mrr": [
+          0.24966379414425485,
+          0.34691573007413734
+        ]
+      },
+      "chance": {
+        "top1": 0.005,
+        "top3": 0.015,
+        "top5": 0.025,
+        "top10": 0.05,
+        "mrr": 0.029390154740607223,
+        "median_rank": 100.5
+      },
+      "checkpoint_epoch": 20
+    },
+    "mse_seed2023_lr2.0e-4": {
+      "route": "mse",
+      "metrics": {
+        "top1": 0.015,
+        "top3": 0.025,
+        "top5": 0.065,
+        "top10": 0.105,
+        "mrr": 0.051306340158051925,
+        "median_rank": 67.0,
+        "mean_rank": 80.11,
+        "test_cos": 0.7466888756987933,
+        "test_mse": 0.0006596643774894718,
+        "test_contrastive": 5.176251594363821,
+        "emb_mean_norm": 0.9912614482866071,
+        "pair_cos": 0.9825118179490071,
+        "mean_sim_true": 0.7466888756987933,
+        "mean_sim_pred1": 0.8383978602715655,
+        "mean_margin": -0.09168661068149353,
+        "clip_sim_pred1_true_when_wrong": 0.6324900984443604
+      },
+      "ci95": {
+        "top1": [
+          0.0,
+          0.035
+        ],
+        "top3": [
+          0.005,
+          0.05
+        ],
+        "top5": [
+          0.035,
+          0.1
+        ],
+        "top10": [
+          0.065,
+          0.15
+        ],
+        "mrr": [
+          0.03492634244414747,
+          0.07108001272234399
+        ]
+      },
+      "chance": {
+        "top1": 0.005,
+        "top3": 0.015,
+        "top5": 0.025,
+        "top10": 0.05,
+        "mrr": 0.029390154740607223,
+        "median_rank": 100.5
+      },
+      "checkpoint_epoch": 17
+    }
+  },
+  "created": "2026-11-23 01:26:54"
+}

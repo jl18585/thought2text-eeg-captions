@@ -1,0 +1,23 @@
+_base_: stage6_adapter.yaml
+
+# 阶段⑥的变体：只用 CLIP 图片向量训练 Adapter（不用 EEG），参考描述用第二套简短描述。
+# 目的：先看“图片向量 → Adapter → LLM”这一段本身能做到多好，这是 EEG 路线的上限。
+#   - routes 为空：只训练图片向量这一个 Adapter；
+#   - holdout_concepts：从训练集里拿出 100 个概念不参与训练，用它们的图片当“没见过的概念”开发集，
+#     用来比较不同设置（测试集的 200 个概念也是没见过的；测试集本身不用来挑设置）；
+#   - n_soft_tokens：同一个线性层一次写出 k 个 soft prompt 向量（k = 1 就是原来的做法）。
+# 不同设置用不同的 tag，例如：
+#   python scripts/stage6_train_adapter.py --config configs/stage6_image_simple.yaml --set adapter.tag=v3s_img_k4 adapter.n_soft_tokens=4
+captions:
+  name: qwen25vl7b_simple
+
+adapter:
+  tag: v3s_img_k1
+  routes: []
+  n_soft_tokens: 1
+  image_pretrain:
+    enabled: true
+  holdout_concepts:
+    n: 100               # 拿出多少个概念；0 = 不拿
+    seed: 2023
+    gen_per_concept: 2   # 每个拿出的概念用几张图片生成描述（损失用它的全部图片算）

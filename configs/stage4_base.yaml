@@ -1,0 +1,54 @@
+_base_: stage2_prepare.yaml
+
+# 阶段④ 两条路线共享的设置：除 loss.route 外完全相同（同 seed、同初始化、同 batch 顺序、同训练预算）
+experiment:
+  name: null              # 默认自动命名：{route}_seed{seed}
+  tag: v2_40ep            # 一组可比较的运行共用一个 tag；scripts/stage4_select.py 只在同一 tag 里挑选
+  seed: 2023
+  output_root: ${B2L_ROOT}
+
+features:
+  name: clip_vitl14       # 对应 data/features/clip_vitl14_{train,test}.npy
+  dim: 768
+
+model:
+  n_channels: 63
+  n_times: 250
+  emb_size: 40            # TSConv 通道数；展平后 40 × 36 = 1440
+  dropout: 0.5
+  proj_dim: 768
+  drop_proj: 0.5
+
+loss:
+  route: contrastive      # contrastive | mse
+  temperature: 0.07       # 仅 contrastive 使用（固定 τ，与中期报告一致）
+
+train:
+  epochs: 40              # 最多训练多少个 epoch（早停可能提前结束）
+  batch_size: 128
+  lr: 2.0e-4              # 基础学习率；slurm/run_on_node 的 stage4_sweep 会在几个取值里按验证集挑选
+  betas: [0.5, 0.999]
+  weight_decay: 0.0
+  # 学习率日程（按 step 更新）：先线性预热 warmup_epochs，再余弦衰减到 base_lr × min_lr_ratio。
+  # 日程按 epochs 的总步数定义，早停不改变它。constant = 预热后保持不变。
+  lr_schedule: cosine     # cosine | constant
+  warmup_epochs: 2
+  min_lr_ratio: 0.01
+  drop_last: true
+  # 监控指标：同时用于“保存最好的模型”和“早停”。可以是 metrics.csv 里任何一列：
+  #   val_top5 / val_top1 / val_mrr  验证集 740 选 1 检索（两条路线同一把尺子；越大越好）
+  #   val_loss                      各自路线自己的验证损失（中期报告做法；越小越好）
+  # 名字里带 loss / mse / contrastive / rank 的按“越小越好”处理，也可以用 select_mode 显式指定。
+  select_by: val_top5
+  select_mode: auto       # auto | max | min
+  early_stop:
+    patience: 10          # 监控指标连续这么多个 epoch 没有刷新最好值就停止；0 = 不早停
+    min_epochs: 15        # 至少训练这么多个 epoch 才允许早停
+    min_delta: 0.0        # 超过最好值多少才算“刷新”
+  deterministic: true
+  device: auto
+
+metrics:
+  train_eval_size: 740    # 每个 epoch 在固定的这么多个训练样本上用 eval 模式评估一次（trsub_* 列）
+  log_steps: true         # 写 steps.csv：每个 step 的学习率、损失、梯度范数
+  save_val_predictions: true   # 在最好的 epoch 保存验证集的 EEG 向量、相似度矩阵和排名

@@ -1,0 +1,26 @@
+04:01:25 | INFO | LLM Qwen/Qwen2.5-7B-Instruct | prompt identical to stage 6: '<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n'
+04:01:26 | INFO | test EEG (200, 1, 63, 250) (std 0.1963); 200 conditions; shuffled-EEG control: 0 pairs share a concept
+04:01:34 | INFO | LLM loaded in 8s on cuda (torch.bfloat16); greedy decoding, at most 40 new tokens
+04:01:34 | INFO | image_clip_vitl14: adapter /scratch/NETID/b2l/checkpoints/stage6/sub-01/v3s_img_k1/image_clip_vitl14/adapter_best.pt (stage-6 step 1750, 1 soft-prompt vector(s)); input: CLIP vectors of the test pictures
+04:01:54 | INFO | image_clip_vitl14: own loop vs generate(): 4 of 8 captions identical
+04:01:55 | INFO | image_clip_vitl14: 200 captions in 19s | ended by end token 200 | distinct 200 | object named 81 (shuffled 0) | mean-vector caption: 'A chandelier hangs from the ceiling.'
+04:01:55 | INFO |       aircraft_carrier -> A ship is docked at a pier.
+04:01:55 | INFO |                 chest2 -> A wooden chest sits on the floor.
+04:01:55 | INFO |            french_horn -> A shiny silver trumpet lies on a wooden floor.
+04:01:55 | INFO |                 mussel -> Several shrimp in a pan.
+04:01:55 | INFO |                scooter -> A scooter parked on the sidewalk.
+04:01:55 | INFO |                    wok -> A stainless steel bowl on a table.
+04:01:55 | INFO | 
+# Stage 7 — captions generated from test EEG, `v3s_img_k1` (sub-01)
+
+One caption per test condition and route (greedy decoding). This table only describes the generated text; it is not the evaluation — stage 8 compares the captions with the pictures and the references.
+
+| route | run | captions | ended by end token | distinct | mean words | object named (real / shuffled EEG) | identical to shuffled-EEG caption | same as mean-vector caption | most common caption |
+|---|---|---|---|---|---|---|---|---|---|
+| image | `image_clip_vitl14` | 200 | 200 | 200 | 7.1 | 81 / 0 of 200 | 0 | 0 | “A ship is docked at a pier.” × 1 |
+
+- **object named**: the caption contains the object name of the picture as a whole word (plural tolerant; synonyms do not count). A quick count from the dataset labels, not the stage-8 evaluation.
+- **shuffled EEG**: every condition gets the EEG vector of another test condition.
+- **mean-vector caption**: what the route writes for the average training EEG vector: image: “A chandelier hangs from the ceiling.”.
+
+04:01:55 | INFO | logged in /scratch/NETID/b2l/results/stage7/sub-01/test_generations.jsonl; files -> /scratch/NETID/b2l/results/stage7/sub-01/v3s_img_k1

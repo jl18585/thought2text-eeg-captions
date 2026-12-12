@@ -1,0 +1,40 @@
+# ---- 大文件一律不进 GitHub：数据、特征、模型都放服务器 $B2L_ROOT ----
+/data/
+/checkpoints/
+/outputs/
+/logs/
+wandb/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip
+*.jpg
+*.jpeg
+*.png
+!docs/figures/*.png
+!results/**/*.png
+
+# 本地环境配置（每个人路径不同）
+configs/env.local.sh
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+build/
+dist/
+
+# Slurm / 编辑器
+slurm-*.out
+*.out
+*.err
+.vscode/
+.idea/
+.DS_Store

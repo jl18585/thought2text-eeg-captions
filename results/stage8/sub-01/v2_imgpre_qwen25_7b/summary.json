@@ -1,0 +1,1014 @@
+{
+  "tag": "v2_imgpre_qwen25_7b",
+  "subject": "sub-01",
+  "n_test": 200,
+  "systems": [
+    {
+      "system": "contrastive:real",
+      "route": "contrastive",
+      "kind": "real EEG"
+    },
+    {
+      "system": "contrastive:shuffled",
+      "route": "contrastive",
+      "kind": "shuffled EEG"
+    },
+    {
+      "system": "contrastive:constant",
+      "route": "contrastive",
+      "kind": "one caption for all (mean EEG vector)"
+    },
+    {
+      "system": "mse:real",
+      "route": "mse",
+      "kind": "real EEG"
+    },
+    {
+      "system": "mse:shuffled",
+      "route": "mse",
+      "kind": "shuffled EEG"
+    },
+    {
+      "system": "mse:constant",
+      "route": "mse",
+      "kind": "one caption for all (mean EEG vector)"
+    },
+    {
+      "system": "upper:image_vector",
+      "route": "upper",
+      "kind": "picture vector instead of EEG (upper bound)"
+    },
+    {
+      "system": "anchor:reference_shuffled",
+      "route": "anchor",
+      "kind": "reference of another picture"
+    },
+    {
+      "system": "anchor:reference",
+      "route": "anchor",
+      "kind": "the reference itself"
+    }
+  ],
+  "metrics": {
+    "contrastive:real": {
+      "bleu1": {
+        "mean": 0.2085775869740312,
+        "sd": 0.1182728076898392,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.03940409468731611,
+        "sd": 0.03910182683107694,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.23570604204555132,
+        "sd": 0.12915424869154302,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.04815606696076378,
+        "sd": 0.07338261713672144,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.2140961434900006,
+        "sd": 0.11785399463810622,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.1986190962665939,
+        "sd": 0.116401842698186,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8909430783987046,
+        "sd": 0.016690323514956463,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.96,
+        "sd": 0.19595917942265428,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.19,
+        "sd": 0.4731807265728392,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.23769975906470792,
+        "sd": 0.1113375794400274,
+        "n": 200
+      }
+    },
+    "contrastive:shuffled": {
+      "bleu1": {
+        "mean": 0.1725951923407342,
+        "sd": 0.10073048462412382,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.029018460419133144,
+        "sd": 0.017534171945390586,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.1950898118854453,
+        "sd": 0.1059157927382884,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.029194356027021112,
+        "sd": 0.04848678640868909,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.1759102622060774,
+        "sd": 0.09303723904170408,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.16110164352106565,
+        "sd": 0.07989459192457322,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8807563826441764,
+        "sd": 0.01396014219026887,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.94,
+        "sd": 0.29393876913398137,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.055,
+        "sd": 0.22798026230355992,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.17839155413676053,
+        "sd": 0.09908016257764864,
+        "n": 200
+      }
+    },
+    "contrastive:constant": {
+      "bleu1": {
+        "mean": 0.036468401860959225,
+        "sd": 0.06632392342940037,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.007467877926444326,
+        "sd": 0.012831638298260917,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.046893161922798805,
+        "sd": 0.08053191717769109,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.003796156918996293,
+        "sd": 0.02171236277025191,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.04622649525613214,
+        "sd": 0.0781218600518428,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.06730930113436762,
+        "sd": 0.04871826633113163,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8872757413983345,
+        "sd": 0.009801452954946872,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.005,
+        "sd": 0.07053367989832943,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.18298798447940498,
+        "sd": 0.07675668268146517,
+        "n": 200
+      }
+    },
+    "mse:real": {
+      "bleu1": {
+        "mean": 0.20080929341425993,
+        "sd": 0.11649425407005981,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.03544505391517672,
+        "sd": 0.03177380338107729,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.2258650204447396,
+        "sd": 0.12691235800247425,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.04133873106293154,
+        "sd": 0.06721291749267355,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.2053612270225453,
+        "sd": 0.11110646824479192,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.17981323539504068,
+        "sd": 0.1016354054120821,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8847218433022499,
+        "sd": 0.01455366673131482,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.96,
+        "sd": 0.19595917942265428,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.08,
+        "sd": 0.2891366458960192,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.20341332498937845,
+        "sd": 0.10450327119755419,
+        "n": 200
+      }
+    },
+    "mse:shuffled": {
+      "bleu1": {
+        "mean": 0.18414652632725287,
+        "sd": 0.09639704961536427,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.03226972495305871,
+        "sd": 0.026651478749533324,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.21206505568382475,
+        "sd": 0.10741571997390968,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.03447962425895418,
+        "sd": 0.06028220721452025,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.19056086139319892,
+        "sd": 0.09888192992705863,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.16926464322543175,
+        "sd": 0.08138327055744511,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8805208194255829,
+        "sd": 0.014017448987296946,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.95,
+        "sd": 0.21794494717703364,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.02,
+        "sd": 0.13999999999999999,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.16985685657709837,
+        "sd": 0.09911019637354979,
+        "n": 200
+      }
+    },
+    "mse:constant": {
+      "bleu1": {
+        "mean": 0.17037140029348927,
+        "sd": 0.08450340069153495,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.029301287373366652,
+        "sd": 0.02120817239337673,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.1868767575065864,
+        "sd": 0.0927726477898181,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.019806557479184007,
+        "sd": 0.049044389378287125,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.1712040407750596,
+        "sd": 0.08389460962900858,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.15401603501996453,
+        "sd": 0.07393380108732076,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8689327457547188,
+        "sd": 0.010963809706087744,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.065,
+        "sd": 0.246525860712421,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.20601010084501467,
+        "sd": 0.0902518207659152,
+        "n": 200
+      }
+    },
+    "upper:image_vector": {
+      "bleu1": {
+        "mean": 0.35883481817366586,
+        "sd": 0.1620169547997374,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.09552200096143258,
+        "sd": 0.11487499373002802,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.4047857706317774,
+        "sd": 0.16782473405630483,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.15165005174850468,
+        "sd": 0.15099084534971954,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.3655401501020059,
+        "sd": 0.16626628248778394,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.37267999044495936,
+        "sd": 0.17842450820425693,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.9200781005620956,
+        "sd": 0.021516492816733367,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.855,
+        "sd": 0.3660259553638239,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 2.29,
+        "sd": 0.9251486367065564,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.5674101812765002,
+        "sd": 0.1219646024078473,
+        "n": 200
+      }
+    },
+    "anchor:reference_shuffled": {
+      "bleu1": {
+        "mean": 0.16464033188864374,
+        "sd": 0.10671908436026294,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 0.029188487788142325,
+        "sd": 0.020427267187318167,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.18505601231168736,
+        "sd": 0.11622629308840657,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.033400621333895805,
+        "sd": 0.054731973404987276,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.17572466676935786,
+        "sd": 0.11075325727222568,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.16654864986439463,
+        "sd": 0.09648833124563501,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 0.8783055040240287,
+        "sd": 0.014506800932456935,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 4.925,
+        "sd": 0.34550687402713137,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 1.045,
+        "sd": 0.20730412441627877,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.1825912560336292,
+        "sd": 0.10247816327011239,
+        "n": 200
+      }
+    },
+    "anchor:reference": {
+      "bleu1": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "bleu4": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "rouge1": {
+        "mean": 0.9999999949999997,
+        "sd": 3.3306690738754696e-16,
+        "n": 200
+      },
+      "rouge2": {
+        "mean": 0.9999999949999997,
+        "sd": 3.3306690738754696e-16,
+        "n": 200
+      },
+      "rougeL": {
+        "mean": 0.9999999949999997,
+        "sd": 3.3306690738754696e-16,
+        "n": 200
+      },
+      "meteor": {
+        "mean": 0.9996499758134635,
+        "sd": 0.00019342934116809706,
+        "n": 200
+      },
+      "bertscore_f1": {
+        "mean": 1.0000000041723252,
+        "sd": 7.065350656607627e-08,
+        "n": 200
+      },
+      "fluency": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "adequacy": {
+        "mean": 5.0,
+        "sd": 0.0,
+        "n": 200
+      },
+      "clipscore": {
+        "mean": 0.6992875322699547,
+        "sd": 0.07312483082809826,
+        "n": 200
+      }
+    }
+  },
+  "object_named": {
+    "contrastive:real": 2,
+    "contrastive:shuffled": 0,
+    "contrastive:constant": 0,
+    "mse:real": 0,
+    "mse:shuffled": 0,
+    "mse:constant": 1,
+    "upper:image_vector": 78,
+    "anchor:reference_shuffled": 0,
+    "anchor:reference": 199
+  },
+  "paired": {
+    "contrastive:real − contrastive:shuffled": {
+      "rouge1": {
+        "value": 0.04061623016010601,
+        "ci95": [
+          0.020725041123199013,
+          0.06025596166885294
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.01896171093374267,
+        "ci95": [
+          0.00807160213350983,
+          0.03053256905301717
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.03818588128392323,
+        "ci95": [
+          0.019553813838954832,
+          0.056633699430686454
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.03598239463329702,
+        "ci95": [
+          0.017947307520558238,
+          0.05368027140885167
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.010385634268182968,
+        "ci95": [
+          0.00502783945110112,
+          0.01632990110989884
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.03751745274552825,
+        "ci95": [
+          0.019548743257082436,
+          0.05637527112048648
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.010186695754528045,
+        "ci95": [
+          0.007444006688892842,
+          0.013049807511270045
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": 0.02,
+        "ci95": [
+          -0.025,
+          0.07
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 0.135,
+        "ci95": [
+          0.065,
+          0.21
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": 0.059308204927947375,
+        "ci95": [
+          0.03940188809792744,
+          0.0794108195375884
+        ],
+        "n": 200
+      }
+    },
+    "mse:real − mse:shuffled": {
+      "rouge1": {
+        "value": 0.01379996476091488,
+        "ci95": [
+          -0.003598856057030788,
+          0.03119821762021477
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.00685910680397736,
+        "ci95": [
+          -0.004052629930253491,
+          0.017618156979025846
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.014800365629346435,
+        "ci95": [
+          -0.0016296974189952105,
+          0.03134360673307924
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.016662767087007046,
+        "ci95": [
+          0.0003033248013996934,
+          0.0328655243192277
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.0031753289621180127,
+        "ci95": [
+          -0.002173104609330751,
+          0.008750505063936381
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.01054859216960889,
+        "ci95": [
+          -0.005867003623970565,
+          0.02707285923451155
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.004201023876667023,
+        "ci95": [
+          0.0019916782528162005,
+          0.006397318363189696
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": 0.01,
+        "ci95": [
+          -0.025,
+          0.045
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 0.06,
+        "ci95": [
+          0.02,
+          0.105
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": 0.033556468412280084,
+        "ci95": [
+          0.015836590381804853,
+          0.05092461601627292
+        ],
+        "n": 200
+      }
+    },
+    "contrastive:real − contrastive:constant": {
+      "rouge1": {
+        "value": 0.18881288012275252,
+        "ci95": [
+          0.16742105826634437,
+          0.2102042696252029
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.044359910041767495,
+        "ci95": [
+          0.03410617125319161,
+          0.05523901128724369
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.16786964823386846,
+        "ci95": [
+          0.1482564240225764,
+          0.18728138744641948
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.172109185113072,
+        "ci95": [
+          0.152891667723632,
+          0.19122053282453216
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.031936216760871786,
+        "ci95": [
+          0.026509605893673006,
+          0.03795752855857461
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.1313097951322263,
+        "ci95": [
+          0.11417675883234044,
+          0.14931965238844538
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.0036673370003700257,
+        "ci95": [
+          0.001209199070930481,
+          0.006233605779707431
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": -0.04,
+        "ci95": [
+          -0.07,
+          -0.015
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 0.185,
+        "ci95": [
+          0.125,
+          0.255
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": 0.05471177458530292,
+        "ci95": [
+          0.03637152691197116,
+          0.07321906181401572
+        ],
+        "n": 200
+      }
+    },
+    "mse:real − mse:constant": {
+      "rouge1": {
+        "value": 0.03898826293815323,
+        "ci95": [
+          0.022979490790278452,
+          0.054390292272240605
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.02153217358374753,
+        "ci95": [
+          0.010641803513870222,
+          0.03262090075295296
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.03415718624748574,
+        "ci95": [
+          0.018756178108566487,
+          0.049185366058221054
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.030437893120770686,
+        "ci95": [
+          0.016023359725245385,
+          0.044668623163245234
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.006143766541810065,
+        "ci95": [
+          0.0012872742825223791,
+          0.011446487834617028
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.025797200375076122,
+        "ci95": [
+          0.01044837455896347,
+          0.04075017416887264
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.015789097547531127,
+        "ci95": [
+          0.013682682253420354,
+          0.01792695106565952
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": -0.04,
+        "ci95": [
+          -0.07,
+          -0.015
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 0.015,
+        "ci95": [
+          -0.035,
+          0.065
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": -0.002596775855636224,
+        "ci95": [
+          -0.02023167806037236,
+          0.015268082578695608
+        ],
+        "n": 200
+      }
+    },
+    "contrastive:real − mse:real": {
+      "rouge1": {
+        "value": 0.009841021600811716,
+        "ci95": [
+          -0.009183869278650197,
+          0.029004135641344846
+        ],
+        "n": 200
+      },
+      "rouge2": {
+        "value": 0.00681733589783224,
+        "ci95": [
+          -0.004866280559422832,
+          0.018571150668166805
+        ],
+        "n": 200
+      },
+      "rougeL": {
+        "value": 0.008734916467455273,
+        "ci95": [
+          -0.008990552629107564,
+          0.025999331697310273
+        ],
+        "n": 200
+      },
+      "bleu1": {
+        "value": 0.007768293559771303,
+        "ci95": [
+          -0.010074415376235405,
+          0.02558610496408349
+        ],
+        "n": 200
+      },
+      "bleu4": {
+        "value": 0.003959040772139386,
+        "ci95": [
+          -0.002457988518542859,
+          0.010592202260176358
+        ],
+        "n": 200
+      },
+      "meteor": {
+        "value": 0.01880586087155325,
+        "ci95": [
+          0.0014836690556049182,
+          0.03687891510004906
+        ],
+        "n": 200
+      },
+      "bertscore_f1": {
+        "value": 0.006221235096454621,
+        "ci95": [
+          0.003854288212954998,
+          0.008658219173550604
+        ],
+        "n": 200
+      },
+      "fluency": {
+        "value": 0.0,
+        "ci95": [
+          -0.035,
+          0.035
+        ],
+        "n": 200
+      },
+      "adequacy": {
+        "value": 0.11,
+        "ci95": [
+          0.045,
+          0.18
+        ],
+        "n": 200
+      },
+      "clipscore": {
+        "value": 0.034286434075329456,
+        "ci95": [
+          0.01571827830019174,
+          0.05308312871318776
+        ],
+        "n": 200
+      }
+    }
+  },
+  "parts": {
+    "metrics": {
+      "nltk_data": "/scratch/NETID/b2l/cache/nltk_data",
+      "source": "https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)",
+      "bertscore": {
+        "implementation": "bert_score 0.3.12",
+        "model": "roberta-large (lang='en')",
+        "device": "cpu",
+        "rescale_with_baseline": false,
+        "earlier_errors": [
+          "roberta-large (lang='en') on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl.",
+          "FacebookAI/roberta-large, layer 17 on cuda: RuntimeError: Failed to find C compiler. Please specify via CC environment variable or set triton.knobs.build.impl."
+        ],
+        "direct_implementation_max_abs_diff": 0.0353204607963562
+      }
+    },
+    "clipscore": {
+      "model": "openai/clip-vit-large-patch14",
+      "weight": 2.5,
+      "image_features": "clip_vitl14",
+      "definition": "w * max(cos(text embedding, image embedding), 0), no reference used"
+    },
+    "judge": {
+      "model": "microsoft/phi-4",
+      "dtype": "torch.bfloat16",
+      "decoding": "greedy, max_new_tokens 24",
+      "prompt": "You are a helpful language evaluator. Evaluate input sentence 2 and rate its fluency on a Likert scale of 1-5, where 5 is highly fluent. Then compare the two sentences and rate how adequate input sentence 2 is with respect to input sentence 1, again on a Likert scale of 1-5, where 5 is highly adequate.\nInput sentence 1: {s1}\nInput sentence 2: {s2}\nAnswer with JSON only, in this form: {{\"fluency\": <integer 1-5>, \"adequacy\": <integer 1-5>}}",
+      "sentence_1": "reference caption",
+      "sentence_2": "caption being rated",
+      "n_pairs": 1782,
+      "n_rows_unparsed": 0,
+      "seconds": 171.7,
+      "note": "Thought2Text used GPT-4o with the same task; the judge model was replaced by a local one"
+    }
+  },
+  "references": {
+    "file": "/scratch/NETID/b2l/data/captions/qwen25vl7b_test.csv",
+    "sha256": "5e9c1def02d1aa19c90b4c3e8339fe87c5f0e6a579487ccb3f6d7f6ac845a627",
+    "note": "written by a vision-language model with the object name given; not checked by hand"
+  },
+  "captions": {
+    "contrastive": {
+      "file": "/scratch/NETID/b2l/results/stage7/sub-01/v2_imgpre_qwen25_7b/contrastive_seed2023_lr2.0e-4/test_captions.csv",
+      "sha256": "b21297bc61c181cf32646c7e86bf0781cfc01aeb4fe28b5193227133b150a9cd"
+    },
+    "mse": {
+      "file": "/scratch/NETID/b2l/results/stage7/sub-01/v2_imgpre_qwen25_7b/mse_seed2023_lr2.0e-4/test_captions.csv",
+      "sha256": "6d49ce9ad0fc2c3c0ba1819cdfd43ef9334e32a58efc9bf7f0580a2c5039a5ca"
+    },
+    "image_upper_bound": {
+      "file": "/scratch/NETID/b2l/results/stage7/sub-01/v2_imgpre_qwen25_7b/image_clip_vitl14/test_captions.csv",
+      "sha256": "ba95e46422b9324172e5806e5f8622b0bb58447b5d1ea74f596929166de600c1"
+    }
+  },
+  "packages": {
+    "nltk": "3.10.4",
+    "rouge": "1.0.1",
+    "bert_score": "0.3.12",
+    "transformers": "5.24.0",
+    "torch": "2.14.1+cu126"
+  },
+  "clean_up": "Thought2Text clean-up applied to the captions being scored (first sentence, unusual symbols removed)",
+  "protocol": "scores the fixed stage-7 captions; nothing is generated or trained here",
+  "git": {
+    "commit": "0cda787048a823d6a0604e98987a3c1772993a3d",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 06:21:48"
+}

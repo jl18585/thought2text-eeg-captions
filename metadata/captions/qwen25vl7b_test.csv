@@ -1,0 +1,201 @@
+cond_idx,img_relpath,concept,caption,source,mentions_concept
+0,test_images/00001_aircraft_carrier/aircraft_carrier_06s.jpg,aircraft_carrier,An aircraft carrier glides through the deep blue ocean.,vlm,1
+1,test_images/00002_antelope/antelope_01b.jpg,antelope,"An antelope with long, curved horns stands in a dry grassland.",vlm,1
+2,test_images/00003_backscratcher/backscratcher_01b.jpg,backscratcher,A wooden backscratcher with a curved handle lies on a polished wooden surface.,vlm,1
+3,test_images/00004_balance_beam/balance_beam_04s.jpg,balance_beam,A rustic wooden balance beam rests on grassy ground.,vlm,1
+4,test_images/00005_banana/banana_09s.jpg,banana,Several ripe bananas on a white plate.,vlm,1
+5,test_images/00006_baseball_bat/baseball_bat_10s.jpg,baseball_bat,Two black baseball bats with gold lettering lie on a green grassy field.,vlm,1
+6,test_images/00007_basil/basil_05s.jpg,basil,A lush green basil plant in a black pot.,vlm,1
+7,test_images/00008_basketball/basketball_05s.jpg,basketball,An orange basketball rests on a polished wooden court.,vlm,1
+8,test_images/00009_bassoon/bassoon_01b.jpg,bassoon,A red bassoon stands upright on a wooden stage floor.,vlm,1
+9,test_images/00010_baton4/baton4_05s.jpg,baton4,An athlete's hand holding a bright yellow baton.,vlm,1
+10,test_images/00011_batter/batter_01b.jpg,batter,An egg-white batter with a whisk in a glass bowl.,vlm,1
+11,test_images/00012_beaver/beaver_04s.jpg,beaver,An orange beaver with a flat tail sits on a dirt ground.,vlm,1
+12,test_images/00013_bench/bench_01b.jpg,bench,A wooden bench nestled among lush greenery.,vlm,1
+13,test_images/00014_bike/bike_22s.jpg,bike,An elegant black bike with orange reflectors stands on a gravel path.,vlm,1
+14,test_images/00015_birthday_cake/birthday_cake_01b.jpg,birthday_cake,A pink frosted birthday cake adorned with lit candles and white frosting.,vlm,1
+15,test_images/00016_blowtorch/blowtorch_08s.jpg,blowtorch,An orange and blue blowtorch emitting a flame on a wooden surface.,vlm,1
+16,test_images/00017_boat/boat_01b.jpg,boat,"An old, weathered blue boat rests in calm, green waters.",vlm,1
+17,test_images/00018_bok_choy/bok_choy_03s.jpg,bok_choy,An elegant bok choy with crisp white stems and vibrant green leaves.,vlm,1
+18,test_images/00019_bonnet/bonnet_08s.jpg,bonnet,A cream-colored bonnet with a large bow and ruffled edge.,vlm,1
+19,test_images/00020_bottle_opener/bottle_opener_13s.jpg,bottle_opener,A wooden bottle opener with a heart-shaped cap opener.,vlm,1
+20,test_images/00021_brace/brace_08s.jpg,brace,"An adjustable black brace with a sleek, modern design.",vlm,1
+21,test_images/00022_bread/bread_19s.jpg,bread,A freshly baked loaf of golden-brown bread with a rustic texture.,vlm,1
+22,test_images/00023_breadbox/breadbox_01b.jpg,breadbox,A wooden breadbox with a curved top holds loaves of bread.,vlm,1
+23,test_images/00024_bug/bug_08s.jpg,bug,An orange-brown bug resting on a green leaf.,vlm,1
+24,test_images/00025_buggy/buggy_07s.jpg,buggy,An orange and black buggy parked on a muddy trail.,vlm,1
+25,test_images/00026_bullet/bullet_01s.jpg,bullet,An unexploded golden bullet with a pointed tip lies on a dark surface.,vlm,1
+26,test_images/00027_bun/bun_01b.jpg,bun,A golden-brown bun topped with sesame seeds sits on a plate.,vlm,1
+27,test_images/00028_bush/bush_07s.jpg,bush,A lush green bush surrounded by mulch and grass.,vlm,1
+28,test_images/00029_calamari/calamari_01b.jpg,calamari,Several golden calamari rings on a white plate with a lemon wedge.,vlm,1
+29,test_images/00030_candlestick/candlestick_04s.jpg,candlestick,Two golden candlesticks with ornate bases rest on a wooden table.,vlm,1
+30,test_images/00031_cart/cart_09s.jpg,cart,A rustic wooden cart with large wheels stands on a grassy lawn.,vlm,1
+31,test_images/00032_cashew/cashew_01b.jpg,cashew,Several golden cashews in a clear glass bowl.,vlm,1
+32,test_images/00033_cat/cat_01b.jpg,cat,An alert tabby cat with green eyes sits amidst bare branches.,vlm,1
+33,test_images/00034_caterpillar/caterpillar_03s.jpg,caterpillar,A green and black striped caterpillar resting on a leaf.,vlm,1
+34,test_images/00035_cd_player/cd_player_02s.jpg,cd_player,An old Sony CD player with a sleek black design.,vlm,1
+35,test_images/00036_chain/chain_01b.jpg,chain,A metallic chain resting on a textured wooden surface.,vlm,1
+36,test_images/00037_chaps/chaps_18s.jpg,chaps,"An old, worn chaps with fringes and a red patch.",vlm,1
+37,test_images/00038_cheese/cheese_06s.jpg,cheese,A wedge of yellow cheese with a cracker on a plate.,vlm,1
+38,test_images/00039_cheetah/cheetah_05s.jpg,cheetah,A cheetah with spotted fur sits beside a fallen antelope in the grass.,vlm,1
+39,test_images/00040_chest2/chest2_02s.jpg,chest2,An antique wooden chest with metal accents and a brass lock.,vlm,1
+40,test_images/00041_chime/chime_08s.jpg,chime,An elegant chime with wooden bars stands on a tripod against a teal wall.,vlm,1
+41,test_images/00042_chopsticks/chopsticks_11s.jpg,chopsticks,Two sleek chopsticks with wooden tips rest on a textured surface.,vlm,1
+42,test_images/00043_cleat/cleat_09s.jpg,cleat,Two Nike Hyperfuse cleats with green accents and metallic silver.,vlm,1
+43,test_images/00044_cleaver/cleaver_07s.jpg,cleaver,A sleek stainless steel cleaver with a black handle rests on a wooden surface.,vlm,1
+44,test_images/00045_coat/coat_01b.jpg,coat,An olive green coat with a classic double-breasted design hangs neatly.,vlm,1
+45,test_images/00046_cobra/cobra_01b.jpg,cobra,A cobra with a striking black and white pattern coiled on the ground.,vlm,1
+46,test_images/00047_coconut/coconut_01b.jpg,coconut,An open coconut with a white interior and brown shell.,vlm,1
+47,test_images/00048_coffee_bean/coffee_bean_01b.jpg,coffee_bean,Several roasted coffee beans in a dark container.,vlm,1
+48,test_images/00049_coffeemaker/coffeemaker_13s.jpg,coffeemaker,An elegant stainless steel coffeemaker with a digital display and a glass carafe sits on a wooden table.,vlm,1
+49,test_images/00050_cookie/cookie_09s.jpg,cookie,Several chocolate chip cookies stacked on a rustic wooden surface.,vlm,1
+50,test_images/00051_cordon_bleu/cordon_bleu_08s.jpg,cordon_bleu,A golden-brown cordon bleu with melted cheese and ham inside.,vlm,1
+51,test_images/00052_coverall/coverall_06s.jpg,coverall,An olive green coverall with a patch on the chest.,vlm,1
+52,test_images/00053_crab/crab_17s.jpg,crab,A yellow crab with white pincers stands on sandy beach.,vlm,1
+53,test_images/00054_creme_brulee/creme_brulee_01b.jpg,creme_brulee,An elegant creme brulee with a golden-brown crust sits in a white ramekin.,vlm,1
+54,test_images/00055_crepe/crepe_18s.jpg,crepe,Several crepes topped with chocolate and bananas on a white plate.,vlm,1
+55,test_images/00056_crib/crib_14n.jpg,crib,An elegant wooden crib with a blue mattress in a store setting.,vlm,1
+56,test_images/00057_croissant/croissant_06s.jpg,croissant,Several golden croissants rest on a rustic plate.,vlm,1
+57,test_images/00058_crow/crow_11s.jpg,crow,A black crow standing on a gravel path.,vlm,1
+58,test_images/00059_cruise_ship/cruise_ship_03s.jpg,cruise_ship,A white cruise ship sailing on calm waters under a blue sky.,vlm,1
+59,test_images/00060_crumb/crumb_12s.jpg,crumb,A scattered pile of golden-brown crumb on a pristine white plate.,vlm,1
+60,test_images/00061_cupcake/cupcake_11s.jpg,cupcake,A chocolate cupcake with blue polka-dot wrapper sits on a wooden table.,vlm,1
+61,test_images/00062_dagger/dagger_06s.jpg,dagger,An elegant silver dagger rests on a rustic wooden surface.,vlm,1
+62,test_images/00063_dalmatian/dalmatian_12s.jpg,dalmatian,A dalmatian with black spots running on a grassy field.,vlm,1
+63,test_images/00064_dessert/dessert_01b.jpg,dessert,A layered dessert with berries and cream in a glass dish.,vlm,1
+64,test_images/00065_dragonfly/dragonfly_01b.jpg,dragonfly,A dragonfly with translucent wings and a green body perches gracefully on a leafy branch.,vlm,1
+65,test_images/00066_dreidel/dreidel_01b.jpg,dreidel,A wooden dreidel with blue and green markings spins on a wooden table.,vlm,1
+66,test_images/00067_drum/drum_01b.jpg,drum,A blue drum with white drumhead and wooden sticks.,vlm,1
+67,test_images/00068_duffel_bag/duffel_bag_03s.jpg,duffel_bag,An emerald green duffel bag with silver accents and a bird logo.,vlm,1
+68,test_images/00069_eagle/eagle_06s.jpg,eagle,An eagle with outstretched wings carries a fish against a clear blue sky.,vlm,1
+69,test_images/00070_eel/eel_02s.jpg,eel,"An eel with a smooth, pale body rests in a gravelly tank.",vlm,1
+70,test_images/00071_egg/egg_12s.jpg,egg,Several brown eggs nestled in a white bowl.,vlm,1
+71,test_images/00072_elephant/elephant_11n.jpg,elephant,An elephant with wrinkled skin stands in a sandy enclosure.,vlm,1
+72,test_images/00073_espresso/espresso_01b.jpg,espresso,An espresso cup with rich crema sits on a wooden table.,vlm,1
+73,test_images/00074_face_mask/face_mask_12s.jpg,face_mask,A white face mask with a black chin strap and a grid design.,vlm,1
+74,test_images/00075_ferry/ferry_06s.jpg,ferry,An orange and white ferry glides across the water.,vlm,1
+75,test_images/00076_flamingo/flamingo_05s.jpg,flamingo,An elegant flamingo wades gracefully in crystal-clear waters.,vlm,1
+76,test_images/00077_folder/folder_11s.jpg,folder,An orange folder sits atop a desk with a phone and tape dispenser nearby.,vlm,1
+77,test_images/00078_fork/fork_07s.jpg,fork,A silver fork with three prongs rests on a maroon cloth.,vlm,1
+78,test_images/00079_freezer/freezer_04s.jpg,freezer,An open white freezer with food items inside.,vlm,1
+79,test_images/00080_french_horn/french_horn_03s.jpg,french_horn,"An elegant French horn gleams under the light, resting on a soft white cloth.",vlm,1
+80,test_images/00081_fruit/fruit_01b.jpg,fruit,Several vibrant fruits arranged in a colorful assortment.,vlm,1
+81,test_images/00082_garlic/garlic_12n.jpg,garlic,A single bulb of garlic rests on a wooden surface.,vlm,1
+82,test_images/00083_glove/glove_11s.jpg,glove,A pair of knitted gloves with colorful floral patterns.,vlm,1
+83,test_images/00084_golf_cart/golf_cart_06s.jpg,golf_cart,An off-white golf cart with a beige canopy parked on a grassy field.,vlm,1
+84,test_images/00085_gondola/gondola_11s.jpg,gondola,Several gondolas with blue covers rest in the calm water.,vlm,1
+85,test_images/00086_goose/goose_02s.jpg,goose,An elegant goose with outstretched wings glides over rippling water.,vlm,1
+86,test_images/00087_gopher/gopher_09s.jpg,gopher,"An alert gopher stands upright in a dry, grassy field.",vlm,1
+87,test_images/00088_gorilla/gorilla_18s.jpg,gorilla,A powerful gorilla strides across a grassy field.,vlm,1
+88,test_images/00089_grasshopper/grasshopper_06s.jpg,grasshopper,Two grasshoppers with yellow and green hues on a reflective surface.,vlm,1
+89,test_images/00090_grenade/grenade_03s.jpg,grenade,"An old, metallic grenade with a black pull ring.",vlm,1
+90,test_images/00091_hamburger/hamburger_01s.jpg,hamburger,A juicy hamburger with avocado and lettuce on a wooden board.,vlm,1
+91,test_images/00092_hammer/hammer_08s.jpg,hammer,"An old, worn hammer with a wooden handle rests on a colorful, abstract background.",vlm,1
+92,test_images/00093_handbrake/handbrake_08s.jpg,handbrake,An ergonomic handbrake with a black rubber grip in a beige car interior.,vlm,1
+93,test_images/00094_headscarf/headscarf_03s.jpg,headscarf,An elegant coral headscarf with intricate patterns tied neatly.,vlm,1
+94,test_images/00095_highchair/highchair_04s.jpg,highchair,A red wooden highchair with a tray holding books and a toy.,vlm,1
+95,test_images/00096_hoodie/hoodie_08s.jpg,hoodie,"An off-white hoodie with a red box logo lies on a soft, textured surface.",vlm,1
+96,test_images/00097_hummingbird/hummingbird_01b.jpg,hummingbird,"A hummingbird perches gracefully on a red feeder, its iridescent feathers shimmering.",vlm,1
+97,test_images/00098_ice_cube/ice_cube_11s.jpg,ice_cube,Several frosty ice cubes rest on a wooden surface.,vlm,1
+98,test_images/00099_ice_pack/ice_pack_01b.jpg,ice_pack,"An ice pack with a blue, mountain-themed design.",vlm,1
+99,test_images/00100_jeep/jeep_05s.jpg,jeep,An off-road Jeep Rubicon parked on rugged terrain.,vlm,1
+100,test_images/00101_jelly_bean/jelly_bean_06s.jpg,jelly_bean,Several colorful jelly beans in various shapes and sizes.,vlm,1
+101,test_images/00102_jukebox/jukebox_01n.jpg,jukebox,An illuminated vintage jukebox with colorful lights and a retro design.,vlm,1
+102,test_images/00103_kettle/kettle_03n.jpg,kettle,A shiny silver kettle with a black handle sits on a gas stove.,vlm,1
+103,test_images/00104_kneepad/kneepad_12s.jpg,kneepad,An athletic kneepad with a hexagonal pattern and blue accents.,vlm,1
+104,test_images/00105_ladle/ladle_13s.jpg,ladle,An elegant stainless steel ladle rests on a wooden cutting board.,vlm,1
+105,test_images/00106_lamb/lamb_01b.jpg,lamb,A fluffy white lamb stands on a gravel path.,vlm,1
+106,test_images/00107_lampshade/lampshade_05s.jpg,lampshade,An elegant lampshade with floral patterns and tassels hangs against a beige wall.,vlm,1
+107,test_images/00108_laundry_basket/laundry_basket_12s.jpg,laundry_basket,A white laundry basket filled with colorful clothes in a bathroom.,vlm,1
+108,test_images/00109_lettuce/lettuce_05n.jpg,lettuce,An oval-shaped lettuce leaf on a wooden surface.,vlm,1
+109,test_images/00110_lightning_bug/lightning_bug_11s.jpg,lightning_bug,An orange and black lightning bug perched on a green leaf.,vlm,1
+110,test_images/00111_manatee/manatee_05s.jpg,manatee,"Two manatees gracefully swim in the clear, sandy ocean floor.",vlm,1
+111,test_images/00112_marijuana/marijuana_13s.jpg,marijuana,"An abundant marijuana plant with dense, frosty buds and vibrant green leaves.",vlm,1
+112,test_images/00113_meatloaf/meatloaf_12s.jpg,meatloaf,A savory meatloaf with vibrant red sauce and green herbs.,vlm,1
+113,test_images/00114_metal_detector/metal_detector_02s.jpg,metal_detector,Several black metal detectors lined up on sandy ground.,vlm,1
+114,test_images/00115_minivan/minivan_17s.jpg,minivan,An elegant blue minivan parked on a sunny day.,vlm,1
+115,test_images/00116_modem/modem_04s.jpg,modem,A black Comcast Business modem with perforated front sits on a wooden table.,vlm,1
+116,test_images/00117_mosquito/mosquito_02s.jpg,mosquito,"A mosquito with long, slender legs and a dark body.",vlm,1
+117,test_images/00118_muff/muff_12s.jpg,muff,An elegant purple fur muff with a white fur lining.,vlm,1
+118,test_images/00119_music_box/music_box_06s.jpg,music_box,An antique music box nestled in a wooden box with vintage punch cards nearby.,vlm,1
+119,test_images/00120_mussel/mussel_11s.jpg,mussel,Several mussels in a white bowl with parsley garnish.,vlm,1
+120,test_images/00121_nightstand/nightstand_05s.jpg,nightstand,An elegant dark wood nightstand with two drawers and a sleek lamp on top.,vlm,1
+121,test_images/00122_okra/okra_14n.jpg,okra,Several green okra pods in a yellow mesh basket.,vlm,1
+122,test_images/00123_omelet/omelet_10s.jpg,omelet,An omelet with vibrant red tomatoes and green herbs on a rustic plate.,vlm,1
+123,test_images/00124_onion/onion_10s.jpg,onion,"An onion with a vibrant red outer skin and a white, concentrically layered interior.",vlm,1
+124,test_images/00125_orange/orange_07s.jpg,orange,"An orange cut in half, revealing juicy segments.",vlm,1
+125,test_images/00126_orchid/orchid_05s.jpg,orchid,An elegant orchid with soft yellow petals and delicate white centers.,vlm,1
+126,test_images/00127_ostrich/ostrich_03s.jpg,ostrich,An ostrich with long legs striding across a dirt road.,vlm,1
+127,test_images/00128_pajamas/pajamas_13s.jpg,pajamas,An elegant blue and white striped pajama set laid on a terracotta floor.,vlm,1
+128,test_images/00129_panther/panther_01b.jpg,panther,An elegant black panther prowls through lush green grass.,vlm,1
+129,test_images/00130_paperweight/paperweight_07s.jpg,paperweight,"A vibrant, glass paperweight with a swirling red and green design sits atop a stack of papers.",vlm,1
+130,test_images/00131_pear/pear_01b.jpg,pear,Two ripe pears hanging from a tree branch.,vlm,1
+131,test_images/00132_pepper1/pepper1_14s.jpg,pepper1,Several black peppercorns scattered around a spoonful of ground pepper.,vlm,1
+132,test_images/00133_pheasant/pheasant_20s.jpg,pheasant,A vibrant pheasant with a striking red head and colorful feathers stands in a grassy field.,vlm,1
+133,test_images/00134_pickax/pickax_05s.jpg,pickax,An old pickax with a wooden handle and a sharp metal blade.,vlm,1
+134,test_images/00135_pie/pie_18s.jpg,pie,An apple pie with a golden crust and lattice top sits on a wooden table.,vlm,1
+135,test_images/00136_pigeon/pigeon_05s.jpg,pigeon,A pigeon with gray feathers perches on a curved metal structure.,vlm,1
+136,test_images/00137_piglet/piglet_02s.jpg,piglet,A striped piglet standing on green grass.,vlm,1
+137,test_images/00138_pocket/pocket_04s.jpg,pocket,An aged blue denim pocket with worn stitching and metal rivets.,vlm,1
+138,test_images/00139_pocketknife/pocketknife_01b.jpg,pocketknife,A brass pocketknife with intricate Egyptian designs and a knife blade extended.,vlm,1
+139,test_images/00140_popcorn/popcorn_07s.jpg,popcorn,"A glass bowl filled with fluffy, white popcorn sits atop a red and white striped cloth.",vlm,1
+140,test_images/00141_popsicle/popsicle_04s.jpg,popsicle,Several vibrant popsicles with layered colors on a textured surface.,vlm,1
+141,test_images/00142_possum/possum_05s.jpg,possum,An adorable possum with soft fur and a pink nose sits on a log.,vlm,1
+142,test_images/00143_pretzel/pretzel_01b.jpg,pretzel,A golden pretzel with white salt sprinkles sits on parchment paper.,vlm,1
+143,test_images/00144_pug/pug_09s.jpg,pug,A happy pug with a colorful leash stands on a textured mat.,vlm,1
+144,test_images/00145_punch2/punch2_14s.jpg,punch2,A shiny silver punch tool resting on a wooden surface.,vlm,1
+145,test_images/00146_purse/purse_06s.jpg,purse,A green ostrich-patterned purse with gold hardware sits on a desk.,vlm,1
+146,test_images/00147_radish/radish_10s.jpg,radish,Several fresh radishes with green leaves on a wooden surface.,vlm,1
+147,test_images/00148_raspberry/raspberry_10n.jpg,raspberry,A ripe raspberry with a fuzzy texture hangs from a green stem.,vlm,1
+148,test_images/00149_recorder/recorder_14s.jpg,recorder,An old recorder rests atop vintage sheet music.,vlm,1
+149,test_images/00150_rhinoceros/rhinoceros_09s.jpg,rhinoceros,An elegant rhinoceros stands majestically in golden grasslands.,vlm,1
+150,test_images/00151_robot/robot_02s.jpg,robot,A black and white robot with glowing eyes stands on a carpeted floor.,vlm,1
+151,test_images/00152_rooster/rooster_03s.jpg,rooster,An elegant rooster with vibrant red comb and blue feathers stands proudly in a grassy field.,vlm,1
+152,test_images/00153_rug/rug_09s.jpg,rug,An ornate red rug with intricate patterns lies on a wooden floor.,vlm,1
+153,test_images/00154_sailboat/sailboat_05s.jpg,sailboat,A classic white sailboat glides across the open sea.,vlm,1
+154,test_images/00155_sandal/sandal_03s.jpg,sandal,A tan leather sandal with crisscross straps on a white rug.,vlm,1
+155,test_images/00156_sandpaper/sandpaper_08s.jpg,sandpaper,An unrolled roll of red sandpaper on a wooden surface.,vlm,1
+156,test_images/00157_sausage/sausage_04s.jpg,sausage,A smoked sausage with a reddish-brown casing on parchment paper.,vlm,1
+157,test_images/00158_scallion/scallion_04s.jpg,scallion,Several fresh scallions tied with blue rubber bands.,vlm,1
+158,test_images/00159_scallop/scallop_02s.jpg,scallop,Several golden-brown scallops rest on a white plate with a fresh green salad.,vlm,1
+159,test_images/00160_scooter/scooter_07s.jpg,scooter,An electric scooter with black frame and green accents parked against a yellow wall.,vlm,1
+160,test_images/00161_seagull/seagull_09s.jpg,seagull,A seagull with black and white feathers stands on sandy beach.,vlm,1
+161,test_images/00162_seaweed/seaweed_07s.jpg,seaweed,An underwater view of vibrant seaweed swaying in the sunlight.,vlm,1
+162,test_images/00163_seed/seed_07s.jpg,seed,Several brown flaxseeds on a wooden spoon.,vlm,0
+163,test_images/00164_skateboard/skateboard_01b.jpg,skateboard,An old skateboard rests on a concrete ledge against a grassy hill.,vlm,1
+164,test_images/00165_sled/sled_10s.jpg,sled,A wooden sled with slats rests on a snowy ground.,vlm,1
+165,test_images/00166_sleeping_bag/sleeping_bag_01b.jpg,sleeping_bag,A red and gray sleeping bag rests on a green mat in a grassy campsite.,vlm,1
+166,test_images/00167_slide/slide_04s.jpg,slide,A blue plastic slide with green metal ladder on a grassy lawn.,vlm,1
+167,test_images/00168_slingshot/slingshot_07s.jpg,slingshot,An old wooden slingshot with a black rubber band lies on a brown surface.,vlm,1
+168,test_images/00169_snowshoe/snowshoe_04s.jpg,snowshoe,Two yellow snowshoes with black straps on a wooden floor.,vlm,1
+169,test_images/00170_spatula/spatula_08s.jpg,spatula,An aluminum spatula with slotted design rests on a wooden surface.,vlm,1
+170,test_images/00171_spoon/spoon_04s.jpg,spoon,A shiny silver spoon resting on a wooden surface.,vlm,1
+171,test_images/00172_station_wagon/station_wagon_04s.jpg,station_wagon,A classic red station wagon parked in front of a modern building.,vlm,1
+172,test_images/00173_stethoscope/stethoscope_11s.jpg,stethoscope,A silver stethoscope with black earpieces lies on a white surface.,vlm,1
+173,test_images/00174_strawberry/strawberry_09n.jpg,strawberry,A ripe red strawberry nestled among green leaves.,vlm,1
+174,test_images/00175_submarine/submarine_09s.jpg,submarine,A sleek black submarine glides through the misty waters.,vlm,1
+175,test_images/00176_suit/suit_13s.jpg,suit,A sleek gray suit with a crisp white shirt and tie.,vlm,1
+176,test_images/00177_t-shirt/t-shirt_15s.jpg,t-shirt,"An off-white t-shirt with a ""Washington DC Triathlon"" logo hangs on a wooden hanger.",vlm,1
+177,test_images/00178_table/table_07s.jpg,table,An antique wooden table with turned legs and a single drawer.,vlm,1
+178,test_images/00179_taillight/taillight_08s.jpg,taillight,A shiny chrome taillight on a vibrant pink car.,vlm,1
+179,test_images/00180_tape_recorder/tape_recorder_01b.jpg,tape_recorder,A vintage black tape recorder with orange accents and a cassette tape.,vlm,1
+180,test_images/00181_television/television_12s.jpg,television,A silver CRT television with a wooden stand and cables.,vlm,1
+181,test_images/00182_tiara/tiara_07s.jpg,tiara,An elegant tiara adorned with red gemstones and sparkling crystals.,vlm,1
+182,test_images/00183_tick/tick_06s.jpg,tick,An engorged tick clings to human skin.,vlm,1
+183,test_images/00184_tomato_sauce/tomato_sauce_02s.jpg,tomato_sauce,An aromatic tomato sauce simmering in a stainless steel pot.,vlm,1
+184,test_images/00185_tongs/tongs_12s.jpg,tongs,An elegant black and silver tongs with a scalloped edge rests on a bamboo mat.,vlm,1
+185,test_images/00186_tool/tool_10s.jpg,tool,Several tools neatly arranged on a concrete floor.,vlm,1
+186,test_images/00187_top_hat/top_hat_13s.jpg,top_hat,A black top hat rests on a red velvet armchair.,vlm,1
+187,test_images/00188_treadmill/treadmill_11s.jpg,treadmill,A sleek black treadmill sits on a patterned rug in a cozy living room.,vlm,1
+188,test_images/00189_tube_top/tube_top_11s.jpg,tube_top,A black and gold striped tube top on a mannequin.,vlm,1
+189,test_images/00190_turkey/turkey_01s.jpg,turkey,A turkey with vibrant red and white feathers strutting proudly.,vlm,1
+190,test_images/00191_unicycle/unicycle_10s.jpg,unicycle,A unicycle with a white frame and black tires lies on a sandy surface.,vlm,1
+191,test_images/00192_vise/vise_11s.jpg,vise,An old-fashioned red vise with a metal base and adjustable handle.,vlm,1
+192,test_images/00193_volleyball/volleyball_10s.jpg,volleyball,An orange and blue volleyball rests on sandy beach.,vlm,1
+193,test_images/00194_wallpaper/wallpaper_01b.jpg,wallpaper,"An ornate damask wallpaper adorns the wall, complementing the wooden floor.",vlm,1
+194,test_images/00195_walnut/walnut_02s.jpg,walnut,A cracked walnut revealing its nutty kernel.,vlm,1
+195,test_images/00196_wheat/wheat_05n.jpg,wheat,An ear of golden wheat sways in the breeze under a clear blue sky.,vlm,1
+196,test_images/00197_wheelchair/wheelchair_02s.jpg,wheelchair,A worn wheelchair with blue fabric sits on a gray pavement.,vlm,1
+197,test_images/00198_windshield/windshield_09s.jpg,windshield,An empty white car's windshield reflects the bare trees and suburban street.,vlm,1
+198,test_images/00199_wine/wine_05s.jpg,wine,"Two elegant wine glasses filled with red wine, set against a lush green backdrop.",vlm,1
+199,test_images/00200_wok/wok_12s.jpg,wok,An elegant black wok with wooden handles rests on a gray surface.,vlm,1

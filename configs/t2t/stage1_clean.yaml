@@ -1,0 +1,21 @@
+_base_: base.yaml
+# Stage 1（干净协议）：lr=1e-4 (论文 Section 5.2), loss=0.5*CE+0.5*MSE (论文 Eq. 1), val 全量不丢弃
+
+protocol: clean
+
+experiment:
+  name: channelnet_clean_seed42
+
+train:
+  device: auto
+  batch_size: 16
+  epochs: 100
+  lr: 1.0e-4
+  weight_decay: 0.001
+  max_grad_norm: 0.3
+  warmup_ratio: 0.3
+  lr_scheduler_type: constant
+  mse_weight: 0.5
+  ce_weight: 0.5
+  val_drop_last: false
+  val_shuffle: false

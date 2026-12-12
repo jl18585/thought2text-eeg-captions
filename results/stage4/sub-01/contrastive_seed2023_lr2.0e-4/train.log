@@ -1,0 +1,37 @@
+00:31:52 | INFO | run=contrastive_seed2023_lr2.0e-4 route=contrastive seed=2023 device=cuda torch=2.14.1+cu126
+00:32:03 | INFO | train (15800, 1, 63, 250) val (740, 1, 63, 250) split={'seed': 2023, 'mode': 'condition', 'n_train': 15800, 'n_val': 740, 'train_hash': 'b0722a42eb885c88', 'val_hash': 'cf85c979b669ac6b'}
+00:32:04 | INFO | baselines: {'mean_predictor_val_cos': 0.7314957976341248, 'mean_predictor_val_mse': 0.0006992300623096526, 'target_pair_cos_val': 0.535085916519165, 'chance_val_top1': 0.0013513513513513514, 'chance_val_mrr': 0.009708839695400331, 'chance_val_median_rank': 370.5}
+00:32:04 | INFO | EEGAligner params: 1,802,496 (flatten dim 1440)
+00:32:06 | INFO | lr=0.0002 schedule=cosine warmup_steps=246 min_lr_ratio=0.01 steps/epoch=123 | select_by=val_top5 (max) early_stop={'patience': 10, 'min_epochs': 15, 'min_delta': 0.0}
+00:32:09 | INFO | ep   1 | lr 1.00e-04 | train 4.9095 | val 4.7639 | val top1 0.004 top5 0.019 mrr 0.016 | trsub top5 0.028 | cos 0.009  *best
+00:32:11 | INFO | ep   2 | lr 2.00e-04 | train 4.5323 | val 4.2692 | val top1 0.007 top5 0.046 mrr 0.039 | trsub top5 0.107 | cos 0.071  *best
+00:32:13 | INFO | ep   3 | lr 2.00e-04 | train 4.1507 | val 4.0880 | val top1 0.018 top5 0.086 mrr 0.063 | trsub top5 0.147 | cos 0.091  *best
+00:32:14 | INFO | ep   4 | lr 1.99e-04 | train 3.9699 | val 4.0022 | val top1 0.026 top5 0.096 mrr 0.074 | trsub top5 0.191 | cos 0.100  *best
+00:32:16 | INFO | ep   5 | lr 1.97e-04 | train 3.8481 | val 3.9565 | val top1 0.023 top5 0.105 mrr 0.078 | trsub top5 0.231 | cos 0.103  *best
+00:32:18 | INFO | ep   6 | lr 1.95e-04 | train 3.7646 | val 3.9261 | val top1 0.026 top5 0.120 mrr 0.083 | trsub top5 0.269 | cos 0.106  *best
+00:32:19 | INFO | ep   7 | lr 1.92e-04 | train 3.6942 | val 3.9019 | val top1 0.032 top5 0.122 mrr 0.088 | trsub top5 0.288 | cos 0.110  *best
+00:32:21 | INFO | ep   8 | lr 1.88e-04 | train 3.6364 | val 3.8829 | val top1 0.028 top5 0.127 mrr 0.088 | trsub top5 0.309 | cos 0.112  *best
+00:32:23 | INFO | ep   9 | lr 1.84e-04 | train 3.5799 | val 3.8545 | val top1 0.030 top5 0.126 mrr 0.091 | trsub top5 0.334 | cos 0.113  (no gain x1)
+00:32:25 | INFO | ep  10 | lr 1.79e-04 | train 3.5333 | val 3.8425 | val top1 0.034 top5 0.132 mrr 0.094 | trsub top5 0.364 | cos 0.114  *best
+00:32:27 | INFO | ep  11 | lr 1.74e-04 | train 3.4894 | val 3.8268 | val top1 0.031 top5 0.135 mrr 0.096 | trsub top5 0.388 | cos 0.118  *best
+00:32:28 | INFO | ep  12 | lr 1.68e-04 | train 3.4475 | val 3.8116 | val top1 0.038 top5 0.134 mrr 0.101 | trsub top5 0.420 | cos 0.118  (no gain x1)
+00:32:30 | INFO | ep  13 | lr 1.62e-04 | train 3.4067 | val 3.8114 | val top1 0.031 top5 0.138 mrr 0.098 | trsub top5 0.426 | cos 0.118  *best
+00:32:32 | INFO | ep  14 | lr 1.55e-04 | train 3.3745 | val 3.7954 | val top1 0.035 top5 0.150 mrr 0.102 | trsub top5 0.447 | cos 0.120  *best
+00:32:33 | INFO | ep  15 | lr 1.48e-04 | train 3.3344 | val 3.7919 | val top1 0.036 top5 0.139 mrr 0.102 | trsub top5 0.462 | cos 0.120  (no gain x1)
+00:32:35 | INFO | ep  16 | lr 1.41e-04 | train 3.3037 | val 3.7906 | val top1 0.032 top5 0.145 mrr 0.100 | trsub top5 0.480 | cos 0.120  (no gain x2)
+00:32:37 | INFO | ep  17 | lr 1.33e-04 | train 3.2739 | val 3.7819 | val top1 0.036 top5 0.147 mrr 0.103 | trsub top5 0.496 | cos 0.120  (no gain x3)
+00:32:38 | INFO | ep  18 | lr 1.25e-04 | train 3.2474 | val 3.7884 | val top1 0.030 top5 0.136 mrr 0.098 | trsub top5 0.519 | cos 0.120  (no gain x4)
+00:32:40 | INFO | ep  19 | lr 1.17e-04 | train 3.2189 | val 3.7765 | val top1 0.034 top5 0.143 mrr 0.102 | trsub top5 0.541 | cos 0.121  (no gain x5)
+00:32:42 | INFO | ep  20 | lr 1.09e-04 | train 3.1933 | val 3.7679 | val top1 0.031 top5 0.153 mrr 0.102 | trsub top5 0.553 | cos 0.121  *best
+00:32:43 | INFO | ep  21 | lr 1.01e-04 | train 3.1693 | val 3.7725 | val top1 0.030 top5 0.146 mrr 0.101 | trsub top5 0.542 | cos 0.121  (no gain x1)
+00:32:45 | INFO | ep  22 | lr 9.29e-05 | train 3.1443 | val 3.7644 | val top1 0.036 top5 0.141 mrr 0.103 | trsub top5 0.558 | cos 0.122  (no gain x2)
+00:32:47 | INFO | ep  23 | lr 8.48e-05 | train 3.1283 | val 3.7599 | val top1 0.039 top5 0.141 mrr 0.106 | trsub top5 0.584 | cos 0.122  (no gain x3)
+00:32:48 | INFO | ep  24 | lr 7.68e-05 | train 3.1059 | val 3.7620 | val top1 0.035 top5 0.146 mrr 0.105 | trsub top5 0.600 | cos 0.124  (no gain x4)
+00:32:50 | INFO | ep  25 | lr 6.89e-05 | train 3.0905 | val 3.7697 | val top1 0.034 top5 0.147 mrr 0.103 | trsub top5 0.611 | cos 0.122  (no gain x5)
+00:32:52 | INFO | ep  26 | lr 6.13e-05 | train 3.0700 | val 3.7618 | val top1 0.036 top5 0.147 mrr 0.105 | trsub top5 0.612 | cos 0.122  (no gain x6)
+00:32:53 | INFO | ep  27 | lr 5.39e-05 | train 3.0547 | val 3.7593 | val top1 0.038 top5 0.142 mrr 0.105 | trsub top5 0.622 | cos 0.123  (no gain x7)
+00:32:55 | INFO | ep  28 | lr 4.69e-05 | train 3.0436 | val 3.7606 | val top1 0.034 top5 0.138 mrr 0.103 | trsub top5 0.635 | cos 0.123  (no gain x8)
+00:32:57 | INFO | ep  29 | lr 4.02e-05 | train 3.0284 | val 3.7586 | val top1 0.039 top5 0.146 mrr 0.106 | trsub top5 0.649 | cos 0.123  (no gain x9)
+00:32:58 | INFO | ep  30 | lr 3.40e-05 | train 3.0207 | val 3.7594 | val top1 0.039 top5 0.142 mrr 0.108 | trsub top5 0.647 | cos 0.123  (no gain x10)
+00:32:58 | INFO | early stop at epoch 30: val_top5 has not improved for 10 epochs
+00:32:59 | INFO | done: best epoch 20 (val_top5=0.1527), stop=early_stop, epochs run 30; results -> /scratch/NETID/b2l/results/stage4/sub-01/contrastive_seed2023_lr2.0e-4

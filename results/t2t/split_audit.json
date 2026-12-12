@@ -1,0 +1,530 @@
+{
+  "n_records": 11965,
+  "n_images": 1996,
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "A": {
+    "subject_runs": 6,
+    "records_per_subject": {
+      "1": 1985,
+      "2": 1996,
+      "3": 1996,
+      "4": 1996,
+      "5": 1996,
+      "6": 1996
+    },
+    "global_index_range_per_subject": {
+      "1": [
+        1996,
+        3980
+      ],
+      "2": [
+        7973,
+        9968
+      ],
+      "3": [
+        5977,
+        7972
+      ],
+      "4": [
+        0,
+        1995
+      ],
+      "5": [
+        9969,
+        11964
+      ],
+      "6": [
+        3981,
+        5976
+      ]
+    },
+    "duplicate_subject_image_pairs": 0,
+    "bad_length_per_subject": {
+      "1": 5,
+      "2": 4,
+      "3": 4,
+      "4": 2,
+      "5": 5,
+      "6": 5
+    },
+    "positions_with_same_image_as_first_subject": {
+      "1": 1985,
+      "2": 247,
+      "3": 247,
+      "4": 247,
+      "5": 247,
+      "6": 247
+    }
+  },
+  "B": {
+    "n_split_variants": 6,
+    "sizes": {
+      "train": 7970,
+      "val": 1998,
+      "test": 1997
+    },
+    "index_min": 0,
+    "index_max": 11964,
+    "indices_in_two_parts": 0,
+    "distinct_indices": 11965,
+    "images": {
+      "train": 1330,
+      "val": 333,
+      "test": 333
+    },
+    "image_overlap": {
+      "train&val": 0,
+      "test&train": 0,
+      "test&val": 0
+    },
+    "records_not_in_any_part": 0,
+    "per_subject": {
+      "1": {
+        "train": 1320,
+        "test": 332,
+        "val": 333
+      },
+      "2": {
+        "train": 1330,
+        "test": 333,
+        "val": 333
+      },
+      "3": {
+        "train": 1330,
+        "test": 333,
+        "val": 333
+      },
+      "4": {
+        "train": 1330,
+        "test": 333,
+        "val": 333
+      },
+      "5": {
+        "train": 1330,
+        "test": 333,
+        "val": 333
+      },
+      "6": {
+        "train": 1330,
+        "test": 333,
+        "val": 333
+      }
+    },
+    "classes_per_part": {
+      "train": 40,
+      "val": 40,
+      "test": 40
+    }
+  },
+  "C": {
+    "n_split_variants": 1,
+    "sizes": {
+      "train": 669,
+      "val": 167,
+      "test": 164
+    },
+    "index_min": 0,
+    "index_max": 999,
+    "indices_in_two_parts": 0,
+    "distinct_indices": 1000,
+    "max_index_vs_smallest_subject": [
+      999,
+      1985
+    ],
+    "index_gaps": 0,
+    "first_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "D": {
+    "1": {
+      "kept": {
+        "train": 667,
+        "val": 166,
+        "test": 163
+      },
+      "out_of_range": 0,
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 497,
+          "test": 88,
+          "val": 82
+        },
+        "val": {
+          "val": 66,
+          "train": 82,
+          "test": 18
+        },
+        "test": {
+          "test": 57,
+          "train": 87,
+          "val": 19
+        }
+      },
+      "test_pictures_by_all_split_part": {
+        "test": 57,
+        "train": 87,
+        "val": 19
+      },
+      "classes_in_test": 39
+    },
+    "2": {
+      "kept": {
+        "train": 667,
+        "val": 167,
+        "test": 163
+      },
+      "out_of_range": 0,
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 667
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 163
+        }
+      },
+      "test_pictures_by_all_split_part": {
+        "test": 163
+      },
+      "classes_in_test": 40
+    },
+    "3": {
+      "kept": {
+        "train": 668,
+        "val": 166,
+        "test": 164
+      },
+      "out_of_range": 0,
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 668
+        },
+        "val": {
+          "val": 166
+        },
+        "test": {
+          "test": 164
+        }
+      },
+      "test_pictures_by_all_split_part": {
+        "test": 164
+      },
+      "classes_in_test": 40
+    },
+    "4": {
+      "kept": {
+        "train": 669,
+        "val": 167,
+        "test": 164
+      },
+      "out_of_range": 0,
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 669
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 164
+        }
+      },
+      "test_pictures_by_all_split_part": {
+        "test": 164
+      },
+      "classes_in_test": 40
+    },
+    "5": {
+      "kept": {
+        "train": 668,
+        "val": 167,
+        "test": 162
+      },
+      "out_of_range": 0,
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 668
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 162
+        }
+      },
+      "test_pictures_by_all_split_part": {
+        "test": 162
+      },
+      "classes_in_test": 40
+    },
+    "6": {
+      "kept": {
+        "train": 668,
+        "val": 167,
+        "test": 161
+      },
+      "out_of_range": 0,
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 668
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 161
+        }
+      },
+      "test_pictures_by_all_split_part": {
+        "test": 161
+      },
+      "classes_in_test": 40
+    }
+  },
+  "F": {
+    "1": {
+      "kept": {
+        "train": 663,
+        "val": 166,
+        "test": 161
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 663
+        },
+        "val": {
+          "val": 166
+        },
+        "test": {
+          "test": 161
+        }
+      },
+      "same_trials_as_positional_reading": {
+        "train": false,
+        "val": false,
+        "test": false
+      },
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      }
+    },
+    "2": {
+      "kept": {
+        "train": 667,
+        "val": 167,
+        "test": 163
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 667
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 163
+        }
+      },
+      "same_trials_as_positional_reading": {
+        "train": true,
+        "val": true,
+        "test": true
+      },
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      }
+    },
+    "3": {
+      "kept": {
+        "train": 668,
+        "val": 166,
+        "test": 164
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 668
+        },
+        "val": {
+          "val": 166
+        },
+        "test": {
+          "test": 164
+        }
+      },
+      "same_trials_as_positional_reading": {
+        "train": true,
+        "val": true,
+        "test": true
+      },
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      }
+    },
+    "4": {
+      "kept": {
+        "train": 669,
+        "val": 167,
+        "test": 164
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 669
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 164
+        }
+      },
+      "same_trials_as_positional_reading": {
+        "train": true,
+        "val": true,
+        "test": true
+      },
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      }
+    },
+    "5": {
+      "kept": {
+        "train": 668,
+        "val": 167,
+        "test": 162
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 668
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 162
+        }
+      },
+      "same_trials_as_positional_reading": {
+        "train": true,
+        "val": true,
+        "test": true
+      },
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      }
+    },
+    "6": {
+      "kept": {
+        "train": 668,
+        "val": 167,
+        "test": 161
+      },
+      "where_in_all_split": {
+        "train": {
+          "train": 668
+        },
+        "val": {
+          "val": 167
+        },
+        "test": {
+          "test": 161
+        }
+      },
+      "same_trials_as_positional_reading": {
+        "train": true,
+        "val": true,
+        "test": true
+      },
+      "picture_overlap_within_subject": {
+        "train&val": 0,
+        "test&train": 0,
+        "test&val": 0
+      }
+    }
+  },
+  "E": {
+    "all_indices_valid": true,
+    "subjects": {
+      "train": {
+        "4": 669
+      },
+      "val": {
+        "4": 167
+      },
+      "test": {
+        "4": 164
+      }
+    },
+    "where_in_all_split": {
+      "train": {
+        "train": 669
+      },
+      "val": {
+        "val": 167
+      },
+      "test": {
+        "test": 164
+      }
+    }
+  }
+}

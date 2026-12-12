@@ -1,0 +1,21 @@
+_base_: stage4_base.yaml
+
+# 阶段④的第三种做法：一个 EEG 编码器，两个输出，各管一件事（思路来自 MindEye：检索和“落到图片向量空间”不共用同一个向量）。
+#   - 检索头（原来的 Projector）：对比损失，只负责把正确图片排在前面；
+#   - 映射头（新加的小 MLP）：预测“这张图片的向量相对平均图片向量偏到哪里”，负责落在图片向量所在的位置。
+# 给 Adapter 用的向量 = 平均图片向量 + α × 典型距离 × 映射头预测的方向（见 EEGAligner.to_picture_space）。
+experiment:
+  tag: v3_dual
+
+model:
+  map_head:
+    input: features        # features = 编码器输出（1440 维）；embedding = Projector 输出（768 维）
+    hidden: 1024
+    dropout: 0.5
+
+loss:
+  route: dual
+  map:
+    weight: 5.0            # 总损失 = 对比损失 + weight × 映射损失
+    kind: mse_cos          # mse：相对平方误差（1 = “永远预测平均向量”）；cos：只看方向；mse_cos：两者相加
+    detach: false          # true = 映射损失不更新编码器，只训练映射头

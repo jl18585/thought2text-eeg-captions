@@ -1,0 +1,7 @@
+00:07:01 | INFO | Test split (all): n=1987 (dropped_by_len=10) | variants=['ALL', 'NO_STAGE2', 'ONLY_EEG', 'ONLY_OBJ', 'OBJ+RAND_EMB']
+00:07:10 | INFO | Stage-1 test classification accuracy (all, n=1987): 0.5788
+00:26:26 | INFO | [ALL         ] n=1987 cls_acc=0.579 exp_hit=0.486 pred_hit=0.834 refuse=0.000 leak=0.000 (1156.7s)
+00:45:39 | INFO | [NO_STAGE2   ] n=1987 cls_acc=0.579 exp_hit=0.463 pred_hit=0.775 refuse=0.000 leak=0.000 (1153.1s)
+01:06:21 | INFO | [ONLY_EEG    ] n=1987 cls_acc=0.579 exp_hit=0.100 pred_hit=0.123 refuse=0.001 leak=0.000 (1241.4s)
+01:37:12 | INFO | [ONLY_OBJ    ] n=1987 cls_acc=0.579 exp_hit=0.477 pred_hit=0.794 refuse=0.000 leak=1.000 (1851.1s)
+02:10:07 | INFO | [OBJ+RAND_EMB] n=1987 cls_acc=0.579 exp_hit=0.465 pred_hit=0.796 refuse=0.000 leak=0.000 (1975.1s)

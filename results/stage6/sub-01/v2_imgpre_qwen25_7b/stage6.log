@@ -1,0 +1,24 @@
+05:23:15 | INFO | LLM Qwen/Qwen2.5-7B-Instruct | prompt mode chat_template | rendered prompt: '<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n'
+05:23:15 | INFO | tokens before the EEG position (24): ['<|im_start|>', 'system', 'Ċ', 'You', 'Ġare', 'ĠQ', 'wen', ',', 'Ġcreated', 'Ġby', 'ĠAlibaba', 'ĠCloud', '.', 'ĠYou', 'Ġare', 'Ġa', 'Ġhelpful', 'Ġassistant', '.', '<|im_end|>', 'Ċ', '<|im_start|>', 'user', 'Ċ']
+05:23:15 | INFO | tokens after the EEG position (12): ['Describe', 'Ġthe', 'Ġimage', 'Ġin', 'Ġone', 'Ġsentence', '.', '<|im_end|>', 'Ċ', '<|im_start|>', 'assistant', 'Ċ'] | end token '<|im_end|>' (id 151645)
+05:23:27 | INFO | captions qwen25vl7b_train.csv: train 15800 (mean 14.2 tokens incl. end, max 28, truncated 0), val 740 (truncated 0)
+05:23:27 | INFO | example: acorn -> 'Several acorns with rough, textured caps scattered on a light surface.'
+05:24:51 | INFO | LLM loaded in 84s on cuda (torch.bfloat16); input dim 3584; vocabulary 152064; token-embedding length median 0.8588 mean 0.7907; all parameters frozen
+05:24:55 | INFO | baseline, instruction only (no EEG position): val loss 6.2179, token acc 0.347; shuffled-EEG control: 0 of 740 pairs share a concept
+06:13:33 | INFO | 
+# Stage 6 — adapters `v2_imgpre_qwen25_7b` (sub-01)
+
+Validation split (740 conditions never used to train the EEG models or the adapters). Loss = mean cross-entropy per caption token (lower is better). The test split is not used here.
+
+| route | run | best step | val loss | shuffled EEG | mean vector | no EEG position | gap (shuffled − real) | samples where real < shuffled | token acc | object named (real / shuffled) | word F1 (real / shuffled) | distinct captions | stop |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| image | `image_clip_vitl14` | 2250 / 2465 | 1.5677 | 3.7854 | 3.2766 | 6.2179 | +2.2177 | 100.0% | 0.617 | 393 / 0 of 740 | 0.440 / 0.198 | 736 / 740 | max_epochs |
+| contrastive | `contrastive_seed2023_lr2.0e-4` | 2465 / 2465 | 2.3027 | 2.5606 | 2.4328 | 6.2179 | +0.2579 | 77.8% | 0.517 | 7 / 0 of 740 | 0.241 / 0.206 | 607 / 740 | max_epochs |
+| mse | `mse_seed2023_lr2.0e-4` | 2465 / 2465 | 2.1989 | 2.3471 | 2.2767 | 6.2179 | +0.1481 | 78.4% | 0.530 | 5 / 1 of 740 | 0.236 / 0.215 | 333 / 740 | max_epochs |
+
+- **shuffled EEG**: every sample gets the EEG vector of a sample showing a different object. If the loss does not get worse, the soft prompt carries no sample-specific information.
+- **mean vector**: every sample gets the same average training EEG vector.
+- **no EEG position**: the frozen LLM with the instruction only (no adapter).
+- **object named**: number of generated captions that contain the object name as a whole word; **word F1**: bag-of-words overlap with the reference caption. Both are quick checks on validation; stage 8 does the full evaluation on test.
+
+06:13:33 | INFO | files -> /scratch/NETID/b2l/results/stage6/sub-01/v2_imgpre_qwen25_7b

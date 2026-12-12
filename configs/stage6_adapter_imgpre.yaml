@@ -1,0 +1,11 @@
+_base_: stage6_adapter.yaml
+
+# 阶段⑥的变体：先用图片向量教 Adapter，再换成 EEG（Thought2Text 的做法）。
+#   第 1 步：用 CLIP 图片向量（单位长度，和 EEG 向量同一个 768 维空间）训练一个 Adapter，配方与原来完全相同；
+#   第 2 步：每条路线从这个 Adapter 出发，用自己的 EEG 向量继续训练，配方也完全相同。
+# 和 v1_qwen25_7b 相比只有“Adapter 的初始值”不同，所以两组结果可以直接比较。
+# 阶段⑦⑧用同一个 tag：python scripts/stage7_generate.py --tag v2_imgpre_qwen25_7b（stage8 同理）。
+adapter:
+  tag: v2_imgpre_qwen25_7b
+  image_pretrain:
+    enabled: true

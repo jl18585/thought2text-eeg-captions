@@ -1,0 +1,144 @@
+{
+  "stage": "t2t_stage23",
+  "tag": "t2t_v1",
+  "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+  "protocol": "author",
+  "scope": "all",
+  "subject": 0,
+  "mode": "all",
+  "no_stage2": false,
+  "select_checkpoint": "last",
+  "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "stage1_checkpoint_sha256": "8d9ca2f058287614eed462c63f19a29fd2cff9d7f857d775c6658ba94d7f516c",
+  "stage2": {
+    "skipped": false,
+    "reused_from": null,
+    "train_audit": {
+      "n_examples": 7959,
+      "total_truncated_prefix_tokens": 0,
+      "total_truncated_suffix_tokens": 7959
+    },
+    "val_audit": {
+      "n_examples": 1994,
+      "total_truncated_prefix_tokens": 0,
+      "total_truncated_suffix_tokens": 1994
+    },
+    "history": [
+      {
+        "epoch": 0,
+        "train_loss": NaN,
+        "val_loss": 5.4355750198708614,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 1,
+        "train_loss": 5.198588388546612,
+        "val_loss": 4.6351522318458365,
+        "lr": 1.3475935828877008e-05
+      },
+      {
+        "epoch": 2,
+        "train_loss": 4.0410577751980945,
+        "val_loss": 3.609748220969825,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.204999442071742,
+        "val_loss": 2.9726309761957994,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.730405780631052,
+        "val_loss": 2.7850144846867413,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.5424272836573887,
+        "val_loss": 2.7172707829814975,
+        "lr": 2e-05
+      }
+    ],
+    "checkpoint_used": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/stage2_shared/projector_last.pt"
+  },
+  "stage3": {
+    "train_filter": {
+      "n_total": 7959,
+      "n_correct": 6769,
+      "cls_accuracy": 0.8504837291116975,
+      "filter_correct_only": true,
+      "encoder_eval_mode": false,
+      "n_kept": 6769,
+      "kept_ratio": 0.8504837291116975
+    },
+    "val_filter": {
+      "n_total": 1994,
+      "n_correct": 1077,
+      "cls_accuracy": 0.5401203610832498,
+      "filter_correct_only": true,
+      "encoder_eval_mode": false,
+      "n_kept": 1077,
+      "kept_ratio": 0.5401203610832498
+    },
+    "train_audit": {
+      "n_examples": 6769,
+      "total_truncated_prefix_tokens": 0,
+      "total_truncated_suffix_tokens": 6769
+    },
+    "val_audit": {
+      "n_examples": 1077,
+      "total_truncated_prefix_tokens": 0,
+      "total_truncated_suffix_tokens": 1077
+    },
+    "history": [
+      {
+        "epoch": 0,
+        "train_loss": NaN,
+        "val_loss": 3.9744379172860858,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 1,
+        "train_loss": 3.644129250348319,
+        "val_loss": 3.2982095241989375,
+        "lr": 1.3459119496855346e-05
+      },
+      {
+        "epoch": 2,
+        "train_loss": 3.0178820754337536,
+        "val_loss": 2.889121019297877,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.7555395970671452,
+        "val_loss": 2.745282365308388,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.6433643302737115,
+        "val_loss": 2.6753800610424525,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.5773251338489795,
+        "val_loss": 2.636168163577605,
+        "lr": 2e-05
+      }
+    ]
+  },
+  "checkpoint_last": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/all/projector_last.pt",
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/all/projector_best.pt",
+  "checkpoint_selected": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/all/projector_last.pt",
+  "seconds": 875.1,
+  "git": {
+    "commit": "cb5264bc9b68a3a5a9aea05de26ad160ae27cc15",
+    "branch": "feat/t2t-repro",
+    "dirty": true
+  },
+  "created": "2026-11-27 23:43:49"
+}

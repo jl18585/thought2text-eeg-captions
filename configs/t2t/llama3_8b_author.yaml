@@ -1,0 +1,27 @@
+_base_: base.yaml
+# Meta-Llama-3-8B-Instruct · Thought2Text 作者原版协议（author）
+
+protocol: author
+
+stage1:
+  checkpoint: ${B2L_ROOT}/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt
+
+llm:
+  name: meta-llama/Meta-Llama-3-8B-Instruct
+  dtype: bfloat16
+  device: auto
+  load_in_8bit: false
+  gradient_checkpointing: true
+
+train:
+  n_soft_tokens: 1
+  batch_size: 16
+  gradient_accumulation_steps: 4
+  epochs_image: 5
+  epochs_eeg: 5
+  lr: 2.0e-5
+  weight_decay: 0.001
+  warmup_ratio: 0.3
+  lr_scheduler_type: constant
+  max_grad_norm: 0.3
+  select_checkpoint: last

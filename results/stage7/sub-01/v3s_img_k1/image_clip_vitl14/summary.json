@@ -1,0 +1,88 @@
+{
+  "name": "image_clip_vitl14",
+  "route": "image",
+  "tag": "v3s_img_k1",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "decoding": {
+    "method": "greedy (most likely token at every step)",
+    "max_new_tokens": 40,
+    "end_token": "<|im_end|>",
+    "loop": "own token-by-token loop without cache",
+    "identical_to_hf_generate": "4 of 8"
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "adapter_checkpoint": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v3s_img_k1/image_clip_vitl14/adapter_best.pt",
+  "adapter_checkpoint_sha256": "f99e4ec5cc10f6aaa14fee5ccf5adc9bd1a60e86053b2742f731ce77ad23060a",
+  "adapter_step": 1750,
+  "source": "image",
+  "n_soft_tokens": 1,
+  "eeg_checkpoint": null,
+  "eeg_checkpoint_sha256": null,
+  "eeg_checkpoint_epoch": null,
+  "max_abs_diff_to_stage5_vectors": null,
+  "input": {
+    "note": "unit-length CLIP vectors of the test pictures; no EEG is used for this tag"
+  },
+  "text_real": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 200,
+    "distinct_ratio": 1.0,
+    "words_mean": 7.055,
+    "words_min": 4,
+    "words_max": 13,
+    "n_meta_words": 0,
+    "object_rate": 0.405,
+    "tokens_mean": 8.585,
+    "stopped_by_end_token": 200,
+    "stopped_by_length_limit": 0,
+    "mean_token_logprob": -0.49375364412386075,
+    "same_as_mean_vector_caption": 0,
+    "most_common_caption": {
+      "text": "A ship is docked at a pier.",
+      "count": 1
+    }
+  },
+  "text_shuffled_eeg": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 200,
+    "distinct_ratio": 1.0,
+    "words_mean": 7.075,
+    "words_min": 4,
+    "words_max": 13,
+    "n_meta_words": 0,
+    "object_rate": 0.0,
+    "tokens_mean": 8.605,
+    "stopped_by_end_token": 200,
+    "stopped_by_length_limit": 0,
+    "mean_token_logprob": -0.49341117339855123,
+    "same_as_mean_vector_caption": 0,
+    "most_common_caption": {
+      "text": "A brown striped dog stands on the dirt.",
+      "count": 1
+    }
+  },
+  "identical_to_shuffled": 0,
+  "mean_vector_caption": "A chandelier hangs from the ceiling.",
+  "soft_prompt": {
+    "norm_mean": 2.5794837474823,
+    "pair_cos": 0.9118539690971375
+  },
+  "seconds": 19.2,
+  "protocol": "forward pass only; adapters chosen on the validation split; test reference captions not read; generated once",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "17c847d81c8313f8cb4f1a3ef12ab03fe23c8e19",
+    "branch": "main",
+    "dirty": true
+  },
+  "created": "2026-11-24 04:01:55"
+}

@@ -1,0 +1,10 @@
+22:07:45 | INFO | Loaded LLM=Qwen/Qwen2.5-7B-Instruct (torch.bfloat16 on cuda:0) | protocol=author | scope=subject-6 | mode=all | trainable projector params=1,838,592
+22:07:45 | INFO | Reusing cached Stage-2 projector from /scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/stage2_shared/projector_last.pt
+22:07:48 | INFO | Stage-3 filter stats: train={'n_total': 668, 'n_correct': 529, 'cls_accuracy': 0.7919161676646707, 'filter_correct_only': True, 'encoder_eval_mode': False, 'n_kept': 529, 'kept_ratio': 0.7919161676646707} | val={'n_total': 167, 'n_correct': 81, 'cls_accuracy': 0.48502994011976047, 'filter_correct_only': True, 'encoder_eval_mode': False, 'n_kept': 81, 'kept_ratio': 0.48502994011976047}
+22:07:49 | INFO | Stage-3 tokenization audit: train={'n_examples': 529, 'total_truncated_prefix_tokens': 529, 'total_truncated_suffix_tokens': 1058} | val={'n_examples': 81, 'total_truncated_prefix_tokens': 81, 'total_truncated_suffix_tokens': 162}
+22:07:49 | INFO | [Stage3-EEG(all)] epoch 0 (init) | val_loss=3.9526
+22:07:55 | INFO | [Stage3-EEG(all)] epoch 1/5 | train_loss=3.7217 | val_loss=3.8424 | lr=1.54e-05
+22:08:02 | INFO | [Stage3-EEG(all)] epoch 2/5 | train_loss=3.5531 | val_loss=3.6544 | lr=2.00e-05
+22:08:09 | INFO | [Stage3-EEG(all)] epoch 3/5 | train_loss=3.3875 | val_loss=3.5222 | lr=2.00e-05
+22:08:15 | INFO | [Stage3-EEG(all)] epoch 4/5 | train_loss=3.2702 | val_loss=3.4092 | lr=2.00e-05
+22:08:22 | INFO | [Stage3-EEG(all)] epoch 5/5 | train_loss=3.1780 | val_loss=3.3242 | lr=2.00e-05

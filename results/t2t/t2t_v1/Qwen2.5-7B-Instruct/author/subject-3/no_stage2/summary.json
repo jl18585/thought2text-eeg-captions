@@ -1,0 +1,94 @@
+{
+  "stage": "t2t_stage23",
+  "tag": "t2t_v1",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "protocol": "author",
+  "scope": "subject-3",
+  "subject": 3,
+  "mode": "no_stage2",
+  "no_stage2": true,
+  "select_checkpoint": "last",
+  "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "stage1_checkpoint_sha256": "8d9ca2f058287614eed462c63f19a29fd2cff9d7f857d775c6658ba94d7f516c",
+  "stage2": {
+    "skipped": true
+  },
+  "stage3": {
+    "train_filter": {
+      "n_total": 668,
+      "n_correct": 623,
+      "cls_accuracy": 0.9326347305389222,
+      "filter_correct_only": true,
+      "encoder_eval_mode": false,
+      "n_kept": 623,
+      "kept_ratio": 0.9326347305389222
+    },
+    "val_filter": {
+      "n_total": 166,
+      "n_correct": 96,
+      "cls_accuracy": 0.5783132530120482,
+      "filter_correct_only": true,
+      "encoder_eval_mode": false,
+      "n_kept": 96,
+      "kept_ratio": 0.5783132530120482
+    },
+    "train_audit": {
+      "n_examples": 623,
+      "total_truncated_prefix_tokens": 623,
+      "total_truncated_suffix_tokens": 1246
+    },
+    "val_audit": {
+      "n_examples": 96,
+      "total_truncated_prefix_tokens": 96,
+      "total_truncated_suffix_tokens": 192
+    },
+    "history": [
+      {
+        "epoch": 0,
+        "train_loss": NaN,
+        "val_loss": 5.7467068036397295,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 1,
+        "train_loss": 5.688263253161781,
+        "val_loss": 5.699054718017578,
+        "lr": 1.4666666666666666e-05
+      },
+      {
+        "epoch": 2,
+        "train_loss": 5.59585694262856,
+        "val_loss": 5.596407969792684,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 3,
+        "train_loss": 5.480095537085282,
+        "val_loss": 5.487663507461548,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 4,
+        "train_loss": 5.350968561674419,
+        "val_loss": 5.365876118342082,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 5,
+        "train_loss": 5.2247175291964885,
+        "val_loss": 5.255739132563273,
+        "lr": 2e-05
+      }
+    ]
+  },
+  "checkpoint_last": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-3/no_stage2/projector_last.pt",
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-3/no_stage2/projector_best.pt",
+  "checkpoint_selected": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-3/no_stage2/projector_last.pt",
+  "seconds": 43.4,
+  "git": {
+    "commit": "cb5264bc9b68a3a5a9aea05de26ad160ae27cc15",
+    "branch": "feat/t2t-repro",
+    "dirty": false
+  },
+  "created": "2026-11-27 22:05:07"
+}

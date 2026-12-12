@@ -1,0 +1,34 @@
+{
+  "tag": "v2_40ep",
+  "subject": "sub-01",
+  "select_by": "val_top5",
+  "select_mode": "max",
+  "selected": {
+    "contrastive": {
+      "name": "contrastive_seed2023_lr2.0e-4",
+      "lr": 0.0002,
+      "best_epoch": 20,
+      "epochs_run": 30,
+      "stop_reason": "early_stop",
+      "val_top5": 0.1527027040719986,
+      "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_seed2023_lr2.0e-4/best.pt",
+      "n_candidates": 1
+    },
+    "mse": {
+      "name": "mse_seed2023_lr2.0e-4",
+      "lr": 0.0002,
+      "best_epoch": 17,
+      "epochs_run": 27,
+      "stop_reason": "early_stop",
+      "val_top5": 0.027027027681469917,
+      "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/mse_seed2023_lr2.0e-4/best.pt",
+      "n_candidates": 1
+    }
+  },
+  "candidates": [
+    "contrastive_seed2023_lr2.0e-4",
+    "mse_seed2023_lr2.0e-4"
+  ],
+  "created": "2026-11-23 00:33:56",
+  "note": "Chosen on the validation split only; the 200 test conditions were not used."
+}

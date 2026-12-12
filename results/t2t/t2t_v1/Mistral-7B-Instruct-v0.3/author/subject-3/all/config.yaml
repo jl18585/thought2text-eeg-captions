@@ -1,0 +1,108 @@
+experiment:
+  output_root: /scratch/NETID/b2l
+  tag: t2t_v1
+  seed: 42
+data:
+  root: /scratch/NETID/b2l/data/raw/thought2text
+  eeg_dataset: /scratch/NETID/b2l/data/raw/thought2text/block/eeg_55_95_std.pth
+  splits_all_path: /scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_all.pth
+  splits_single_path: /scratch/NETID/b2l/data/raw/thought2text/block/block_splits_by_image_single.pth
+  image_dir: /scratch/NETID/b2l/data/raw/thought2text/images
+  clip_model: openai/clip-vit-base-patch32
+  image_variant: sketch
+  clip_cache_path: /scratch/NETID/b2l/data/processed/thought2text/clip_vitb32_sketch.pt
+  clip_batch_size: 64
+  split_num: 0
+  subject: 0
+  time_low: 20
+  time_high: 460
+  len_min: 450
+  len_max: 600
+model:
+  in_channels: 1
+  temp_channels: 10
+  out_channels: 50
+  num_classes: 40
+  embedding_size: 512
+  input_width: 440
+  input_height: 128
+  temporal_dilation_list:
+  - - 1
+    - 1
+  - - 1
+    - 2
+  - - 1
+    - 4
+  - - 1
+    - 8
+  - - 1
+    - 16
+  temporal_kernel:
+  - 1
+  - 33
+  temporal_stride:
+  - 1
+  - 2
+  num_temp_layers: 4
+  num_spatial_layers: 4
+  spatial_stride:
+  - 2
+  - 1
+  num_residual_blocks: 4
+  down_kernel: 3
+  down_stride: 2
+  dropout: 0.2
+protocol: author
+stage1:
+  checkpoint: /scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt
+llm:
+  name: mistralai/Mistral-7B-Instruct-v0.3
+  dtype: bfloat16
+  device: auto
+  load_in_8bit: false
+  gradient_checkpointing: true
+train:
+  n_soft_tokens: 1
+  batch_size: 16
+  gradient_accumulation_steps: 4
+  epochs_image: 5
+  epochs_eeg: 5
+  lr: 2.0e-05
+  weight_decay: 0.001
+  warmup_ratio: 0.3
+  lr_scheduler_type: constant
+  max_grad_norm: 0.3
+  select_checkpoint: last
+_config_path: /scratch/GITHUB_USER/thought2text-eeg-captions/configs/t2t/mistral_7b_v03_author.yaml
+resolved_protocol:
+  stage1:
+    lr: 2.0e-05
+    mse_weight: 1.0
+    ce_weight: 1.0
+    val_drop_last: true
+    val_shuffle: true
+    checkpoint: /scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt
+  prompt:
+    system: You are a helpful assistant.
+    user_with_label: '<image> <label_string> Describe this image in one sentence:'
+    user_only_eeg: '<image> Describe this image in one sentence:'
+    user_only_obj_clean: '<label_string> Describe this image in one sentence:'
+    strip_suffix_on_infer: true
+  tokenization:
+    author_eos_pad_slice: true
+    max_len: 512
+  loss:
+    mask_prompt: false
+  stage3:
+    filter_correct_only: true
+    encoder_eval_during_filter: false
+  decoding:
+    max_new_tokens: 100
+    repetition_penalty: 1.1
+    all_do_sample: false
+    ablation_do_sample: null
+    only_obj_mode: author_buggy
+    rand_emb_mode: uniform_0_1
+  name: author
+subject_effective: 3
+no_stage2: false

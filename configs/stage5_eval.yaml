@@ -1,0 +1,12 @@
+_base_: stage4_base.yaml
+
+# 阶段⑤：用验证集选定的模型在 200 个测试条件上做检索评估（只做前向计算）。
+# 读取 $B2L_ROOT/results/stage4/<subject>/selected_<tag>.json 里每条路线选中的 checkpoint。
+eval:
+  tag: null               # null = 用 experiment.tag
+  ks: [1, 3, 5, 10]
+  n_boot: 10000           # 置信区间的 bootstrap 次数（对测试条件重采样）
+  n_perm: 10000           # “打乱配对”对照的次数
+  seed: 2023
+  device: cpu             # 200 个样本，CPU 足够
+  n_error_cases: 25       # test_errors.md 里列出多少个错误案例

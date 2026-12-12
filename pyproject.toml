@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b2l"
+version = "0.1.0"
+description = "Brain-to-Language: generating visual descriptions from EEG (THINGS-EEG2) with CLIP alignment and LLMs"
+requires-python = ">=3.10"
+authors = [{ name = "Juquan Li" }, { name = "Qiheng Li" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

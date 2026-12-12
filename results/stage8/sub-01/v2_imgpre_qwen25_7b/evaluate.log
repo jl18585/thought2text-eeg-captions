@@ -1,0 +1,37 @@
+06:15:13 | INFO | tag v2_imgpre_qwen25_7b: 9 caption sets x 200 test conditions = 1800 captions; parts ['metrics', 'clipscore', 'judge', 'report']; 0 captions changed by the Thought2Text clean-up
+06:15:23 | INFO | BLEU / ROUGE / METEOR for 1800 captions in 6s
+06:16:07 | INFO | BERTScore in 44s (bert_score 0.3.12)
+06:16:22 | INFO | CLIPScore for 1800 captions (668 distinct texts)
+06:18:55 | INFO | judge microsoft/phi-4 loaded in 153s on cuda (torch.bfloat16)
+06:18:57 | INFO | judge 16/1782 | '```json\n{"fluency": 5, "adequacy": 5}\n```'
+06:19:27 | INFO | judge 336/1782 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+06:19:58 | INFO | judge 656/1782 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+06:20:29 | INFO | judge 976/1782 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+06:21:00 | INFO | judge 1296/1782 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+06:21:30 | INFO | judge 1616/1782 | '```json\n{"fluency": 5, "adequacy": 1}\n```'
+06:21:47 | INFO | judge: 1782 distinct pairs rated in 172s; 0 of 1800 rows could not be parsed
+06:21:48 | INFO | 
+# Stage 8 — caption evaluation, `v2_imgpre_qwen25_7b` (sub-01)
+
+200 test conditions; every caption is scored against the reference caption of the picture the subject saw (metrics as in Thought2Text: https://github.com/abhijitmishra/Thought2Text (eval/*.ipynb)). BLEU, ROUGE and METEOR are shown ×100; BERTScore is 0–1; fluency and adequacy are 1–5, rated by `microsoft/phi-4`; CLIPScore compares the caption with the picture itself. **object named** = number of the 200 captions that contain the object name as a whole word.
+
+| caption set | ROUGE-1 | ROUGE-2 | ROUGE-L | BLEU-1 | BLEU-4 | METEOR | BERTScore | Fluency | Adequacy | CLIPScore | object named |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| contrastive — real EEG | 23.6 | 4.8 | 21.4 | 20.9 | 3.9 | 19.9 | 0.891 | 4.96 | 1.19 | 0.24 | 2 |
+| contrastive — shuffled EEG | 19.5 | 2.9 | 17.6 | 17.3 | 2.9 | 16.1 | 0.881 | 4.94 | 1.05 | 0.18 | 0 |
+| contrastive — one caption for all (mean EEG vector) | 4.7 | 0.4 | 4.6 | 3.6 | 0.7 | 6.7 | 0.887 | 5.00 | 1.00 | 0.18 | 0 |
+| mse — real EEG | 22.6 | 4.1 | 20.5 | 20.1 | 3.5 | 18.0 | 0.885 | 4.96 | 1.08 | 0.20 | 0 |
+| mse — shuffled EEG | 21.2 | 3.4 | 19.1 | 18.4 | 3.2 | 16.9 | 0.881 | 4.95 | 1.02 | 0.17 | 0 |
+| mse — one caption for all (mean EEG vector) | 18.7 | 2.0 | 17.1 | 17.0 | 2.9 | 15.4 | 0.869 | 5.00 | 1.06 | 0.21 | 1 |
+| upper — picture vector instead of EEG (upper bound) | 40.5 | 15.2 | 36.6 | 35.9 | 9.6 | 37.3 | 0.920 | 4.86 | 2.29 | 0.57 | 78 |
+| anchor — reference of another picture | 18.5 | 3.3 | 17.6 | 16.5 | 2.9 | 16.7 | 0.878 | 4.92 | 1.04 | 0.18 | 0 |
+| anchor — the reference itself | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1.000 | 5.00 | 5.00 | 0.70 | 199 |
+
+| difference (same test conditions) | ROUGE-1 | ROUGE-2 | ROUGE-L | BLEU-1 | BLEU-4 | METEOR | BERTScore | Fluency | Adequacy | CLIPScore |
+|---|---|---|---|---|---|---|---|---|---|---|
+| contrastive:real − contrastive:shuffled | +4.1 [+2.1, +6.0] \* | +1.9 [+0.8, +3.1] \* | +3.8 [+2.0, +5.7] \* | +3.6 [+1.8, +5.4] \* | +1.0 [+0.5, +1.6] \* | +3.8 [+2.0, +5.6] \* | +0.010 [+0.007, +0.013] \* | +0.02 [-0.03, +0.07] | +0.14 [+0.07, +0.21] \* | +0.06 [+0.04, +0.08] \* |
+| mse:real − mse:shuffled | +1.4 [-0.4, +3.1] | +0.7 [-0.4, +1.8] | +1.5 [-0.2, +3.1] | +1.7 [+0.0, +3.3] \* | +0.3 [-0.2, +0.9] | +1.1 [-0.6, +2.7] | +0.004 [+0.002, +0.006] \* | +0.01 [-0.03, +0.04] | +0.06 [+0.02, +0.10] \* | +0.03 [+0.02, +0.05] \* |
+| contrastive:real − contrastive:constant | +18.9 [+16.7, +21.0] \* | +4.4 [+3.4, +5.5] \* | +16.8 [+14.8, +18.7] \* | +17.2 [+15.3, +19.1] \* | +3.2 [+2.7, +3.8] \* | +13.1 [+11.4, +14.9] \* | +0.004 [+0.001, +0.006] \* | -0.04 [-0.07, -0.01] \* | +0.18 [+0.12, +0.26] \* | +0.05 [+0.04, +0.07] \* |
+| mse:real − mse:constant | +3.9 [+2.3, +5.4] \* | +2.2 [+1.1, +3.3] \* | +3.4 [+1.9, +4.9] \* | +3.0 [+1.6, +4.5] \* | +0.6 [+0.1, +1.1] \* | +2.6 [+1.0, +4.1] \* | +0.016 [+0.014, +0.018] \* | -0.04 [-0.07, -0.01] \* | +0.01 [-0.04, +0.07] | -0.00 [-0.02, +0.02] |
+| contrastive:real − mse:real | +1.0 [-0.9, +2.9] | +0.7 [-0.5, +1.9] | +0.9 [-0.9, +2.6] | +0.8 [-1.0, +2.6] | +0.4 [-0.2, +1.1] | +1.9 [+0.1, +3.7] \* | +0.006 [+0.004, +0.009] \* | +0.00 [-0.04, +0.04] | +0.11 [+0.04, +0.18] \* | +0.03 [+0.02, +0.05] \* |
+06:21:48 | INFO | files -> /scratch/NETID/b2l/results/stage8/sub-01/v2_imgpre_qwen25_7b

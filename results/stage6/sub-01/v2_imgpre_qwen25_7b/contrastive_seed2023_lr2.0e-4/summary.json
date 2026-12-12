@@ -1,0 +1,166 @@
+{
+  "name": "contrastive_seed2023_lr2.0e-4",
+  "route": "contrastive",
+  "tag": "v2_imgpre_qwen25_7b",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "llm_hidden": 3584,
+  "adapter": {
+    "in_dim": 768,
+    "out_dim": 3584,
+    "trainable_params": 2756096,
+    "init_scale": null,
+    "embed_norm_median": 0.8587819933891296
+  },
+  "frozen": {
+    "llm_trainable_params": 0,
+    "llm_weights_unchanged": true,
+    "eeg_model": "eval mode, vectors computed once without gradient"
+  },
+  "train": {
+    "lr": 0.0002,
+    "batch_size": 32,
+    "epochs_max": 5,
+    "steps_per_epoch": 493,
+    "steps_run": 2465,
+    "epochs_run": 5.0,
+    "stop_reason": "max_epochs",
+    "evals_run": 11,
+    "seconds": 958.0,
+    "sec_per_step": 0.3886,
+    "gpu_mem_peak_gb": 24.88
+  },
+  "select_by": "val_loss",
+  "best_eval": 10,
+  "best_step": 2465,
+  "best_epoch": 5.0,
+  "best_value": 2.3027113424274845,
+  "validation_best": {
+    "loss": 2.3027113424274845,
+    "ppl": 10.00126257403234,
+    "tok_acc": 0.5170708511650024,
+    "loss_shuffled_eeg": 2.5606094715882075,
+    "loss_mean_vector": 2.4327580762601047,
+    "loss_no_eeg_prompt": 6.217897051830718,
+    "gap_shuffled": 0.25789812916072297,
+    "gap_mean_vector": 0.1300467338326201,
+    "gap_no_eeg_prompt": 3.9151857094032336,
+    "frac_samples_real_better_than_shuffled": 0.7783783783783784,
+    "trsub_loss": 2.102913186157518,
+    "before_training_loss": 5.993677187351403
+  },
+  "generation_best": {
+    "real": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 607,
+      "distinct_ratio": 0.8202702702702702,
+      "words_mean": 10.97027027027027,
+      "words_min": 6,
+      "words_max": 19,
+      "n_meta_words": 4,
+      "object_rate": 0.00945945945945946,
+      "f1_mean": 0.24101891399032185
+    },
+    "shuffled_eeg": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 609,
+      "distinct_ratio": 0.822972972972973,
+      "words_mean": 10.993243243243244,
+      "words_min": 6,
+      "words_max": 19,
+      "n_meta_words": 4,
+      "object_rate": 0.0,
+      "f1_mean": 0.20588508128868585
+    },
+    "mean_vector_caption": "Several colorful balloons float in the sky.",
+    "reference": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 740,
+      "distinct_ratio": 1.0,
+      "words_mean": 10.89054054054054,
+      "words_min": 6,
+      "words_max": 17,
+      "n_meta_words": 1,
+      "object_rate": 0.9878378378378379
+    },
+    "decoding": "greedy, max_new_tokens 40"
+  },
+  "source": "eeg",
+  "eeg_checkpoint": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_seed2023_lr2.0e-4/best.pt",
+  "eeg_checkpoint_sha256": "53d48af19cb8f59c3372591d597ebdc85bf5fe8c7c5d61e20689b87dd8b6c7b3",
+  "eeg_checkpoint_epoch": 20,
+  "eeg_tag": "v2_40ep",
+  "init_from": {
+    "name": "image_clip_vitl14",
+    "sha256": "ccb1170ae3bc63a85c555d3fecb2d977ced1ecdfa20bcffbf0d8c2557f726228"
+  },
+  "before_training_with_init": {
+    "from": "image_clip_vitl14",
+    "from_sha256": "ccb1170ae3bc63a85c555d3fecb2d977ced1ecdfa20bcffbf0d8c2557f726228",
+    "val_loss": 5.993677187351403,
+    "val_loss_shuffled": 6.029061162624822,
+    "generation": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 29,
+      "distinct_ratio": 0.03918918918918919,
+      "words_mean": 25.883783783783784,
+      "words_min": 20,
+      "words_max": 35,
+      "n_meta_words": 740,
+      "object_rate": 0.0
+    },
+    "generation_shuffled": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 30,
+      "distinct_ratio": 0.04054054054054054,
+      "words_mean": 25.883783783783784,
+      "words_min": 20,
+      "words_max": 35,
+      "n_meta_words": 740,
+      "object_rate": 0.0
+    }
+  },
+  "captions": {
+    "name": "qwen25vl7b",
+    "file": "/scratch/NETID/b2l/data/captions/qwen25vl7b_train.csv",
+    "sha256": "57c7425d7f61d61d562399d0c73e087d8a48c2b91a4c631845fd03f61c21fc67",
+    "train_tokens_mean": 14.185190200805664,
+    "train_tokens_max": 28,
+    "val_tokens_mean": 14.20945930480957,
+    "n_truncated_train": 0,
+    "n_truncated_val": 0
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "n_train": 15800,
+  "n_val": 740,
+  "seed": 2023,
+  "split": {
+    "seed": 2023,
+    "mode": "condition",
+    "n_train": 15800,
+    "n_val": 740,
+    "train_hash": "b0722a42eb885c88",
+    "val_hash": "cf85c979b669ac6b"
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/contrastive_seed2023_lr2.0e-4/adapter_best.pt",
+  "checkpoint_best_sha256": "36b7259fc919d873fb229d92e2df16a2e7f04002b0363f676af5030e4e297ca0",
+  "protocol": "training and validation splits only; the 200 test conditions are not read in stage 6",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "0cda787048a823d6a0604e98987a3c1772993a3d",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 05:57:18"
+}

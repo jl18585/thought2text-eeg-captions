@@ -1,0 +1,166 @@
+{
+  "name": "mse_seed2023_lr2.0e-4",
+  "route": "mse",
+  "tag": "v2_imgpre_qwen25_7b",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "llm_hidden": 3584,
+  "adapter": {
+    "in_dim": 768,
+    "out_dim": 3584,
+    "trainable_params": 2756096,
+    "init_scale": null,
+    "embed_norm_median": 0.8587819933891296
+  },
+  "frozen": {
+    "llm_trainable_params": 0,
+    "llm_weights_unchanged": true,
+    "eeg_model": "eval mode, vectors computed once without gradient"
+  },
+  "train": {
+    "lr": 0.0002,
+    "batch_size": 32,
+    "epochs_max": 5,
+    "steps_per_epoch": 493,
+    "steps_run": 2465,
+    "epochs_run": 5.0,
+    "stop_reason": "max_epochs",
+    "evals_run": 11,
+    "seconds": 945.9,
+    "sec_per_step": 0.3837,
+    "gpu_mem_peak_gb": 24.88
+  },
+  "select_by": "val_loss",
+  "best_eval": 10,
+  "best_step": 2465,
+  "best_epoch": 5.0,
+  "best_value": 2.198936043747028,
+  "validation_best": {
+    "loss": 2.198936043747028,
+    "ppl": 9.015416386247864,
+    "tok_acc": 0.52981455064194,
+    "loss_shuffled_eeg": 2.3470694766405136,
+    "loss_mean_vector": 2.276740445197337,
+    "loss_no_eeg_prompt": 6.217897051830718,
+    "gap_shuffled": 0.14813343289348557,
+    "gap_mean_vector": 0.07780440145030898,
+    "gap_no_eeg_prompt": 4.01896100808369,
+    "frac_samples_real_better_than_shuffled": 0.7837837837837838,
+    "trsub_loss": 2.1560450850238664,
+    "before_training_loss": 3.0627399845458867
+  },
+  "generation_best": {
+    "real": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 333,
+      "distinct_ratio": 0.45,
+      "words_mean": 10.736486486486486,
+      "words_min": 6,
+      "words_max": 17,
+      "n_meta_words": 0,
+      "object_rate": 0.006756756756756757,
+      "f1_mean": 0.23649904710356745
+    },
+    "shuffled_eeg": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 337,
+      "distinct_ratio": 0.4554054054054054,
+      "words_mean": 10.72972972972973,
+      "words_min": 6,
+      "words_max": 17,
+      "n_meta_words": 0,
+      "object_rate": 0.0013513513513513514,
+      "f1_mean": 0.21502445475204401
+    },
+    "mean_vector_caption": "An elegant black and white checkered tablecloth adorns a dining table.",
+    "reference": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 740,
+      "distinct_ratio": 1.0,
+      "words_mean": 10.89054054054054,
+      "words_min": 6,
+      "words_max": 17,
+      "n_meta_words": 1,
+      "object_rate": 0.9878378378378379
+    },
+    "decoding": "greedy, max_new_tokens 40"
+  },
+  "source": "eeg",
+  "eeg_checkpoint": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/mse_seed2023_lr2.0e-4/best.pt",
+  "eeg_checkpoint_sha256": "cb25592b11b22bba41cfb66cd9069e75c72b2b27671d494e8a78db258152c8c5",
+  "eeg_checkpoint_epoch": 17,
+  "eeg_tag": "v2_40ep",
+  "init_from": {
+    "name": "image_clip_vitl14",
+    "sha256": "ccb1170ae3bc63a85c555d3fecb2d977ced1ecdfa20bcffbf0d8c2557f726228"
+  },
+  "before_training_with_init": {
+    "from": "image_clip_vitl14",
+    "from_sha256": "ccb1170ae3bc63a85c555d3fecb2d977ced1ecdfa20bcffbf0d8c2557f726228",
+    "val_loss": 3.0627399845458867,
+    "val_loss_shuffled": 3.3570238201378984,
+    "generation": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 471,
+      "distinct_ratio": 0.6364864864864865,
+      "words_mean": 10.42972972972973,
+      "words_min": 7,
+      "words_max": 16,
+      "n_meta_words": 0,
+      "object_rate": 0.0013513513513513514
+    },
+    "generation_shuffled": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 478,
+      "distinct_ratio": 0.6459459459459459,
+      "words_mean": 10.437837837837838,
+      "words_min": 7,
+      "words_max": 16,
+      "n_meta_words": 0,
+      "object_rate": 0.0013513513513513514
+    }
+  },
+  "captions": {
+    "name": "qwen25vl7b",
+    "file": "/scratch/NETID/b2l/data/captions/qwen25vl7b_train.csv",
+    "sha256": "57c7425d7f61d61d562399d0c73e087d8a48c2b91a4c631845fd03f61c21fc67",
+    "train_tokens_mean": 14.185190200805664,
+    "train_tokens_max": 28,
+    "val_tokens_mean": 14.20945930480957,
+    "n_truncated_train": 0,
+    "n_truncated_val": 0
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "n_train": 15800,
+  "n_val": 740,
+  "seed": 2023,
+  "split": {
+    "seed": 2023,
+    "mode": "condition",
+    "n_train": 15800,
+    "n_val": 740,
+    "train_hash": "b0722a42eb885c88",
+    "val_hash": "cf85c979b669ac6b"
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/mse_seed2023_lr2.0e-4/adapter_best.pt",
+  "checkpoint_best_sha256": "a025f035bbcae298a39f7b54f06084e38256ba68d1e4b0059ea9b47c63c164b5",
+  "protocol": "training and validation splits only; the 200 test conditions are not read in stage 6",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "0cda787048a823d6a0604e98987a3c1772993a3d",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 06:13:33"
+}

@@ -1,0 +1,91 @@
+{
+  "stage": "t2t_infer",
+  "tag": "t2t_v1_picsplit",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "protocol": "author",
+  "resolved_protocol": {
+    "stage1": {
+      "lr": 2e-05,
+      "mse_weight": 1.0,
+      "ce_weight": 1.0,
+      "val_drop_last": true,
+      "val_shuffle": true,
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt"
+    },
+    "prompt": {
+      "system": "You are a helpful assistant.",
+      "user_with_label": "<image> <label_string> Describe this image in one sentence:",
+      "user_only_eeg": "<image> Describe this image in one sentence:",
+      "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+      "strip_suffix_on_infer": true
+    },
+    "tokenization": {
+      "author_eos_pad_slice": true,
+      "max_len": 512
+    },
+    "loss": {
+      "mask_prompt": false
+    },
+    "stage3": {
+      "filter_correct_only": true,
+      "encoder_eval_during_filter": false
+    },
+    "splits": {
+      "single_split_align": "picture"
+    },
+    "decoding": {
+      "max_new_tokens": 100,
+      "repetition_penalty": 1.1,
+      "all_do_sample": false,
+      "ablation_do_sample": null,
+      "only_obj_mode": "author_buggy",
+      "rand_emb_mode": "uniform_0_1"
+    },
+    "name": "author"
+  },
+  "scope": "subject-1",
+  "subject": 1,
+  "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "stage1_checkpoint_sha256": "8d9ca2f058287614eed462c63f19a29fd2cff9d7f857d775c6658ba94d7f516c",
+  "variants": {
+    "ALL": {
+      "variant": "ALL",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1_picsplit/Qwen2.5-7B-Instruct/author/subject-1/infer/ALL.csv",
+      "n": 161,
+      "cls_acc": 0.484472049689441,
+      "exp_hit": 0.36645962732919257,
+      "pred_hit": 0.7639751552795031,
+      "refuse_rate": 0.16770186335403728,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 25.956521739130434,
+      "do_sample": false,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1_picsplit/Qwen2.5-7B-Instruct/author/subject-1/all/projector_last.pt",
+      "projector_checkpoint_sha256": "79ba09cdda620f39cac074af7b5e3b3f3a1645a987f4428c6c207a8b960c3279",
+      "seconds": 140.8,
+      "resumed_rows": 0
+    },
+    "NO_STAGE2": {
+      "variant": "NO_STAGE2",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1_picsplit/Qwen2.5-7B-Instruct/author/subject-1/infer/NO_STAGE2.csv",
+      "n": 161,
+      "cls_acc": 0.484472049689441,
+      "exp_hit": 0.09316770186335403,
+      "pred_hit": 0.2236024844720497,
+      "refuse_rate": 0.7950310559006211,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 31.490683229813666,
+      "do_sample": false,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1_picsplit/Qwen2.5-7B-Instruct/author/subject-1/no_stage2/projector_last.pt",
+      "projector_checkpoint_sha256": "32cf31eecb45cdd16e59ec5d51d228ce501876028862814cd8dc488e27960bc4",
+      "seconds": 166.5,
+      "resumed_rows": 0
+    }
+  },
+  "seconds": 307.4,
+  "git": {
+    "commit": "288d7753da10fb247cc7a46d4bb11c53713506a4",
+    "branch": "feat/t2t-repro",
+    "dirty": true
+  },
+  "created": "2026-11-28 19:31:11"
+}

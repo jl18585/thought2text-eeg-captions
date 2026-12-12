@@ -1,0 +1,55 @@
+{
+  "stage": "t2t_stage1",
+  "name": "channelnet_author_seed42",
+  "protocol": "author",
+  "subject": 0,
+  "seed": 42,
+  "n_params": 5226970,
+  "split_counts": {
+    "train": 7959,
+    "val": 1994,
+    "test": 1987
+  },
+  "best_epoch": 90,
+  "best_val": {
+    "n": 1984,
+    "loss": 1.4250460339169349,
+    "mse": 0.2977823079113037,
+    "ce": 1.1272637298510921,
+    "acc": 0.594758064516129,
+    "cos_sim": 0.5193416043635337,
+    "per_subject_acc": {
+      "subject-1": 0.4455,
+      "subject-2": 0.6898,
+      "subject-3": 0.5758,
+      "subject-4": 0.7069,
+      "subject-5": 0.5843,
+      "subject-6": 0.5653
+    }
+  },
+  "test": {
+    "n": 1987,
+    "loss": 1.4884791758172045,
+    "mse": 0.296861165857939,
+    "ce": 1.191618010154248,
+    "acc": 0.5782586814292904,
+    "cos_sim": 0.5177207622446484,
+    "per_subject_acc": {
+      "subject-1": 0.4576,
+      "subject-2": 0.6476,
+      "subject-3": 0.6114,
+      "subject-4": 0.6426,
+      "subject-5": 0.6061,
+      "subject-6": 0.503
+    }
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "checkpoint_last": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/last.pt",
+  "seconds": 4597.6,
+  "git": {
+    "commit": "cb5264bc9b68a3a5a9aea05de26ad160ae27cc15",
+    "branch": "feat/t2t-repro",
+    "dirty": false
+  },
+  "created": "2026-11-27 19:27:47"
+}

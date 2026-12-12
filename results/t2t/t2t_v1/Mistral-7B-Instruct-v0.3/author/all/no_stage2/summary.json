@@ -1,0 +1,94 @@
+{
+  "stage": "t2t_stage23",
+  "tag": "t2t_v1",
+  "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+  "protocol": "author",
+  "scope": "all",
+  "subject": 0,
+  "mode": "no_stage2",
+  "no_stage2": true,
+  "select_checkpoint": "last",
+  "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "stage1_checkpoint_sha256": "8d9ca2f058287614eed462c63f19a29fd2cff9d7f857d775c6658ba94d7f516c",
+  "stage2": {
+    "skipped": true
+  },
+  "stage3": {
+    "train_filter": {
+      "n_total": 7959,
+      "n_correct": 6769,
+      "cls_accuracy": 0.8504837291116975,
+      "filter_correct_only": true,
+      "encoder_eval_mode": false,
+      "n_kept": 6769,
+      "kept_ratio": 0.8504837291116975
+    },
+    "val_filter": {
+      "n_total": 1994,
+      "n_correct": 1077,
+      "cls_accuracy": 0.5401203610832498,
+      "filter_correct_only": true,
+      "encoder_eval_mode": false,
+      "n_kept": 1077,
+      "kept_ratio": 0.5401203610832498
+    },
+    "train_audit": {
+      "n_examples": 6769,
+      "total_truncated_prefix_tokens": 0,
+      "total_truncated_suffix_tokens": 6769
+    },
+    "val_audit": {
+      "n_examples": 1077,
+      "total_truncated_prefix_tokens": 0,
+      "total_truncated_suffix_tokens": 1077
+    },
+    "history": [
+      {
+        "epoch": 0,
+        "train_loss": NaN,
+        "val_loss": 5.532936252923397,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 1,
+        "train_loss": 5.3662944516391615,
+        "val_loss": 5.048613302997671,
+        "lr": 1.3459119496855346e-05
+      },
+      {
+        "epoch": 2,
+        "train_loss": 4.507538874944051,
+        "val_loss": 4.0469382130225275,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.734510819117228,
+        "val_loss": 3.504807293802472,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 4,
+        "train_loss": 3.243688295918999,
+        "val_loss": 3.042027036459665,
+        "lr": 2e-05
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.832993859658568,
+        "val_loss": 2.7964466153855887,
+        "lr": 2e-05
+      }
+    ]
+  },
+  "checkpoint_last": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/no_stage2/projector_last.pt",
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/no_stage2/projector_best.pt",
+  "checkpoint_selected": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/no_stage2/projector_last.pt",
+  "seconds": 406.6,
+  "git": {
+    "commit": "cb5264bc9b68a3a5a9aea05de26ad160ae27cc15",
+    "branch": "feat/t2t-repro",
+    "dirty": true
+  },
+  "created": "2026-11-27 23:50:36"
+}

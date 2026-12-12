@@ -1,0 +1,93 @@
+{
+  "name": "contrastive_seed2023_lr2.0e-4",
+  "route": "contrastive",
+  "tag": "v2_imgpre_qwen25_7b",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "decoding": {
+    "method": "greedy (most likely token at every step)",
+    "max_new_tokens": 40,
+    "end_token": "<|im_end|>",
+    "loop": "own token-by-token loop without cache",
+    "identical_to_hf_generate": "5 of 8"
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "adapter_checkpoint": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/contrastive_seed2023_lr2.0e-4/adapter_best.pt",
+  "adapter_checkpoint_sha256": "36b7259fc919d873fb229d92e2df16a2e7f04002b0363f676af5030e4e297ca0",
+  "adapter_step": 2465,
+  "eeg_checkpoint": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_seed2023_lr2.0e-4/best.pt",
+  "eeg_checkpoint_sha256": "53d48af19cb8f59c3372591d597ebdc85bf5fe8c7c5d61e20689b87dd8b6c7b3",
+  "eeg_checkpoint_epoch": 20,
+  "max_abs_diff_to_stage5_vectors": 2.520345151424408e-05,
+  "input": {
+    "eeg_shape": [
+      200,
+      1,
+      63,
+      250
+    ],
+    "eeg_std": 0.19627244770526886,
+    "note": "test EEG is the average of 80 repetitions; training EEG averages 4"
+  },
+  "text_real": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 180,
+    "distinct_ratio": 0.9,
+    "words_mean": 10.94,
+    "words_min": 6,
+    "words_max": 18,
+    "n_meta_words": 0,
+    "object_rate": 0.01,
+    "tokens_mean": 12.92,
+    "stopped_by_end_token": 200,
+    "stopped_by_length_limit": 0,
+    "mean_token_logprob": -1.0850115179062478,
+    "same_as_mean_vector_caption": 0,
+    "most_common_caption": {
+      "text": "Several colorful candies in a glass jar.",
+      "count": 7
+    }
+  },
+  "text_shuffled_eeg": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 180,
+    "distinct_ratio": 0.9,
+    "words_mean": 10.94,
+    "words_min": 6,
+    "words_max": 18,
+    "n_meta_words": 0,
+    "object_rate": 0.0,
+    "tokens_mean": 12.92,
+    "stopped_by_end_token": 200,
+    "stopped_by_length_limit": 0,
+    "mean_token_logprob": -1.0850179503767345,
+    "same_as_mean_vector_caption": 0,
+    "most_common_caption": {
+      "text": "Several colorful candies in a glass jar.",
+      "count": 7
+    }
+  },
+  "identical_to_shuffled": 1,
+  "mean_vector_caption": "Several colorful balloons float in the sky.",
+  "soft_prompt": {
+    "norm_mean": 2.780485153198242,
+    "pair_cos": 0.5358225703239441
+  },
+  "seconds": 27.2,
+  "protocol": "forward pass only; adapters chosen on the validation split; test reference captions not read; generated once",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "0cda787048a823d6a0604e98987a3c1772993a3d",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 06:14:26"
+}

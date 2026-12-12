@@ -1,0 +1,16 @@
+19:28:05 | INFO | Loaded LLM=Qwen/Qwen2.5-7B-Instruct (torch.bfloat16 on cuda:0) | protocol=author | scope=all | mode=all | trainable projector params=1,838,592
+19:28:12 | INFO | Stage-2 tokenization audit: train={'n_examples': 7959, 'total_truncated_prefix_tokens': 7959, 'total_truncated_suffix_tokens': 15918} | val={'n_examples': 1994, 'total_truncated_prefix_tokens': 1994, 'total_truncated_suffix_tokens': 3988}
+19:28:23 | INFO | [Stage2-Image] epoch 0 (init) | val_loss=5.7818
+19:30:04 | INFO | [Stage2-Image] epoch 1/5 | train_loss=5.4697 | val_loss=4.9934 | lr=1.35e-05
+19:31:45 | INFO | [Stage2-Image] epoch 2/5 | train_loss=4.3071 | val_loss=3.8983 | lr=2.00e-05
+19:33:27 | INFO | [Stage2-Image] epoch 3/5 | train_loss=3.4721 | val_loss=3.3237 | lr=2.00e-05
+19:35:08 | INFO | [Stage2-Image] epoch 4/5 | train_loss=3.0157 | val_loss=2.9777 | lr=2.00e-05
+19:36:50 | INFO | [Stage2-Image] epoch 5/5 | train_loss=2.7298 | val_loss=2.7717 | lr=2.00e-05
+19:37:08 | INFO | Stage-3 filter stats: train={'n_total': 7959, 'n_correct': 6769, 'cls_accuracy': 0.8504837291116975, 'filter_correct_only': True, 'encoder_eval_mode': False, 'n_kept': 6769, 'kept_ratio': 0.8504837291116975} | val={'n_total': 1994, 'n_correct': 1077, 'cls_accuracy': 0.5401203610832498, 'filter_correct_only': True, 'encoder_eval_mode': False, 'n_kept': 1077, 'kept_ratio': 0.5401203610832498}
+19:37:11 | INFO | Stage-3 tokenization audit: train={'n_examples': 6769, 'total_truncated_prefix_tokens': 6769, 'total_truncated_suffix_tokens': 13538} | val={'n_examples': 1077, 'total_truncated_prefix_tokens': 1077, 'total_truncated_suffix_tokens': 2154}
+19:37:17 | INFO | [Stage3-EEG(all)] epoch 0 (init) | val_loss=3.8601
+19:38:38 | INFO | [Stage3-EEG(all)] epoch 1/5 | train_loss=3.5651 | val_loss=3.3406 | lr=1.35e-05
+19:40:01 | INFO | [Stage3-EEG(all)] epoch 2/5 | train_loss=3.0538 | val_loss=2.9284 | lr=2.00e-05
+19:41:23 | INFO | [Stage3-EEG(all)] epoch 3/5 | train_loss=2.7773 | val_loss=2.7508 | lr=2.00e-05
+19:42:45 | INFO | [Stage3-EEG(all)] epoch 4/5 | train_loss=2.6532 | val_loss=2.6586 | lr=2.00e-05
+19:44:07 | INFO | [Stage3-EEG(all)] epoch 5/5 | train_loss=2.5799 | val_loss=2.6008 | lr=2.00e-05

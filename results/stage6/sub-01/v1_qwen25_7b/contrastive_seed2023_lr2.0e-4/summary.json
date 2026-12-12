@@ -1,0 +1,142 @@
+{
+  "name": "contrastive_seed2023_lr2.0e-4",
+  "route": "contrastive",
+  "tag": "v1_qwen25_7b",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "llm_hidden": 3584,
+  "adapter": {
+    "in_dim": 768,
+    "out_dim": 3584,
+    "trainable_params": 2756096,
+    "init_scale": 0.6884020363898229,
+    "embed_norm_median": 0.8587819933891296
+  },
+  "frozen": {
+    "llm_trainable_params": 0,
+    "llm_weights_unchanged": true,
+    "eeg_model": "eval mode, vectors computed once without gradient"
+  },
+  "train": {
+    "lr": 0.0002,
+    "batch_size": 32,
+    "epochs_max": 5,
+    "steps_per_epoch": 493,
+    "steps_run": 2465,
+    "epochs_run": 5.0,
+    "stop_reason": "max_epochs",
+    "evals_run": 11,
+    "seconds": 911.9,
+    "sec_per_step": 0.3699,
+    "gpu_mem_peak_gb": 24.83
+  },
+  "select_by": "val_loss",
+  "best_eval": 10,
+  "best_step": 2465,
+  "best_epoch": 5.0,
+  "best_value": 2.322671481217309,
+  "validation_best": {
+    "loss": 2.322671481217309,
+    "ppl": 10.202894772148442,
+    "tok_acc": 0.5135520684736091,
+    "loss_shuffled_eeg": 2.533310672253923,
+    "loss_mean_vector": 2.402808487874465,
+    "loss_no_eeg_prompt": 6.217897051830718,
+    "gap_shuffled": 0.2106391910366141,
+    "gap_mean_vector": 0.08013700665715628,
+    "gap_no_eeg_prompt": 3.8952255706134093,
+    "frac_samples_real_better_than_shuffled": 0.745945945945946,
+    "trsub_loss": 2.152892116646778,
+    "before_training_loss": 6.180980667498811
+  },
+  "generation_best": {
+    "real": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 584,
+      "distinct_ratio": 0.7891891891891892,
+      "words_mean": 11.216216216216216,
+      "words_min": 6,
+      "words_max": 21,
+      "n_meta_words": 3,
+      "object_rate": 0.006756756756756757,
+      "f1_mean": 0.2329257404870572
+    },
+    "shuffled_eeg": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 584,
+      "distinct_ratio": 0.7891891891891892,
+      "words_mean": 11.216216216216216,
+      "words_min": 6,
+      "words_max": 21,
+      "n_meta_words": 3,
+      "object_rate": 0.0,
+      "f1_mean": 0.20601533250401483
+    },
+    "mean_vector_caption": "A large, red fire hydrant stands tall in a green landscape.",
+    "reference": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 740,
+      "distinct_ratio": 1.0,
+      "words_mean": 10.89054054054054,
+      "words_min": 6,
+      "words_max": 17,
+      "n_meta_words": 1,
+      "object_rate": 0.9878378378378379
+    },
+    "decoding": "greedy, max_new_tokens 40"
+  },
+  "eeg_checkpoint": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/contrastive_seed2023_lr2.0e-4/best.pt",
+  "eeg_checkpoint_sha256": "53d48af19cb8f59c3372591d597ebdc85bf5fe8c7c5d61e20689b87dd8b6c7b3",
+  "eeg_checkpoint_epoch": 20,
+  "eeg_tag": "v2_40ep",
+  "captions": {
+    "name": "qwen25vl7b",
+    "file": "/scratch/NETID/b2l/data/captions/qwen25vl7b_train.csv",
+    "sha256": "5c1b7b116c6c82791b0f2e7a0dd5def425ff220ee47849015e3ee7f3cfe54915",
+    "train_tokens_mean": 14.185190200805664,
+    "train_tokens_max": 28,
+    "val_tokens_mean": 14.20945930480957,
+    "n_truncated_train": 0,
+    "n_truncated_val": 0
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "n_train": 15800,
+  "n_val": 740,
+  "seed": 2023,
+  "split": {
+    "seed": 2023,
+    "mode": "condition",
+    "n_train": 15800,
+    "n_val": 740,
+    "train_hash": "b0722a42eb885c88",
+    "val_hash": "cf85c979b669ac6b"
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v1_qwen25_7b/contrastive_seed2023_lr2.0e-4/adapter_best.pt",
+  "checkpoint_best_sha256": "92efcab296a24656f54cde4b0275f692a45dba54a6d974d10e90398d4eec6a27",
+  "protocol": "training and validation splits only; the 200 test conditions are not read in stage 6",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "7cce0963089d066f86bd990850c57878ab5c79b7",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 03:05:53",
+  "rescored": {
+    "time": "2026-11-23 03:25:26",
+    "git": {
+      "commit": "ba8757a9eaa6eb86972414bbdfcde5ee9b1f51f1",
+      "branch": "main",
+      "dirty": false
+    },
+    "note": "text measures recomputed from val_captions.csv; losses and captions unchanged"
+  }
+}

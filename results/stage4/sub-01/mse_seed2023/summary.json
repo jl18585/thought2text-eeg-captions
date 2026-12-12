@@ -1,0 +1,54 @@
+{
+  "name": "mse_seed2023",
+  "route": "mse",
+  "seed": 2023,
+  "subject": "sub-01",
+  "select_by": "val_loss",
+  "best_epoch": 20,
+  "best_metrics": {
+    "epoch": 20,
+    "train_loss": 0.0006682305318507842,
+    "val_contrastive": 4.656431046047726,
+    "val_mse": 0.0006697394913440017,
+    "val_cos": 0.7428200840950012,
+    "val_top1": 0.008108108304440975,
+    "val_top3": 0.020270271226763725,
+    "val_top5": 0.0324324332177639,
+    "val_loss": 0.0006697394913440017,
+    "elapsed_s": 32.46
+  },
+  "final_metrics": {
+    "epoch": 20,
+    "train_loss": 0.0006682305318507842,
+    "val_contrastive": 4.656431046047726,
+    "val_mse": 0.0006697394913440017,
+    "val_cos": 0.7428200840950012,
+    "val_top1": 0.008108108304440975,
+    "val_top3": 0.020270271226763725,
+    "val_top5": 0.0324324332177639,
+    "val_loss": 0.0006697394913440017,
+    "elapsed_s": 32.46
+  },
+  "epochs": 20,
+  "train_time_s": 32.65,
+  "n_params": 1802496,
+  "device": "cuda",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "torch": "2.14.1+cu126",
+  "split": {
+    "seed": 2023,
+    "mode": "condition",
+    "n_train": 15800,
+    "n_val": 740,
+    "train_hash": "b0722a42eb885c88",
+    "val_hash": "cf85c979b669ac6b"
+  },
+  "git": {
+    "commit": "12a3db27377f8dc36d44f7c1213dc518ab2e8ceb",
+    "branch": "main",
+    "dirty": true
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage4/sub-01/mse_seed2023/best.pt",
+  "finished": "2026-11-22 23:26:20",
+  "chance_val_top1": 0.0013513513513513514
+}

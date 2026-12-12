@@ -1,0 +1,4 @@
+22:36:20 | INFO | Test split (subject-6): n=161 (dropped_by_len=3) | variants=['ALL', 'NO_STAGE2']
+22:36:21 | INFO | Stage-1 test classification accuracy (subject-6, n=161): 0.5093
+22:38:38 | INFO | [ALL         ] n=161 cls_acc=0.509 exp_hit=0.398 pred_hit=0.758 refuse=0.143 leak=0.000 (137.4s)
+22:41:36 | INFO | [NO_STAGE2   ] n=161 cls_acc=0.509 exp_hit=0.112 pred_hit=0.161 refuse=0.832 leak=0.000 (178.0s)

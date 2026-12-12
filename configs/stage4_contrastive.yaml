@@ -1,0 +1,5 @@
+_base_: stage4_base.yaml
+
+# 路线 A：对称对比损失（InfoNCE / CLIP-style）
+loss:
+  route: contrastive

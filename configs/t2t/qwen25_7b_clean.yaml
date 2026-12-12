@@ -1,0 +1,28 @@
+_base_: base.yaml
+# Qwen2.5-7B-Instruct · Thought2Text 干净协议（clean）
+# 修复：EOS/PAD 截断 <label_string>、仅对 caption+EOS 算损失、统一贪心解码、无泄漏 ONLY_OBJ、同范数高斯噪声 OBJ+RAND_EMB
+
+protocol: clean
+
+stage1:
+  checkpoint: ${B2L_ROOT}/checkpoints/t2t/stage1/channelnet_clean_seed42/best.pt
+
+llm:
+  name: Qwen/Qwen2.5-7B-Instruct
+  dtype: bfloat16
+  device: auto
+  load_in_8bit: false
+  gradient_checkpointing: true
+
+train:
+  n_soft_tokens: 1
+  batch_size: 16
+  gradient_accumulation_steps: 4
+  epochs_image: 5
+  epochs_eeg: 5
+  lr: 2.0e-5
+  weight_decay: 0.001
+  warmup_ratio: 0.3
+  lr_scheduler_type: constant
+  max_grad_norm: 0.3
+  select_checkpoint: best

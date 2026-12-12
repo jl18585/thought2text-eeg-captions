@@ -1,0 +1,64 @@
+05:57:19 | INFO | mse_seed2023_lr2.0e-4: EEG checkpoint /scratch/NETID/b2l/checkpoints/stage4/sub-01/mse_seed2023_lr2.0e-4/best.pt (epoch 17); z_train (15800, 768) z_val (740, 768); mean pairwise cos of val vectors 0.971
+05:57:19 | INFO | mse_seed2023_lr2.0e-4: adapter 768 -> 3584 (2,756,096 trainable parameters), init scale None; 5 epochs x 493 steps (batch 32), lr 0.0002, eval every 250 steps
+05:57:42 | INFO | mse_seed2023_lr2.0e-4: starting from image_clip_vitl14; before any EEG training: val loss 3.0627 (shuffled 3.3570), object named 1 of 740 (shuffled 1), e.g. 'Several red and white striped straws on a white surface.'
+05:57:56 | INFO | mse_seed2023_lr2.0e-4 eval  0 step     0 (epoch 0.00) | train nan | val 3.0627 (shuffled 3.3570, mean-vec 3.2615) | tok acc 0.470 | soft norm 3.49 | BEST | 'Several red and white striped straws on a white surface.'
+05:58:12 | INFO | mse_seed2023_lr2.0e-4 step 50/2465 loss 2.3783 lr 1.00e-04 grad 1.866 (1.06 s/step incl. evals)
+05:58:27 | INFO | mse_seed2023_lr2.0e-4 step 100/2465 loss 2.2300 lr 2.00e-04 grad 2.000 (0.69 s/step incl. evals)
+05:58:43 | INFO | mse_seed2023_lr2.0e-4 step 150/2465 loss 2.2970 lr 2.00e-04 grad 2.253 (0.56 s/step incl. evals)
+05:58:59 | INFO | mse_seed2023_lr2.0e-4 step 200/2465 loss 2.2162 lr 1.99e-04 grad 1.967 (0.50 s/step incl. evals)
+05:59:14 | INFO | mse_seed2023_lr2.0e-4 step 250/2465 loss 2.1340 lr 1.98e-04 grad 1.527 (0.46 s/step incl. evals)
+05:59:28 | INFO | mse_seed2023_lr2.0e-4 eval  1 step   250 (epoch 0.51) | train 2.3135 | val 2.2765 (shuffled 2.3867, mean-vec 2.3350) | tok acc 0.516 | soft norm 3.79 | BEST | 'Several colorful candies in a bowl.'
+05:59:44 | INFO | mse_seed2023_lr2.0e-4 step 300/2465 loss 2.3093 lr 1.97e-04 grad 1.539 (0.48 s/step incl. evals)
+05:59:59 | INFO | mse_seed2023_lr2.0e-4 step 350/2465 loss 2.2460 lr 1.95e-04 grad 1.646 (0.46 s/step incl. evals)
+06:00:15 | INFO | mse_seed2023_lr2.0e-4 step 400/2465 loss 2.1795 lr 1.92e-04 grad 1.819 (0.44 s/step incl. evals)
+06:00:31 | INFO | mse_seed2023_lr2.0e-4 step 450/2465 loss 2.2688 lr 1.90e-04 grad 1.525 (0.43 s/step incl. evals)
+06:00:46 | INFO | mse_seed2023_lr2.0e-4 step 500/2465 loss 2.3329 lr 1.86e-04 grad 1.408 (0.42 s/step incl. evals)
+06:01:00 | INFO | mse_seed2023_lr2.0e-4 eval  2 step   500 (epoch 1.01) | train 2.2573 | val 2.2626 (shuffled 2.3773, mean-vec 2.3299) | tok acc 0.518 | soft norm 4.18 | BEST | 'Several colorful balloons tied to a wooden pole.'
+06:01:16 | INFO | mse_seed2023_lr2.0e-4 step 550/2465 loss 2.2701 lr 1.83e-04 grad 1.852 (0.43 s/step incl. evals)
+06:01:32 | INFO | mse_seed2023_lr2.0e-4 step 600/2465 loss 2.2110 lr 1.79e-04 grad 2.062 (0.42 s/step incl. evals)
+06:01:47 | INFO | mse_seed2023_lr2.0e-4 step 650/2465 loss 2.3296 lr 1.75e-04 grad 1.254 (0.41 s/step incl. evals)
+06:02:03 | INFO | mse_seed2023_lr2.0e-4 step 700/2465 loss 2.1079 lr 1.70e-04 grad 1.554 (0.41 s/step incl. evals)
+06:02:18 | INFO | mse_seed2023_lr2.0e-4 step 750/2465 loss 2.2042 lr 1.65e-04 grad 1.461 (0.40 s/step incl. evals)
+06:02:32 | INFO | mse_seed2023_lr2.0e-4 eval  3 step   750 (epoch 1.52) | train 2.2294 | val 2.2423 (shuffled 2.3586, mean-vec 2.3068) | tok acc 0.522 | soft norm 4.51 | BEST | 'Several colorful candies in a bowl.'
+06:02:48 | INFO | mse_seed2023_lr2.0e-4 step 800/2465 loss 2.2708 lr 1.60e-04 grad 1.445 (0.41 s/step incl. evals)
+06:03:03 | INFO | mse_seed2023_lr2.0e-4 step 850/2465 loss 2.1085 lr 1.55e-04 grad 1.047 (0.41 s/step incl. evals)
+06:03:19 | INFO | mse_seed2023_lr2.0e-4 step 900/2465 loss 2.2691 lr 1.49e-04 grad 0.995 (0.40 s/step incl. evals)
+06:03:34 | INFO | mse_seed2023_lr2.0e-4 step 950/2465 loss 2.1804 lr 1.43e-04 grad 1.577 (0.40 s/step incl. evals)
+06:03:50 | INFO | mse_seed2023_lr2.0e-4 step 1000/2465 loss 2.1298 lr 1.37e-04 grad 1.376 (0.39 s/step incl. evals)
+06:04:04 | INFO | mse_seed2023_lr2.0e-4 eval  4 step  1000 (epoch 2.03) | train 2.2184 | val 2.2346 (shuffled 2.3516, mean-vec 2.2976) | tok acc 0.523 | soft norm 4.76 | BEST | 'Several colorful, textured, and patterned fabric swatches.'
+06:04:20 | INFO | mse_seed2023_lr2.0e-4 step 1050/2465 loss 2.3315 lr 1.31e-04 grad 1.807 (0.40 s/step incl. evals)
+06:04:35 | INFO | mse_seed2023_lr2.0e-4 step 1100/2465 loss 2.3385 lr 1.25e-04 grad 1.217 (0.40 s/step incl. evals)
+06:04:51 | INFO | mse_seed2023_lr2.0e-4 step 1150/2465 loss 1.9616 lr 1.18e-04 grad 1.361 (0.39 s/step incl. evals)
+06:05:06 | INFO | mse_seed2023_lr2.0e-4 step 1200/2465 loss 2.0714 lr 1.12e-04 grad 1.751 (0.39 s/step incl. evals)
+06:05:22 | INFO | mse_seed2023_lr2.0e-4 step 1250/2465 loss 2.2067 lr 1.05e-04 grad 1.557 (0.39 s/step incl. evals)
+06:05:36 | INFO | mse_seed2023_lr2.0e-4 eval  5 step  1250 (epoch 2.54) | train 2.2019 | val 2.2175 (shuffled 2.3556, mean-vec 2.2908) | tok acc 0.525 | soft norm 4.91 | BEST | 'Several colorful candies in a bowl.'
+06:05:51 | INFO | mse_seed2023_lr2.0e-4 step 1300/2465 loss 2.1255 lr 9.88e-05 grad 1.653 (0.39 s/step incl. evals)
+06:06:07 | INFO | mse_seed2023_lr2.0e-4 step 1350/2465 loss 2.2363 lr 9.23e-05 grad 1.553 (0.39 s/step incl. evals)
+06:06:22 | INFO | mse_seed2023_lr2.0e-4 step 1400/2465 loss 2.0902 lr 8.57e-05 grad 1.456 (0.39 s/step incl. evals)
+06:06:38 | INFO | mse_seed2023_lr2.0e-4 step 1450/2465 loss 2.1006 lr 7.93e-05 grad 1.414 (0.39 s/step incl. evals)
+06:06:54 | INFO | mse_seed2023_lr2.0e-4 step 1500/2465 loss 2.2074 lr 7.29e-05 grad 1.446 (0.38 s/step incl. evals)
+06:07:08 | INFO | mse_seed2023_lr2.0e-4 eval  6 step  1500 (epoch 3.04) | train 2.2009 | val 2.2173 (shuffled 2.3635, mean-vec 2.2914) | tok acc 0.525 | soft norm 5.00 | BEST | 'Several colorful candies in a bowl.'
+06:07:23 | INFO | mse_seed2023_lr2.0e-4 step 1550/2465 loss 2.2011 lr 6.67e-05 grad 1.440 (0.39 s/step incl. evals)
+06:07:39 | INFO | mse_seed2023_lr2.0e-4 step 1600/2465 loss 2.3814 lr 6.06e-05 grad 1.522 (0.39 s/step incl. evals)
+06:07:55 | INFO | mse_seed2023_lr2.0e-4 step 1650/2465 loss 2.2338 lr 5.47e-05 grad 1.589 (0.39 s/step incl. evals)
+06:08:10 | INFO | mse_seed2023_lr2.0e-4 step 1700/2465 loss 2.2309 lr 4.90e-05 grad 1.603 (0.38 s/step incl. evals)
+06:08:26 | INFO | mse_seed2023_lr2.0e-4 step 1750/2465 loss 2.2302 lr 4.35e-05 grad 1.728 (0.38 s/step incl. evals)
+06:08:40 | INFO | mse_seed2023_lr2.0e-4 eval  7 step  1750 (epoch 3.55) | train 2.1893 | val 2.2067 (shuffled 2.3430, mean-vec 2.2792) | tok acc 0.528 | soft norm 5.04 | BEST | 'Several colorful candies in a bowl.'
+06:08:55 | INFO | mse_seed2023_lr2.0e-4 step 1800/2465 loss 2.1244 lr 3.83e-05 grad 1.107 (0.39 s/step incl. evals)
+06:09:11 | INFO | mse_seed2023_lr2.0e-4 step 1850/2465 loss 2.0620 lr 3.33e-05 grad 1.537 (0.38 s/step incl. evals)
+06:09:26 | INFO | mse_seed2023_lr2.0e-4 step 1900/2465 loss 2.1990 lr 2.87e-05 grad 1.471 (0.38 s/step incl. evals)
+06:09:42 | INFO | mse_seed2023_lr2.0e-4 step 1950/2465 loss 2.2549 lr 2.44e-05 grad 1.416 (0.38 s/step incl. evals)
+06:09:57 | INFO | mse_seed2023_lr2.0e-4 step 2000/2465 loss 2.1194 lr 2.04e-05 grad 1.398 (0.38 s/step incl. evals)
+06:10:11 | INFO | mse_seed2023_lr2.0e-4 eval  8 step  2000 (epoch 4.06) | train 2.1736 | val 2.2010 (shuffled 2.3489, mean-vec 2.2773) | tok acc 0.528 | soft norm 5.05 | BEST | 'Several colorful candies in a bowl.'
+06:10:27 | INFO | mse_seed2023_lr2.0e-4 step 2050/2465 loss 2.2322 lr 1.67e-05 grad 1.769 (0.38 s/step incl. evals)
+06:10:43 | INFO | mse_seed2023_lr2.0e-4 step 2100/2465 loss 2.1253 lr 1.35e-05 grad 1.457 (0.38 s/step incl. evals)
+06:10:58 | INFO | mse_seed2023_lr2.0e-4 step 2150/2465 loss 2.1119 lr 1.06e-05 grad 1.326 (0.38 s/step incl. evals)
+06:11:14 | INFO | mse_seed2023_lr2.0e-4 step 2200/2465 loss 2.2021 lr 8.12e-06 grad 1.608 (0.38 s/step incl. evals)
+06:11:30 | INFO | mse_seed2023_lr2.0e-4 step 2250/2465 loss 2.1136 lr 6.05e-06 grad 1.449 (0.38 s/step incl. evals)
+06:11:44 | INFO | mse_seed2023_lr2.0e-4 eval  9 step  2250 (epoch 4.56) | train 2.1761 | val 2.1994 (shuffled 2.3475, mean-vec 2.2762) | tok acc 0.529 | soft norm 5.06 | BEST | 'Several colorful candies in a bowl.'
+06:11:59 | INFO | mse_seed2023_lr2.0e-4 step 2300/2465 loss 2.2228 lr 4.40e-06 grad 1.372 (0.38 s/step incl. evals)
+06:12:15 | INFO | mse_seed2023_lr2.0e-4 step 2350/2465 loss 2.1379 lr 3.17e-06 grad 1.455 (0.38 s/step incl. evals)
+06:12:30 | INFO | mse_seed2023_lr2.0e-4 step 2400/2465 loss 2.1502 lr 2.38e-06 grad 1.318 (0.38 s/step incl. evals)
+06:12:46 | INFO | mse_seed2023_lr2.0e-4 step 2450/2465 loss 1.9437 lr 2.02e-06 grad 1.398 (0.38 s/step incl. evals)
+06:13:05 | INFO | mse_seed2023_lr2.0e-4 eval 10 step  2465 (epoch 5.00) | train 2.1695 | val 2.1989 (shuffled 2.3471, mean-vec 2.2767) | tok acc 0.530 | soft norm 5.06 | BEST | 'Several colorful candies in a bowl.'
+06:13:33 | INFO | mse_seed2023_lr2.0e-4: best eval 10 (step 2465), val loss 2.1989 | shuffled 2.3471 | mean-vec 2.2767 | no-EEG prompt 6.2179 | object rate 0.007 (shuffled 0.001) | stop: max_epochs | 15.8 min

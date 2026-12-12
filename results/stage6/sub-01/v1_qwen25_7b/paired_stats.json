@@ -1,0 +1,113 @@
+{
+  "tag": "v1_qwen25_7b",
+  "subject": "sub-01",
+  "n_val": 740,
+  "n_boot": 10000,
+  "seed": 2023,
+  "routes": {
+    "contrastive": {
+      "name": "contrastive_seed2023_lr2.0e-4",
+      "val_loss": {
+        "value": 2.3226715787161094,
+        "ci95": [
+          2.2857983952035625,
+          2.3610106728406297
+        ]
+      },
+      "gap_shuffled": {
+        "value": 0.21063917788561332,
+        "ci95": [
+          0.18875524574158103,
+          0.23310044070820768
+        ]
+      },
+      "gap_mean_vector": {
+        "value": 0.08013683986618472,
+        "ci95": [
+          0.06232245311422416,
+          0.09817475212055256
+        ]
+      },
+      "frac_samples_real_better_than_shuffled": 0.745945945945946,
+      "f1_real_minus_shuffled": {
+        "value": 0.026910407983042367,
+        "ci95": [
+          0.0178830103563177,
+          0.03582195560487687
+        ]
+      },
+      "object_named": {
+        "real": 5,
+        "shuffled": 0,
+        "n": 740
+      },
+      "distinct_captions": 584,
+      "most_common_caption": {
+        "text": "Several colorful candies in a bowl.",
+        "count": 10
+      }
+    },
+    "mse": {
+      "name": "mse_seed2023_lr2.0e-4",
+      "val_loss": {
+        "value": 2.226354092730832,
+        "ci95": [
+          2.1908924324052563,
+          2.262818371545379
+        ]
+      },
+      "gap_shuffled": {
+        "value": 0.11971540129077021,
+        "ci95": [
+          0.10580548790937297,
+          0.13407007593620665
+        ]
+      },
+      "gap_mean_vector": {
+        "value": 0.06678294963174584,
+        "ci95": [
+          0.05603194501349777,
+          0.07757159942356595
+        ]
+      },
+      "frac_samples_real_better_than_shuffled": 0.7486486486486487,
+      "f1_real_minus_shuffled": {
+        "value": 0.020009459215443445,
+        "ci95": [
+          0.010337138693108882,
+          0.030058213122735843
+        ]
+      },
+      "object_named": {
+        "real": 1,
+        "shuffled": 1,
+        "n": 740
+      },
+      "distinct_captions": 215,
+      "most_common_caption": {
+        "text": "An elegant black leather belt with a silver buckle.",
+        "count": 40
+      }
+    }
+  },
+  "pairs": {
+    "contrastive_minus_mse": {
+      "val_loss": {
+        "value": 0.09631748598527748,
+        "ci95": [
+          0.08202204004878412,
+          0.11070204385721821
+        ]
+      },
+      "gap_shuffled": {
+        "value": 0.09092377659484314,
+        "ci95": [
+          0.07452073267135965,
+          0.1073783427658171
+        ]
+      },
+      "frac_samples_mse_lower_loss": 0.6905405405405406
+    }
+  },
+  "created": "2026-11-22 22:28:24"
+}

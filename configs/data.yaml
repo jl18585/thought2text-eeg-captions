@@ -1,0 +1,31 @@
+# THINGS-EEG2 数据路径与期望形状。${VAR} 从环境变量展开（见 configs/env.sh），{subject} 用本文件的 subject 替换。
+subject: sub-01
+
+paths:
+  raw_dir: ${B2L_ROOT}/data/raw/things-eeg2
+  # 63 通道 / 250 Hz 预处理 EEG（Hugging Face: LidongYang/EEG_Image_decode）
+  eeg_dir: ${B2L_ROOT}/data/raw/things-eeg2/Preprocessed_data_250Hz/{subject}
+  eeg_train_file: preprocessed_eeg_training.npy
+  eeg_test_file: preprocessed_eeg_test.npy
+  # 图片根目录：其下需要能找到 training_images/ 与 test_images/（可以多一层，如 images_set/）
+  images_root: ${B2L_ROOT}/data/raw/things-eeg2/images
+  # 可选但强烈推荐：OSF 官方 image_metadata.npy，用来独立核对图片顺序
+  image_metadata: ${B2L_ROOT}/data/raw/things-eeg2/image_metadata.npy
+  # 可选：下载脚本从 Hugging Face 记录的 SHA-256
+  checksums: ${B2L_ROOT}/data/raw/things-eeg2/checksums_{subject}.json
+  processed_dir: ${B2L_ROOT}/data/processed/{subject}
+  features_dir: ${B2L_ROOT}/data/features
+  # 阶段③第 2 部分：每张图片一句参考描述（scripts/stage3_make_captions.py）
+  captions_dir: ${B2L_ROOT}/data/captions
+
+expected:
+  n_train: 16540
+  n_test: 200
+  train_reps: 4
+  test_reps: 80
+  n_channels: 63
+  n_times: 250
+  n_train_concepts: 1654
+  imgs_per_train_concept: 10
+  n_test_concepts: 200
+  imgs_per_test_concept: 1

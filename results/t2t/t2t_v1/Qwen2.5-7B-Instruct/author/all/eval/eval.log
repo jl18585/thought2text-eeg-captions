@@ -1,0 +1,17 @@
+22:51:58 | INFO | [ALL         ] R1=30.0 B1=24.3 B4=4.9 MET=24.8 ExpHit=48.7% Refuse=0.4% Leak=0.0%
+22:59:10 | INFO | [NO_STAGE2   ] R1=18.8 B1=15.7 B4=3.2 MET=20.0 ExpHit=45.3% Refuse=14.6% Leak=0.1%
+23:05:37 | INFO | [ONLY_EEG    ] R1=26.1 B1=21.9 B4=3.6 MET=20.4 ExpHit=6.2% Refuse=0.6% Leak=0.0%
+23:12:12 | INFO | [ONLY_OBJ    ] R1=18.8 B1=15.3 B4=2.6 MET=21.9 ExpHit=50.3% Refuse=0.0% Leak=100.0%
+23:17:24 | INFO | [OBJ+RAND_EMB] R1=4.3 B1=3.4 B4=0.8 MET=8.8 ExpHit=11.4% Refuse=78.7% Leak=0.1%
+23:18:20 | INFO | [ALL         ] R1=16.8 B1=13.6 B4=2.9 MET=19.7 ExpHit=54.6% Refuse=19.6% Leak=0.0%
+23:19:10 | INFO | [NO_STAGE2   ] R1=4.6 B1=3.4 B4=0.7 MET=8.5 ExpHit=11.0% Refuse=82.8% Leak=0.0%
+23:19:59 | INFO | [ALL         ] R1=17.9 B1=15.2 B4=2.7 MET=19.0 ExpHit=44.2% Refuse=17.2% Leak=0.0%
+23:20:44 | INFO | [NO_STAGE2   ] R1=4.5 B1=3.4 B4=0.7 MET=9.3 ExpHit=10.4% Refuse=84.7% Leak=0.0%
+23:21:34 | INFO | [ALL         ] R1=18.7 B1=16.0 B4=3.2 MET=20.3 ExpHit=47.6% Refuse=15.9% Leak=0.0%
+23:22:17 | INFO | [NO_STAGE2   ] R1=4.8 B1=3.7 B4=0.7 MET=9.2 ExpHit=11.6% Refuse=82.9% Leak=0.0%
+23:23:07 | INFO | [ALL         ] R1=18.4 B1=15.2 B4=3.6 MET=19.7 ExpHit=48.2% Refuse=20.1% Leak=0.0%
+23:23:52 | INFO | [NO_STAGE2   ] R1=4.3 B1=3.4 B4=0.8 MET=9.4 ExpHit=12.2% Refuse=82.3% Leak=0.0%
+23:24:42 | INFO | [ALL         ] R1=19.1 B1=16.5 B4=3.7 MET=21.5 ExpHit=50.0% Refuse=9.9% Leak=0.0%
+23:25:26 | INFO | [NO_STAGE2   ] R1=5.6 B1=4.6 B4=1.2 MET=10.2 ExpHit=11.7% Refuse=74.7% Leak=0.0%
+23:26:14 | INFO | [ALL         ] R1=19.6 B1=16.3 B4=3.2 MET=20.2 ExpHit=39.8% Refuse=14.3% Leak=0.0%
+23:26:59 | INFO | [NO_STAGE2   ] R1=4.7 B1=3.8 B4=0.7 MET=8.9 ExpHit=11.2% Refuse=83.2% Leak=0.0%

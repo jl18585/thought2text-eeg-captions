@@ -1,0 +1,176 @@
+{"eval": 0, "step": 0, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 0, "step": 0, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"}
+{"eval": 1, "step": 250, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several ripe cherries on a branch."}
+{"eval": 1, "step": 250, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A small white pillow with a blue cover."}
+{"eval": 1, "step": 250, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A bowl of oatmeal with raisins."}
+{"eval": 1, "step": 250, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A wooden door with a window."}
+{"eval": 1, "step": 250, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion floats in the breeze."}
+{"eval": 1, "step": 250, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A white glove on a hand."}
+{"eval": 1, "step": 250, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A pair of leather gloves on a white background."}
+{"eval": 1, "step": 250, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars through the sky."}
+{"eval": 1, "step": 250, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slice of cheese on a plate."}
+{"eval": 1, "step": 250, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A giraffe standing in a field."}
+{"eval": 1, "step": 250, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A printer is printing a document."}
+{"eval": 1, "step": 250, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A red fire truck parked in a parking lot."}
+{"eval": 1, "step": 250, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A wooden paddle in a river."}
+{"eval": 1, "step": 250, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A syringe is ready for use."}
+{"eval": 1, "step": 250, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "Three microscopes on a table."}
+{"eval": 1, "step": 250, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "A large bunch of asparagus."}
+{"eval": 2, "step": 500, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns lie on a wooden surface."}
+{"eval": 2, "step": 500, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A white towel hangs on a clothesline."}
+{"eval": 2, "step": 500, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A bowl of flour with a wooden spoon in it."}
+{"eval": 2, "step": 500, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A red brick chimney rises above a roof."}
+{"eval": 2, "step": 500, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion in a field of grass."}
+{"eval": 2, "step": 500, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A hair clip is placed on a white surface."}
+{"eval": 2, "step": 500, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A bow and arrow on a wooden stand."}
+{"eval": 2, "step": 500, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful rainbow spans the sky."}
+{"eval": 2, "step": 500, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A piece of beef on a cutting board."}
+{"eval": 2, "step": 500, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A pheasant perches on a branch."}
+{"eval": 2, "step": 500, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Canon camera on a tripod."}
+{"eval": 2, "step": 500, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A white truck is parked in a driveway."}
+{"eval": 2, "step": 500, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A diver in a wetsuit and mask underwater."}
+{"eval": 2, "step": 500, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A dropper bottle on a white surface."}
+{"eval": 2, "step": 500, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "A set of tuning forks on a wooden stand."}
+{"eval": 2, "step": 500, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Several cucumbers on a wooden board."}
+{"eval": 3, "step": 750, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 3, "step": 750, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A white bib with a blue design hangs on a clothesline."}
+{"eval": 3, "step": 750, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A bowl of eggs with a fork in it."}
+{"eval": 3, "step": 750, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A red awning shelters a door."}
+{"eval": 3, "step": 750, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion in a field."}
+{"eval": 3, "step": 750, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman's hair is styled with a hair straightener."}
+{"eval": 3, "step": 750, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A helmet sits on a wooden table."}
+{"eval": 3, "step": 750, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 3, "step": 750, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 3, "step": 750, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A raccoon on the ground."}
+{"eval": 3, "step": 750, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A large TV is on the table."}
+{"eval": 3, "step": 750, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A white truck is parked in a driveway."}
+{"eval": 3, "step": 750, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler in a wetsuit and mask explores the ocean."}
+{"eval": 3, "step": 750, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A syringe rests on a white surface."}
+{"eval": 3, "step": 750, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "Three tape measures on a table."}
+{"eval": 3, "step": 750, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Two zucchini on a wooden surface."}
+{"eval": 4, "step": 1000, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 4, "step": 1000, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A bib with a cat print is hanging on a hook."}
+{"eval": 4, "step": 1000, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A bowl of scrambled eggs with a fork."}
+{"eval": 4, "step": 1000, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A red chimney stands tall against the sky."}
+{"eval": 4, "step": 1000, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A daisy rests on the grass."}
+{"eval": 4, "step": 1000, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold her hair."}
+{"eval": 4, "step": 1000, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress sits on a stand."}
+{"eval": 4, "step": 1000, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful flag flutters in the wind."}
+{"eval": 4, "step": 1000, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 4, "step": 1000, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda sits on the grass."}
+{"eval": 4, "step": 1000, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Sony camera on a tripod."}
+{"eval": 4, "step": 1000, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A silver roof rack on a car."}
+{"eval": 4, "step": 1000, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler in a blue wetsuit and mask."}
+{"eval": 4, "step": 1000, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A dropper bottle on a white surface."}
+{"eval": 4, "step": 1000, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "A set of tuning forks on a table."}
+{"eval": 4, "step": 1000, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Three cucumbers on a wooden board."}
+{"eval": 5, "step": 1250, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 5, "step": 1250, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A white bib with a blue design hangs on a clothesline."}
+{"eval": 5, "step": 1250, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A bowl of flour with a spoon in it."}
+{"eval": 5, "step": 1250, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A wooden chimney stands tall against the sky."}
+{"eval": 5, "step": 1250, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion in a field."}
+{"eval": 5, "step": 1250, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold back her hair."}
+{"eval": 5, "step": 1250, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress sits on a stand."}
+{"eval": 5, "step": 1250, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 5, "step": 1250, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 5, "step": 1250, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda sits on the ground."}
+{"eval": 5, "step": 1250, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Panasonic projector sits on a table."}
+{"eval": 5, "step": 1250, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A car is parked in a garage."}
+{"eval": 5, "step": 1250, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler in a wetsuit and mask explores the ocean."}
+{"eval": 5, "step": 1250, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A vial of liquid on a white surface."}
+{"eval": 5, "step": 1250, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "A few singing bowls sit on a table."}
+{"eval": 5, "step": 1250, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Two eggplants on a wooden board."}
+{"eval": 6, "step": 1500, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 6, "step": 1500, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A white bib hangs on a clothesline."}
+{"eval": 6, "step": 1500, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A cracked egg in a bowl with a fork."}
+{"eval": 6, "step": 1500, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A red chimney stands tall against the sky."}
+{"eval": 6, "step": 1500, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion grows in the grass."}
+{"eval": 6, "step": 1500, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold back her hair."}
+{"eval": 6, "step": 1500, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress on a stand."}
+{"eval": 6, "step": 1500, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 6, "step": 1500, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 6, "step": 1500, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda stands on a grassy field."}
+{"eval": 6, "step": 1500, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A projector on the floor."}
+{"eval": 6, "step": 1500, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A silver roof rack on a car."}
+{"eval": 6, "step": 1500, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler wearing a snorkel mask and fins."}
+{"eval": 6, "step": 1500, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A clear dropper bottle on a white surface."}
+{"eval": 6, "step": 1500, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "A set of tuning forks on a stand."}
+{"eval": 6, "step": 1500, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Two cucumbers on a wooden board."}
+{"eval": 7, "step": 1750, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 7, "step": 1750, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A white bib hangs on a clothesline."}
+{"eval": 7, "step": 1750, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A cracked egg in a bowl with a spoon beside it."}
+{"eval": 7, "step": 1750, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A large metal chimney stands tall."}
+{"eval": 7, "step": 1750, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion blooms in the grass."}
+{"eval": 7, "step": 1750, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold her hair."}
+{"eval": 7, "step": 1750, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress on a stand."}
+{"eval": 7, "step": 1750, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 7, "step": 1750, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 7, "step": 1750, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda stands on a rock."}
+{"eval": 7, "step": 1750, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Sony camera on a tripod."}
+{"eval": 7, "step": 1750, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A silver roof rack on a car."}
+{"eval": 7, "step": 1750, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler wearing a snorkel mask in the water."}
+{"eval": 7, "step": 1750, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A white vial rests on a white surface."}
+{"eval": 7, "step": 1750, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "Several tuning forks are displayed."}
+{"eval": 7, "step": 1750, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Two cucumbers on a wooden surface."}
+{"eval": 8, "step": 2000, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 8, "step": 2000, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A bib hangs on a clothesline."}
+{"eval": 8, "step": 2000, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A cracked egg in a bowl with a fork beside it."}
+{"eval": 8, "step": 2000, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A large chimney stands tall against the sky."}
+{"eval": 8, "step": 2000, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion grows in the grass."}
+{"eval": 8, "step": 2000, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold back her hair."}
+{"eval": 8, "step": 2000, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress on a stand."}
+{"eval": 8, "step": 2000, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 8, "step": 2000, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 8, "step": 2000, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda sits on the grass."}
+{"eval": 8, "step": 2000, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Sony camera on a table."}
+{"eval": 8, "step": 2000, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A roof rack on a car."}
+{"eval": 8, "step": 2000, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler in a blue wetsuit with a snorkel."}
+{"eval": 8, "step": 2000, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A clear dropper bottle on a white surface."}
+{"eval": 8, "step": 2000, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "Several tuning forks are displayed."}
+{"eval": 8, "step": 2000, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Three cucumbers on a wooden surface."}
+{"eval": 9, "step": 2250, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 9, "step": 2250, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A bib hangs on a clothesline."}
+{"eval": 9, "step": 2250, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A cracked egg in a bowl with a spoon beside it."}
+{"eval": 9, "step": 2250, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A large metal chimney stands against a brick wall."}
+{"eval": 9, "step": 2250, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion grows in the grass."}
+{"eval": 9, "step": 2250, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold back her hair."}
+{"eval": 9, "step": 2250, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress on a stand."}
+{"eval": 9, "step": 2250, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 9, "step": 2250, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 9, "step": 2250, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda stands on a rock."}
+{"eval": 9, "step": 2250, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Panasonic projector on a table."}
+{"eval": 9, "step": 2250, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A silver roof rack on a car."}
+{"eval": 9, "step": 2250, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler in a blue wetsuit with a snorkel."}
+{"eval": 9, "step": 2250, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A clear dropper bottle on a white surface."}
+{"eval": 9, "step": 2250, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "Several tuning forks are displayed."}
+{"eval": 9, "step": 2250, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Two cucumbers on a wooden surface."}
+{"eval": 10, "step": 2315, "cond_idx": 33, "concept": "acorn", "reference": "Several acorns scattered on the ground.", "generated": "Several acorns scattered on the ground."}
+{"eval": 10, "step": 2315, "cond_idx": 1091, "concept": "bib", "reference": "A bib hanging on a hanger.", "generated": "A bib hangs on a clothesline."}
+{"eval": 10, "step": 2315, "cond_idx": 2108, "concept": "cake_mix", "reference": "A cake mix with an egg and liquid.", "generated": "A cracked egg in a bowl with a spoon beside it."}
+{"eval": 10, "step": 2315, "cond_idx": 3000, "concept": "chute", "reference": "A chute on the building.", "generated": "A large chimney stands tall against the sky."}
+{"eval": 10, "step": 2315, "cond_idx": 4082, "concept": "daisy", "reference": "A single daisy grows in the grass.", "generated": "A dandelion grows in the grass."}
+{"eval": 10, "step": 2315, "cond_idx": 5374, "concept": "flatiron", "reference": "A woman uses a flatiron on her hair.", "generated": "A woman uses a hair clip to hold back her hair."}
+{"eval": 10, "step": 2315, "cond_idx": 6707, "concept": "headdress", "reference": "A feathered headdress with white and black feathers is displayed.", "generated": "A feathered headdress on a stand."}
+{"eval": 10, "step": 2315, "cond_idx": 7711, "concept": "kite", "reference": "A colorful kite soars in the sky.", "generated": "A colorful kite soars in the sky."}
+{"eval": 10, "step": 2315, "cond_idx": 8750, "concept": "meat", "reference": "A piece of raw meat on a cutting board.", "generated": "A slab of meat on a cutting board."}
+{"eval": 10, "step": 2315, "cond_idx": 9770, "concept": "panda", "reference": "A panda walking on the grass.", "generated": "A panda stands on a rock."}
+{"eval": 10, "step": 2315, "cond_idx": 10990, "concept": "projector", "reference": "A projector on the table.", "generated": "A Sony camera on a table."}
+{"eval": 10, "step": 2315, "cond_idx": 11783, "concept": "roof_rack", "reference": "A silver roof rack on a vehicle.", "generated": "A silver roof rack on a car."}
+{"eval": 10, "step": 2315, "cond_idx": 13104, "concept": "snorkel", "reference": "A man wearing a snorkel in the water.", "generated": "A snorkeler in a blue wetsuit with a snorkel."}
+{"eval": 10, "step": 2315, "cond_idx": 14289, "concept": "syringe", "reference": "A single white syringe with a cap.", "generated": "A white vial sits on a white surface."}
+{"eval": 10, "step": 2315, "cond_idx": 15395, "concept": "tuning_fork", "reference": "Seven tuning forks in a box with chakra buttons.", "generated": "Several tuning forks are displayed."}
+{"eval": 10, "step": 2315, "cond_idx": 16536, "concept": "zucchini", "reference": "Three zucchinis on a wooden surface.", "generated": "Two cucumbers on a wooden surface."}

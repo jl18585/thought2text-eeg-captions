@@ -1,0 +1,38 @@
+03:48:31 | INFO | image_clip_vitl14: CLIP image vectors (clip_vitl14, unit length); z_train (14846, 768) z_val (740, 768); mean pairwise cos of val vectors 0.535
+03:48:31 | INFO | image_clip_vitl14: adapter 768 -> 8 x 3584 (22,048,768 trainable parameters), init scale 0.6905482220072908; 3 epochs x 463 steps (batch 32), lr 0.0002, eval every 250 steps
+03:48:50 | INFO | image_clip_vitl14 eval  0 step     0 (epoch 0.00) | train nan | val 7.9047 (shuffled 7.9063, mean-vec 7.8756) | tok acc 0.306 | dev (unseen concepts) 7.9495 | soft norm 0.86 | BEST | "I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you'd like me to describe?"
+03:49:06 | INFO | image_clip_vitl14 step 50/1389 loss 4.6708 lr 1.00e-04 grad 10.562 (0.69 s/step incl. evals)
+03:49:21 | INFO | image_clip_vitl14 step 100/1389 loss 2.3074 lr 2.00e-04 grad 3.855 (0.50 s/step incl. evals)
+03:49:37 | INFO | image_clip_vitl14 step 150/1389 loss 1.6905 lr 1.99e-04 grad 2.743 (0.44 s/step incl. evals)
+03:49:52 | INFO | image_clip_vitl14 step 200/1389 loss 1.5222 lr 1.97e-04 grad 2.855 (0.40 s/step incl. evals)
+03:50:08 | INFO | image_clip_vitl14 step 250/1389 loss 1.7417 lr 1.94e-04 grad 2.860 (0.39 s/step incl. evals)
+03:50:27 | INFO | image_clip_vitl14 eval  1 step   250 (epoch 0.54) | train 2.9432 | val 1.4970 (shuffled 3.4765, mean-vec 2.9019) | tok acc 0.639 | dev (unseen concepts) 1.6250 | soft norm 1.38 | BEST | 'Several acorns on a wooden surface.'
+03:50:42 | INFO | image_clip_vitl14 step 300/1389 loss 1.2926 lr 1.89e-04 grad 2.541 (0.44 s/step incl. evals)
+03:50:58 | INFO | image_clip_vitl14 step 350/1389 loss 1.5503 lr 1.82e-04 grad 2.212 (0.42 s/step incl. evals)
+03:51:13 | INFO | image_clip_vitl14 step 400/1389 loss 1.3468 lr 1.75e-04 grad 2.072 (0.41 s/step incl. evals)
+03:51:29 | INFO | image_clip_vitl14 step 450/1389 loss 1.3937 lr 1.66e-04 grad 2.767 (0.39 s/step incl. evals)
+03:51:44 | INFO | image_clip_vitl14 step 500/1389 loss 1.3588 lr 1.57e-04 grad 2.142 (0.39 s/step incl. evals)
+03:52:04 | INFO | image_clip_vitl14 eval  2 step   500 (epoch 1.08) | train 1.3675 | val 1.3164 (shuffled 3.8600, mean-vec 3.1403) | tok acc 0.672 | dev (unseen concepts) 1.5002 | soft norm 1.62 | BEST | 'Several acorns scattered on the ground.'
+03:52:19 | INFO | image_clip_vitl14 step 550/1389 loss 1.0631 lr 1.46e-04 grad 2.314 (0.41 s/step incl. evals)
+03:52:35 | INFO | image_clip_vitl14 step 600/1389 loss 1.1074 lr 1.35e-04 grad 2.282 (0.41 s/step incl. evals)
+03:52:50 | INFO | image_clip_vitl14 step 650/1389 loss 1.0791 lr 1.24e-04 grad 1.979 (0.40 s/step incl. evals)
+03:53:06 | INFO | image_clip_vitl14 step 700/1389 loss 1.1782 lr 1.12e-04 grad 1.955 (0.39 s/step incl. evals)
+03:53:21 | INFO | image_clip_vitl14 step 750/1389 loss 1.2076 lr 9.99e-05 grad 2.127 (0.39 s/step incl. evals)
+03:53:40 | INFO | image_clip_vitl14 eval  3 step   750 (epoch 1.62) | train 1.1609 | val 1.2605 (shuffled 3.9727, mean-vec 3.2270) | tok acc 0.684 | dev (unseen concepts) 1.4839 | soft norm 1.69 | BEST | 'Several acorns scattered on a wooden surface.'
+03:53:56 | INFO | image_clip_vitl14 step 800/1389 loss 1.3562 lr 8.79e-05 grad 2.455 (0.41 s/step incl. evals)
+03:54:11 | INFO | image_clip_vitl14 step 850/1389 loss 1.1211 lr 7.61e-05 grad 1.959 (0.40 s/step incl. evals)
+03:54:27 | INFO | image_clip_vitl14 step 900/1389 loss 1.2715 lr 6.46e-05 grad 2.309 (0.39 s/step incl. evals)
+03:54:42 | INFO | image_clip_vitl14 step 950/1389 loss 0.8224 lr 5.37e-05 grad 2.102 (0.39 s/step incl. evals)
+03:54:58 | INFO | image_clip_vitl14 step 1000/1389 loss 0.8469 lr 4.35e-05 grad 2.071 (0.39 s/step incl. evals)
+03:55:17 | INFO | image_clip_vitl14 eval  4 step  1000 (epoch 2.16) | train 1.0570 | val 1.2222 (shuffled 4.3652, mean-vec 3.5023) | tok acc 0.695 | dev (unseen concepts) 1.4994 | soft norm 1.69 | BEST | 'Several acorns scattered on the ground.'
+03:55:33 | INFO | image_clip_vitl14 step 1050/1389 loss 0.9746 lr 3.41e-05 grad 2.495 (0.40 s/step incl. evals)
+03:55:48 | INFO | image_clip_vitl14 step 1100/1389 loss 0.8511 lr 2.57e-05 grad 2.256 (0.40 s/step incl. evals)
+03:56:03 | INFO | image_clip_vitl14 step 1150/1389 loss 0.8011 lr 1.85e-05 grad 2.141 (0.39 s/step incl. evals)
+03:56:19 | INFO | image_clip_vitl14 step 1200/1389 loss 0.8671 lr 1.24e-05 grad 2.357 (0.39 s/step incl. evals)
+03:56:34 | INFO | image_clip_vitl14 step 1250/1389 loss 0.8894 lr 7.71e-06 grad 2.271 (0.39 s/step incl. evals)
+03:56:54 | INFO | image_clip_vitl14 eval  5 step  1250 (epoch 2.70) | train 0.9000 | val 1.1975 (shuffled 4.3323, mean-vec 3.4635) | tok acc 0.702 | dev (unseen concepts) 1.4799 | soft norm 1.67 | BEST | 'Several acorns scattered on the ground.'
+03:57:09 | INFO | image_clip_vitl14 step 1300/1389 loss 0.9053 lr 4.37e-06 grad 2.168 (0.40 s/step incl. evals)
+03:57:25 | INFO | image_clip_vitl14 step 1350/1389 loss 0.9901 lr 2.47e-06 grad 2.160 (0.40 s/step incl. evals)
+03:57:56 | INFO | image_clip_vitl14 eval  6 step  1389 (epoch 3.00) | train 0.8753 | val 1.1946 (shuffled 4.3707, mean-vec 3.5165) | tok acc 0.700 | dev (unseen concepts) 1.4883 | soft norm 1.67 | BEST | 'Several acorns scattered on the ground.'
+03:58:32 | INFO | image_clip_vitl14: best eval 6 (step 1389), val loss 1.1946 | shuffled 4.3707 | mean-vec 3.5165 | no-EEG prompt 8.0879 | object rate 0.701 (shuffled 0.000) | stop: max_epochs | 9.4 min
+03:58:32 | INFO | image_clip_vitl14: unseen concepts (100 held out, 954 pictures): loss 1.4883; object named 90 of 200 (shuffled 0); val, seen concepts only: object rate 0.715

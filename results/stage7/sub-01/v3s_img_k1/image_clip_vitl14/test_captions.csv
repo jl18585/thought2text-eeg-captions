@@ -1,0 +1,201 @@
+cond_idx,concept,img_relpath,generated,n_tokens,stop_reason,mean_logprob,object_hit,generated_shuffled,shuffled_from_cond_idx,n_tokens_shuffled,stop_reason_shuffled,mean_logprob_shuffled,object_hit_shuffled
+0,aircraft_carrier,test_images/00001_aircraft_carrier/aircraft_carrier_06s.jpg,A ship is docked at a pier.,9,end_token,-0.5094512571966788,0,A brown striped dog stands on the dirt.,149,9,end_token,-0.6800673648246629,0
+1,antelope,test_images/00002_antelope/antelope_01b.jpg,A gazelle stands on the grassland.,9,end_token,-0.3906372574760553,0,A wooden sleigh lies on the snow.,164,9,end_token,-0.43124307086545743,0
+2,backscratcher,test_images/00003_backscratcher/backscratcher_01b.jpg,A wooden fly swatter on a wooden table.,10,end_token,-0.49222419364346853,0,A grasshopper perches on a stick.,88,10,end_token,-0.3269771905163452,0
+3,balance_beam,test_images/00004_balance_beam/balance_beam_04s.jpg,A wooden post stands in a grassy field.,10,end_token,-0.5501204378553914,0,A bag of rice on a table.,98,8,end_token,-0.6839649269045746,0
+4,banana,test_images/00005_banana/banana_09s.jpg,Three bananas on a plate.,6,end_token,-0.32245677143561935,1,A wooden ax lies on the ground.,133,8,end_token,-0.5833680586265473,0
+5,baseball_bat,test_images/00006_baseball_bat/baseball_bat_10s.jpg,Two baseball bats on a concrete surface.,8,end_token,-0.45248174850828743,1,A submarine is docked at a pier.,174,9,end_token,-0.19291169679809173,0
+6,basil,test_images/00007_basil/basil_05s.jpg,Several fennel plants in a garden.,9,end_token,-0.39053118471038034,0,A bullet is lying on a wooden surface.,89,9,end_token,-0.5265314543531417,0
+7,basketball,test_images/00008_basketball/basketball_05s.jpg,A basketball soles on the court.,8,end_token,-0.3764199397196535,1,A Chihuahua is barking at a dog.,143,12,end_token,-0.7190534738749823,0
+8,bassoon,test_images/00009_bassoon/bassoon_01b.jpg,A clarinet on a stand.,7,end_token,-0.5837037806829812,0,A wooden boat floats in the calm water.,16,9,end_token,-0.3686034893498345,0
+9,baton4,test_images/00010_baton4/baton4_05s.jpg,A boxer's right fist in a boxing pose.,10,end_token,-0.7554837609215445,0,A dog stands on the grass.,62,7,end_token,-0.3768143568390485,0
+10,batter,test_images/00011_batter/batter_01b.jpg,A bowl of dough sits on a countertop.,10,end_token,-0.6762491566147756,0,A coffee maker on the counter.,48,7,end_token,-0.2685185612642158,0
+11,beaver,test_images/00012_beaver/beaver_04s.jpg,A beaver chews on a log.,9,end_token,-0.29033703883424095,1,A partridge stands on the grass.,132,8,end_token,-0.5065257809019639,0
+12,bench,test_images/00013_bench/bench_01b.jpg,A tree stands in the garden.,7,end_token,-0.5135524631468797,0,A white heron perched in a tree.,85,10,end_token,-0.40004023401542615,0
+13,bike,test_images/00014_bike/bike_22s.jpg,A bicycle rests on the grass.,7,end_token,-0.6280826788857325,0,A leopard rests in the grass.,128,7,end_token,-0.4857712622286101,0
+14,birthday_cake,test_images/00015_birthday_cake/birthday_cake_01b.jpg,A cake with a candle on a table.,9,end_token,-0.6376243611695827,0,A treadmill stands in a gym.,187,7,end_token,-0.5152211324306109,0
+15,blowtorch,test_images/00016_blowtorch/blowtorch_08s.jpg,A spray bottle on a wooden surface.,8,end_token,-0.5658484946076846,0,A single ear of wheat in a field.,195,9,end_token,-0.3249048564727559,0
+16,boat,test_images/00017_boat/boat_01b.jpg,A wooden boat floats in the calm water.,9,end_token,-0.3686034893498345,1,A ship sailing on the water.,74,7,end_token,-0.2801781862503674,0
+17,bok_choy,test_images/00018_bok_choy/bok_choy_03s.jpg,A bunch of asparagus on a wooden board.,10,end_token,-0.4908161691715494,0,Two red mittens are laid on a wooden surface.,82,11,end_token,-0.6321703558396811,0
+18,bonnet,test_images/00019_bonnet/bonnet_08s.jpg,A white bonnet on a wooden stand.,9,end_token,-0.5449907997616947,1,A crab rests on a sandy beach.,52,8,end_token,-0.43140105085629127,0
+19,bottle_opener,test_images/00020_bottle_opener/bottle_opener_13s.jpg,A rusty tin opener sits on a wooden table.,10,end_token,-0.4780547926624918,0,A grasshopper rests on a leaf.,23,9,end_token,-0.35515569531453367,0
+20,brace,test_images/00021_brace/brace_08s.jpg,A metal knee brace on a wooden table.,9,end_token,-0.3767437963627799,1,A stainless steel bowl on a table.,199,8,end_token,-0.4064105687040056,0
+21,bread,test_images/00022_bread/bread_19s.jpg,A loaf of white bread on a cutting board.,10,end_token,-0.3080968747430523,1,Several nuts in a bowl.,31,6,end_token,-0.3774446690682193,0
+22,breadbox,test_images/00023_breadbox/breadbox_01b.jpg,A wooden drawer with a bread box inside.,9,end_token,-0.8481006521726158,1,A rusty tin opener sits on a wooden table.,19,10,end_token,-0.4780547926624918,0
+23,bug,test_images/00024_bug/bug_08s.jpg,A grasshopper rests on a leaf.,9,end_token,-0.35515569531453367,0,A row of white fences line the driveway.,27,9,end_token,-0.6421520094817652,0
+24,buggy,test_images/00025_buggy/buggy_07s.jpg,A quad is driving through the forest.,8,end_token,-0.38120219235598696,0,A wooden table with a vase on it.,177,9,end_token,-0.47200216462251776,0
+25,bullet,test_images/00026_bullet/bullet_01s.jpg,A silver bullet rests on a wooden surface.,9,end_token,-0.4755306248316856,1,A volleyball lies on the sand.,192,7,end_token,-0.30815150937644376,0
+26,bun,test_images/00027_bun/bun_01b.jpg,Several buns on a plate.,7,end_token,-0.4763071856833676,1,A cobra lies coiled on the ground.,45,10,end_token,-0.3113100377531737,0
+27,bush,test_images/00028_bush/bush_07s.jpg,A row of white fences line the driveway.,9,end_token,-0.6421520094817652,0,A bull stands in the grass.,87,7,end_token,-0.393403206718574,0
+28,calamari,test_images/00029_calamari/calamari_01b.jpg,Several shrimp on a plate with lemon wedges.,10,end_token,-0.5032815515726476,0,A tree stands in the garden.,12,7,end_token,-0.5135524631468797,0
+29,candlestick,test_images/00030_candlestick/candlestick_04s.jpg,Two metal music stands on a wooden floor.,9,end_token,-0.8414855496722794,0,Three eggs in a bowl.,70,6,end_token,-0.2731399625207424,0
+30,cart,test_images/00031_cart/cart_09s.jpg,A wooden cart stands in a field.,8,end_token,-0.5479283101023561,1,The kelp is submerged in the ocean.,161,9,end_token,-0.5982625760487281,0
+31,cashew,test_images/00032_cashew/cashew_01b.jpg,Several nuts in a bowl.,6,end_token,-0.3774446690682193,0,A piglet stands in the grass.,136,8,end_token,-0.21851995681693856,0
+32,cat,test_images/00033_cat/cat_01b.jpg,A cat sits on a stone.,7,end_token,-0.8489202656343764,1,Several coffee beans in a bowl.,47,7,end_token,-0.49054600880468513,0
+33,caterpillar,test_images/00034_caterpillar/caterpillar_03s.jpg,A caterpillar crawls on a leaf.,9,end_token,-0.33561374427016516,1,A wooden spoon rests on a wooden surface.,169,9,end_token,-0.3293975914708881,0
+34,cd_player,test_images/00035_cd_player/cd_player_02s.jpg,A phone on a table.,6,end_token,-0.505445833616802,0,A fish swims in the water.,69,7,end_token,-0.3590255714939872,0
+35,chain,test_images/00036_chain/chain_01b.jpg,A rusty chain hangs from a wooden beam.,9,end_token,-0.55619208952387,1,A white shirt with a black and white checkered pattern.,188,12,end_token,-1.0144821514297222,0
+36,chaps,test_images/00037_chaps/chaps_18s.jpg,A pair of chaps hanging on a rack.,10,end_token,-0.460104136910228,1,A jukebox stands in a room.,101,9,end_token,-0.4006115072749708,0
+37,cheese,test_images/00038_cheese/cheese_06s.jpg,A wedge of brie cheese on a wooden board.,11,end_token,-0.36717855837162006,1,A cassette player sits on a table.,179,8,end_token,-0.5761493024310261,0
+38,cheetah,test_images/00039_cheetah/cheetah_05s.jpg,A lioness rests in the shade.,8,end_token,-0.6150837548860485,0,A green mealworm on a leaf.,109,8,end_token,-0.48131038155383976,0
+39,chest2,test_images/00040_chest2/chest2_02s.jpg,A wooden chest sits on the floor.,8,end_token,-0.4319669215206987,1,A raccoon sits on a log.,141,8,end_token,-0.5166248997833868,0
+40,chime,test_images/00041_chime/chime_08s.jpg,A wooden xylophone rests on a wooden stand.,11,end_token,-0.4166254786131465,0,A red rocking chair in a living room.,94,9,end_token,-0.4058471041497455,0
+41,chopsticks,test_images/00042_chopsticks/chopsticks_11s.jpg,Three metal sticks rest on a wooden surface.,9,end_token,-0.6724403837690488,0,A car is parked in front of a house.,197,10,end_token,-0.5623252008275276,0
+42,cleat,test_images/00043_cleat/cleat_09s.jpg,A basketball player in a white and red uniform is holding a basketball.,14,end_token,-0.5999685799081514,0,Two cherries hang from a tree.,173,8,end_token,-0.4135905701848767,0
+43,cleaver,test_images/00044_cleaver/cleaver_07s.jpg,A cleaver on a wooden cutting board.,9,end_token,-0.33063737828620104,1,A bowl of fries with ketchup and mustard.,142,10,end_token,-0.6899779032283649,0
+44,coat,test_images/00045_coat/coat_01b.jpg,A black suit coat hangs on a rack.,9,end_token,-0.4169921093036237,1,A white four-wheeled golf cart on the grass.,83,12,end_token,-0.37046965446669533,0
+45,cobra,test_images/00046_cobra/cobra_01b.jpg,A cobra lies coiled on the ground.,10,end_token,-0.3113100377531737,1,Several buns on a plate.,26,7,end_token,-0.4763071856833676,0
+46,coconut,test_images/00047_coconut/coconut_01b.jpg,A coconut sits on a wooden surface.,8,end_token,-0.3890652397330996,1,A hammer rests on a wooden surface.,91,8,end_token,-0.48725593628101804,0
+47,coffee_bean,test_images/00048_coffee_bean/coffee_bean_01b.jpg,Several coffee beans in a bowl.,7,end_token,-0.49054600880468513,1,Several cherries hang from a branch.,147,8,end_token,-0.4060313357839252,0
+48,coffeemaker,test_images/00049_coffeemaker/coffeemaker_13s.jpg,A coffee maker on the counter.,7,end_token,-0.2685185612642158,1,A pot of sauce with pasta on a wooden table.,183,11,end_token,-0.7916436597126145,0
+49,cookie,test_images/00050_cookie/cookie_09s.jpg,Several cookies on a plate.,6,end_token,-0.5603763824315787,1,Several colorful candies are scattered on the ground.,100,9,end_token,-0.4325403944225286,0
+50,cordon_bleu,test_images/00051_cordon_bleu/cordon_bleu_08s.jpg,A chicken drumstick on a plate.,8,end_token,-0.41380131844713713,0,A gazelle stands on the grassland.,1,9,end_token,-0.3791553703739282,0
+51,coverall,test_images/00052_coverall/coverall_06s.jpg,A man wearing a black jacket.,7,end_token,-0.41675313608453735,0,A lace curtain hangs on a window.,106,8,end_token,-0.5484950107830728,0
+52,crab,test_images/00053_crab/crab_17s.jpg,A crab rests on a sandy beach.,8,end_token,-0.4314961401329229,1,Three golden pancakes sit on a wooden board.,56,9,end_token,-0.5278815133949593,0
+53,creme_brulee,test_images/00054_creme_brulee/creme_brulee_01b.jpg,A crème caramel in a ramekin.,10,end_token,-0.4561024800859741,0,A lemon and a plate of chicken.,122,8,end_token,-1.1099743358756515,0
+54,crepe,test_images/00055_crepe/crepe_18s.jpg,A banana slice on a plate with whipped cream.,10,end_token,-0.5516646304574185,0,Three slices of meat on a wooden board.,156,9,end_token,-0.6237583938518583,0
+55,crib,test_images/00056_crib/crib_14n.jpg,A wooden crib with a blanket.,7,end_token,-0.6047843888502484,1,A bowl of popcorn sits on a table.,139,9,end_token,-0.3961228136902946,0
+56,croissant,test_images/00057_croissant/croissant_06s.jpg,Three golden pancakes sit on a wooden board.,9,end_token,-0.5278815133949593,0,Three bananas on a plate.,4,6,end_token,-0.3224563797596472,0
+57,crow,test_images/00058_crow/crow_11s.jpg,A crow perched on a branch.,8,end_token,-0.3767673894761856,1,A pumpkin pie on a white plate.,134,8,end_token,-0.4184432298752149,0
+58,cruise_ship,test_images/00059_cruise_ship/cruise_ship_03s.jpg,A yacht is seen on the water.,8,end_token,-0.5094272663244889,0,Several raspberries in a bowl with whipped cream.,63,10,end_token,-0.3867531021339594,0
+59,crumb,test_images/00060_crumb/crumb_12s.jpg,A crumb of bread on a white table.,10,end_token,-0.4188725960184456,1,A pair of scissors on a wooden surface.,144,9,end_token,-0.3122914092270094,0
+60,cupcake,test_images/00061_cupcake/cupcake_11s.jpg,A cup sits on a countertop.,8,end_token,-0.39234115721253854,0,Three shrimp on a plate.,158,6,end_token,-0.4065021244458486,0
+61,dagger,test_images/00062_dagger/dagger_06s.jpg,A sword rests on a rock.,7,end_token,-0.5122721842406008,0,A black jacket hanging on a hanger.,95,9,end_token,-0.4253629065351106,0
+62,dalmatian,test_images/00063_dalmatian/dalmatian_12s.jpg,A dog stands on the grass.,7,end_token,-0.3757469913193461,0,A stethoscope lies on a wooden surface.,172,10,end_token,-0.38069017083955714,0
+63,dessert,test_images/00064_dessert/dessert_01b.jpg,Several raspberries in a bowl with whipped cream.,10,end_token,-0.3867531021339594,0,A typewriter sits on a wooden table.,118,9,end_token,-0.3822720851515669,0
+64,dragonfly,test_images/00065_dragonfly/dragonfly_01b.jpg,A dragonfly perches on a branch.,9,end_token,-0.22286822888993357,1,A cleaver on a wooden cutting board.,43,9,end_token,-0.3308188565481487,0
+65,dreidel,test_images/00066_dreidel/dreidel_01b.jpg,A blue eraser sits on a wooden table.,10,end_token,-0.5095105825774598,0,A quad is driving through the forest.,24,8,end_token,-0.38233857643252933,0
+66,drum,test_images/00067_drum/drum_01b.jpg,A drum rests on a wooden floor.,8,end_token,-0.35548510143687256,1,A metal knee brace on a wooden table.,20,9,end_token,-0.37419708062639073,0
+67,duffel_bag,test_images/00068_duffel_bag/duffel_bag_03s.jpg,A worker in a yellow shirt is wearing a hard hat.,12,end_token,-0.7368964221183992,0,A banana slice on a plate with whipped cream.,54,10,end_token,-0.5516646304574185,0
+68,eagle,test_images/00069_eagle/eagle_06s.jpg,A white eagle soars through the sky.,9,end_token,-0.3377258018956354,1,A meat pie on a plate.,112,7,end_token,-0.49992766068226047,0
+69,eel,test_images/00070_eel/eel_02s.jpg,A fish swims in the water.,7,end_token,-0.35823454102370533,0,A wooden xylophone rests on a wooden stand.,40,11,end_token,-0.41663896292226354,0
+70,egg,test_images/00071_egg/egg_12s.jpg,Three eggs in a bowl.,6,end_token,-0.27313980925308506,1,A pigeon perched on a concrete wall.,135,9,end_token,-0.4529382232633793,0
+71,elephant,test_images/00072_elephant/elephant_11n.jpg,A gorilla sits on a rock.,8,end_token,-0.4711660775859754,0,A pair of chaps hanging on a rack.,36,10,end_token,-0.4572801934686636,0
+72,espresso,test_images/00073_espresso/espresso_01b.jpg,A coffee cup sits on a wooden surface.,9,end_token,-0.32114413045334234,0,A seagull perches on a concrete pier.,160,11,end_token,-0.32537979568718356,0
+73,face_mask,test_images/00074_face_mask/face_mask_12s.jpg,A helmet hanging on a wall.,7,end_token,-0.4039096389870451,0,A black suit coat hangs on a rack.,44,9,end_token,-0.4172021867123249,0
+74,ferry,test_images/00075_ferry/ferry_06s.jpg,A ship sailing on the water.,7,end_token,-0.2801589679433789,0,A tree in bloom with pink blossoms.,111,9,end_token,-0.7190631274101179,0
+75,flamingo,test_images/00076_flamingo/flamingo_05s.jpg,A giraffe stands on a sandy beach.,9,end_token,-0.483299543242083,0,A caterpillar crawls on a leaf.,33,9,end_token,-0.33826588870223306,0
+76,folder,test_images/00077_folder/folder_11s.jpg,A single page of paper on the table.,9,end_token,-0.7200272170418088,0,A skateboard rests on the concrete.,163,7,end_token,-0.5109081406548057,0
+77,fork,test_images/00078_fork/fork_07s.jpg,A silver plate with a wine glass on a table.,11,end_token,-0.7196336183695848,0,Several sesame seeds on a wooden surface.,162,8,end_token,-0.5974137842194851,0
+78,freezer,test_images/00079_freezer/freezer_04s.jpg,A freezer with a door open.,7,end_token,-0.8121366985132568,1,A crown adorns the table.,181,7,end_token,-0.3662161107333759,0
+79,french_horn,test_images/00080_french_horn/french_horn_03s.jpg,A shiny silver trumpet lies on a wooden floor.,10,end_token,-0.4098195061085541,0,A freezer with a door open.,78,7,end_token,-0.8121366985132568,0
+80,fruit,test_images/00081_fruit/fruit_01b.jpg,Several fruits on display.,5,end_token,-0.49522754114059353,1,A boxer's right fist in a boxing pose.,9,10,end_token,-0.756970929320315,0
+81,garlic,test_images/00082_garlic/garlic_12n.jpg,A single garlic bulb sits on a wooden surface.,10,end_token,-0.6063380847123715,1,A rooster perches on a branch.,151,9,end_token,-0.25074308622845365,0
+82,glove,test_images/00083_glove/glove_11s.jpg,Two red mittens are laid on a wooden surface.,11,end_token,-0.6362559711169714,0,A shiny silver trumpet lies on a wooden floor.,79,10,end_token,-0.4098195061085541,0
+83,golf_cart,test_images/00084_golf_cart/golf_cart_06s.jpg,A white four-wheeled golf cart on the grass.,12,end_token,-0.3681091363046282,1,A loaf of white bread on a cutting board.,21,10,end_token,-0.30791354016894895,0
+84,gondola,test_images/00085_gondola/gondola_11s.jpg,Several gondolas in a canal.,8,end_token,-0.41209630421412335,1,Several metal poles in a field.,113,7,end_token,-0.5502857187472046,0
+85,goose,test_images/00086_goose/goose_02s.jpg,A white heron perched on a branch.,10,end_token,-0.4001053166995648,0,A television stands alone.,180,5,end_token,-0.5909290177102472,0
+86,gopher,test_images/00087_gopher/gopher_09s.jpg,A gerbil in the grass.,7,end_token,-0.5338302080259041,0,Several cookies on a plate.,49,6,end_token,-0.5603764164911809,0
+87,gorilla,test_images/00088_gorilla/gorilla_18s.jpg,A bull stands in the grass.,7,end_token,-0.3931070233224432,0,A wooden cart stands in a field.,30,8,end_token,-0.5473084482876452,0
+88,grasshopper,test_images/00089_grasshopper/grasshopper_06s.jpg,A grasshopper perches on a stick.,10,end_token,-0.3270148024018495,1,A turkey stands on the grass.,189,7,end_token,-0.4540111271485898,0
+89,grenade,test_images/00090_grenade/grenade_03s.jpg,A bullet is lying on a white surface.,9,end_token,-0.5419017409962749,0,A copper kettle on a stove.,102,7,end_token,-0.4848248839791722,0
+90,hamburger,test_images/00091_hamburger/hamburger_01s.jpg,Three chicken wings on a wooden board.,8,end_token,-0.4998993676973037,0,A lioness rests in the shade.,38,8,end_token,-0.612339331867487,0
+91,hammer,test_images/00092_hammer/hammer_08s.jpg,A hammer rests on a wooden surface.,8,end_token,-0.48465143185469767,1,A cat sits on a stone.,32,7,end_token,-0.8507253923013991,0
+92,handbrake,test_images/00093_handbrake/handbrake_08s.jpg,A steering wheel in a car.,7,end_token,-0.3315132358101778,0,A giraffe stands on a sandy beach.,75,9,end_token,-0.483299543242083,0
+93,headscarf,test_images/00094_headscarf/headscarf_03s.jpg,A headband with a flower is on a woman's head.,13,end_token,-0.6186164485239861,0,A lamb stands in the grass.,105,7,end_token,-0.2550229703406046,0
+94,highchair,test_images/00095_highchair/highchair_04s.jpg,A red rocking chair in a living room.,9,end_token,-0.40655656035511356,0,A knee brace is worn on a person's knee.,103,11,end_token,-0.45057027041739656,0
+95,hoodie,test_images/00096_hoodie/hoodie_08s.jpg,A black jacket hanging on a hanger.,9,end_token,-0.4253629065351106,0,A wooden chest sits on the floor.,39,8,end_token,-0.4268091594170882,0
+96,hummingbird,test_images/00097_hummingbird/hummingbird_01b.jpg,A hummingbird feeder hangs from a tree branch.,10,end_token,-0.4403469061213524,1,A black leather bag on a table.,145,8,end_token,-0.6280031642074214,0
+97,ice_cube,test_images/00098_ice_cube/ice_cube_11s.jpg,Three ice cubes in a glass.,7,end_token,-0.32503940990784486,1,A wooden drawer with a bread box inside.,22,9,end_token,-0.8466382998967674,0
+98,ice_pack,test_images/00099_ice_pack/ice_pack_01b.jpg,A bag of rice on a table.,8,end_token,-0.690333722935255,0,A bowl of dough sits on a countertop.,10,10,end_token,-0.6751931343500349,0
+99,jeep,test_images/00100_jeep/jeep_05s.jpg,A red jeep is parked in a driveway.,9,end_token,-0.7592651776035609,1,A scooter parked on the sidewalk.,159,7,end_token,-0.32677298306930425,0
+100,jelly_bean,test_images/00101_jelly_bean/jelly_bean_06s.jpg,Several colorful candies are scattered on the ground.,9,end_token,-0.4325403944225286,0,A wooden crib with a blanket.,55,7,end_token,-0.6036497846346265,0
+101,jukebox,test_images/00102_jukebox/jukebox_01n.jpg,A jukebox stands in a room.,9,end_token,-0.4006115072749708,1,A sledgehammer on a wooden surface.,191,9,end_token,-0.6686130601911145,0
+102,kettle,test_images/00103_kettle/kettle_03n.jpg,A copper kettle on a stove.,7,end_token,-0.48799520008674335,1,Several shrimp on a plate with lemon wedges.,28,10,end_token,-0.5032815515726476,0
+103,kneepad,test_images/00104_kneepad/kneepad_12s.jpg,A knee brace is worn on a person's knee.,11,end_token,-0.45912709832019044,0,A yacht is seen on the water.,58,8,end_token,-0.5093748837758388,0
+104,ladle,test_images/00105_ladle/ladle_13s.jpg,A wooden spoon on a wooden table.,8,end_token,-0.464362598955126,0,A silver plate with a wine glass on a table.,77,11,end_token,-0.7208171033609764,0
+105,lamb,test_images/00106_lamb/lamb_01b.jpg,A lamb stands in the grass.,7,end_token,-0.2546497111538599,1,A gerbil in the grass.,86,7,end_token,-0.5336898337323532,0
+106,lampshade,test_images/00107_lampshade/lampshade_05s.jpg,A lace curtain hangs on a window.,8,end_token,-0.5496935409802164,0,Several fava beans on a wooden board.,146,9,end_token,-0.288037722039644,0
+107,laundry_basket,test_images/00108_laundry_basket/laundry_basket_12s.jpg,A white laundry basket sits in the laundry room.,10,end_token,-0.557463973231403,1,A pile of pepper flakes on a white plate.,131,10,end_token,-0.5597102286618462,0
+108,lettuce,test_images/00109_lettuce/lettuce_05n.jpg,A large bunch of curly lettuce on a wooden surface.,11,end_token,-0.7399909890954746,1,Three metal sticks rest on a wooden surface.,41,9,end_token,-0.6724403837690488,0
+109,lightning_bug,test_images/00110_lightning_bug/lightning_bug_11s.jpg,A green mealworm on a leaf.,8,end_token,-0.48131038155383976,0,A bicycle rests on the grass.,13,7,end_token,-0.6280826788857325,0
+110,manatee,test_images/00111_manatee/manatee_05s.jpg,Two great white sharks swim in the ocean.,9,end_token,-0.3078321020596377,0,A headband with a flower is on a woman's head.,93,13,end_token,-0.6183800309579591,0
+111,marijuana,test_images/00112_marijuana/marijuana_13s.jpg,A tree in bloom with pink blossoms.,9,end_token,-0.712181383740608,0,A wooden desk with a laptop and a phone.,120,10,end_token,-0.6072364251373817,0
+112,meatloaf,test_images/00113_meatloaf/meatloaf_12s.jpg,A meat pie on a plate.,7,end_token,-0.5150469897771472,0,A drum rests on a wooden floor.,66,8,end_token,-0.3556488461580203,0
+113,metal_detector,test_images/00114_metal_detector/metal_detector_02s.jpg,Several metal poles in a field.,7,end_token,-0.5502948303416133,0,Two nightshirts hanging on a clothesline.,127,10,end_token,-0.44525450110338416,0
+114,minivan,test_images/00115_minivan/minivan_17s.jpg,A white minivan in a parking lot.,9,end_token,-0.5825508591949756,1,A typewriter with a sheet of paper.,129,9,end_token,-0.6322517082078776,0
+115,modem,test_images/00116_modem/modem_04s.jpg,A router sits on a wooden table.,8,end_token,-0.47764427835727474,0,Several fennel plants in a garden.,6,9,end_token,-0.39053118471038034,0
+116,mosquito,test_images/00117_mosquito/mosquito_02s.jpg,A fly on a hand.,6,end_token,-0.45372515916596967,0,A wedge of brie cheese on a wooden board.,37,11,end_token,-0.36717855837162006,0
+117,muff,test_images/00118_muff/muff_12s.jpg,A fur coat hanging on a rack.,8,end_token,-0.49522050133775036,0,A cake with a candle on a table.,14,9,end_token,-0.6376243611695827,0
+118,music_box,test_images/00119_music_box/music_box_06s.jpg,A typewriter sits on a wooden table.,9,end_token,-0.3815444852923292,0,Three ice cubes in a glass.,97,7,end_token,-0.32377752742388566,0
+119,mussel,test_images/00120_mussel/mussel_11s.jpg,Several shrimp in a pan.,6,end_token,-0.6817814120451138,0,A slide stands on the grass.,166,7,end_token,-0.5507669693311641,0
+120,nightstand,test_images/00121_nightstand/nightstand_05s.jpg,A wooden desk with a laptop and a phone.,10,end_token,-0.6072364251373817,0,A phone on a table.,34,6,end_token,-0.505445833616802,0
+121,okra,test_images/00122_okra/okra_14n.jpg,Several green bananas on a plate.,7,end_token,-0.6931655578080154,0,Two strawberry ice creams with toppings.,140,7,end_token,-0.8204093873413285,0
+122,omelet,test_images/00123_omelet/omelet_10s.jpg,A lemon and a plate of chicken.,8,end_token,-1.0939904629321973,0,Two metal music stands on a wooden floor.,29,9,end_token,-0.8414855496722794,0
+123,onion,test_images/00124_onion/onion_10s.jpg,Three onions on a wooden surface.,7,end_token,-0.46913190755316236,1,A crème caramel in a ramekin.,53,10,end_token,-0.4412456864222556,0
+124,orange,test_images/00125_orange/orange_07s.jpg,Several apples on a wooden surface.,7,end_token,-0.47969342218573274,0,A red sports car parked on the street.,178,9,end_token,-0.6536791088057271,0
+125,orchid,test_images/00126_orchid/orchid_05s.jpg,Two orchids bloom in the garden.,8,end_token,-0.41459885471123115,1,Three walnuts on a wooden surface.,194,8,end_token,-0.4336258264038406,0
+126,ostrich,test_images/00127_ostrich/ostrich_03s.jpg,A giraffe stands in the savannah.,9,end_token,-0.18410445766047587,0,A fur coat hanging on a rack.,117,8,end_token,-0.49522050133775036,0
+127,pajamas,test_images/00128_pajamas/pajamas_13s.jpg,Two nightshirts hanging on a clothesline.,10,end_token,-0.44525450110338416,0,A chicken drumstick on a plate.,50,8,end_token,-0.4187859356804135,0
+128,panther,test_images/00129_panther/panther_01b.jpg,A leopard rests in the grass.,7,end_token,-0.4857712622286101,0,A blue eraser sits on a wooden table.,65,10,end_token,-0.509412278262413,0
+129,paperweight,test_images/00130_paperweight/paperweight_07s.jpg,A typewriter with a sheet of paper.,9,end_token,-0.6322517082078776,0,A pair of blue jeans on a wooden surface.,137,10,end_token,-0.5494610951270509,0
+130,pear,test_images/00131_pear/pear_01b.jpg,Two pears sit on a wooden surface.,9,end_token,-0.3829336289313005,1,A shirtless man in a hat stands in front of a mirror.,176,14,end_token,-0.6290197829462159,0
+131,pepper1,test_images/00132_pepper1/pepper1_14s.jpg,A pile of pepper flakes on a white plate.,10,end_token,-0.5597102286618462,1,Several shrimp in a pan.,119,6,end_token,-0.6817814120451138,0
+132,pheasant,test_images/00133_pheasant/pheasant_20s.jpg,A partridge stands on the grass.,8,end_token,-0.5065257809019639,0,A fly on a rock.,182,6,end_token,-0.49113203611682366,0
+133,pickax,test_images/00134_pickax/pickax_05s.jpg,A wooden ax lies on the ground.,8,end_token,-0.5833680586265473,0,A wooden dresser stands against the wall.,193,8,end_token,-0.4955404832851905,0
+134,pie,test_images/00135_pie/pie_18s.jpg,A pumpkin pie on a white plate.,8,end_token,-0.4174199273996035,1,A bunch of asparagus on a wooden board.,17,10,end_token,-0.4908161691715494,0
+135,pigeon,test_images/00136_pigeon/pigeon_05s.jpg,A pigeon perched on a concrete wall.,9,end_token,-0.45333616771375773,1,A helmet hanging on a wall.,73,7,end_token,-0.40292087010772093,0
+136,piglet,test_images/00137_piglet/piglet_02s.jpg,A piglet stands in the grass.,8,end_token,-0.21851995681693856,1,A white bonnet on a wooden stand.,18,9,end_token,-0.5449907997616947,0
+137,pocket,test_images/00138_pocket/pocket_04s.jpg,A pair of blue jeans on a wooden surface.,10,end_token,-0.5494610951270509,0,A sailboat on the water.,153,7,end_token,-0.49712231103310955,0
+138,pocketknife,test_images/00139_pocketknife/pocketknife_01b.jpg,A pocket knife on a wooden surface.,8,end_token,-0.3889959311731875,1,A sword rests on a rock.,61,7,end_token,-0.511673142659447,0
+139,popcorn,test_images/00140_popcorn/popcorn_07s.jpg,A bowl of popcorn sits on a table.,9,end_token,-0.40116548137723385,1,A basketball soles on the court.,7,8,end_token,-0.3764199397196535,0
+140,popsicle,test_images/00141_popsicle/popsicle_04s.jpg,Two strawberry ice creams with toppings.,7,end_token,-0.8204093873413285,0,A white car is parked in a garage.,171,9,end_token,-0.7294053032991542,0
+141,possum,test_images/00142_possum/possum_05s.jpg,A raccoon sits on a log.,8,end_token,-0.5166248997833868,0,Three chicken wings on a wooden board.,90,8,end_token,-0.496324135403433,0
+142,pretzel,test_images/00143_pretzel/pretzel_01b.jpg,A bowl of fries with ketchup and mustard.,10,end_token,-0.6899779032283649,0,A large bunch of curly lettuce on a wooden surface.,108,11,end_token,-0.7399909890954746,0
+143,pug,test_images/00144_pug/pug_09s.jpg,A Chihuahua is barking at a dog.,12,end_token,-0.7190534738749823,0,A top hat sits on a table.,186,8,end_token,-0.4258162603810989,0
+144,punch2,test_images/00145_punch2/punch2_14s.jpg,A pair of scissors on a wooden surface.,9,end_token,-0.31220715210115485,0,Several gondolas in a canal.,84,8,end_token,-0.41196605813118164,0
+145,purse,test_images/00146_purse/purse_06s.jpg,A black leather bag on a table.,8,end_token,-0.6409631478211774,0,Several bunches of asparagus on a wooden surface.,157,11,end_token,-0.4279879066025103,0
+146,radish,test_images/00147_radish/radish_10s.jpg,Several fava beans on a wooden board.,9,end_token,-0.288037722039644,0,A fork rests on a wooden surface.,184,8,end_token,-0.45414891425075943,0
+147,raspberry,test_images/00148_raspberry/raspberry_10n.jpg,Several cherries hang from a branch.,8,end_token,-0.4060313357839252,0,A pair of sandals on a wooden floor.,154,9,end_token,-0.399692395257091,0
+148,recorder,test_images/00149_recorder/recorder_14s.jpg,A flute rests on a wooden table.,8,end_token,-0.5175941821387622,0,A ship is docked at a pier.,0,9,end_token,-0.5094512571966788,0
+149,rhinoceros,test_images/00150_rhinoceros/rhinoceros_09s.jpg,A brown striped dog stands on the dirt.,9,end_token,-0.6800673648246629,0,A wheelchair on the sidewalk.,196,6,end_token,-0.41202371487569117,0
+150,robot,test_images/00151_robot/robot_02s.jpg,A white robot on the floor.,7,end_token,-0.5141785418380778,1,A cup sits on a countertop.,60,8,end_token,-0.39234115721253854,0
+151,rooster,test_images/00152_rooster/rooster_03s.jpg,A rooster perches on a branch.,9,end_token,-0.25074308622845365,1,A coconut sits on a wooden surface.,46,8,end_token,-0.38833285097179115,0
+152,rug,test_images/00153_rug/rug_09s.jpg,A carpet lies on the floor.,7,end_token,-0.40907174191650597,0,A crow perched on a branch.,57,8,end_token,-0.3767673894761856,0
+153,sailboat,test_images/00154_sailboat/sailboat_05s.jpg,A sailboat on the water.,7,end_token,-0.49674800434129907,1,A wooden carving of a bird hangs from a branch.,167,11,end_token,-0.7732599097457561,0
+154,sandal,test_images/00155_sandal/sandal_03s.jpg,A pair of sandals on a wooden floor.,9,end_token,-0.4003679125777239,1,A silver bullet rests on a wooden surface.,25,9,end_token,-0.47476526841021494,0
+155,sandpaper,test_images/00156_sandpaper/sandpaper_08s.jpg,A piece of wood rests on a concrete floor.,10,end_token,-0.41860372998822143,0,A crumb of bread on a white table.,59,10,end_token,-0.4188725960184456,0
+156,sausage,test_images/00157_sausage/sausage_04s.jpg,Three slices of meat on a wooden board.,9,end_token,-0.6237583938518583,0,A flute rests on a wooden table.,148,8,end_token,-0.5175181928394118,0
+157,scallion,test_images/00158_scallion/scallion_04s.jpg,Several bunches of asparagus on a wooden surface.,11,end_token,-0.4273337108567243,0,A spray bottle on a wooden surface.,15,8,end_token,-0.5594695790328691,0
+158,scallop,test_images/00159_scallop/scallop_02s.jpg,Three shrimp on a plate.,6,end_token,-0.4065021244458486,0,A white minivan in a parking lot.,114,9,end_token,-0.5777302918255145,0
+159,scooter,test_images/00160_scooter/scooter_07s.jpg,A scooter parked on the sidewalk.,7,end_token,-0.32677298306930425,1,A beaver chews on a log.,11,9,end_token,-0.2904571975140243,0
+160,seagull,test_images/00161_seagull/seagull_09s.jpg,A seagull perches on a concrete pier.,11,end_token,-0.32537979568718356,1,Two great white sharks swim in the ocean.,110,9,end_token,-0.30775152030519165,0
+161,seaweed,test_images/00162_seaweed/seaweed_07s.jpg,The kelp is submerged in the ocean.,9,end_token,-0.5944656111649238,0,Two ice skates on a wooden floor.,168,9,end_token,-0.45366663771916366,0
+162,seed,test_images/00163_seed/seed_07s.jpg,Several sesame seeds on a wooden surface.,8,end_token,-0.5974137842194851,1,A white robot on the floor.,150,7,end_token,-0.5141785418380778,0
+163,skateboard,test_images/00164_skateboard/skateboard_01b.jpg,A skateboard rests on the concrete.,7,end_token,-0.5109081406548057,1,A red scooter rests on the pavement.,190,8,end_token,-0.8473886915266525,0
+164,sled,test_images/00165_sled/sled_10s.jpg,A wooden sleigh lies on the snow.,9,end_token,-0.4312953579224995,0,A hammer and chisel on a workbench.,185,10,end_token,-0.6634629817297703,0
+165,sleeping_bag,test_images/00166_sleeping_bag/sleeping_bag_01b.jpg,A large red sleeping bag on the grass.,9,end_token,-0.5731083108106759,1,A white laundry basket sits in the laundry room.,107,10,end_token,-0.5575029329946698,0
+166,slide,test_images/00167_slide/slide_04s.jpg,A slide stands on the grass.,7,end_token,-0.544712780275006,1,A dragonfly perches on a branch.,64,9,end_token,-0.22286822888993357,0
+167,slingshot,test_images/00168_slingshot/slingshot_07s.jpg,A wooden carving of a bird hangs from a branch.,11,end_token,-0.7732599097457561,0,Two glasses of wine on a table.,198,8,end_token,-0.3736437212466323,0
+168,snowshoe,test_images/00169_snowshoe/snowshoe_04s.jpg,Two ice skates on a wooden floor.,9,end_token,-0.45366663771916366,0,Several fruits on display.,80,5,end_token,-0.49522754114059353,0
+169,spatula,test_images/00170_spatula/spatula_08s.jpg,A wooden spoon rests on a wooden surface.,9,end_token,-0.3412263239614276,0,A fly on a hand.,116,6,end_token,-0.45372515916596967,0
+170,spoon,test_images/00171_spoon/spoon_04s.jpg,A silver spoon rests on the wooden surface.,9,end_token,-0.36062310906393125,1,A large red sleeping bag on the grass.,165,9,end_token,-0.5731083108106759,0
+171,station_wagon,test_images/00172_station_wagon/station_wagon_04s.jpg,A white car is parked in a garage.,9,end_token,-0.7296614840623988,0,A coffee cup sits on a wooden surface.,72,9,end_token,-0.32114413045334234,0
+172,stethoscope,test_images/00173_stethoscope/stethoscope_11s.jpg,A stethoscope lies on a wooden surface.,10,end_token,-0.38069017083955714,1,A silver spoon rests on the wooden surface.,170,9,end_token,-0.36062310906393125,0
+173,strawberry,test_images/00174_strawberry/strawberry_09n.jpg,Two cherries hang from a tree.,8,end_token,-0.4128905997275878,0,A steering wheel in a car.,92,7,end_token,-0.3315132358101778,0
+174,submarine,test_images/00175_submarine/submarine_09s.jpg,A submarine is docked at a pier.,9,end_token,-0.19146532154727539,1,A carpet lies on the floor.,152,7,end_token,-0.40907174191650597,0
+175,suit,test_images/00176_suit/suit_13s.jpg,A tuxedoed man stands in front of a mirror.,13,end_token,-0.5669815895797926,0,A gorilla sits on a rock.,71,8,end_token,-0.4711660775859754,0
+176,t-shirt,test_images/00177_t-shirt/t-shirt_15s.jpg,A shirtless man in a hat stands in front of a mirror.,14,end_token,-0.6277407308476237,0,A clarinet on a stand.,8,7,end_token,-0.5833621939143541,0
+177,table,test_images/00178_table/table_07s.jpg,A wooden table with a vase on it.,9,end_token,-0.4669943790638172,1,A single garlic bulb sits on a wooden surface.,81,10,end_token,-0.6063380847123715,0
+178,taillight,test_images/00179_taillight/taillight_08s.jpg,A red sports car parked on the street.,9,end_token,-0.6569789441300145,0,A single page of paper on the table.,76,9,end_token,-0.7200272170418088,0
+179,tape_recorder,test_images/00180_tape_recorder/tape_recorder_01b.jpg,A cassette player sits on a table.,8,end_token,-0.5839216818823539,0,A wooden spoon on a wooden table.,104,8,end_token,-0.4737084483101878,0
+180,television,test_images/00181_television/television_12s.jpg,A television stands alone.,5,end_token,-0.5909290177102472,1,A router sits on a wooden table.,115,8,end_token,-0.4748339326015917,0
+181,tiara,test_images/00182_tiara/tiara_07s.jpg,A crown adorns the table.,7,end_token,-0.3662161107333759,0,A wooden post stands in a grassy field.,3,10,end_token,-0.5460193944576613,0
+182,tick,test_images/00183_tick/tick_06s.jpg,A fly on a rock.,6,end_token,-0.49113212126602385,0,Two pears sit on a wooden surface.,130,9,end_token,-0.3806295726444887,0
+183,tomato_sauce,test_images/00184_tomato_sauce/tomato_sauce_02s.jpg,A pot of sauce with pasta.,7,end_token,-0.8116195646530286,0,A wooden fly swatter on a wooden table.,2,10,end_token,-0.491326882969278,0
+184,tongs,test_images/00185_tongs/tongs_12s.jpg,A fork rests on a wooden surface.,8,end_token,-0.4486561078161281,0,A giraffe stands in the savannah.,126,9,end_token,-0.19554303006724466,0
+185,tool,test_images/00186_tool/tool_10s.jpg,A hammer and chisel on a workbench.,10,end_token,-0.6634629817297703,0,A worker in a yellow shirt is wearing a hard hat.,67,12,end_token,-0.7368964221183992,0
+186,top_hat,test_images/00187_top_hat/top_hat_13s.jpg,A top hat sits on a table.,8,end_token,-0.4175413078105016,1,Several green bananas on a plate.,121,7,end_token,-0.693195860192418,0
+187,treadmill,test_images/00188_treadmill/treadmill_11s.jpg,A treadmill stands in a gym.,7,end_token,-0.5094511867495157,1,Two orchids bloom in the garden.,125,8,end_token,-0.4233215507506429,0
+188,tube_top,test_images/00189_tube_top/tube_top_11s.jpg,A white shirt with a black and white checkered pattern.,12,end_token,-1.0098024165394446,0,A hummingbird feeder hangs from a tree branch.,96,10,end_token,-0.4403469061213524,0
+189,turkey,test_images/00190_turkey/turkey_01s.jpg,A turkey stands on the grass.,7,end_token,-0.4540111271485898,1,A tuxedoed man stands in front of a mirror.,175,13,end_token,-0.5669815895797926,0
+190,unicycle,test_images/00191_unicycle/unicycle_10s.jpg,A red scooter rests on the pavement.,8,end_token,-0.8473886915266525,0,A basketball player in a white and red uniform is holding a basketball.,42,14,end_token,-0.6012146626908967,0
+191,vise,test_images/00192_vise/vise_11s.jpg,A sledgehammer on a wooden surface.,9,end_token,-0.6693725604562359,0,A man wearing a black jacket.,51,7,end_token,-0.41675313608453735,0
+192,volleyball,test_images/00193_volleyball/volleyball_10s.jpg,A volleyball lies on the sand.,7,end_token,-0.3118558523675574,1,A red jeep is parked in a driveway.,99,9,end_token,-0.7592651776035609,0
+193,wallpaper,test_images/00194_wallpaper/wallpaper_01b.jpg,A wooden dresser stands against the wall.,8,end_token,-0.4963953391024158,0,A white eagle soars through the sky.,68,9,end_token,-0.3377258018956354,0
+194,walnut,test_images/00195_walnut/walnut_02s.jpg,Three walnuts on a wooden surface.,8,end_token,-0.4346670334524687,1,Two baseball bats on a concrete surface.,5,8,end_token,-0.45675952088191074,0
+195,wheat,test_images/00196_wheat/wheat_05n.jpg,A single ear of wheat in a field.,9,end_token,-0.32303489932372714,1,Three onions on a wooden surface.,123,7,end_token,-0.46912788579669495,0
+196,wheelchair,test_images/00197_wheelchair/wheelchair_02s.jpg,A wheelchair on the sidewalk.,6,end_token,-0.4120237659651918,1,A pocket knife on a wooden surface.,138,8,end_token,-0.3901507049383276,0
+197,windshield,test_images/00198_windshield/windshield_09s.jpg,A car is parked in front of a house.,10,end_token,-0.5623287155754249,0,Several apples on a wooden surface.,124,7,end_token,-0.4796933774913441,0
+198,wine,test_images/00199_wine/wine_05s.jpg,Two glasses of wine on a table.,8,end_token,-0.3736437212466323,1,A piece of wood rests on a concrete floor.,155,10,end_token,-0.41860372998822143,0
+199,wok,test_images/00200_wok/wok_12s.jpg,A stainless steel bowl on a table.,8,end_token,-0.403086801783704,0,A rusty chain hangs from a wooden beam.,35,9,end_token,-0.5544420137067618,0

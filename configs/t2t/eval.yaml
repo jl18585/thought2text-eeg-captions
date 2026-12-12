@@ -1,0 +1,18 @@
+_base_: base.yaml
+# Thought2Text 评估配置（复用 src/b2l/text_eval.py + 可选本地 Phi-4 与 OpenAI GPT-4o）
+
+eval:
+  compute_bert: true
+  bert_device: auto
+  bert_batch_size: 64
+  # 可选：none | phi4 | gpt4o | both
+  judge_mode: phi4
+  phi4:
+    model: microsoft/phi-4
+    dtype: bfloat16
+    device: auto
+    batch_size: 16
+    max_new_tokens: 28
+  openai:
+    model: gpt-4o
+    max_workers: 8

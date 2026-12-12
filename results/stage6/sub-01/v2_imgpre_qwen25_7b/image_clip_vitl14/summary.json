@@ -1,0 +1,137 @@
+{
+  "name": "image_clip_vitl14",
+  "route": "image",
+  "tag": "v2_imgpre_qwen25_7b",
+  "subject": "sub-01",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "llm_dtype": "torch.bfloat16",
+  "llm_hidden": 3584,
+  "adapter": {
+    "in_dim": 768,
+    "out_dim": 3584,
+    "trainable_params": 2756096,
+    "init_scale": 0.6825394516934667,
+    "embed_norm_median": 0.8587819933891296
+  },
+  "frozen": {
+    "llm_trainable_params": 0,
+    "llm_weights_unchanged": true,
+    "eeg_model": "eval mode, vectors computed once without gradient"
+  },
+  "train": {
+    "lr": 0.0002,
+    "batch_size": 32,
+    "epochs_max": 5,
+    "steps_per_epoch": 493,
+    "steps_run": 2465,
+    "epochs_run": 5.0,
+    "stop_reason": "max_epochs",
+    "evals_run": 11,
+    "seconds": 923.9,
+    "sec_per_step": 0.3748,
+    "gpu_mem_peak_gb": 24.82
+  },
+  "select_by": "val_loss",
+  "best_eval": 9,
+  "best_step": 2250,
+  "best_epoch": 4.5639,
+  "best_value": 1.56770517564194,
+  "validation_best": {
+    "loss": 1.56770517564194,
+    "ppl": 4.795630427174225,
+    "tok_acc": 0.6173086067522586,
+    "loss_shuffled_eeg": 3.785448243580599,
+    "loss_mean_vector": 3.276587018544936,
+    "loss_no_eeg_prompt": 6.217897051830718,
+    "gap_shuffled": 2.2177430679386587,
+    "gap_mean_vector": 1.708881842902996,
+    "gap_no_eeg_prompt": 4.650191876188778,
+    "frac_samples_real_better_than_shuffled": 1.0,
+    "trsub_loss": 1.337142191229117,
+    "before_training_loss": 6.177192923799335
+  },
+  "generation_best": {
+    "real": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 736,
+      "distinct_ratio": 0.9945945945945946,
+      "words_mean": 10.912162162162161,
+      "words_min": 6,
+      "words_max": 25,
+      "n_meta_words": 9,
+      "object_rate": 0.5310810810810811,
+      "f1_mean": 0.4397784424963158
+    },
+    "shuffled_eeg": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 736,
+      "distinct_ratio": 0.9945945945945946,
+      "words_mean": 10.922972972972973,
+      "words_min": 6,
+      "words_max": 25,
+      "n_meta_words": 9,
+      "object_rate": 0.0,
+      "f1_mean": 0.19806731751241155
+    },
+    "mean_vector_caption": "An orange trash can with a metallic handle.",
+    "reference": {
+      "n": 740,
+      "n_empty": 0,
+      "n_distinct": 740,
+      "distinct_ratio": 1.0,
+      "words_mean": 10.89054054054054,
+      "words_min": 6,
+      "words_max": 17,
+      "n_meta_words": 1,
+      "object_rate": 0.9878378378378379
+    },
+    "decoding": "greedy, max_new_tokens 40"
+  },
+  "source": "image",
+  "eeg_checkpoint": null,
+  "eeg_checkpoint_sha256": null,
+  "eeg_checkpoint_epoch": null,
+  "image_features": "clip_vitl14",
+  "eeg_tag": "v2_40ep",
+  "init_from": null,
+  "before_training_with_init": null,
+  "captions": {
+    "name": "qwen25vl7b",
+    "file": "/scratch/NETID/b2l/data/captions/qwen25vl7b_train.csv",
+    "sha256": "57c7425d7f61d61d562399d0c73e087d8a48c2b91a4c631845fd03f61c21fc67",
+    "train_tokens_mean": 14.185190200805664,
+    "train_tokens_max": 28,
+    "val_tokens_mean": 14.20945930480957,
+    "n_truncated_train": 0,
+    "n_truncated_val": 0
+  },
+  "prompt": {
+    "mode": "chat_template",
+    "instruction": "Describe the image in one sentence.",
+    "rendered": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<<EEG>>Describe the image in one sentence.<|im_end|>\n<|im_start|>assistant\n",
+    "end_token": "<|im_end|>"
+  },
+  "n_train": 15800,
+  "n_val": 740,
+  "seed": 2023,
+  "split": {
+    "seed": 2023,
+    "mode": "condition",
+    "n_train": 15800,
+    "n_val": 740,
+    "train_hash": "b0722a42eb885c88",
+    "val_hash": "cf85c979b669ac6b"
+  },
+  "checkpoint_best": "/scratch/NETID/b2l/checkpoints/stage6/sub-01/v2_imgpre_qwen25_7b/image_clip_vitl14/adapter_best.pt",
+  "checkpoint_best_sha256": "ccb1170ae3bc63a85c555d3fecb2d977ced1ecdfa20bcffbf0d8c2557f726228",
+  "protocol": "training and validation splits only; the 200 test conditions are not read in stage 6",
+  "torch": "2.14.1+cu126",
+  "git": {
+    "commit": "0cda787048a823d6a0604e98987a3c1772993a3d",
+    "branch": "main",
+    "dirty": false
+  },
+  "created": "2026-11-23 05:40:49"
+}

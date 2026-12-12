@@ -1,0 +1,136 @@
+{
+  "stage": "t2t_infer",
+  "tag": "t2t_v1",
+  "llm": "mistralai/Mistral-7B-Instruct-v0.3",
+  "protocol": "author",
+  "resolved_protocol": {
+    "stage1": {
+      "lr": 2e-05,
+      "mse_weight": 1.0,
+      "ce_weight": 1.0,
+      "val_drop_last": true,
+      "val_shuffle": true,
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt"
+    },
+    "prompt": {
+      "system": "You are a helpful assistant.",
+      "user_with_label": "<image> <label_string> Describe this image in one sentence:",
+      "user_only_eeg": "<image> Describe this image in one sentence:",
+      "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+      "strip_suffix_on_infer": true
+    },
+    "tokenization": {
+      "author_eos_pad_slice": true,
+      "max_len": 512
+    },
+    "loss": {
+      "mask_prompt": false
+    },
+    "stage3": {
+      "filter_correct_only": true,
+      "encoder_eval_during_filter": false
+    },
+    "decoding": {
+      "max_new_tokens": 100,
+      "repetition_penalty": 1.1,
+      "all_do_sample": false,
+      "ablation_do_sample": null,
+      "only_obj_mode": "author_buggy",
+      "rand_emb_mode": "uniform_0_1"
+    },
+    "name": "author"
+  },
+  "scope": "all",
+  "subject": 0,
+  "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "stage1_checkpoint_sha256": "8d9ca2f058287614eed462c63f19a29fd2cff9d7f857d775c6658ba94d7f516c",
+  "variants": {
+    "ALL": {
+      "variant": "ALL",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/infer/ALL.csv",
+      "n": 1987,
+      "cls_acc": 0.5787619526925013,
+      "exp_hit": 0.48616004026170107,
+      "pred_hit": 0.8344237544036236,
+      "refuse_rate": 0.0,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 15.764972320080524,
+      "do_sample": false,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/all/projector_last.pt",
+      "projector_checkpoint_sha256": "1998d329b3a87d290e8f4dbeb6c02f541a5310e9dabcff610630b57b6fb975c5",
+      "seconds": 1156.7,
+      "resumed_rows": 0
+    },
+    "NO_STAGE2": {
+      "variant": "NO_STAGE2",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/infer/NO_STAGE2.csv",
+      "n": 1987,
+      "cls_acc": 0.5787619526925013,
+      "exp_hit": 0.463009562154001,
+      "pred_hit": 0.77453447408153,
+      "refuse_rate": 0.0,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 15.727730246602919,
+      "do_sample": false,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/no_stage2/projector_last.pt",
+      "projector_checkpoint_sha256": "3c3d5e5adc52f5a5a27fde8c6b97d0e39fbb9631e31c728ed5d502ec84af2ba2",
+      "seconds": 1153.1,
+      "resumed_rows": 0
+    },
+    "ONLY_EEG": {
+      "variant": "ONLY_EEG",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/infer/ONLY_EEG.csv",
+      "n": 1987,
+      "cls_acc": 0.5787619526925013,
+      "exp_hit": 0.10015098137896326,
+      "pred_hit": 0.12330145948666331,
+      "refuse_rate": 0.0005032712632108706,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 17.31806743834927,
+      "do_sample": null,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/all/projector_last.pt",
+      "projector_checkpoint_sha256": "1998d329b3a87d290e8f4dbeb6c02f541a5310e9dabcff610630b57b6fb975c5",
+      "seconds": 1241.4,
+      "resumed_rows": 0
+    },
+    "ONLY_OBJ": {
+      "variant": "ONLY_OBJ",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/infer/ONLY_OBJ.csv",
+      "n": 1987,
+      "cls_acc": 0.5787619526925013,
+      "exp_hit": 0.47710115752390536,
+      "pred_hit": 0.7941620533467539,
+      "refuse_rate": 0.0,
+      "prompt_leak_rate": 1.0,
+      "mean_tokens": 26.333165576245598,
+      "do_sample": null,
+      "projector_checkpoint": null,
+      "projector_checkpoint_sha256": null,
+      "seconds": 1851.1,
+      "resumed_rows": 0
+    },
+    "OBJ+RAND_EMB": {
+      "variant": "OBJ+RAND_EMB",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/infer/OBJ+RAND_EMB.csv",
+      "n": 1987,
+      "cls_acc": 0.5787619526925013,
+      "exp_hit": 0.46451937594363363,
+      "pred_hit": 0.7961751383995974,
+      "refuse_rate": 0.0,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 28.059889280322093,
+      "do_sample": null,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Mistral-7B-Instruct-v0.3/author/all/all/projector_last.pt",
+      "projector_checkpoint_sha256": "1998d329b3a87d290e8f4dbeb6c02f541a5310e9dabcff610630b57b6fb975c5",
+      "seconds": 1975.1,
+      "resumed_rows": 0
+    }
+  },
+  "seconds": 7377.5,
+  "git": {
+    "commit": "cb5264bc9b68a3a5a9aea05de26ad160ae27cc15",
+    "branch": "feat/t2t-repro",
+    "dirty": true
+  },
+  "created": "2026-11-28 02:10:08"
+}

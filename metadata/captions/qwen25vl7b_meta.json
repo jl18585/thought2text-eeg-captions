@@ -1,0 +1,47 @@
+{
+  "name": "qwen25vl7b",
+  "created": "2026-11-23 03:25:14",
+  "git": {
+    "commit": "ba8757a9eaa6eb86972414bbdfcde5ee9b1f51f1",
+    "branch": "main",
+    "dirty": false
+  },
+  "order": "stage-1 manifest cond_idx",
+  "model_name": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "method": "vision-language model, object name given in the prompt",
+  "prompt": "This photo shows: {name}. Write a caption for it in the style of an image-captioning dataset: one short sentence of 8 to 15 words that begins with \"A\", \"An\", \"Two\", \"Several\" or \"Some\", for example \"A brown dog lying on a green couch.\" The caption must contain the word \"{name}\" and one or two attributes that are clearly visible (color, material, shape, or surroundings). Do not use the words \"photo\" or \"image\" and do not read out text or numbers. Output only the caption.",
+  "image_size": 448,
+  "max_new_tokens": 40,
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "torch": "2.14.1+cu126",
+  "postprocess": "first line, quotes stripped, terminal punctuation, leading A/An corrected",
+  "test": {
+    "n": 200,
+    "n_empty": 0,
+    "n_distinct": 200,
+    "distinct_ratio": 1.0,
+    "words_mean": 11.005,
+    "words_min": 7,
+    "words_max": 18,
+    "n_meta_words": 0,
+    "object_rate": 0.995,
+    "n_template_fallback": 0,
+    "n_without_object_name": 1,
+    "n_leading_article_fixed": 1
+  },
+  "train": {
+    "n": 16540,
+    "n_empty": 0,
+    "n_distinct": 16251,
+    "distinct_ratio": 0.9825272067714631,
+    "words_mean": 10.85459492140266,
+    "words_min": 3,
+    "words_max": 23,
+    "n_meta_words": 24,
+    "object_rate": 0.9814389359129383,
+    "n_template_fallback": 0,
+    "n_without_object_name": 307,
+    "n_leading_article_fixed": 68
+  }
+}

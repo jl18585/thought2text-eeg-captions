@@ -1,0 +1,22 @@
+18:03:08 | INFO | split=train: kept=7959 (dropped_by_len=11)
+18:03:08 | INFO | split=val: kept=1994 (dropped_by_len=4)
+18:03:08 | INFO | split=test: kept=1987 (dropped_by_len=10)
+18:03:08 | INFO | Stage 1 (author) | device=cuda | params=5,226,970 | epochs=100 bs=16 lr=2e-05 mse_w=1.0 ce_w=1.0
+18:03:52 | INFO | epoch   1/100 | train loss=4.0029 acc=0.0250 | val mse=0.2585 ce=3.6881 acc=0.0257 cos=0.0418 (best=0.0257 @ ep 1)
+18:10:12 | INFO | epoch  10/100 | train loss=3.8212 acc=0.0373 | val mse=0.1223 ce=3.7041 acc=0.0156 cos=0.7362 (best=0.0272 @ ep 2)
+18:11:07 | INFO | split=train: kept=7959 (dropped_by_len=11)
+18:11:07 | INFO | split=val: kept=1994 (dropped_by_len=4)
+18:11:07 | INFO | split=test: kept=1987 (dropped_by_len=10)
+18:11:09 | INFO | Stage 1 (author) | device=cuda | params=5,226,970 | epochs=100 bs=16 lr=2e-05 mse_w=1.0 ce_w=1.0
+18:11:53 | INFO | epoch   1/100 | train loss=4.0029 acc=0.0250 | val mse=0.2585 ce=3.6881 acc=0.0257 cos=0.0418 (best=0.0257 @ ep 1)
+18:20:16 | INFO | epoch  10/100 | train loss=3.8212 acc=0.0373 | val mse=0.1223 ce=3.7041 acc=0.0156 cos=0.7362 (best=0.0272 @ ep 2)
+18:31:04 | INFO | epoch  20/100 | train loss=3.2307 acc=0.1378 | val mse=0.3716 ce=2.8982 acc=0.1084 cos=0.4868 (best=0.1084 @ ep 20)
+18:38:11 | INFO | epoch  30/100 | train loss=2.3093 acc=0.3345 | val mse=0.4540 ce=1.8494 acc=0.2964 cos=0.4380 (best=0.3014 @ ep 29)
+18:45:18 | INFO | epoch  40/100 | train loss=1.8577 acc=0.4541 | val mse=0.4060 ce=1.5354 acc=0.4093 cos=0.4525 (best=0.4335 @ ep 39)
+18:52:24 | INFO | epoch  50/100 | train loss=1.5521 acc=0.5595 | val mse=0.3715 ce=1.2619 acc=0.5171 cos=0.4649 (best=0.5171 @ ep 50)
+18:59:28 | INFO | epoch  60/100 | train loss=1.3372 acc=0.6372 | val mse=0.3441 ce=1.1898 acc=0.5257 cos=0.4807 (best=0.5444 @ ep 58)
+19:06:32 | INFO | epoch  70/100 | train loss=1.1311 acc=0.7153 | val mse=0.3308 ce=1.1115 acc=0.5585 cos=0.5108 (best=0.5620 @ ep 68)
+19:13:36 | INFO | epoch  80/100 | train loss=0.9567 acc=0.7833 | val mse=0.3131 ce=1.1544 acc=0.5786 cos=0.5204 (best=0.5832 @ ep 76)
+19:20:40 | INFO | epoch  90/100 | train loss=0.7929 acc=0.8439 | val mse=0.2978 ce=1.1273 acc=0.5948 cos=0.5193 (best=0.5948 @ ep 90)
+19:27:43 | INFO | epoch 100/100 | train loss=0.6415 acc=0.9009 | val mse=0.2827 ce=1.2801 acc=0.5756 cos=0.5416 (best=0.5948 @ ep 90)
+19:27:47 | INFO | BEST (epoch 90) test: acc=0.5783 mse=0.2969 ce=1.1916 cos=0.5177 | per_subject={'subject-1': 0.4576, 'subject-2': 0.6476, 'subject-3': 0.6114, 'subject-4': 0.6426, 'subject-5': 0.6061, 'subject-6': 0.503}

@@ -1,0 +1,88 @@
+{
+  "stage": "t2t_infer",
+  "tag": "t2t_v1",
+  "llm": "Qwen/Qwen2.5-7B-Instruct",
+  "protocol": "author",
+  "resolved_protocol": {
+    "stage1": {
+      "lr": 2e-05,
+      "mse_weight": 1.0,
+      "ce_weight": 1.0,
+      "val_drop_last": true,
+      "val_shuffle": true,
+      "checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt"
+    },
+    "prompt": {
+      "system": "You are a helpful assistant.",
+      "user_with_label": "<image> <label_string> Describe this image in one sentence:",
+      "user_only_eeg": "<image> Describe this image in one sentence:",
+      "user_only_obj_clean": "<label_string> Describe this image in one sentence:",
+      "strip_suffix_on_infer": true
+    },
+    "tokenization": {
+      "author_eos_pad_slice": true,
+      "max_len": 512
+    },
+    "loss": {
+      "mask_prompt": false
+    },
+    "stage3": {
+      "filter_correct_only": true,
+      "encoder_eval_during_filter": false
+    },
+    "decoding": {
+      "max_new_tokens": 100,
+      "repetition_penalty": 1.1,
+      "all_do_sample": false,
+      "ablation_do_sample": null,
+      "only_obj_mode": "author_buggy",
+      "rand_emb_mode": "uniform_0_1"
+    },
+    "name": "author"
+  },
+  "scope": "subject-4",
+  "subject": 4,
+  "stage1_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/stage1/channelnet_author_seed42/best.pt",
+  "stage1_checkpoint_sha256": "8d9ca2f058287614eed462c63f19a29fd2cff9d7f857d775c6658ba94d7f516c",
+  "variants": {
+    "ALL": {
+      "variant": "ALL",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-4/infer/ALL.csv",
+      "n": 164,
+      "cls_acc": 0.6646341463414634,
+      "exp_hit": 0.4817073170731707,
+      "pred_hit": 0.7378048780487805,
+      "refuse_rate": 0.20121951219512196,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 25.46951219512195,
+      "do_sample": false,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-4/all/projector_last.pt",
+      "projector_checkpoint_sha256": "759d2f1fe995b8178a803864dc2fc296020f221314d11fc7a95af20113119eb1",
+      "seconds": 144.5,
+      "resumed_rows": 0
+    },
+    "NO_STAGE2": {
+      "variant": "NO_STAGE2",
+      "csv_path": "/scratch/NETID/b2l/results/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-4/infer/NO_STAGE2.csv",
+      "n": 164,
+      "cls_acc": 0.6646341463414634,
+      "exp_hit": 0.12195121951219512,
+      "pred_hit": 0.16463414634146342,
+      "refuse_rate": 0.823170731707317,
+      "prompt_leak_rate": 0.0,
+      "mean_tokens": 30.908536585365855,
+      "do_sample": false,
+      "projector_checkpoint": "/scratch/NETID/b2l/checkpoints/t2t/t2t_v1/Qwen2.5-7B-Instruct/author/subject-4/no_stage2/projector_last.pt",
+      "projector_checkpoint_sha256": "565b3187cc443985d722be6fd77f88567879c60412553fca8444d400d4a9113f",
+      "seconds": 173.8,
+      "resumed_rows": 0
+    }
+  },
+  "seconds": 318.3,
+  "git": {
+    "commit": "cb5264bc9b68a3a5a9aea05de26ad160ae27cc15",
+    "branch": "feat/t2t-repro",
+    "dirty": false
+  },
+  "created": "2026-11-27 22:31:05"
+}
