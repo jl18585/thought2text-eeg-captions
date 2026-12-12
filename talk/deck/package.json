@@ -1,0 +1,9 @@
+{
+  "name": "thought2text-talk-deck",
+  "private": true,
+  "description": "Builds the course talk deck from the notebook exports",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pptxgenjs": "^4.0.1"
+  }
+}

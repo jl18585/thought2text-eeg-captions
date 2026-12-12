@@ -1,0 +1,6 @@
+group,pred_1,caption_1,pred_2,caption_2,win_1,win_2
+A,coffee mug,A white coffee mug with a cartoon image of a cat wearing a hat and sunglasses.,coffee mug,A white coffee mug with a black and white design.,1.0,1.0
+B,coffee mug,A white coffee mug with a black and white image of a man's face on it.,coffee mug,"A white coffee mug with a black handle and the words ""I Love You"" written on it.",1.0,1.0
+C,coffee mug,A white coffee mug with a black handle and a red logo.,coffee mug,A white coffee mug with a black and white design.,0.0,1.0
+D,coffee mug,A white coffee mug with a black and white image of a man's face on it.,coffee mug,"A white coffee mug with a black handle and the words ""I love you"" written on it.",1.0,1.0
+E,coffee mug,A white coffee mug with a blue and white design.,coffee mug,A white coffee mug with a black and white design.,1.0,1.0

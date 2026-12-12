@@ -1,3 +1,35 @@
+# Can EEG Captions Distinguish Images Within the Same Category?
+
+**Reproducing Thought2Text and Comparing Five Encoder Objectives** · Qiheng Li & Juquan Li · Project mentor: Chenqian Le ·
+ECE-GY 6123 Image and Video Processing, New York University
+
+Code, configurations and result tables for the course report and the talk. This is a cleaned public copy of the
+project repository; [`PUBLIC_COPY.md`](PUBLIC_COPY.md) lists what was left out (dataset pictures, trained weights,
+report PDFs) and which strings were rewritten.
+
+## Where the report's results are
+
+The report cites four commits of the private repository. Each one is a snapshot branch here.
+
+| In the report | Here | Private commit |
+|---|---|---|
+| Table I and the subject-wise correction (Thought2Text reproduction) | branch `paper-table1` · [`docs/t2t_walkthrough/`](docs/t2t_walkthrough/README.md) · `results/t2t/` | `34cd3a3` |
+| Table II (five encoder objectives A–E) | branch `paper-table2` · [`docs/t2t_kd_seed42_validation.md`](docs/t2t_kd_seed42_validation.md) · `results/t2t_kd/` | `7385c33` |
+| Table III and the teacher-probe correction (contrastive pilot) | branch `paper-table3` · [`docs/t2t_instance_contrastive_pilot.md`](docs/t2t_instance_contrastive_pilot.md) · `results/t2t_instance_contrastive/` | `2045658` |
+| The separate THINGS-EEG2 retrieval experiment (post-midterm report) | branch `things-eeg2-retrieval` · `report/technical_report.md` | `19e2ba2` |
+| Talk: notebook, exported materials, deck scripts | [`talk/`](talk/README.md) | – |
+
+`main` is the `paper-table3` snapshot plus `talk/`; it contains the code and results of the first three rows.
+Run scripts: `scripts/run_on_node.sh`, `scripts/t2t_kd_run.sh`, `scripts/t2t_ic_run.sh`.
+Thought2Text code lives in `src/b2l/t2t/`, its configurations in `configs/t2t/`.
+
+No license file has been added yet.
+
+The rest of this file is the project README as it stood in the private repository (in Chinese). It describes the
+earlier THINGS-EEG2 pipeline, stages ① to ⑧, whose code and results are also in this repository.
+
+---
+
 # Brain-to-Language：用大语言模型从 EEG 生成视觉描述
 
 NYU ECE-GY 6123 Image and Video Processing 课程项目 · Qiheng Li & Juquan Li · Mentor: Chenqian Le

@@ -1,0 +1,13 @@
+llm,variant,inputs,prediction,rouge1,adequacy,exp_hit,refuse,prompt_leak
+Mistral-7B-Instruct-v0.3,ALL,EEG vector + label (Stage 2 -> Stage 3 projector),A large elephant standing in a grassy field.,76.2,4.0,1,0,0
+Mistral-7B-Instruct-v0.3,NO_STAGE2,EEG vector + label (projector trained from scratch on EEG),This is a picture of an elephant standing in a savannah.,34.8,3.0,1,0,0
+Mistral-7B-Instruct-v0.3,ONLY_EEG,EEG vector only,A group of penguins standing on ice floes in a snowy landscape.,32.0,1.0,0,0,0
+Mistral-7B-Instruct-v0.3,ONLY_OBJ,label only,"Describe this image in one sentence:  an elephant standing on a grassy plain, with its large ears flapping gently in the wind.",41.2,4.0,1,0,1
+Mistral-7B-Instruct-v0.3,OBJ+RAND_EMB,random vector + label,"The image depicts a majestic elephant standing in a lush, green savannah with its trunk raised.",35.7,4.0,1,0,0
+Qwen2.5-7B-Instruct,ALL,EEG vector + label (Stage 2 -> Stage 3 projector),A large elephant standing in a grassy savanna with its trunk raised slightly.,61.5,4.0,1,0,0
+Qwen2.5-7B-Instruct,NO_STAGE2,EEG vector + label (projector trained from scratch on EEG),"I'm sorry, but you haven't provided an image for me to describe. Could you please share the image you're referring to?",0.0,1.0,0,1,0
+Qwen2.5-7B-Instruct,ONLY_EEG,EEG vector only,A lone giraffe standing in a grassy savannah with scattered trees.,50.0,2.0,0,0,0
+Qwen2.5-7B-Instruct,ONLY_OBJ,label only,"Describe this image in one sentence:
+assistant
+ a large African elephant with detailed texture and realistic shading, standing against a blurred background.",41.2,3.0,1,0,1
+Qwen2.5-7B-Instruct,OBJ+RAND_EMB,random vector + label,"I apologize, but there is no image attached or referenced in your request. Could you please provide more details about the image you would like me to describe?",7.7,1.0,0,1,0

@@ -1,0 +1,11 @@
+llm,variant,n,R1,Adeq,Name,Ref
+Mistral-7B-Instruct-v0.3,ALL,1987,32.5,1.56,48.6,0.0
+Mistral-7B-Instruct-v0.3,NO_STAGE2,1987,30.3,1.5,46.3,0.0
+Mistral-7B-Instruct-v0.3,ONLY_EEG,1987,26.9,1.11,10.0,0.1
+Mistral-7B-Instruct-v0.3,ONLY_OBJ,1987,19.2,1.5,47.7,0.0
+Mistral-7B-Instruct-v0.3,OBJ+RAND_EMB,1987,19.4,1.57,46.5,0.0
+Qwen2.5-7B-Instruct,ALL,1987,30.0,1.47,48.7,0.4
+Qwen2.5-7B-Instruct,NO_STAGE2,1987,18.8,1.36,45.3,14.6
+Qwen2.5-7B-Instruct,ONLY_EEG,1987,26.1,1.07,6.2,0.6
+Qwen2.5-7B-Instruct,ONLY_OBJ,1987,18.8,1.53,50.3,0.0
+Qwen2.5-7B-Instruct,OBJ+RAND_EMB,1987,4.3,1.14,11.4,78.7

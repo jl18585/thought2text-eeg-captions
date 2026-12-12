@@ -1,0 +1,10 @@
+{
+  "sample_id": 476,
+  "subject_id": 1,
+  "image_id": "n02504458_2716",
+  "synset": "n02504458",
+  "true_label": "elephant",
+  "pred_label": "elephant",
+  "cls_correct": 1,
+  "reference": "A large elephant with tusks and a long trunk, standing in a grassy field."
+}

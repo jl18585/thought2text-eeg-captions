@@ -1,0 +1,34 @@
+{
+  "record_idx": 2869,
+  "cos_z_v": 0.6154987812042236,
+  "z_norm": 15.089876174926758,
+  "v_norm": 11.499582290649414,
+  "pred_matches_recorded_label": true,
+  "true_label": "elephant",
+  "own_sketch_rank": 5,
+  "n_test_pictures": 333,
+  "pred_label": "elephant",
+  "pred_prob": 0.8431536555290222,
+  "top5": [
+    [
+      "elephant",
+      0.8431536555290222
+    ],
+    [
+      "monkey",
+      0.11689819395542145
+    ],
+    [
+      "panda or pandas",
+      0.033720485866069794
+    ],
+    [
+      "horse",
+      0.00394309451803565
+    ],
+    [
+      "clownfish or fish",
+      0.0009631224093027413
+    ]
+  ]
+}

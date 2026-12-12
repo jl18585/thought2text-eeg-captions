@@ -1,0 +1,63 @@
+{
+  "class": "coffee mug",
+  "subject": 4,
+  "picture_1": {
+    "image": "n03063599_4204",
+    "record_idx": 1406,
+    "reference": "Two orange mugs with handles on a table.",
+    "foil_in_experiment": "n03063599_550"
+  },
+  "picture_2": {
+    "image": "n03063599_550",
+    "record_idx": 840,
+    "reference": "A colorful ceramic mug with an apple and leaf design.",
+    "foil_in_experiment": "n03063599_4267"
+  },
+  "captions": [
+    {
+      "group": "A",
+      "pred_1": "coffee mug",
+      "caption_1": "A white coffee mug with a cartoon image of a cat wearing a hat and sunglasses.",
+      "pred_2": "coffee mug",
+      "caption_2": "A white coffee mug with a black and white design.",
+      "win_1": 1.0,
+      "win_2": 1.0
+    },
+    {
+      "group": "B",
+      "pred_1": "coffee mug",
+      "caption_1": "A white coffee mug with a black and white image of a man's face on it.",
+      "pred_2": "coffee mug",
+      "caption_2": "A white coffee mug with a black handle and the words \"I Love You\" written on it.",
+      "win_1": 1.0,
+      "win_2": 1.0
+    },
+    {
+      "group": "C",
+      "pred_1": "coffee mug",
+      "caption_1": "A white coffee mug with a black handle and a red logo.",
+      "pred_2": "coffee mug",
+      "caption_2": "A white coffee mug with a black and white design.",
+      "win_1": 0.0,
+      "win_2": 1.0
+    },
+    {
+      "group": "D",
+      "pred_1": "coffee mug",
+      "caption_1": "A white coffee mug with a black and white image of a man's face on it.",
+      "pred_2": "coffee mug",
+      "caption_2": "A white coffee mug with a black handle and the words \"I love you\" written on it.",
+      "win_1": 1.0,
+      "win_2": 1.0
+    },
+    {
+      "group": "E",
+      "pred_1": "coffee mug",
+      "caption_1": "A white coffee mug with a blue and white design.",
+      "pred_2": "coffee mug",
+      "caption_2": "A white coffee mug with a black and white design.",
+      "win_1": 1.0,
+      "win_2": 1.0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# produced by deck/make.sh and by the notebook; not tracked
+deck/node_modules/
+deck/package-lock.json
+deck/*.pptx
+deck/material_sizes.json
+materials/sample476_captions.json
+materials/table1_recomputed.json
+materials/slide_eeg.png
+materials/slide_z_vs_v.png
+materials/slide_fig_extra.json
+# dataset photographs and sketches are never committed
+materials/images/
+notebook/talk_materials/
+notebook/talk_materials.zip
+notebook/logs/
+notebook/STATUS

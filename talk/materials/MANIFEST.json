@@ -1,0 +1,21 @@
+{
+  "repo_commit": "204565807c3322c9ce150ba914ce808531d9ce5c",
+  "ref": "204565807c3322c9ce150ba914ce808531d9ce5c",
+  "have_dataset": true,
+  "files": {
+    "sample476_captions.csv": "captions of test trial for 5 conditions x 2 LLMs (repo)",
+    "table1_recomputed.csv": "Table I recomputed from per-trial rows (repo)",
+    "fig_name_hit_by_condition.png": "true-class name hits per condition, Mistral (repo)",
+    "fig_trace_eeg.png": "Stage 1 trace of the test trial (HPC)",
+    "fig_trace_z_vs_v.png": "Stage 1 trace of the test trial (HPC)",
+    "fig_trace_top5.png": "Stage 1 trace of the test trial (HPC)",
+    "sample476_arrays.npz": "Stage 1 trace of the test trial (HPC)",
+    "sample476_stage1_stats.json": "Stage 1 trace of the test trial (HPC)",
+    "val_trials_A_to_E.csv": "1,994 validation trials x A-E: predicted label, caption, forced-choice outcome (repo)",
+    "pair_coffee_mug.json": "selected same-class pair with A-E captions (repo)",
+    "pair_coffee_mug_z_vs_v.csv": "cos(z, v) and sketch ranks for the two trials, A-E (repo)",
+    "fig_valA_cos_z_v.png": "distribution of cos(z, v), group A validation (repo)",
+    "images/": "photos and sketches of the selected pictures (HPC)",
+    "pair_coffee_mug_cos_2x2.csv": "2x2 cosine table per group (HPC)"
+  }
+}

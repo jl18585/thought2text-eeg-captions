@@ -38,3 +38,7 @@ slurm-*.out
 .vscode/
 .idea/
 .DS_Store
+
+# talk materials: exported figures and the arrays of one trial are tracked
+!talk/materials/*.png
+!talk/materials/*.npz
