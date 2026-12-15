@@ -1,0 +1,4 @@
+856e514cc318d605443b5233ee090f8e487c613cc7df6bebd65b96c25a8dcc0b  t2t_v1/Mistral-7B-Instruct-v0.3/author/stage2_shared/projector_best.pt
+359f7a4c64f5e51a9d4974d8589758f1b860e6c9e6c362a539d49e5cfe16c9c5  t2t_v1/Mistral-7B-Instruct-v0.3/author/stage2_shared/projector_last.pt
+287e988fc094c5123c5d1f16a7685b82f610dbecc905bb78ea57de6d954cbb5a  t2t_v1/Qwen2.5-7B-Instruct/author/stage2_shared/projector_best.pt
+ae5cb8d1fa2cae2f5fd43ca0a2c5dd9090586f26601fd226414403da117116b5  t2t_v1/Qwen2.5-7B-Instruct/author/stage2_shared/projector_last.pt

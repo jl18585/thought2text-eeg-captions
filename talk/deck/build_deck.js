@@ -837,7 +837,7 @@ const BK = { masterName: "BACKUP", sectionTitle: "Backup" };
     { text: "paper-table1   paper-table2   paper-table3", options: { breakLine: true } },
     { text: " ", options: { fontSize: 8, breakLine: true } },
     { text: "Weights", options: { bold: true, breakLine: true } },
-    { text: "Trained weights are listed in run manifests on NYU HPC and are not part of the public repository." },
+    { text: "Four author-protocol Stage 2 projectors with checksums are included. Other weights are listed in run manifests on NYU HPC; a public download is unverified." },
   ], 8.15, 1.98, 4.5, 4.6, { fontSize: 14 });
   s.addNotes(NOTES.b2);
 }

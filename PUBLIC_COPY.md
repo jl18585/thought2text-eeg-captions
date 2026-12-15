@@ -14,7 +14,7 @@ private commits that the report cites. The snapshots were cleaned before publish
 | `annotation/*.html` (caption galleries and annotation pages) | The pages embed 940 pictures of the THINGS image set. `scripts/run_on_node.sh annotation_page caption_gallery` rebuilds them from a local copy of the data. |
 | Example pictures under `results/exp_nvol/.../report_assets/`, the qualitative figure `report/figures/fig3_qualitative_table.*`, the report PDF that contains it, and one picture output in `notebooks/trace_one_eeg_to_caption.ipynb` (branch `things-eeg2-retrieval`) | THINGS pictures. |
 | The three photographs, their sketches and the photo figure of the talk materials | ImageNet photographs and the sketches distributed with the Thought2Text data. The picture identifiers are kept in `talk/materials/*.json`. |
-| Trained weights (`*.pt`), including the four Stage 2 projectors described in `checkpoints/t2t/README.md` | Not published here. `SHA256SUMS` keeps their hashes. |
+| Trained weights (`*.pt`) other than the four Stage 2 projectors | Not published here. The four author-protocol Stage 2 projectors are on `main` under `checkpoints/t2t/`, unchanged, with `SHA256SUMS`; the snapshot branches do not carry them. |
 
 Picture identifiers, captions, per-trial result tables, configurations and logs are all kept.
 

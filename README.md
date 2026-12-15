@@ -4,7 +4,7 @@
 ECE-GY 6123 Image and Video Processing, New York University
 
 Code, configurations and result tables for the course report and the talk. This is a cleaned public copy of the
-project repository; [`PUBLIC_COPY.md`](PUBLIC_COPY.md) lists what was left out (dataset pictures, trained weights,
+project repository; [`PUBLIC_COPY.md`](PUBLIC_COPY.md) lists what was left out (dataset pictures, other trained weights,
 report PDFs) and which strings were rewritten.
 
 ## Where the report's results are
@@ -22,6 +22,9 @@ The report cites four commits of the private repository. Each one is a snapshot 
 `main` is the `paper-table3` snapshot plus `talk/`; it contains the code and results of the first three rows.
 Run scripts: `scripts/run_on_node.sh`, `scripts/t2t_kd_run.sh`, `scripts/t2t_ic_run.sh`.
 Thought2Text code lives in `src/b2l/t2t/`, its configurations in `configs/t2t/`.
+
+The four author-protocol Stage 2 projectors (best and last, for Mistral and Qwen) are in
+[`checkpoints/t2t/`](checkpoints/t2t/README.md) with their SHA-256 checksums.
 
 No license file has been added yet.
 
